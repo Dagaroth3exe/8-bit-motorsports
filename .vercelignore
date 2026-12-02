@@ -1,12 +1,12 @@
 # Not needed by the website on Vercel
-.venv
-outputs
+/.venv
+/outputs
 **/__pycache__
-LOGOS
+/LOGOS
 f1_small.jsonl
 f1_small_qa.csv
 customer_dataset*
-.claude
+/.claude
 Dockerfile
 .dockerignore
 requirements-web.txt
