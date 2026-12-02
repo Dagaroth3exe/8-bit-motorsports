@@ -332,25 +332,6 @@ h3 { font-family: var(--pixel); font-size: 16px; font-weight: 400; margin: 22px 
 .onboard .search { width: 100%; }
 details summary { cursor: pointer; font-weight: 700; font-size: 12px; color: var(--muted); margin: 8px 0; }
 
-/* ---------------------------------------------------------------- intro */
-#intro { position: fixed; inset: 0; z-index: 150; display: grid; place-items: center; cursor: pointer; overflow: hidden;
-         background: var(--bg-grad); }
-#intro.leaving { animation: wipe .7s ease-in forwards; }
-@keyframes wipe { to { opacity: 0; transform: scale(1.03); } }
-.intro-bg { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: 100%; height: auto; }
-.intro-ui { position: relative; text-align: center; background: var(--paper); border: 1.5px solid var(--line); padding: 44px 56px; margin-bottom: 18vh; }
-.intro-ui::after { content: ""; position: absolute; right: -10px; top: -10px; width: 7px; height: 7px; background: var(--line); }
-.logo { font-family: var(--pixel); font-weight: 700; font-size: clamp(40px, 7vw, 84px); line-height: .95; }
-.logo .l1 { color: var(--accent); }
-.logo span { display: inline-block; margin: 0 8px; }
-.intro-ui .tag { font-size: 12px; letter-spacing: 2px; color: var(--muted); margin: 16px 0 26px; border: 0; font-weight: 700; }
-.intro-lights { display: flex; justify-content: center; gap: 10px; margin-bottom: 26px; }
-.intro-lights i { width: 30px; height: 30px; background: #3a1010; }
-.intro-lights i.on { background: #ff2a1a; box-shadow: 0 0 18px #ff2a1a; }
-.press { display: inline-block; background: var(--grad); color: #fff; font-weight: 700; letter-spacing: 3px; padding: 14px 28px; }
-.press::after { content: " →"; }
-.intro-ui .credit { font-size: 11px; color: var(--muted); margin-top: 14px; }
-
 .fatal { background: var(--red); color: #fff; padding: 14px; text-align: center; font-weight: 700; }
 footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 22px 40px 28px; margin-top: 30px;
          border-top: 1.5px solid var(--line); font-size: 11px; color: var(--muted); }
@@ -372,13 +353,10 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
   .d-head { grid-template-columns: auto 1fr; }
   .d-team { grid-column: 1 / -1; }
   .lamp { width: 30px; height: 30px; }
-  .intro-ui { padding: 30px 20px; margin: 0 16px 18vh; }
   footer { padding: 18px 16px; }
 }
-.logo { display: flex; align-items: center; justify-content: center; gap: 18px; flex-wrap: wrap; }
-.logo .logo-f1 { height: .82em; width: auto; }
 /* 8-bit logos: keep the pixels square when the browser scales them */
-.badge.logo img, .brand .f1mark, .logo .logo-f1 { image-rendering: pixelated; image-rendering: crisp-edges; }
+.badge.logo img, .brand .f1mark { image-rendering: pixelated; image-rendering: crisp-edges; }
 /* engines: real recordings */
 .clip-list { display: grid; gap: 6px; margin: 10px 0 12px; }
 .clip-btn { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 8px; text-align: left;
@@ -713,11 +691,11 @@ h3 { font-size: 18px; }
 
 /* the little pixel tick squares become red: a quiet 8-bit accent */
 .tcg::after, .m-body::after, .livery::after, .engine::after, .track-card::after, .legend-card::after, .next-race::after,
-.intro-ui::after, .dlg::after { background: var(--accent); width: 5px; height: 5px; right: -1px; top: -1px; }
+.dlg::after { background: var(--accent); width: 5px; height: 5px; right: -1px; top: -1px; }
 
 /* surfaces: soft cards instead of black outlines */
 .tcg, .m-body, .livery, .engine, .track-card, .legend-card, .hof-col, .lights-stats, .stat, .mini-moment, .race-table-wrap,
-.tower, .modal-box, .intro-ui {
+.tower, .modal-box {
   border-color: var(--line); border-radius: var(--radius); }
 .tcg, .livery, .track-card, .legend-card, .engine { overflow: hidden; transition: transform .2s ease, box-shadow .2s ease, border-color .2s; }
 .tcg:hover, .livery:hover, .track-card:hover, .legend-card:hover, .moment:hover .m-body {
@@ -790,8 +768,6 @@ header::after, header::before { display: none; }
 .modal-box { background: #121219; box-shadow: 0 30px 80px rgba(0, 0, 0, .7); }
 .modal .close { border-radius: 50%; border-color: var(--line); }
 
-/* intro */
-.intro-ui { background: rgba(13, 13, 18, .92); }
 
 footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 1600px; margin: 40px auto 0; }
 

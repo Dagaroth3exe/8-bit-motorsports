@@ -58,6 +58,23 @@ class Ask(BaseModel):
 
 def create_app(retriever, model, tokenizer, ask_enabled=True):
     app = FastAPI(title="8-bit F1 World")
+
+    # Cache headers so a CDN (Vercel's edge) can answer repeat requests without running Python.
+    # s-maxage is for the CDN only; a new deploy (e.g. the weekly data update) clears it.
+    API_CACHE = {"meta": 86400, "drivers": 86400, "teams": 86400, "standings": 86400, "circuits": 86400,
+                 "circuit": 86400, "schedule": 300, "highlights": 900}
+
+    @app.middleware("http")
+    async def cache_headers(request, call_next):
+        resp = await call_next(request)
+        parts = request.url.path.split("/")
+        if request.method == "GET" and len(parts) > 2 and parts[1] == "api" and resp.status_code == 200:
+            ttl = API_CACHE.get(parts[2])
+            if ttl and "refresh" not in request.query_params:
+                resp.headers["Cache-Control"] = f"public, max-age=60, s-maxage={ttl}, stale-while-revalidate={ttl * 7}"
+            else:
+                resp.headers["Cache-Control"] = "no-store"
+        return resp
     lock = threading.Lock()                      # one GPU, one generation at a time
     sessions = defaultdict(list)                 # session id -> [(standalone question, answer)]
 

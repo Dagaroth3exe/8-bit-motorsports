@@ -1,9 +1,16 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["bom1"],
   "builds": [
-    { "src": "app.py", "use": "@vercel/python" }
+    { "src": "app.py", "use": "@vercel/python" },
+    { "src": "webui/static/**", "use": "@vercel/static" }
   ],
   "routes": [
-    { "src": "/(.*)", "dest": "app.py" }
+    { "src": "/api/(.*)", "dest": "/app.py" },
+    { "src": "/(sprites|legends|logos|icons|tracks)/(.*)",
+      "headers": { "cache-control": "public, max-age=86400, stale-while-revalidate=604800" },
+      "dest": "/webui/static/$1/$2" },
+    { "src": "/", "dest": "/webui/static/index.html" },
+    { "src": "/(.*)", "dest": "/webui/static/$1" }
   ]
 }

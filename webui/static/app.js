@@ -80,55 +80,6 @@ function seasonSpans(seasons) {
   return spans;
 }
 
-// ---------------------------------------------------------------- intro / title screen
-
-function runIntro() {
-  return new Promise((resolve) => {
-    const skip = (params.toString() && !params.get("intro")) || (sessionStorage.getItem("f1w.intro") && !params.get("intro"));
-    if (skip) { resolve(); return; }
-    const W = 320, H = 34, s = 4;
-    const [c, g] = makeCanvas(W, H, s, "intro-bg");
-    const rivals = S.drivers.filter(d => d.current);
-    Anim.add(c, (f) => {
-      g.clearRect(0, 0, c.width, c.height);
-      rect(g, 0, H - 6, W, 6, s, "#f2f2ee"); rect(g, 0, H - 6, W, 1, s, "#121212");
-      for (let x = -8; x < W + 8; x += 8) { rect(g, x - (f * 2) % 8, H - 5, 4, 1, s, "#e10600"); rect(g, x - (f * 2) % 8 + 4, H - 5, 4, 1, s, "#ffffff"); }
-      rivals.slice(0, 4).forEach((d, i) => {
-        const p = driverPalette(d);
-        const x = ((f * 4 + i * 105 + Math.round(10 * Math.sin(f / 11 + i))) % (W + 110)) - CAR_W - 10;
-        drawCar(g, x, H - 6 - CAR_H + 1 - (i % 2) * 2, s, teamColors(d.team), [p.H, p.S], f, false, { sparks: true });
-      });
-    });
-    const lights = el("div", { class: "intro-lights" }, [0, 1, 2, 3, 4].map(() => el("i")));
-    const prompt = el("div", { class: "press" }, "PRESS START");
-    const box = el("div", { id: "intro" }, c,
-      el("div", { class: "intro-ui" },
-        el("div", { class: "logo" }, el("span", { class: "l1" }, "8-BIT"), el("img", { class: "logo-f1", src: "logos/f1.png", alt: "F1" }), el("span", {}, "WORLD.")),
-        el("div", { class: "tag" }, "EVERY RACE · EVERY DRIVER · 1950 - 2026"),
-        lights, prompt,
-        el("div", { class: "credit" }, "PRESS ANY KEY OR CLICK")));
-    document.body.append(box);
-    let started = false;
-    const start = () => {
-      if (started) return; started = true;
-      prompt.textContent = "GET READY...";
-      const bulbs = $$("i", lights);
-      bulbs.forEach((b, i) => setTimeout(() => { b.classList.add("on"); beep(440, 0.12); }, 350 * (i + 1)));
-      setTimeout(() => {
-        bulbs.forEach(b => b.classList.remove("on"));
-        prompt.textContent = "LIGHTS OUT AND AWAY WE GO!";
-        beep(880, 0.25, "square", 0.08);
-        box.classList.add("leaving");
-        sessionStorage.setItem("f1w.intro", "1");
-        setTimeout(() => { box.remove(); resolve(); }, 900);
-      }, 350 * 6 + 400);
-    };
-    box.addEventListener("click", start);
-    const key = () => { document.removeEventListener("keydown", key); start(); };
-    document.addEventListener("keydown", key);
-  });
-}
-
 // ---------------------------------------------------------------- header, theme, hero
 
 function applyTheme() {
@@ -217,6 +168,7 @@ function showTab(name) {
   $$(".tab").forEach(t => t.classList.toggle("active", t.id === "tab-" + name));
   if (name !== "engines") { EngineAudio.stop(); resetTachs(); }
   if (name !== "highlights") stopOtherVideos(null);
+  if (name === "tracks" && !S.trackGridDrawn) { S.trackGridDrawn = true; renderTrackGrid(); }
   updateAppChrome(name);
   beep(660);
 }
@@ -743,7 +695,7 @@ function renderCarousel(next, last, races) {
     }
     const circ = circuitById(lv.circuit_id);
     slides.push(el("div", { class: "car-slide hl", style: `--c:${wc}` },
-      el("div", { class: "car-bg hl-amb" }, wideThumb(lv.video)),
+      el("div", { class: "car-bg hl-amb" }, wideThumb(lv.video, true)),
       el("div", { class: "hl-tv", role: "button", tabindex: "0", "aria-label": `Watch ${lv.name} highlights`, onclick: () => playHighlight(lv) },
         el("div", { class: "hl-tv-screen" }, wideThumb(lv.video), el("i", { class: "scan" }),
           el("span", { class: "hl-tv-play" }, el("i", { class: "tri" }))),
@@ -824,7 +776,8 @@ function openVideo(v) { window.open(`https://www.youtube.com/watch?v=${v.id}`, "
 function playHighlight(r) { if (r.video) { beep(880); openVideo(r.video); } }
 
 const shortGP = (n) => n.replace(" Grand Prix", " GP");
-function wideThumb(v) {
+function wideThumb(v, small = false) {
+  if (small) return el("img", { src: `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`, alt: "", loading: "lazy", decoding: "async" });
   const img = el("img", { src: `https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`, alt: "", loading: "lazy", decoding: "async" });
   const fallback = () => { img.onerror = img.onload = null; img.src = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`; img.classList.add("lb"); };
   img.onerror = fallback;
@@ -908,7 +861,7 @@ function renderDashboard() {
   const vids = S.hl ? S.hl.races.filter(r => r.video).reverse() : [];
   rail("#railHighlights", "Race highlights", S.hl ? `${S.hl.season} season` : "",
     vids.map(r => el("button", { class: "vid-card", type: "button", onclick: () => playHighlight(r) },
-      el("div", { class: "vid-thumb" }, wideThumb(r.video),
+      el("div", { class: "vid-thumb" }, wideThumb(r.video, true),
         el("span", { class: "vid-play" }, el("i", { class: "tri" })), el("span", { class: "vid-round" }, `R${r.round}`)),
       el("div", { class: "vid-info" }, el("b", {}, shortGP(r.name)), el("small", {}, r.winner ? `Winner: ${r.winner}` : r.circuit_name)))),
     ["All highlights", () => showTab("highlights")]);
@@ -1182,7 +1135,8 @@ function renderTicker() {
 }
 
 function renderTracks() {
-  renderNextRace(); renderCalendar(); renderTrackGrid(); renderTicker();
+  renderNextRace(); renderCalendar(); renderTicker();
+  if (S.trackGridDrawn) renderTrackGrid();
   const old = $("#tracksError"); if (old) old.remove();
   if (S.tracksError) $("#nextRace").before(el("div", { id: "tracksError", class: "tracks-error" }, "⚠ " + S.tracksError));
 }
@@ -1718,7 +1672,6 @@ async function init() {
   if (S.fav && !S.byId[S.fav.driver]) S.fav = null;
   $("#dataNote").textContent = `Data through ${S.meta.data_through || "?"} · ${S.drivers.length} drivers`;
 
-  await runIntro();
   await Promise.all([loadStandings(), loadTracks()]);
 
   S.legendEra = "all";
@@ -1726,7 +1679,6 @@ async function init() {
   setupTabs(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupLights();
   if (ASK_ENABLED) botSay(S.fav ? `Radio check, ${favDriver().name.split(" ")[0]} here. Ask me anything about F1, from 1950 to today.` :
                  "Welcome to 8-bit F1 World! Pick your team and driver to get started.");
-  if (!S.fav) openOnboarding();
   if (params.get("tab")) showTab(params.get("tab"));
   if (params.get("driver") && S.byId[params.get("driver")]) {
     const celebrate = openDriver(S.byId[params.get("driver")]);
