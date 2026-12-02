@@ -140,7 +140,9 @@ function applyTheme() {
   const d = favDriver();
   const box = $("#favBox"); box.innerHTML = "";
   if (!d) return;
-  box.append(spriteCanvas(d, 2),
+  const av = spriteCanvas(d, 2);
+  av.title = "Change your team and driver"; av.onclick = openOnboarding;      // the Change button is hidden on phones
+  box.append(av,
     el("div", { class: "who" }, el("span", { class: "fav-name" }, d.name.toUpperCase()),
        el("span", { class: "fav-team" }, team)),
     el("button", { class: "box-btn", onclick: openOnboarding }, "Change"));
@@ -215,6 +217,7 @@ function showTab(name) {
   $$(".tab").forEach(t => t.classList.toggle("active", t.id === "tab-" + name));
   if (name !== "engines") { EngineAudio.stop(); resetTachs(); }
   if (name !== "highlights") stopOtherVideos(null);
+  updateAppChrome(name);
   beep(660);
 }
 
@@ -569,6 +572,209 @@ function setFav(team, driver) {
 }
 
 
+// ---------------------------------------------------------------- APP MODE (phones, iPads)
+// An Apple TV / F1 TV style shell on touch devices and small screens: a tab bar (bottom on
+// phones, a floating capsule on iPads), large titles, a segmented control for sub-sections,
+// a featured carousel on Home and pop-ups as swipe-to-close sheets. Desktop is unchanged.
+
+const APP_GROUPS = [
+  { id: "home", label: "Home", tabs: ["home"], names: ["Home"] },
+  { id: "race", label: "Race", tabs: ["tracks", "highlights"], names: ["Calendar", "Highlights"] },
+  { id: "drivers", label: "Drivers", tabs: ["drivers", "legends", "moments"], names: ["The grid", "Legends", "Controversies"] },
+  { id: "garage", label: "Garage", tabs: ["liveries", "engines"], names: ["Liveries", "Engines"] },
+  { id: "play", label: "Play", tabs: ["lights"], names: ["Lights out"] },
+];
+const groupOf = (tab) => APP_GROUPS.find(g => g.tabs.includes(tab)) || APP_GROUPS[0];
+
+// tab bar icons: bold filled glyphs (holes cut with even-odd), like SF Symbols ".fill"
+const TAB_ICONS = {
+  home: "M12 2.8 2.4 10.9c-.5.4-.2 1.2.4 1.2H5V20a1 1 0 0 0 1 1h4.2v-5.6h3.6V21H18a1 1 0 0 0 1-1v-7.9h2.2c.6 0 .9-.8.4-1.2z",
+  race: "M4.6 2.6h1.9V21.4H4.6z M7.4 3.6h12.4l-2.6 4.7 2.6 4.7H7.4z M9 5.2h2.3v2.3H9z M13.6 5.2h2.3v2.3h-2.3z M11.3 7.5h2.3v2.3h-2.3z M9 9.8h2.3v2.3H9z M13.6 9.8h2.3v2.3h-2.3z",
+  drivers: "M2.6 13.6C2.6 8.1 6.8 3.6 12.6 3.6c5.2 0 8.8 3.6 8.8 8.3v3.7c0 .9-.7 1.6-1.6 1.6h-6.4l-2.1 3.2H5.2a2.6 2.6 0 0 1-2.6-2.6z M12.2 8.3h8.2c.4 1 .6 2 .6 3v.6h-8.8a1.8 1.8 0 0 1 0-3.6z",
+  garage: "M5 10.6 6.7 6a2.2 2.2 0 0 1 2-1.4h6.6a2.2 2.2 0 0 1 2 1.4l1.7 4.6a2.3 2.3 0 0 1 2 2.3v4.2c0 .6-.5 1-1 1h-1v1.4a1.6 1.6 0 0 1-3.2 0v-1.4H8.2v1.4a1.6 1.6 0 0 1-3.2 0v-1.4H4c-.6 0-1-.4-1-1v-4.2a2.3 2.3 0 0 1 2-2.3z M7.2 10.5h9.6l-1.2-3.3a1 1 0 0 0-.9-.7H9.3a1 1 0 0 0-.9.7z M5.6 14.2a1.3 1.3 0 1 0 2.6 0 1.3 1.3 0 1 0-2.6 0z M15.8 14.2a1.3 1.3 0 1 0 2.6 0 1.3 1.3 0 1 0-2.6 0z",
+  play: "M7.6 6.6h8.8a4.6 4.6 0 0 1 4.5 3.8l1 5.6a2.7 2.7 0 0 1-4.7 2.2L14.9 15.6H9.1L6.8 18.2a2.7 2.7 0 0 1-4.7-2.2l1-5.6a4.6 4.6 0 0 1 4.5-3.8z M6.9 9.6h1.7v1.7h1.7V13H8.6v1.7H6.9V13H5.2v-1.7h1.7z M15.1 10.8a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0z M17.2 13.1a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0z",
+};
+function lineIcon(id) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true");
+  svg.innerHTML = `<path fill-rule="evenodd" d="${TAB_ICONS[id] || ""}"/>`;
+  return svg;
+}
+
+function setupAppMode() {
+  const mq = matchMedia("(max-width: 1024px), (pointer: coarse)");
+  const apply = () => document.body.classList.toggle("app", mq.matches);
+  apply(); mq.addEventListener("change", apply);
+  S.lastSub = {};
+  const bar = $("#tabbar"); bar.innerHTML = "";
+  const tap = (g) => () => {
+    const cur = groupOf(S.tab || "home");
+    if (cur.id === g.id) { window.scrollTo({ top: 0, behavior: "smooth" }); return; }   // tap again: back to top
+    showTab(S.lastSub[g.id] || g.tabs[0]);
+  };
+  // a glass capsule with the main tabs, and Play in its own glass circle (like iOS 26)
+  const pill = el("div", { class: "tab-pill" }, el("span", { class: "tab-glass", "aria-hidden": "true" }));
+  APP_GROUPS.filter(g => g.id !== "play").forEach(g => pill.append(el("button", { type: "button", "data-group": g.id, onclick: tap(g) },
+    lineIcon(g.id), el("span", {}, g.label))));
+  const play = APP_GROUPS.find(g => g.id === "play");
+  bar.append(pill, el("button", { class: "tab-orb", type: "button", "data-group": "play", "aria-label": "Play: Lights out", onclick: tap(play) },
+    lineIcon("play")));
+  addEventListener("resize", () => moveTabGlass(false));
+  let ticking = false;
+  addEventListener("scroll", () => {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(() => {
+      document.body.classList.toggle("scrolled", scrollY > 24);
+      bar.style.setProperty("--shine", `${(scrollY * 0.12) % 360}deg`);      // the glass reflection travels as you scroll
+      ticking = false;
+    });
+  }, { passive: true });
+  setupSheetDrag();
+  updateAppChrome("home");
+}
+
+function updateAppChrome(name) {
+  S.tab = name;
+  const g = groupOf(name);
+  S.lastSub = S.lastSub || {}; S.lastSub[g.id] = name;
+  document.body.classList.toggle("on-home", name === "home");
+  $$("#tabbar button").forEach(b => b.classList.toggle("active", b.dataset.group === g.id));
+  requestAnimationFrame(() => moveTabGlass(true));
+  const sub = g.names[g.tabs.indexOf(name)] || g.label;
+  $("#largeTitle").textContent = g.tabs.length > 1 ? g.label : sub;
+  $("#appTitle").textContent = g.tabs.length > 1 ? sub : g.label;
+  const sn = $("#subnav"); sn.innerHTML = "";
+  sn.classList.toggle("hidden", g.tabs.length < 2);
+  g.tabs.forEach((t, i) => sn.append(el("button", { type: "button", role: "tab", class: t === name ? "active" : "",
+    "aria-selected": String(t === name), onclick: () => t !== name && showTab(t) }, g.names[i])));
+}
+
+function moveTabGlass(animate) {
+  const bar = $("#tabbar"), glass = bar && $(".tab-glass", bar), b = bar && $(".tab-pill button.active", bar);
+  if (glass) glass.style.opacity = b ? "1" : "0";
+  if (!glass || !b || !b.offsetWidth) return;
+  glass.style.transition = animate ? "" : "none";
+  glass.style.width = b.offsetWidth + "px"; glass.style.height = b.offsetHeight + "px";
+  glass.style.transform = `translate(${b.offsetLeft}px, ${b.offsetTop}px)`;
+}
+
+// pop-ups: drag the sheet down from its top to close it
+function setupSheetDrag() {
+  const box = $("#modal .modal-box");
+  let y0 = null, dy = 0;
+  box.addEventListener("touchstart", (e) => {
+    if (!document.body.classList.contains("app") || box.scrollTop > 0) return;
+    y0 = e.touches[0].clientY; dy = 0; box.style.transition = "none";
+  }, { passive: true });
+  box.addEventListener("touchmove", (e) => {
+    if (y0 === null) return;
+    dy = Math.max(0, e.touches[0].clientY - y0);
+    if (dy > 0 && box.scrollTop <= 0) box.style.transform = `translateY(${dy}px)`;
+  }, { passive: true });
+  box.addEventListener("touchend", () => {
+    if (y0 === null) return;
+    box.style.transition = "transform .25s ease"; y0 = null;
+    if (dy > 110) { box.style.transform = "translateY(100%)"; setTimeout(() => { closeModal(); box.style.transform = ""; }, 220); }
+    else box.style.transform = "";
+  });
+}
+
+// Home: featured carousel (next race, latest highlights, your driver, the leader)
+function renderCarousel(next, last, races) {
+  const box = $("#homeCarousel"); if (!box) return;
+  box.innerHTML = ""; clearInterval(S.carTimer); clearInterval(S.carCd);
+  const slides = [];
+  const sch = S.schedule;
+  const feat = next || last;
+  if (feat) {
+    const circ = circuitById(feat.circuit_id);
+    const cd = el("div", { class: "car-cd" }, next ? countdownText(next.start) : `Winner: ${feat.winner}`);
+    if (next) S.carCd = setInterval(() => { cd.textContent = countdownText(next.start); }, 1000);
+    slides.push(el("div", { class: "car-slide" },
+      el("div", { class: "car-bg" }, trackMapCanvas(feat.circuit_id, 150, 100, 4)),
+      el("div", { class: "car-shade" }),
+      el("div", { class: "car-copy" },
+        el("div", { class: "car-kicker" }, el("span", { class: "pill" + (next ? " live" : "") }, next ? "NEXT RACE" : "LAST RACE"), ` Round ${feat.round} · ${sch.season}`),
+        el("h2", { class: "car-title" }, feat.name),
+        el("div", { class: "car-sub" }, `${feat.circuit_name} · ${fmtLocal(feat.start, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}`),
+        cd,
+        el("div", { class: "car-btns" },
+          el("button", { class: "car-btn", type: "button", onclick: () => showTab("tracks") }, "Race weekend"),
+          circ ? el("button", { class: "car-btn ghost", type: "button", onclick: () => openCircuit(circ) }, "Circuit") : null))));
+  }
+  const vids = S.hl ? S.hl.races.filter(r => r.video) : [];
+  const lv = vids[vids.length - 1];
+  if (lv) {
+    // broadcast card: blurred glow of the video, the thumbnail on a pixel TV, the winner celebrating
+    const w = lv.winner && S.drivers.find(x => x.name === lv.winner);
+    const [wc] = teamColors(w ? w.team : "");
+    let winner = null;
+    if (w) {
+      const pal = driverPalette(w);
+      const [c, g] = makeCanvas(24, 30, 4, "hl-win-sprite");
+      Anim.add(c, (f) => { g.clearRect(0, 0, c.width, c.height); if (f % 360 < 200) drawCelebrating(g, 2, 2, 4, pal, w.id, f % 360, f); else drawDriver(g, 2, 2, 4, pal, "idle", f); });
+      winner = el("div", { class: "hl-win", style: `--c:${wc}` }, c,
+        el("div", {}, el("small", {}, "WINNER"), el("b", {}, lv.winner), lv.pole ? el("span", {}, `Pole · ${lv.pole}`) : el("span", {}, w.team)));
+    }
+    const circ = circuitById(lv.circuit_id);
+    slides.push(el("div", { class: "car-slide hl", style: `--c:${wc}` },
+      el("div", { class: "car-bg hl-amb" }, wideThumb(lv.video)),
+      el("div", { class: "hl-tv", role: "button", tabindex: "0", "aria-label": `Watch ${lv.name} highlights`, onclick: () => playHighlight(lv) },
+        el("div", { class: "hl-tv-screen" }, wideThumb(lv.video), el("i", { class: "scan" }),
+          el("span", { class: "hl-tv-play" }, el("i", { class: "tri" }))),
+        el("span", { class: "hl-tv-tag" }, `R${String(lv.round).padStart(2, "0")}`),
+        el("span", { class: "hl-tv-yt" }, "YouTube ↗")),
+      el("div", { class: "car-shade" }),
+      el("div", { class: "car-copy" },
+        el("div", { class: "car-kicker" }, el("span", { class: "pill live-red" }, "RACE HIGHLIGHTS"),
+          ` ${fmtLocal(lv.start, { day: "numeric", month: "short" })}`),
+        el("h2", { class: "car-title" }, lv.name),
+        winner || el("div", { class: "car-sub" }, lv.circuit_name),
+        el("div", { class: "car-btns" },
+          el("button", { class: "car-btn", type: "button", onclick: () => playHighlight(lv) }, el("i", { class: "tri" }), "Watch"),
+          circ ? el("button", { class: "car-btn ghost", type: "button", onclick: () => openCircuit(circ) }, "Circuit") : null))));
+  }
+  const driverSlide = (d, kicker, line) => {
+    const pal = driverPalette(d), [c1] = teamColors(d.team);
+    const [c, g] = makeCanvas(32, 30, 8, "car-sprite");
+    let since = Anim.frame;
+    Anim.add(c, (f) => { g.clearRect(0, 0, c.width, c.height); if ((f - since) % 400 < 170) drawCelebrating(g, 6, 2, 8, pal, d.id, (f - since) % 400, f); else drawDriver(g, 6, 2, 8, pal, "idle", f); });
+    return el("div", { class: "car-slide driver", style: `--c:${c1}` },
+      el("div", { class: "car-bg bands" }, el("span", { class: "car-num" }, d.number ? String(d.number) : (d.code || "")), c),
+      el("div", { class: "car-shade" }),
+      el("div", { class: "car-copy" },
+        el("div", { class: "car-kicker" }, el("span", { class: "pill" }, kicker), ` ${d.team}`),
+        el("h2", { class: "car-title" }, d.name),
+        el("div", { class: "car-sub" }, line),
+        el("div", { class: "car-btns" }, el("button", { class: "car-btn", type: "button", onclick: () => openDriver(d) }, "Driver card"))));
+  };
+  const st = S.latest;
+  const me = favDriver();
+  if (me) {
+    const r = st && st.drivers.find(x => x.id === me.id);
+    slides.push(driverSlide(me, "YOUR DRIVER", r ? `P${r.pos} · ${fmt(r.points)} points in ${st.year}` : `${me.stats["Race wins"]} career wins`));
+  }
+  const lead = st && st.drivers[0] && S.byId[st.drivers[0].id];
+  if (lead && (!me || lead.id !== me.id)) slides.push(driverSlide(lead, "LEADER", `${fmt(st.drivers[0].points)} points after round ${st.races_run}`));
+  if (!slides.length) return;
+
+  const track = el("div", { class: "car-track" }, slides);
+  const dots = el("div", { class: "car-dots" }, slides.map((_, i) => el("button", { type: "button", "aria-label": `Slide ${i + 1}`,
+    onclick: () => go(i) })));
+  const go = (i) => track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft - (track.clientWidth - slides[i].clientWidth) / 2, behavior: "smooth" });
+  const current = () => Math.round(track.scrollLeft / Math.max(1, slides[0].clientWidth + 10));
+  const mark = () => [...dots.children].forEach((d, i) => d.classList.toggle("on", i === Math.min(slides.length - 1, current())));
+  track.addEventListener("scroll", () => requestAnimationFrame(mark), { passive: true });
+  let paused = false;
+  ["touchstart", "pointerdown"].forEach(ev => track.addEventListener(ev, () => { paused = true; clearTimeout(S.carResume); S.carResume = setTimeout(() => paused = false, 8000); }, { passive: true }));
+  S.carTimer = setInterval(() => {
+    if (paused || !document.body.classList.contains("app") || S.tab !== "home" || document.hidden) return;
+    go((current() + 1) % slides.length);
+  }, 6000);
+  box.append(track, dots);
+  mark();
+}
+
 // ---------------------------------------------------------------- HOME (streaming style)
 
 // a horizontal, scrollable row of cards with a title and arrow buttons
@@ -581,17 +787,25 @@ function rail(id, title, sub, items, more) {
   const nav = (dir) => el("button", { class: "rail-nav " + (dir < 0 ? "prev" : "next"), type: "button", "aria-label": dir < 0 ? "Scroll left" : "Scroll right",
     onclick: () => track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: "smooth" }) }, dir < 0 ? "‹" : "›");
   box.append(
-    el("div", { class: "rail-head" }, el("h2", { class: "rail-title" }, title), sub ? el("span", { class: "rail-sub" }, sub) : null,
+    el("div", { class: "rail-head" + (more ? " linked" : ""), onclick: (e) => { if (more && document.body.classList.contains("app") && !e.target.closest(".rail-more")) more[1](); } },
+       el("h2", { class: "rail-title" }, title), sub ? el("span", { class: "rail-sub" }, sub) : null,
        more ? el("button", { class: "rail-more", type: "button", onclick: more[1] }, more[0] + " ›") : null),
     el("div", { class: "rail-body" }, nav(-1), track, nav(1)));
 }
 
-function playHighlight(r) {
-  openModal(el("div", { class: "hl-modal" }, hlFrame(r, true)));
-  setTimeout(() => { const sc = $("#modalBody .hl-screen"); if (sc) sc.click(); }, 60);
-}
+// F1 (Formula One Management) blocks its highlights from being embedded on other sites,
+// so every "watch" opens the video on YouTube in a new tab.
+function openVideo(v) { window.open(`https://www.youtube.com/watch?v=${v.id}`, "_blank", "noopener"); }
+function playHighlight(r) { if (r.video) { beep(880); openVideo(r.video); } }
 
 const shortGP = (n) => n.replace(" Grand Prix", " GP");
+function wideThumb(v) {
+  const img = el("img", { src: `https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`, alt: "", loading: "lazy", decoding: "async" });
+  const fallback = () => { img.onerror = img.onload = null; img.src = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`; img.classList.add("lb"); };
+  img.onerror = fallback;
+  img.onload = () => { if (img.naturalWidth < 400) fallback(); };     // placeholder for "no maxres"
+  return img;
+}
 
 function renderHero(next, last, races) {
   const box = $("#homeHero"); if (!box) return;
@@ -625,7 +839,7 @@ function renderHero(next, last, races) {
       status,
       el("div", { class: "hero-btns" },
         latestVid ? el("button", { class: "btn-play", type: "button", onclick: () => playHighlight(latestVid) },
-          el("i", { class: "tri" }), `Watch ${shortGP(latestVid.name)} highlights`) : null,
+          el("i", { class: "tri" }), `Watch ${shortGP(latestVid.name)} highlights ↗`) : null,
         el("button", { class: "btn-sec", type: "button", onclick: () => showTab("tracks") }, "Race weekend"),
         circ ? el("button", { class: "btn-sec", type: "button", onclick: () => openCircuit(circ) }, "Circuit info") : null)));
 }
@@ -637,6 +851,7 @@ function renderDashboard() {
   const done = races.filter(r => r.winner);
   const last = done[done.length - 1];
   renderHero(next, last, races);
+  renderCarousel(next, last, races);
 
   // last race panel
   const lb = $("#dashLast"); lb.innerHTML = "";
@@ -650,7 +865,7 @@ function renderDashboard() {
       el("div", { class: "dash-winner", style: `--c:${teamColors(w ? w.team : "")[0]}`, onclick: () => w && openDriver(w) },
         w ? spriteCanvas(w, 3) : null,
         el("div", {}, el("small", {}, "WINNER"), el("b", {}, last.winner), w ? el("span", { class: "small" }, w.team) : null)),
-      el("button", { class: "hi-btn", onclick: () => vid ? playHighlight(vid) : showTab("highlights") }, "▶ Watch highlights"));
+      el("button", { class: "hi-btn", onclick: () => vid ? playHighlight(vid) : showTab("highlights") }, "▶ Watch highlights ↗"));
   } else lb.append(el("p", { class: "small" }, "No races run yet this season."));
 
   // Top 10 in the championship
@@ -668,7 +883,7 @@ function renderDashboard() {
   const vids = S.hl ? S.hl.races.filter(r => r.video).reverse() : [];
   rail("#railHighlights", "Race highlights", S.hl ? `${S.hl.season} season` : "",
     vids.map(r => el("button", { class: "vid-card", type: "button", onclick: () => playHighlight(r) },
-      el("div", { class: "vid-thumb" }, el("img", { src: r.video.thumb, alt: "", loading: "lazy" }),
+      el("div", { class: "vid-thumb" }, wideThumb(r.video),
         el("span", { class: "vid-play" }, el("i", { class: "tri" })), el("span", { class: "vid-round" }, `R${r.round}`)),
       el("div", { class: "vid-info" }, el("b", {}, shortGP(r.name)), el("small", {}, r.winner ? `Winner: ${r.winner}` : r.circuit_name)))),
     ["All highlights", () => showTab("highlights")]);
@@ -994,7 +1209,7 @@ function hlFrame(r, big = false) {
     if (v) {
       screen.append(el("img", { src: v.thumb, alt: v.title, loading: "lazy" }), el("i", { class: "scan" }),
         el("button", { class: "hl-play", type: "button", "aria-label": `Play ${v.title}` }, el("span")),
-        el("span", { class: "hl-badge" }, "HIGHLIGHTS"));
+        el("span", { class: "hl-badge" }, "WATCH ON YOUTUBE ↗"));
     } else {
       screen.append(tvStatic(), el("div", { class: "hl-wait" },
         el("b", {}, done ? "NOT UPLOADED YET" : "AFTER THE RACE"),
@@ -1003,14 +1218,8 @@ function hlFrame(r, big = false) {
   };
   screen._reset = showThumb;
   showThumb();
-  if (v) screen.addEventListener("click", () => {
-    if (screen.classList.contains("playing")) return;
-    stopOtherVideos(screen);
-    screen.classList.add("playing"); screen.innerHTML = "";
-    screen.append(el("iframe", { src: `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&modestbranding=1`,
-      title: v.title, allow: "autoplay; encrypted-media; picture-in-picture; fullscreen", allowfullscreen: "", loading: "lazy" }));
-    beep(880);
-  });
+  // F1 blocks its highlights from playing inside other websites, so open them on YouTube
+  if (v) screen.addEventListener("click", () => { beep(880); openVideo(v); });
   const winnerDriver = r.winner && S.drivers.find(d => d.name === r.winner);
   const [wc] = teamColors(winnerDriver ? winnerDriver.team : "");
   return el("div", { class: "hl-frame" + (big ? " big" : "") + (v ? "" : " empty") },
@@ -1489,7 +1698,7 @@ async function init() {
 
   S.legendEra = "all";
   try { S.legendCredits = await fetch("legends/credits.json").then(r => r.json()); } catch (e) { S.legendCredits = {}; }
-  setupTabs(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupLights();
+  setupTabs(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupLights();
   if (ASK_ENABLED) botSay(S.fav ? `Radio check, ${favDriver().name.split(" ")[0]} here. Ask me anything about F1, from 1950 to today.` :
                  "Welcome to 8-bit F1 World! Pick your team and driver to get started.");
   if (!S.fav) openOnboarding();

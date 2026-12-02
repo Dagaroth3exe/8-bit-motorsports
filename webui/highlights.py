@@ -22,7 +22,10 @@ import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CACHE = os.path.join(ROOT, "webui", "cache", "highlights.json")
+BUNDLED = os.path.join(ROOT, "webui", "cache", "highlights.json")
+# Vercel's disk is read-only except /tmp: new finds go there, on top of the bundled list.
+_DIR = os.environ.get("F1W_CACHE_DIR") or ("/tmp/f1w-cache" if os.environ.get("VERCEL") else None)
+CACHE = os.path.join(_DIR, "highlights.json") if _DIR else BUNDLED
 CHANNEL_ID = "UCB_qr75-ydFVKSF9Dmo6izg"          # FORMULA 1
 RSS = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"
 SEARCH = "https://www.youtube.com/@Formula1/search?query={q}"
@@ -40,10 +43,12 @@ def _get(url, timeout=20):
 
 
 def load():
-    try:
-        return json.load(open(CACHE, encoding="utf-8"))
-    except Exception:
-        return {}
+    for path in (CACHE, BUNDLED):
+        try:
+            return json.load(open(path, encoding="utf-8"))
+        except Exception:
+            continue
+    return {}
 
 
 def save(videos):
@@ -91,7 +96,10 @@ def refresh(force=False):
                 _add(videos, vid, int(m.group(1)), m.group(2), title, pub[:10])
                 added += 1
         if added:
-            save(videos)
+            try:
+                save(videos)
+            except OSError:
+                pass
         return added
 
 

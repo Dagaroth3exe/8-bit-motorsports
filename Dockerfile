@@ -5,8 +5,8 @@ FROM python:3.12-slim
 
 RUN useradd -m -u 1000 app
 WORKDIR /app
-COPY requirements-web.txt .
-RUN pip install --no-cache-dir -r requirements-web.txt
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
 COPY --chown=app:app rag.py ./
 COPY --chown=app:app rag_index/ rag_index/

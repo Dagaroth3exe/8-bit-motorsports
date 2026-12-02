@@ -14,7 +14,6 @@ Usage:
 Run it automatically, e.g. every 6 hours (crontab -e):
     0 */6 * * * cd /home/djt/repositories/FInetUne && .venv/bin/python webui/update_data.py >> webui/cache/update.log 2>&1
 """
-import glob
 import io
 import os
 import shutil
@@ -85,8 +84,10 @@ def run(*args):
 
 
 def calendar():
-    for f in glob.glob(os.path.join(ROOT, "webui", "cache", "schedule_*.json")):
-        os.remove(f)
+    # re-fetch now; on failure the previous copy stays (deleting it first could leave none)
+    sys.path.insert(0, os.path.join(ROOT, "webui"))
+    from schedule import get_season
+    print("    " + get_season(force=True)["source"])
 
 
 def highlight_videos():
@@ -101,10 +102,13 @@ def highlight_videos():
 
 
 def main():
+    # --site-only: what the website needs, without torch (the Ask search embeddings are not rebuilt)
+    site_only = "--site-only" in sys.argv
+    index_args = ["build_rag_index.py", "--no-embed"] if site_only else ["build_rag_index.py"]
     results = [
         step("1/6 race data (TracingInsights)", race_data),
         step("2/6 standings (F1DB)", standings),
-        step("3/6 search index", lambda: run("build_rag_index.py")),
+        step("3/6 search index" + (" (passages only)" if site_only else ""), lambda: run(*index_args)),
         step("4/6 track outlines", lambda: run("webui/build_tracks.py", "--refresh")),
         step("5/6 calendar cache", calendar),
         step("6/6 race highlights (YouTube)", highlight_videos),

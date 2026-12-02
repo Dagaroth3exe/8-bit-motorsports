@@ -2,8 +2,28 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0d12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="8-bit F1">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
   <title>8-bit F1 World</title>
+  <script>
+    // YouTube refuses to play embedded videos on pages opened by IP address ("This video is
+    // unavailable"), so move 127.0.0.1 to localhost, carrying the chosen driver across.
+    if (location.hostname === "127.0.0.1") {
+      let q = location.search;
+      try {
+        const f = JSON.parse(localStorage.getItem("f1w.fav") || "null");
+        if (f && !/[?&]fav=/.test(q)) q += (q ? "&" : "?") + "fav=" + encodeURIComponent(f.team + "," + f.driver);
+      } catch (e) {}
+      location.replace(location.protocol + "//localhost:" + location.port + location.pathname + q + location.hash);
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Titillium+Web:ital,wght@0,400;0,600;0,700;0,900;1,700&display=swap" rel="stylesheet">
@@ -13,6 +33,7 @@
   <div class="sheet">
     <header id="top">
       <div class="brand"><span class="mark">8-BIT</span><img class="f1mark" src="logos/f1.png" alt="F1">WORLD.</div>
+      <div id="appTitle" class="app-title" aria-hidden="true"></div>
       <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="tabs">Menu <span>▾</span></button>
       <nav id="tabs" class="mainnav" aria-label="Sections">
         <button class="nav-item active" data-tab="home">Home</button>
@@ -44,8 +65,11 @@
     </header>
 
     <main>
+      <!-- app mode (phones, iPads): large title + segmented control for the sub-sections -->
+      <div class="app-head"><h1 id="largeTitle" class="large-title"></h1><div id="subnav" class="subnav" role="tablist"></div></div>
       <!-- HOME: streaming-style hero + rails -->
       <section id="tab-home" class="tab active">
+        <div id="homeCarousel" class="carousel" aria-roledescription="carousel"></div>
         <div class="hero" id="homeHero"></div>
         <div class="foryou">
           <div class="panel driver-panel hero-right" id="showcase"></div>
@@ -89,12 +113,12 @@
       <section id="tab-highlights" class="tab">
         <div class="page-head">
           <h1 class="headline sm">HIGHLIGHTS.</h1>
-          <p class="lede">Official race highlights from the Formula 1 YouTube channel for every Grand Prix. Press play on any screen.</p>
+          <p class="lede">Official race highlights from the Formula 1 YouTube channel for every Grand Prix. Press play on any screen to watch it on YouTube.</p>
         </div>
         <div class="toolbar"><div class="seg" id="hlSeasons"></div><span id="hlCount" class="count"></span></div>
         <div id="hlFeatured"></div>
         <div id="hlGrid" class="hl-grid"></div>
-        <p class="small" style="margin-top:20px">Videos: official FORMULA 1 YouTube channel, embedded in privacy-enhanced mode (nothing loads from YouTube until you press play). Some videos may be unavailable in your region; use "Watch on YouTube" if one doesn't play.</p>
+        <p class="small" style="margin-top:20px">Videos: official FORMULA 1 YouTube channel. Formula 1 doesn't allow its highlights to play inside other websites, so each one opens on YouTube in a new tab.</p>
       </section>
 
       <!-- DRIVERS -->
@@ -183,6 +207,9 @@
       <span>Data: F1DB via TracingInsights &amp; F1DB (CC BY 4.0) · fan project for local use</span>
     </footer>
   </div>
+
+  <!-- app mode: tab bar (bottom on phones, floating capsule on iPads) -->
+  <nav id="tabbar" class="tabbar" aria-label="Sections"></nav>
 
   <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
     <div class="modal-box">

@@ -151,7 +151,10 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
     @app.get("/api/highlights")
     def highlight_videos(season: int = 0):
         """The season's races with their official highlight video (if uploaded yet)."""
-        threading.Thread(target=highlights.refresh, daemon=True).start()     # new uploads, at most hourly
+        if os.environ.get("VERCEL"):
+            highlights.refresh()             # serverless: no background threads, check inline (at most hourly)
+        else:
+            threading.Thread(target=highlights.refresh, daemon=True).start()     # new uploads, at most hourly
         sched = get_season(season or None)
         seasons = sorted({v["year"] for v in highlights.load().values()} | {sched["season"]}, reverse=True)
         return {"season": sched["season"], "seasons": seasons,
@@ -301,7 +304,8 @@ def main():
         from chat import load
         print(f"Loading {a.base_model} + {a.adapter}...")
         model, tokenizer = load(a.base_model, a.adapter, a.quantization)
-    print(f"Open http://{a.host}:{a.port}")
+    shown = "localhost" if a.host in ("127.0.0.1", "0.0.0.0") else a.host   # YouTube embeds don't play on IP addresses
+    print(f"Open http://{shown}:{a.port}")
     uvicorn.run(create_app(retriever, model, tokenizer, ask_enabled=not a.no_ask), host=a.host, port=a.port, log_level="warning")
 
 

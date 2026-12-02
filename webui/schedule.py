@@ -15,7 +15,9 @@ import urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CACHE_DIR = os.path.join(ROOT, "webui", "cache")
+BUNDLED_CACHE = os.path.join(ROOT, "webui", "cache")
+# Vercel's disk is read-only except /tmp: write fresh copies there, fall back to the bundled ones.
+CACHE_DIR = os.environ.get("F1W_CACHE_DIR") or ("/tmp/f1w-cache" if os.environ.get("VERCEL") else BUNDLED_CACHE)
 RACES_CSV = os.path.join(ROOT, "f1_raw", "extracted", "races.csv")
 CIRCUITS_CSV = os.path.join(ROOT, "f1_raw", "extracted", "circuits.csv")
 GPS_CSV = os.path.join(ROOT, "f1_raw", "extracted", "grands-prix.csv")
@@ -109,6 +111,8 @@ def get_season(season=None, force=False):
                 json.dump({"fetched_at": now, "races": races}, f)
             fetched = now
         except Exception as e:  # offline, rate limited, API down...
+            if not os.path.exists(cache_file):
+                cache_file = os.path.join(BUNDLED_CACHE, os.path.basename(cache_file))
             if os.path.exists(cache_file):
                 c = json.load(open(cache_file))
                 races, fetched, source = c["races"], c["fetched_at"], f"cached copy (API unavailable: {type(e).__name__})"

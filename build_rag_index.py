@@ -25,7 +25,6 @@ import re
 from datetime import date
 
 import numpy as np
-from sentence_transformers import SentenceTransformer
 
 DEFAULT_EMBED_MODEL = "BAAI/bge-small-en-v1.5"
 SMALL_WORDS = {"of", "and", "the"}
@@ -300,6 +299,9 @@ def main():
     p.add_argument("--f1db-dir", default="f1db_raw/extracted",
                    help="Folder with F1DB's f1db-seasons-entrants-drivers.csv (optional)")
     p.add_argument("--embed-model", default=DEFAULT_EMBED_MODEL)
+    p.add_argument("--no-embed", action="store_true",
+                   help="Only rebuild passages + meta (what the website reads); keep the old embeddings. "
+                        "No torch needed. The Ask search needs a full rebuild afterwards.")
     a = p.parse_args()
 
     passages = build_passages(a.data_dir, a.f1db_dir)
@@ -308,22 +310,29 @@ def main():
         kinds[x["kind"]] = kinds.get(x["kind"], 0) + 1
     print(f"{len(passages)} passages: " + ", ".join(f"{k} {v}" for k, v in kinds.items()))
 
-    print(f"Embedding with {a.embed_model} (CPU)...")
-    model = SentenceTransformer(a.embed_model, device="cpu")
-    emb = model.encode([x["text"] for x in passages], batch_size=64, normalize_embeddings=True,
-                       show_progress_bar=True, convert_to_numpy=True).astype(np.float32)
-
     os.makedirs(a.out, exist_ok=True)
+    if a.no_embed:
+        old = json.load(open(os.path.join(a.out, "meta.json"))) if os.path.exists(os.path.join(a.out, "meta.json")) else {}
+        emb, embed_model, dim = None, old.get("embed_model", a.embed_model), old.get("dim", 384)
+    else:
+        from sentence_transformers import SentenceTransformer
+        print(f"Embedding with {a.embed_model} (CPU)...")
+        model = SentenceTransformer(a.embed_model, device="cpu")
+        emb = model.encode([x["text"] for x in passages], batch_size=64, normalize_embeddings=True,
+                           show_progress_bar=True, convert_to_numpy=True).astype(np.float32)
+        embed_model, dim = a.embed_model, int(emb.shape[1])
+
     with open(os.path.join(a.out, "passages.jsonl"), "w", encoding="utf-8") as f:
         for x in passages:
             f.write(json.dumps(x, ensure_ascii=False) + "\n")
-    np.save(os.path.join(a.out, "embeddings.npy"), emb)
+    if emb is not None:
+        np.save(os.path.join(a.out, "embeddings.npy"), emb)
     with open(os.path.join(a.out, "meta.json"), "w") as f:
         dd = os.path.join(a.data_dir, "DATA_DICTIONARY.md")
         m = re.search(r"data through (\d{4}-\d\d-\d\d)", open(dd).read()) if os.path.exists(dd) else None
-        json.dump({"embed_model": a.embed_model, "n": len(passages), "dim": int(emb.shape[1]),
+        json.dump({"embed_model": embed_model, "n": len(passages), "dim": dim,
                    "data_through": m.group(1) if m else None}, f)
-    print(f"Saved {len(passages)} passages + embeddings {emb.shape} to {a.out}/")
+    print(f"Saved {len(passages)} passages" + (f" + embeddings {emb.shape}" if emb is not None else " (embeddings kept)") + f" to {a.out}/")
 
 
 if __name__ == "__main__":

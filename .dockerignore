@@ -1,6 +1,6 @@
 *
 !Dockerfile
-!requirements-web.txt
+!requirements.txt
 !rag.py
 !rag_index/
 !f1db_raw/extracted/
