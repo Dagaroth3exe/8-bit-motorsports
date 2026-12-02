@@ -1,0 +1,12 @@
+*
+!Dockerfile
+!requirements-web.txt
+!rag.py
+!rag_index/
+!f1db_raw/extracted/
+!f1_raw/extracted/
+!webui/server.py
+!webui/schedule.py
+!webui/highlights.py
+!webui/cache/
+!webui/static/

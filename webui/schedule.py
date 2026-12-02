@@ -1,0 +1,183 @@
+"""Live F1 calendar for the UI and the chatbot.
+
+Source: the Jolpica F1 API (https://api.jolpi.ca), the open successor to Ergast.
+No scraping, no key. The season is cached on disk and refreshed at most once an
+hour; if the API is unreachable the cache is used, and if there is no cache the
+local data (f1_raw/extracted/races.csv: dates only) is used.
+"""
+import csv
+import json
+import os
+import re
+import threading
+import time
+import urllib.request
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE_DIR = os.path.join(ROOT, "webui", "cache")
+RACES_CSV = os.path.join(ROOT, "f1_raw", "extracted", "races.csv")
+CIRCUITS_CSV = os.path.join(ROOT, "f1_raw", "extracted", "circuits.csv")
+GPS_CSV = os.path.join(ROOT, "f1_raw", "extracted", "grands-prix.csv")
+DRIVERS_CSV = os.path.join(ROOT, "f1_raw", "extracted", "drivers.csv")
+API = "https://api.jolpi.ca/ergast/f1/{season}.json"
+TTL = 3600
+
+# Jolpica circuitId -> our circuit id (where they differ)
+JOLPICA_CIRCUITS = {
+    "albert_park": "melbourne", "villeneuve": "montreal", "red_bull_ring": "spielberg", "spa": "spa-francorchamps",
+    "americas": "austin", "rodriguez": "mexico-city", "vegas": "las-vegas", "marina_bay": "marina-bay",
+    "yas_marina": "yas-marina", "losail": "lusail", "jeddah": "jeddah", "bahrain": "bahrain", "imola": "imola",
+    "ricard": "paul-ricard", "istanbul": "istanbul", "sochi": "sirius", "portimao": "portimao", "mugello": "mugello",
+    "nurburgring": "nurburgring", "hockenheimring": "hockenheimring", "sepang": "sepang", "baku": "baku",
+}
+SESSIONS = [("FirstPractice", "Practice 1"), ("SecondPractice", "Practice 2"), ("ThirdPractice", "Practice 3"),
+            ("SprintQualifying", "Sprint Qualifying"), ("SprintShootout", "Sprint Shootout"), ("Sprint", "Sprint"),
+            ("Qualifying", "Qualifying")]
+
+_lock = threading.Lock()
+_mem = {}
+
+
+def _read(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def _iso(d, t):
+    if not d:
+        return None
+    return f"{d}T{t or '00:00:00Z'}".replace("ZZ", "Z") if t else f"{d}T12:00:00Z"
+
+
+def _local_names():
+    drivers = {r["id"]: r["name"] for r in _read(DRIVERS_CSV)}
+    gps = {r["id"]: r["full_name"] for r in _read(GPS_CSV)}
+    circuits = {r["id"]: r for r in _read(CIRCUITS_CSV)}
+    return drivers, gps, circuits
+
+
+def _from_local(season):
+    """Fallback: dates (no session times) from the local race list."""
+    drivers, gps, circuits = _local_names()
+    races = []
+    for r in _read(RACES_CSV):
+        if int(r["year"]) != season:
+            continue
+        c = circuits.get(r["circuit"], {})
+        races.append({"round": int(r["round"]), "name": gps.get(r["grand_prix"], r["official_name"]),
+                      "circuit_id": r["circuit"], "circuit_name": c.get("full_name", r["circuit"]),
+                      "locality": c.get("place", ""), "country": c.get("country", "").replace("-", " ").title(),
+                      "start": _iso(r["date"], None), "sessions": [], "time_known": False})
+    return races
+
+
+def _fetch(season):
+    req = urllib.request.Request(API.format(season=season), headers={"User-Agent": "8bitF1World/1.0 (local fan project)"})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        data = json.load(r)
+    out = []
+    for x in data["MRData"]["RaceTable"]["Races"]:
+        cid = x["Circuit"]["circuitId"]
+        loc = x["Circuit"]["Location"]
+        sessions = [{"name": label, "start": _iso(x[k]["date"], x[k].get("time"))}
+                    for k, label in SESSIONS if k in x]
+        sessions.sort(key=lambda s: s["start"] or "")
+        out.append({"round": int(x["round"]), "name": x["raceName"], "circuit_id": JOLPICA_CIRCUITS.get(cid, cid.replace("_", "-")),
+                    "circuit_name": x["Circuit"]["circuitName"], "locality": loc.get("locality", ""), "country": loc.get("country", ""),
+                    "lat": float(loc["lat"]), "lon": float(loc["long"]),
+                    "start": _iso(x["date"], x.get("time")), "sessions": sessions, "time_known": bool(x.get("time"))})
+    return out
+
+
+def get_season(season=None, force=False):
+    """{season, source, fetched_at, races, next_round}. Never raises."""
+    season = season or datetime.now(timezone.utc).year
+    cache_file = os.path.join(CACHE_DIR, f"schedule_{season}.json")
+    with _lock:
+        now = time.time()
+        hit = _mem.get(season)
+        if hit and not force and now - hit["_t"] < TTL:
+            return _finish(hit)
+        source, races = None, None
+        try:
+            races, source = _fetch(season), "Jolpica F1 API (live)"
+            os.makedirs(CACHE_DIR, exist_ok=True)
+            with open(cache_file, "w") as f:
+                json.dump({"fetched_at": now, "races": races}, f)
+            fetched = now
+        except Exception as e:  # offline, rate limited, API down...
+            if os.path.exists(cache_file):
+                c = json.load(open(cache_file))
+                races, fetched, source = c["races"], c["fetched_at"], f"cached copy (API unavailable: {type(e).__name__})"
+            else:
+                races, fetched, source = _from_local(season), now, "local data (dates only, API unavailable)"
+        result = {"season": season, "source": source, "fetched_at": fetched, "races": races, "_t": now}
+        _attach_results(result)
+        _mem[season] = result
+        return _finish(result)
+
+
+def _attach_results(result):
+    """Winners of rounds already run, from our local race data."""
+    drivers, _, _ = _local_names()
+    local = {int(r["round"]): r for r in _read(RACES_CSV) if int(r["year"]) == result["season"]}
+    for race in result["races"]:
+        r = local.get(race["round"])
+        if r and r.get("winner"):
+            race["winner"] = " and ".join(drivers.get(w, w) for w in r["winner"].split(";"))
+            race["pole"] = drivers.get(r.get("pole_sitter", ""), "")
+
+
+def _finish(result):
+    out = {k: v for k, v in result.items() if k != "_t"}
+    now = datetime.now(timezone.utc).isoformat()
+    upcoming = [r for r in out["races"] if (r["start"] or "") >= now[:19]]
+    out["next_round"] = upcoming[0]["round"] if upcoming else None
+    out["now"] = now
+    return out
+
+
+# ---------------------------------------------------------------- chatbot answers
+
+SCHEDULE_Q = re.compile(r"\b(next (race|grand prix|gp|round)|race calendar|calendar|schedule|when is|when's|what time|"
+                        r"start time|starts at|lights out|this weekend|upcoming race|next venue|where is the next)\b", re.I)
+
+
+def schedule_answer(question):
+    """Answer schedule questions straight from the live calendar, or None if it isn't one."""
+    if not SCHEDULE_Q.search(question):
+        return None
+    s = get_season()
+    races = s["races"]
+    if not races:
+        return None
+    q = question.lower()
+    # a specific Grand Prix named in the question?
+    target = None
+    for r in races:
+        words = [w for w in re.findall(r"[a-z]+", (r["name"] + " " + r["locality"] + " " + r["country"]).lower())
+                 if len(w) > 3 and w not in {"grand", "prix", "formula"}]
+        if any(re.search(rf"\b{w}\b", q) for w in words):
+            target = r
+            break
+    if target is None:
+        if s["next_round"] is None:
+            return f"The {s['season']} season is over. All {len(races)} rounds have been run."
+        target = next(r for r in races if r["round"] == s["next_round"])
+    lines = [f"{target['name']} (round {target['round']} of {len(races)}) at {target['circuit_name']}, "
+             f"{target['locality']}, {target['country']}."]
+    if target.get("winner"):
+        lines.append(f"Already run: won by {target['winner']}.")
+    if target["time_known"]:
+        when = datetime.fromisoformat(target["start"].replace("Z", "+00:00"))
+        lines.append(f"Race start: {when.strftime('%A %d %B %Y, %H:%M')} UTC.")
+        for sess in target["sessions"]:
+            t = datetime.fromisoformat(sess["start"].replace("Z", "+00:00"))
+            lines.append(f"{sess['name']}: {t.strftime('%a %d %b, %H:%M')} UTC")
+    elif target["start"]:
+        lines.append(f"Race date: {target['start'][:10]} (start time not published yet).")
+    lines.append(f"(Calendar source: {s['source']}.)")
+    return "\n".join(lines)

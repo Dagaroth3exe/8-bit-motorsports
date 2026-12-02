@@ -1,0 +1,80 @@
+id,name,full_name,type,direction,place,country,length_km,turns,races_held,first_year,last_year,url
+adelaide,Adelaide,Adelaide Street Circuit,STREET,CLOCKWISE,Adelaide,australia,3.78,16,11,1985,1995,https://tracinginsights.com/stats/circuits/adelaide
+aida,Aida,Okayama International Circuit,RACE,CLOCKWISE,Aida,japan,3.703,13,2,1994,1995,https://tracinginsights.com/stats/circuits/aida
+ain-diab,Ain-Diab,Ain-Diab Circuit,ROAD,CLOCKWISE,Casablanca,morocco,7.618,18,1,1958,1958,https://tracinginsights.com/stats/circuits/ain-diab
+aintree,Aintree,Aintree Motor Racing Circuit,ROAD,CLOCKWISE,Aintree,united-kingdom,4.828,8,5,1955,1962,https://tracinginsights.com/stats/circuits/aintree
+anderstorp,Anderstorp Raceway,Anderstorp Raceway,RACE,CLOCKWISE,Anderstorp,sweden,4.031,8,6,1973,1978,https://tracinginsights.com/stats/circuits/anderstorp
+austin,Americas,Circuit of the Americas,RACE,ANTI_CLOCKWISE,Austin,united-states-of-america,5.513,20,14,2012,2026,https://tracinginsights.com/stats/circuits/austin
+avus,AVUS,AVUS,ROAD,ANTI_CLOCKWISE,Berlin,germany,8.3,4,1,1959,1959,https://tracinginsights.com/stats/circuits/avus
+bahrain,Bahrain,Bahrain International Circuit,RACE,CLOCKWISE,Sakhir,bahrain,5.412,15,22,2004,2025,https://tracinginsights.com/stats/circuits/bahrain
+baku,Baku,Baku City Circuit,STREET,ANTI_CLOCKWISE,Baku,azerbaijan,6.003,20,10,2016,2026,https://tracinginsights.com/stats/circuits/baku
+brands-hatch,Brands Hatch,Brands Hatch,RACE,CLOCKWISE,Fawkham,united-kingdom,4.207,9,14,1964,1986,https://tracinginsights.com/stats/circuits/brands-hatch
+bremgarten,Bremgarten,Circuit Bremgarten,ROAD,CLOCKWISE,Bern,switzerland,7.28,13,5,1950,1954,https://tracinginsights.com/stats/circuits/bremgarten
+buddh,Buddh,Buddh International Circuit,RACE,CLOCKWISE,Greater Noida,india,5.125,16,3,2011,2013,https://tracinginsights.com/stats/circuits/buddh
+buenos-aires,Juan y Oscar Gálvez,Autódromo Juan y Oscar Gálvez,RACE,CLOCKWISE,Buenos Aires,argentina,4.259,19,20,1953,1998,https://tracinginsights.com/stats/circuits/buenos-aires
+bugatti,Bugatti,Bugatti Circuit,RACE,CLOCKWISE,Le Mans,france,4.185,14,1,1967,1967,https://tracinginsights.com/stats/circuits/bugatti
+caesars-palace,Caesars Palace,Caesars Palace,STREET,ANTI_CLOCKWISE,Las Vegas,united-states-of-america,3.65,14,2,1981,1982,https://tracinginsights.com/stats/circuits/caesars-palace
+catalunya,Catalunya,Circuit de Barcelona-Catalunya,RACE,CLOCKWISE,Montmeló,spain,4.657,14,36,1991,2026,https://tracinginsights.com/stats/circuits/catalunya
+clermont-ferrand,Charade,Charade Circuit,ROAD,CLOCKWISE,Clermont-Ferrand,france,8.055,48,4,1965,1972,https://tracinginsights.com/stats/circuits/clermont-ferrand
+dallas,Fair Park,Fair Park,STREET,ANTI_CLOCKWISE,Dallas,united-states-of-america,3.901,23,1,1984,1984,https://tracinginsights.com/stats/circuits/dallas
+detroit,Detroit,Detroit Street Circuit,STREET,ANTI_CLOCKWISE,Detroit,united-states-of-america,4.023,22,7,1982,1988,https://tracinginsights.com/stats/circuits/detroit
+dijon,Dijon-Prenois,Dijon-Prenois,RACE,CLOCKWISE,Dijon,france,3.801,12,6,1974,1984,https://tracinginsights.com/stats/circuits/dijon
+donington,Donington Park,Donington Park,RACE,CLOCKWISE,Leicestershire,united-kingdom,4.023,12,1,1993,1993,https://tracinginsights.com/stats/circuits/donington
+east-london,Prince George,Prince George Circuit,RACE,CLOCKWISE,East London,south-africa,3.92,9,3,1962,1965,https://tracinginsights.com/stats/circuits/east-london
+estoril,Estoril,Autódromo do Estoril,RACE,CLOCKWISE,Estoril,portugal,4.36,13,13,1984,1996,https://tracinginsights.com/stats/circuits/estoril
+fuji,Fuji,Fuji Speedway,RACE,CLOCKWISE,Oyama,japan,4.563,16,4,1976,2008,https://tracinginsights.com/stats/circuits/fuji
+hockenheimring,Hockenheimring,Hockenheimring,RACE,CLOCKWISE,Hockenheim,germany,4.574,17,37,1970,2019,https://tracinginsights.com/stats/circuits/hockenheimring
+hungaroring,Hungaroring,Hungaroring,RACE,CLOCKWISE,Budapest,hungary,4.381,14,41,1986,2026,https://tracinginsights.com/stats/circuits/hungaroring
+imola,Enzo e Dino Ferrari,Autodromo Internazionale Enzo e Dino Ferrari,RACE,ANTI_CLOCKWISE,Imola,italy,4.909,19,32,1980,2025,https://tracinginsights.com/stats/circuits/imola
+indianapolis,Indianapolis,Indianapolis Motor Speedway,RACE,CLOCKWISE,Indianapolis,united-states-of-america,4.192,13,19,1950,2007,https://tracinginsights.com/stats/circuits/indianapolis
+interlagos,José Carlos Pace,Autódromo José Carlos Pace,RACE,ANTI_CLOCKWISE,São Paulo,brazil,4.309,15,43,1973,2026,https://tracinginsights.com/stats/circuits/interlagos
+istanbul,İstanbul Park,TOSFED İstanbul Park,RACE,ANTI_CLOCKWISE,Istanbul,turkey,5.338,14,9,2005,2021,https://tracinginsights.com/stats/circuits/istanbul
+jacarepagua,Nelson Piquet,Autódromo Internacional Nelson Piquet,RACE,ANTI_CLOCKWISE,Rio de Janeiro,brazil,5.031,11,10,1978,1989,https://tracinginsights.com/stats/circuits/jacarepagua
+jarama,Jarama,Circuito de Madrid Jarama - RACE,RACE,CLOCKWISE,Madrid,spain,3.314,14,9,1968,1981,https://tracinginsights.com/stats/circuits/jarama
+jeddah,Jeddah,Jeddah Corniche Circuit,STREET,ANTI_CLOCKWISE,Jeddah,saudi-arabia,6.174,27,5,2021,2025,https://tracinginsights.com/stats/circuits/jeddah
+jerez,Jerez,Circuito de Jerez,RACE,CLOCKWISE,Jerez de la Frontera,spain,4.428,15,7,1986,1997,https://tracinginsights.com/stats/circuits/jerez
+kyalami,Kyalami,Kyalami Racing Circuit,RACE,ANTI_CLOCKWISE,Midrand,south-africa,4.261,13,20,1967,1993,https://tracinginsights.com/stats/circuits/kyalami
+las-vegas,Las Vegas,Las Vegas Street Circuit,STREET,ANTI_CLOCKWISE,Las Vegas,united-states-of-america,6.201,17,4,2023,2026,https://tracinginsights.com/stats/circuits/las-vegas
+long-beach,Long Beach,Long Beach,STREET,CLOCKWISE,Long Beach,united-states-of-america,3.275,18,8,1976,1983,https://tracinginsights.com/stats/circuits/long-beach
+lusail,Lusail,Lusail International Circuit,RACE,CLOCKWISE,Lusail,qatar,5.419,16,5,2021,2026,https://tracinginsights.com/stats/circuits/lusail
+madring,Madring,Circuito de Madring,STREET,CLOCKWISE,Madrid,spain,5.416,22,1,2026,2026,https://tracinginsights.com/stats/circuits/madring
+magny-cours,Magny-Cours,Circuit de Nevers Magny-Cours,RACE,CLOCKWISE,Nevers,france,4.411,17,18,1991,2008,https://tracinginsights.com/stats/circuits/magny-cours
+marina-bay,Marina Bay,Marina Bay Street Circuit,STREET,ANTI_CLOCKWISE,Singapore,singapore,4.927,19,17,2008,2026,https://tracinginsights.com/stats/circuits/marina-bay
+melbourne,Albert Park,Albert Park Circuit,STREET,CLOCKWISE,Melbourne,australia,5.278,14,29,1996,2026,https://tracinginsights.com/stats/circuits/melbourne
+mexico-city,Hermanos Rodríguez,Autódromo Hermanos Rodríguez,RACE,CLOCKWISE,Mexico City,mexico,4.304,17,26,1963,2026,https://tracinginsights.com/stats/circuits/mexico-city
+miami,Miami,Miami International Autodrome,STREET,ANTI_CLOCKWISE,Miami Gardens,united-states-of-america,5.412,19,5,2022,2026,https://tracinginsights.com/stats/circuits/miami
+monaco,Monaco,Circuit de Monaco,STREET,CLOCKWISE,Monte Carlo,monaco,3.337,19,72,1950,2026,https://tracinginsights.com/stats/circuits/monaco
+monsanto,Monsanto,Circuito de Monsanto,STREET,CLOCKWISE,Lisbon,portugal,5.44,9,1,1959,1959,https://tracinginsights.com/stats/circuits/monsanto
+mont-tremblant,Mont-Tremblant,Circuit Mont-Tremblant,RACE,CLOCKWISE,Mont-Tremblant,canada,4.265,15,2,1968,1970,https://tracinginsights.com/stats/circuits/mont-tremblant
+montjuic,Montjuïc,Circuito de Montjuïc,STREET,ANTI_CLOCKWISE,Barcelona,spain,3.791,12,4,1969,1975,https://tracinginsights.com/stats/circuits/montjuic
+montreal,Gilles Villeneuve,Circuit Gilles Villeneuve,STREET,CLOCKWISE,Montreal,canada,4.361,14,45,1978,2026,https://tracinginsights.com/stats/circuits/montreal
+monza,Monza,Autodromo Nazionale Monza,RACE,CLOCKWISE,Monza,italy,5.793,11,76,1950,2026,https://tracinginsights.com/stats/circuits/monza
+mosport,Mosport,Canadian Tire Motorsport Park,RACE,CLOCKWISE,Bowmanville,canada,3.957,10,8,1967,1977,https://tracinginsights.com/stats/circuits/mosport
+mugello,Mugello,Autodromo Internazionale del Mugello,RACE,CLOCKWISE,Scarperia e San Piero,italy,5.245,15,1,2020,2020,https://tracinginsights.com/stats/circuits/mugello
+nivelles,Nivelles-Baulers,Nivelles-Baulers,RACE,CLOCKWISE,Nivelles,belgium,3.724,7,2,1972,1974,https://tracinginsights.com/stats/circuits/nivelles
+nurburgring,Nürburgring,Nürburgring,RACE,CLOCKWISE,Nürburg,germany,5.148,15,41,1951,2020,https://tracinginsights.com/stats/circuits/nurburgring
+osterreichring,Österreichring,Österreichring,RACE,CLOCKWISE,Spielberg,austria,5.942,18,18,1970,1987,https://tracinginsights.com/stats/circuits/osterreichring
+paul-ricard,Paul Ricard,Circuit Paul Ricard,RACE,CLOCKWISE,Le Castellet,france,5.842,15,18,1971,2022,https://tracinginsights.com/stats/circuits/paul-ricard
+pedralbes,Pedralbes,Pedralbes Circuit,STREET,CLOCKWISE,Barcelona,spain,6.316,6,2,1951,1954,https://tracinginsights.com/stats/circuits/pedralbes
+pescara,Pescara,Pescara Circuit,ROAD,CLOCKWISE,Pescara,italy,25.579,24,1,1957,1957,https://tracinginsights.com/stats/circuits/pescara
+phoenix,Phoenix,Phoenix Street Circuit,STREET,ANTI_CLOCKWISE,Phoenix,united-states-of-america,3.721,15,3,1989,1991,https://tracinginsights.com/stats/circuits/phoenix
+portimao,Portimão,Algarve International Circuit,RACE,CLOCKWISE,Portimão,portugal,4.653,15,2,2020,2021,https://tracinginsights.com/stats/circuits/portimao
+porto,Boavista,Circuito da Boavista,STREET,ANTI_CLOCKWISE,Porto,portugal,7.406,19,2,1958,1960,https://tracinginsights.com/stats/circuits/porto
+reims,Reims-Gueux,Reims-Gueux,ROAD,CLOCKWISE,Reims,france,8.302,7,11,1950,1966,https://tracinginsights.com/stats/circuits/reims
+riverside,Riverside,Riverside International Raceway,RACE,CLOCKWISE,Riverside,united-states-of-america,5.271,9,1,1960,1960,https://tracinginsights.com/stats/circuits/riverside
+rouen,Rouen-Les-Essarts,Rouen-Les-Essarts,ROAD,CLOCKWISE,Rouen,france,6.542,12,5,1952,1968,https://tracinginsights.com/stats/circuits/rouen
+sebring,Sebring,Sebring International Raceway,ROAD,CLOCKWISE,Sebring,united-states-of-america,8.36,17,1,1959,1959,https://tracinginsights.com/stats/circuits/sebring
+sepang,Sepang,Sepang International Circuit,RACE,CLOCKWISE,Sepang,malaysia,5.543,15,20,1999,2026,https://tracinginsights.com/stats/circuits/sepang
+shanghai,Shanghai,Shanghai International Circuit,RACE,CLOCKWISE,Shanghai,china,5.451,16,19,2004,2026,https://tracinginsights.com/stats/circuits/shanghai
+silverstone,Silverstone,Silverstone Circuit,RACE,CLOCKWISE,Silverstone,united-kingdom,5.891,18,61,1950,2026,https://tracinginsights.com/stats/circuits/silverstone
+sirius,Sirius,Sirius Autodrom,ROAD,CLOCKWISE,Sirius,russia,5.848,18,8,2014,2021,https://tracinginsights.com/stats/circuits/sirius
+spa-francorchamps,Spa-Francorchamps,Circuit de Spa-Francorchamps,RACE,CLOCKWISE,Spa,belgium,7.004,19,59,1950,2026,https://tracinginsights.com/stats/circuits/spa-francorchamps
+spielberg,Red Bull Ring,Red Bull Ring,RACE,CLOCKWISE,Spielberg,austria,4.326,10,22,1997,2026,https://tracinginsights.com/stats/circuits/spielberg
+suzuka,Suzuka,Suzuka Circuit,RACE,CLOCKWISE,Suzuka,japan,5.807,18,36,1987,2026,https://tracinginsights.com/stats/circuits/suzuka
+valencia,Valencia,Valencia Street Circuit,STREET,CLOCKWISE,Valencia,spain,5.419,25,5,2008,2012,https://tracinginsights.com/stats/circuits/valencia
+watkins-glen,Watkins Glen,Watkins Glen International,RACE,CLOCKWISE,Watkins Glen,united-states-of-america,5.435,11,20,1961,1980,https://tracinginsights.com/stats/circuits/watkins-glen
+yas-marina,Yas Marina,Yas Marina Circuit,RACE,ANTI_CLOCKWISE,Abu Dhabi,united-arab-emirates,5.281,16,17,2009,2025,https://tracinginsights.com/stats/circuits/yas-marina
+yeongam,Korea,Korea International Circuit,RACE,ANTI_CLOCKWISE,Yeongam,south-korea,5.615,18,4,2010,2013,https://tracinginsights.com/stats/circuits/yeongam
+zandvoort,Zandvoort,Circuit Zandvoort,RACE,CLOCKWISE,Zandvoort,netherlands,4.259,14,36,1952,2026,https://tracinginsights.com/stats/circuits/zandvoort
+zeltweg,Zeltweg,Zeltweg,ROAD,CLOCKWISE,Zeltweg,austria,3.186,4,1,1964,1964,https://tracinginsights.com/stats/circuits/zeltweg
+zolder,Zolder,Circuit Zolder,RACE,CLOCKWISE,Heusden-Zolder,belgium,4.262,15,10,1973,1984,https://tracinginsights.com/stats/circuits/zolder

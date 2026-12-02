@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8-bit F1 World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Titillium+Web:ital,wght@0,400;0,600;0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sheet">
+    <header id="top">
+      <div class="brand"><span class="mark">8-BIT</span><img class="f1mark" src="logos/f1.png" alt="F1">WORLD.</div>
+      <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="tabs">Menu <span>▾</span></button>
+      <nav id="tabs" class="mainnav" aria-label="Sections">
+        <button class="nav-item active" data-tab="home">Home</button>
+        <div class="nav-group" data-tabs="tracks highlights">
+          <button class="nav-item nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">Race <span class="chev"></span></button>
+          <div class="nav-menu">
+            <button data-tab="tracks"><b>Calendar &amp; tracks</b><small>Next race, the season calendar, every circuit</small></button>
+            <button data-tab="highlights"><b>Highlights</b><small>Official race highlight videos</small></button>
+          </div>
+        </div>
+        <div class="nav-group" data-tabs="drivers legends moments">
+          <button class="nav-item nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">Drivers <span class="chev"></span></button>
+          <div class="nav-menu">
+            <button data-tab="drivers"><b>The grid</b><small>Every driver since 1950 as a card</small></button>
+            <button data-tab="legends"><b>Legends</b><small>Senna, Schumacher, Fangio and more</small></button>
+            <button data-tab="moments"><b>Controversies</b><small>The moments that split the paddock</small></button>
+          </div>
+        </div>
+        <div class="nav-group" data-tabs="liveries engines">
+          <button class="nav-item nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">Garage <span class="chev"></span></button>
+          <div class="nav-menu">
+            <button data-tab="liveries"><b>Liveries</b><small>Famous paint jobs and their stories</small></button>
+            <button data-tab="engines"><b>Engines</b><small>Hear V8s, V10s, turbos and more</small></button>
+          </div>
+        </div>
+        <button class="nav-item" data-tab="lights">Play <span class="nav-tag">Lights out</span></button>
+      </nav>
+      <div id="favBox"></div>
+    </header>
+
+    <main>
+      <!-- HOME: streaming-style hero + rails -->
+      <section id="tab-home" class="tab active">
+        <div class="hero" id="homeHero"></div>
+        <div class="foryou">
+          <div class="panel driver-panel hero-right" id="showcase"></div>
+          <div class="panel dash-last" id="dashLast"></div>
+          <div class="panel">
+            <h2 class="panel-title">Standings</h2>
+            <div id="tower" class="tower"></div>
+          </div>
+        </div>
+        <section class="rail" id="railTop10"></section>
+        <section class="rail" id="railHighlights"></section>
+        <section class="rail" id="railCircuits"></section>
+        <section class="rail" id="railLegends"></section>
+        <section class="rail" id="railExplore"></section>
+      </section>
+
+      <!-- TRACKS -->
+      <section id="tab-tracks" class="tab">
+        <div class="page-head">
+          <h1 class="headline sm">TRACKS &amp; CALENDAR.</h1>
+          <p class="lede">The live season calendar and every circuit F1 has raced on since 1950, drawn as 8-bit 3D islands.</p>
+        </div>
+        <div id="nextRace" class="next-race"></div>
+        <h2 class="sec"><i class="ico">▦</i> <span id="calTitle">CALENDAR</span></h2>
+        <div id="calendar" class="calendar"></div>
+        <h2 class="sec" style="margin-top:44px"><i class="ico">◧</i> CIRCUIT LIBRARY</h2>
+        <div class="toolbar">
+          <div class="seg" id="trackFilter">
+            <button data-f="current" class="active">This season</button>
+            <button data-f="all">All</button>
+            <button data-f="historic">Historic</button>
+          </div>
+          <span id="trackCount" class="count"></span>
+          <input id="trackSearch" class="search" placeholder="Search circuit, city or country..." autocomplete="off">
+        </div>
+        <div id="trackGrid" class="grid track-grid"></div>
+        <p class="small" style="margin-top:18px">Circuit outlines: bacinger/f1-circuits (MIT). Calendar: Jolpica F1 API. Landmarks are hand-drawn and approximately placed.</p>
+      </section>
+
+      <!-- HIGHLIGHTS -->
+      <section id="tab-highlights" class="tab">
+        <div class="page-head">
+          <h1 class="headline sm">HIGHLIGHTS.</h1>
+          <p class="lede">Official race highlights from the Formula 1 YouTube channel for every Grand Prix. Press play on any screen.</p>
+        </div>
+        <div class="toolbar"><div class="seg" id="hlSeasons"></div><span id="hlCount" class="count"></span></div>
+        <div id="hlFeatured"></div>
+        <div id="hlGrid" class="hl-grid"></div>
+        <p class="small" style="margin-top:20px">Videos: official FORMULA 1 YouTube channel, embedded in privacy-enhanced mode (nothing loads from YouTube until you press play). Some videos may be unavailable in your region; use "Watch on YouTube" if one doesn't play.</p>
+      </section>
+
+      <!-- DRIVERS -->
+      <section id="tab-drivers" class="tab">
+        <div class="page-head">
+          <h1 class="headline sm">THE GRID.</h1>
+          <p class="lede">Every driver since 1950 as a collectable card. Hover to see them celebrate, click for the full story.</p>
+        </div>
+        <div class="toolbar">
+          <div class="seg" id="driverFilter">
+            <button data-f="grid" class="active">2026 grid</button>
+            <button data-f="champions">Champions</button>
+            <button data-f="legends">Legends</button>
+            <button data-f="all">All</button>
+          </div>
+          <span id="driverCount" class="count"></span>
+          <input id="driverSearch" class="search" placeholder="Search any driver..." autocomplete="off">
+        </div>
+        <div id="driverGrid" class="grid cards"></div>
+        <button id="driverMore" class="btn wide hidden">Load more</button>
+      </section>
+
+      <!-- LEGENDS -->
+      <section id="tab-legends" class="tab">
+        <div class="page-head">
+          <h1 class="headline sm">LEGENDS.</h1>
+          <p class="lede">The drivers who defined their eras, from Fangio to Verstappen. Click a legend for their story.</p>
+        </div>
+        <div class="toolbar"><div class="seg" id="legendFilter"></div></div>
+        <div id="legendGrid" class="legend-grid"></div>
+        <p class="small" style="margin-top:20px">Photos: Wikimedia Commons (Creative Commons, public domain or Open Government Licence). Each legend's page credits the photographer and licence.</p>
+      </section>
+
+      <!-- MOMENTS -->
+      <section id="tab-moments" class="tab">
+        <div class="page-head">
+          <h1 class="headline sm">CONTROVERSIES.</h1>
+          <p class="lede">The moments that split the paddock. Click one to read it, or a driver to open their card.</p>
+        </div>
+        <div id="moments" class="timeline"></div>
+      </section>
+
+      <!-- LIVERIES -->
+      <section id="tab-liveries" class="tab">
+        <div class="page-head">
+          <h1 class="headline sm">LIVERY LIBRARY.</h1>
+          <p class="lede">The most famous paint jobs in F1 and the stories behind them.</p>
+        </div>
+        <div id="liveries" class="grid liveries"></div>
+      </section>
+
+      <!-- ENGINES -->
+      <section id="tab-engines" class="tab">
+        <div class="page-head">
+          <h1 class="headline sm">ENGINE ROOM.</h1>
+          <p class="lede">Real F1 cars recorded at the Goodwood Festival of Speed, from Fangio's straight-8 to the 2010 V8s. The two engines with no free recording, the V12 and the hybrid V6, are synthesized and marked SYNTH.</p>
+          <label class="vol">Volume <input type="range" id="volume" min="0" max="1" step="0.05" value="0.35"></label>
+        </div>
+        <div id="engines" class="grid engines"></div>
+      </section>
+
+      <!-- LIGHTS OUT -->
+      <section id="tab-lights" class="tab">
+        <div id="lightsGame" class="lights-game">
+          <div class="page-head center">
+            <h1 class="headline sm">LIGHTS OUT.</h1>
+            <p class="lede">Five red lights. When they go out, hit SPACE or click. Don't jump the start.</p>
+          </div>
+          <div id="gantry" class="gantry"></div>
+          <div id="lightsMsg" class="lights-msg">Press SPACE or click to start</div>
+          <div class="lights-row">
+            <canvas id="lightsDriver"></canvas>
+            <div class="lights-stats">
+              <div class="row"><span>Last</span><b id="rtLast">-</b></div>
+              <div class="row"><span>Best</span><b id="rtBest">-</b></div>
+              <p class="small">A typical F1 driver reacts at the start in around 0.2 s.</p>
+              <ol id="rtHistory"></ol>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span id="dataNote">Loading data...</span>
+      <span>Data: F1DB via TracingInsights &amp; F1DB (CC BY 4.0) · fan project for local use</span>
+    </footer>
+  </div>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="close" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="curated.js"></script>
+  <script src="sprites.js"></script>
+  <script src="tracks.js"></script>
+  <script src="audio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

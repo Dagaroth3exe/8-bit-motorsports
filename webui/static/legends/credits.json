@@ -1,0 +1,122 @@
+{
+ "juan-manuel-fangio": {
+  "src": "legends/juan-manuel-fangio.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Bjørn Fjørtoft",
+  "page": "https://commons.wikimedia.org/wiki/File:Fangio_in_1955_(cropped).jpg"
+ },
+ "alberto-ascari": {
+  "src": "legends/alberto-ascari.jpg",
+  "license": "Public domain",
+  "artist": "Unknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Ascari_last_photo_in_car.jpg"
+ },
+ "stirling-moss": {
+  "src": "legends/stirling-moss.jpg",
+  "license": "Public domain",
+  "artist": "SAS Scandinavian Airlines",
+  "page": "https://commons.wikimedia.org/wiki/File:Stirling_Moss.jpg"
+ },
+ "jim-clark": {
+  "src": "legends/jim-clark.jpg",
+  "license": "CC0",
+  "artist": "Joop van Bilsen / Anefo",
+  "page": "https://commons.wikimedia.org/wiki/File:Jim_Clark_in_1963_(cropped).JPG"
+ },
+ "jack-brabham": {
+  "src": "legends/jack-brabham.jpg",
+  "license": "CC BY-SA 2.0 de",
+  "artist": "Lothar Spurzem",
+  "page": "https://commons.wikimedia.org/wiki/File:BrabhamJack1966B.jpg"
+ },
+ "graham-hill": {
+  "src": "legends/graham-hill.jpg",
+  "license": "CC0",
+  "artist": "Anefo",
+  "page": "https://commons.wikimedia.org/wiki/File:Graham_Hill_Bestanddeelnr_924-6564.jpg"
+ },
+ "jackie-stewart": {
+  "src": "legends/jackie-stewart.jpg",
+  "license": "CC BY 2.0",
+  "artist": "David Merrett from Daventry, England",
+  "page": "https://commons.wikimedia.org/wiki/File:Jackie_Stewart_at_the_2014_WEC_Silverstone_round.jpg"
+ },
+ "niki-lauda": {
+  "src": "legends/niki-lauda.jpg",
+  "license": "CC0",
+  "artist": "Hans van Dijk for Anefo",
+  "page": "https://commons.wikimedia.org/wiki/File:Lauda_at_1982_Dutch_Grand_Prix.jpg"
+ },
+ "james-hunt": {
+  "src": "legends/james-hunt.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Uploader's father, digitized and altered by Mr.choppers",
+  "page": "https://commons.wikimedia.org/wiki/File:J._Hunt_in_1977_(cropped).jpg"
+ },
+ "alain-prost": {
+  "src": "legends/alain-prost.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Thesupermat",
+  "page": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Photocall_-_065_(cropped3).jpg"
+ },
+ "ayrton-senna": {
+  "src": "legends/ayrton-senna.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Instituto Ayrton Senna / F1fans",
+  "page": "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_Pesawat_RC_Cropped.jpg"
+ },
+ "nigel-mansell": {
+  "src": "legends/nigel-mansell.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "ProtoplasmaKid",
+  "page": "https://commons.wikimedia.org/wiki/File:Nigel_Mansell_-_Mexican_Grand_Prix_01_(cropped).jpeg"
+ },
+ "michael-schumacher": {
+  "src": "legends/michael-schumacher.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Aécio Neves – Wellington Pedro/Imprensa MG / F1fans, FMSky",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg"
+ },
+ "mika-hakkinen": {
+  "src": "legends/mika-hakkinen.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Sven Mandel",
+  "page": "https://commons.wikimedia.org/wiki/File:Mika_H%C3%A4kkinen_Champions_for_Charity_2016-07-27.jpg"
+ },
+ "kimi-raikkonen": {
+  "src": "legends/kimi-raikkonen.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "XaviYuahanda",
+  "page": "https://commons.wikimedia.org/wiki/File:F12019_Schloss_Gabelhofen_(22)_(cropped).jpg"
+ },
+ "fernando-alonso": {
+  "src": "legends/fernando-alonso.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "United Autosports",
+  "page": "https://commons.wikimedia.org/wiki/File:Alonso-68_(24710447098).jpg"
+ },
+ "sebastian-vettel": {
+  "src": "legends/sebastian-vettel.jpg",
+  "license": "CC BY 4.0",
+  "artist": "Andrea Diodato",
+  "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_at_the_2026_Italian_Grand_Prix_(cropped).jpg"
+ },
+ "lewis-hamilton": {
+  "src": "legends/lewis-hamilton.jpg",
+  "license": "OGL 3",
+  "artist": "Picture by Lauren Hurley / No 10 Downing Street",
+  "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg"
+ },
+ "max-verstappen": {
+  "src": "legends/max-verstappen.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Steffen Prößdorf",
+  "page": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg"
+ },
+ "gilles-villeneuve": {
+  "src": "legends/gilles-villeneuve.jpg",
+  "license": "CC BY-SA 2.0",
+  "artist": "ideogibs",
+  "page": "https://commons.wikimedia.org/wiki/File:Gilles_Villeneuve_1979_Imola.jpg"
+ }
+}

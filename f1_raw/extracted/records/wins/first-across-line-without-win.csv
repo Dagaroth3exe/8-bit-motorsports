@@ -1,0 +1,12 @@
+rank,name,value,context,url,constructor_chassis,engine,official_result,reason,source
+1,James Hunt,1976,British Grand Prix,https://tracinginsights.com/stats/drivers/james-hunt,McLaren,Ford Cosworth,DSQ,Received outside assistance,Curated (Wikipedia)
+2,Mario Andretti,1978,Italian Grand Prix,https://tracinginsights.com/stats/drivers/mario-andretti,Lotus,Ford Cosworth,6th,60-second time penalty,F1DB
+3,Didier Pironi,1980,Canadian Grand Prix,https://tracinginsights.com/stats/drivers/didier-pironi,Ligier JS11/15,Ford Cosworth,3rd,60-second time penalty,F1DB
+4,Nelson Piquet,1982,Brazilian Grand Prix,https://tracinginsights.com/stats/drivers/nelson-piquet,Brabham,Ford Cosworth,DSQ,Car underweight,Curated (Wikipedia)
+5,Alain Prost,1985,San Marino Grand Prix,https://tracinginsights.com/stats/drivers/alain-prost,McLaren MP4/2B,TAG,DSQ,Car underweight,Curated (Wikipedia)
+6,Ayrton Senna,1989,Japanese Grand Prix,https://tracinginsights.com/stats/drivers/ayrton-senna,McLaren MP4/5,Honda,DSQ,Rejoined track illegally,Curated (Wikipedia)
+7,Gerhard Berger,1990,Canadian Grand Prix,https://tracinginsights.com/stats/drivers/gerhard-berger,McLaren MP4/5B,Honda,4th,60-second time penalty,F1DB
+8,Michael Schumacher,1994,Belgian Grand Prix,https://tracinginsights.com/stats/drivers/michael-schumacher,Benetton B194,Ford Cosworth,DSQ,Illegal skid block wear,Curated (Wikipedia)
+9,Lewis Hamilton,2008,Belgian Grand Prix,https://tracinginsights.com/stats/drivers/lewis-hamilton,McLaren MP4-23,Mercedes,3rd,25-second time penalty,F1DB
+10,Sebastian Vettel,2019,Canadian Grand Prix,https://tracinginsights.com/stats/drivers/sebastian-vettel,Ferrari SF90,Ferrari,2nd,5-second time penalty,F1DB
+11,George Russell,2024,Belgian Grand Prix,https://tracinginsights.com/stats/drivers/george-russell,Mercedes F1 W15,Mercedes,DSQ,Car underweight,F1DB

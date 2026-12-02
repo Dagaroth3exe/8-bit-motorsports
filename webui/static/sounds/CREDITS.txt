@@ -1,0 +1,19 @@
+Engine recordings for 8-bit F1 World
+====================================
+
+Real recordings from Wikimedia Commons (Category: Sounds of Formula One cars),
+recorded at the Goodwood Festival of Speed. Licence: CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+
+lotus-79-1978.ogg  <-  Lotus-Cosworth 79 (1978).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Lotus-Cosworth_79_(1978).ogg
+tyrrell-p34-1976.ogg  <-  Tyrrell-Cosworth P34 (1976).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Tyrrell-Cosworth_P34_(1976).ogg
+mclaren-mp44-1988.ogg  <-  McLaren-Honda MP4 4 (1988) driven by Bruno Senna.ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:McLaren-Honda_MP4_4_(1988)_driven_by_Bruno_Senna.ogg
+mclaren-mp42c-1986.ogg  <-  McLaren-Tag MP4 2C (1986).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:McLaren-Tag_MP4_2C_(1986).ogg
+toleman-tg183b-1983.ogg  <-  Toleman-Hart TG183B (1983).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Toleman-Hart_TG183B_(1983).ogg
+redbull-rb1-2005.ogg  <-  Red Bull-Cosworth RB1 (2005).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Red_Bull-Cosworth_RB1_(2005).ogg
+williams-fw18-1996.ogg  <-  Williams-Renault FW18 (1996).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Williams-Renault_FW18_(1996).ogg
+mclaren-mp423-2008.ogg  <-  McLaren-Mercedes MP4 23 (2008).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:McLaren-Mercedes_MP4_23_(2008).ogg
+ferrari-f60-2009.ogg  <-  Ferrari F60 (2009).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Ferrari_F60_(2009).ogg
+williams-fw32-2010.ogg  <-  Williams-Cosworth FW32 (2010).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Williams-Cosworth_FW32_(2010).ogg
+mercedes-w196-1954.ogg  <-  Mercedes-Benz W196 (1954).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W196_(1954).ogg
+vanwall-1957.ogg  <-  Vanwall (1957).ogg  |  by Edvvc  |  CC BY-SA 3.0  |  https://commons.wikimedia.org/wiki/File:Vanwall_(1957).ogg

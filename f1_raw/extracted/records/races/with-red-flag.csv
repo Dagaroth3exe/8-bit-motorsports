@@ -1,0 +1,94 @@
+rank,name,value,context,url
+1,Indianapolis,1,Indianapolis 1950,https://tracinginsights.com/stats/circuits/indianapolis
+2,Mosport,1,Canada 1971,https://tracinginsights.com/stats/circuits/mosport
+3,Silverstone,1,Great Britain 1973,https://tracinginsights.com/stats/circuits/silverstone
+4,Interlagos,1,Brazil 1974,https://tracinginsights.com/stats/circuits/interlagos
+5,Montjuïc,1,Spain 1975,https://tracinginsights.com/stats/circuits/montjuic
+6,Silverstone,1,Great Britain 1975,https://tracinginsights.com/stats/circuits/silverstone
+7,Österreichring,1,Austria 1975,https://tracinginsights.com/stats/circuits/osterreichring
+8,Brands Hatch,1,Great Britain 1976,https://tracinginsights.com/stats/circuits/brands-hatch
+9,Nürburgring,1,Germany 1976,https://tracinginsights.com/stats/circuits/nurburgring
+10,Österreichring,1,Austria 1978,https://tracinginsights.com/stats/circuits/osterreichring
+11,Monza,1,Italy 1978,https://tracinginsights.com/stats/circuits/monza
+12,Juan y Oscar Gálvez,1,Argentina 1979,https://tracinginsights.com/stats/circuits/buenos-aires
+13,Kyalami,1,South Africa 1979,https://tracinginsights.com/stats/circuits/kyalami
+14,Montreal,1,Canada 1980,https://tracinginsights.com/stats/circuits/montreal
+15,Zolder,2,Belgium 1981,https://tracinginsights.com/stats/circuits/zolder
+16,Dijon-Prenois,1,France 1981,https://tracinginsights.com/stats/circuits/dijon
+17,Detroit,1,Detroit 1982,https://tracinginsights.com/stats/circuits/detroit
+18,Montreal,1,Canada 1982,https://tracinginsights.com/stats/circuits/montreal
+19,Monaco,1,Monaco 1984,https://tracinginsights.com/stats/circuits/monaco
+20,Detroit,1,Detroit 1984,https://tracinginsights.com/stats/circuits/detroit
+21,Brands Hatch,1,Great Britain 1984,https://tracinginsights.com/stats/circuits/brands-hatch
+22,Österreichring,1,Austria 1984,https://tracinginsights.com/stats/circuits/osterreichring
+23,Österreichring,1,Austria 1985,https://tracinginsights.com/stats/circuits/osterreichring
+24,Brands Hatch,1,Great Britain 1986,https://tracinginsights.com/stats/circuits/brands-hatch
+25,Spa-Francorchamps,1,Belgium 1987,https://tracinginsights.com/stats/circuits/spa-francorchamps
+26,Österreichring,2,Austria 1987,https://tracinginsights.com/stats/circuits/osterreichring
+27,Estoril,1,Portugal 1987,https://tracinginsights.com/stats/circuits/estoril
+28,Mexico City,1,Mexico 1987,https://tracinginsights.com/stats/circuits/mexico-city
+29,Estoril,1,Portugal 1988,https://tracinginsights.com/stats/circuits/estoril
+30,Imola,1,San Marino 1989,https://tracinginsights.com/stats/circuits/imola
+31,Mexico City,1,Mexico 1989,https://tracinginsights.com/stats/circuits/mexico-city
+32,Le Castellet,1,France 1989,https://tracinginsights.com/stats/circuits/paul-ricard
+33,Adelaide,1,Australia 1989,https://tracinginsights.com/stats/circuits/adelaide
+34,Monaco,1,Monaco 1990,https://tracinginsights.com/stats/circuits/monaco
+35,Spa-Francorchamps,2,Belgium 1990,https://tracinginsights.com/stats/circuits/spa-francorchamps
+36,Monza,1,Italy 1990,https://tracinginsights.com/stats/circuits/monza
+37,Estoril,1,Portugal 1990,https://tracinginsights.com/stats/circuits/estoril
+38,Adelaide,1,Australia 1991,https://tracinginsights.com/stats/circuits/adelaide
+39,Magny-Cours,1,France 1992,https://tracinginsights.com/stats/circuits/magny-cours
+40,Imola,1,San Marino 1994,https://tracinginsights.com/stats/circuits/imola
+41,Monza,1,Italy 1994,https://tracinginsights.com/stats/circuits/monza
+42,Suzuka,1,Japan 1994,https://tracinginsights.com/stats/circuits/suzuka
+43,Juan y Oscar Gálvez,1,Argentina 1995,https://tracinginsights.com/stats/circuits/buenos-aires
+44,Monaco,1,Monaco 1995,https://tracinginsights.com/stats/circuits/monaco
+45,Monza,1,Italy 1995,https://tracinginsights.com/stats/circuits/monza
+46,Estoril,1,Portugal 1995,https://tracinginsights.com/stats/circuits/estoril
+47,Melbourne,1,Australia 1996,https://tracinginsights.com/stats/circuits/melbourne
+48,Interlagos,1,Brazil 1997,https://tracinginsights.com/stats/circuits/interlagos
+49,Montreal,1,Canada 1997,https://tracinginsights.com/stats/circuits/montreal
+50,Montreal,1,Canada 1998,https://tracinginsights.com/stats/circuits/montreal
+51,Magny-Cours,1,France 1998,https://tracinginsights.com/stats/circuits/magny-cours
+52,Spa-Francorchamps,1,Belgium 1998,https://tracinginsights.com/stats/circuits/spa-francorchamps
+53,Silverstone,1,Great Britain 1999,https://tracinginsights.com/stats/circuits/silverstone
+54,Monaco,1,Monaco 2000,https://tracinginsights.com/stats/circuits/monaco
+55,Hockenheim,1,Germany 2001,https://tracinginsights.com/stats/circuits/hockenheimring
+56,Spa-Francorchamps,1,Belgium 2001,https://tracinginsights.com/stats/circuits/spa-francorchamps
+57,Interlagos,1,Brazil 2003,https://tracinginsights.com/stats/circuits/interlagos
+58,Nürburgring,1,Europe 2007,https://tracinginsights.com/stats/circuits/nurburgring
+59,Kuala Lumpur,1,Malaysia 2009,https://tracinginsights.com/stats/circuits/sepang
+60,Yeongam,1,Korea 2010,https://tracinginsights.com/stats/circuits/yeongam
+61,Monaco,1,Monaco 2011,https://tracinginsights.com/stats/circuits/monaco
+62,Montreal,1,Canada 2011,https://tracinginsights.com/stats/circuits/montreal
+63,Kuala Lumpur,1,Malaysia 2012,https://tracinginsights.com/stats/circuits/sepang
+64,Monaco,1,Monaco 2013,https://tracinginsights.com/stats/circuits/monaco
+65,Silverstone,1,Great Britain 2014,https://tracinginsights.com/stats/circuits/silverstone
+66,Suzuka,2,Japan 2014,https://tracinginsights.com/stats/circuits/suzuka
+67,Melbourne,1,Australia 2016,https://tracinginsights.com/stats/circuits/melbourne
+68,Spa-Francorchamps,1,Belgium 2016,https://tracinginsights.com/stats/circuits/spa-francorchamps
+69,Interlagos,2,Brazil 2016,https://tracinginsights.com/stats/circuits/interlagos
+70,Baku,1,Azerbaijan 2017,https://tracinginsights.com/stats/circuits/baku
+71,Monza,1,Italy 2020,https://tracinginsights.com/stats/circuits/monza
+72,Mugello,2,Tuscany 2020,https://tracinginsights.com/stats/circuits/mugello
+73,Sakhir,1,Bahrain 2020,https://tracinginsights.com/stats/circuits/bahrain
+74,Imola,1,Emilia Romagna 2021,https://tracinginsights.com/stats/circuits/imola
+75,Baku,1,Azerbaijan 2021,https://tracinginsights.com/stats/circuits/baku
+76,Silverstone,1,Great Britain 2021,https://tracinginsights.com/stats/circuits/silverstone
+77,Hungaroring,1,Hungary 2021,https://tracinginsights.com/stats/circuits/hungaroring
+78,Spa-Francorchamps,1,Belgium 2021,https://tracinginsights.com/stats/circuits/spa-francorchamps
+79,Jeddah,2,Saudi Arabia 2021,https://tracinginsights.com/stats/circuits/jeddah
+80,Monaco,1,Monaco 2022,https://tracinginsights.com/stats/circuits/monaco
+81,Silverstone,1,Great Britain 2022,https://tracinginsights.com/stats/circuits/silverstone
+82,Suzuka,1,Japan 2022,https://tracinginsights.com/stats/circuits/suzuka
+83,Melbourne,3,Australia 2023,https://tracinginsights.com/stats/circuits/melbourne
+84,Zandvoort,1,Netherlands 2023,https://tracinginsights.com/stats/circuits/zandvoort
+85,Mexico City,1,Mexico City 2023,https://tracinginsights.com/stats/circuits/mexico-city
+86,Interlagos,1,São Paulo 2023,https://tracinginsights.com/stats/circuits/interlagos
+87,Suzuka,1,Japan 2024,https://tracinginsights.com/stats/circuits/suzuka
+88,Monaco,1,Monaco 2024,https://tracinginsights.com/stats/circuits/monaco
+89,Interlagos,1,São Paulo 2024,https://tracinginsights.com/stats/circuits/interlagos
+90,Monaco,1,Monaco 2026,https://tracinginsights.com/stats/circuits/monaco
+91,Zandvoort,1,Netherlands 2026,https://tracinginsights.com/stats/circuits/zandvoort
+92,Monza,1,Italy 2026,https://tracinginsights.com/stats/circuits/monza
+93,Mexico City,1,Mexico City 2026,https://tracinginsights.com/stats/circuits/mexico-city

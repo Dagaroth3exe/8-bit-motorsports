@@ -1,0 +1,64 @@
+rank,name,value,context,url,circuit
+1,Alfa Romeo,1950,Great Britain 1950,https://tracinginsights.com/stats/constructors/alfa-romeo,Silverstone
+2,Ferrari,1950,Monaco 1950,https://tracinginsights.com/stats/constructors/ferrari,Monaco
+3,Maserati,1950,Monaco 1950,https://tracinginsights.com/stats/constructors/maserati,Monaco
+4,Deidt,1950,Indianapolis 1950,https://tracinginsights.com/stats/constructors/deidt,Indianapolis
+5,Kurtis Kraft,1950,Indianapolis 1950,https://tracinginsights.com/stats/constructors/kurtis-kraft,Indianapolis
+6,Talbot-Lago,1950,Switzerland 1950,https://tracinginsights.com/stats/constructors/talbot-lago,Bremgarten
+7,Gordini,1952,Switzerland 1952,https://tracinginsights.com/stats/constructors/gordini,Bremgarten
+8,Kuzma,1952,Indianapolis 1952,https://tracinginsights.com/stats/constructors/kuzma,Indianapolis
+9,Cooper,1952,Great Britain 1952,https://tracinginsights.com/stats/constructors/cooper,Silverstone
+10,Mercedes,1954,France 1954,https://tracinginsights.com/stats/constructors/mercedes,Reims-Gueux
+11,Lancia,1955,Monaco 1955,https://tracinginsights.com/stats/constructors/lancia,Monaco
+12,Phillips,1956,Indianapolis 1956,https://tracinginsights.com/stats/constructors/phillips,Indianapolis
+13,Watson,1956,Indianapolis 1956,https://tracinginsights.com/stats/constructors/watson,Indianapolis
+14,Connaught,1956,Italy 1956,https://tracinginsights.com/stats/constructors/connaught,Monza
+15,Vanwall,1957,Monaco 1957,https://tracinginsights.com/stats/constructors/vanwall,Monaco
+16,Epperly,1957,Indianapolis 1957,https://tracinginsights.com/stats/constructors/epperly,Indianapolis
+17,BRM,1958,Netherlands 1958,https://tracinginsights.com/stats/constructors/brm,Zandvoort
+18,Lesovsky,1959,Indianapolis 1959,https://tracinginsights.com/stats/constructors/lesovsky,Indianapolis
+19,Lotus,1960,Monaco 1960,https://tracinginsights.com/stats/constructors/lotus,Monaco
+20,Porsche,1961,France 1961,https://tracinginsights.com/stats/constructors/porsche,Reims-Gueux
+21,Lola,1962,Great Britain 1962,https://tracinginsights.com/stats/constructors/lola,Aintree
+22,Brabham,1963,Belgium 1963,https://tracinginsights.com/stats/constructors/brabham,Spa-Francorchamps
+23,Honda,1965,Mexico 1965,https://tracinginsights.com/stats/constructors/honda,Hermanos Rodríguez
+24,Eagle,1967,Belgium 1967,https://tracinginsights.com/stats/constructors/eagle,Spa-Francorchamps
+25,McLaren,1968,Spain 1968,https://tracinginsights.com/stats/constructors/mclaren,Jarama
+26,Matra,1968,Netherlands 1968,https://tracinginsights.com/stats/constructors/matra,Zandvoort
+27,March,1970,South Africa 1970,https://tracinginsights.com/stats/constructors/march,Kyalami
+28,Tyrrell,1971,South Africa 1971,https://tracinginsights.com/stats/constructors/tyrrell,Kyalami
+29,Surtees,1972,Italy 1972,https://tracinginsights.com/stats/constructors/surtees,Monza
+30,Shadow,1973,Spain 1973,https://tracinginsights.com/stats/constructors/shadow,Montjuïc
+31,Hesketh,1974,Sweden 1974,https://tracinginsights.com/stats/constructors/hesketh,Anderstorp Raceway
+32,Williams,1975,Germany 1975,https://tracinginsights.com/stats/constructors/williams,Nürburgring
+33,Ligier,1976,Belgium 1976,https://tracinginsights.com/stats/constructors/ligier,Zolder
+34,Penske,1976,France 1976,https://tracinginsights.com/stats/constructors/penske,Paul Ricard
+35,Wolf,1977,Argentina 1977,https://tracinginsights.com/stats/constructors/wolf,Juan y Oscar Gálvez
+36,Copersucar,1978,Brazil 1978,https://tracinginsights.com/stats/constructors/copersucar,Nelson Piquet
+37,Arrows,1978,Sweden 1978,https://tracinginsights.com/stats/constructors/arrows,Anderstorp Raceway
+38,Renault,1979,France 1979,https://tracinginsights.com/stats/constructors/renault,Dijon-Prenois
+39,Fittipaldi,1980,Argentina 1980,https://tracinginsights.com/stats/constructors/fittipaldi,Juan y Oscar Gálvez
+40,Toleman,1984,Monaco 1984,https://tracinginsights.com/stats/constructors/toleman,Monaco
+41,Benetton,1986,San Marino 1986,https://tracinginsights.com/stats/constructors/benetton,Enzo e Dino Ferrari
+42,Dallara,1989,Canada 1989,https://tracinginsights.com/stats/constructors/dallara,Gilles Villeneuve
+43,Onyx,1989,Portugal 1989,https://tracinginsights.com/stats/constructors/onyx,Estoril
+44,Leyton House,1990,France 1990,https://tracinginsights.com/stats/constructors/leyton-house,Paul Ricard
+45,Jordan,1994,Pacific 1994,https://tracinginsights.com/stats/constructors/jordan,Aida
+46,Sauber,1995,Italy 1995,https://tracinginsights.com/stats/constructors/sauber,Monza
+47,Footwork,1995,Australia 1995,https://tracinginsights.com/stats/constructors/footwork,Adelaide
+48,Prost,1997,Brazil 1997,https://tracinginsights.com/stats/constructors/prost,José Carlos Pace
+49,Stewart,1997,Monaco 1997,https://tracinginsights.com/stats/constructors/stewart,Monaco
+50,BAR,2001,Spain 2001,https://tracinginsights.com/stats/constructors/bar,Catalunya
+51,Jaguar,2001,Monaco 2001,https://tracinginsights.com/stats/constructors/jaguar,Monaco
+52,Toyota,2005,Malaysia 2005,https://tracinginsights.com/stats/constructors/toyota,Sepang
+53,Red Bull,2006,Monaco 2006,https://tracinginsights.com/stats/constructors/red-bull,Monaco
+54,BMW Sauber,2006,Hungary 2006,https://tracinginsights.com/stats/constructors/bmw-sauber,Hungaroring
+55,Toro Rosso,2008,Italy 2008,https://tracinginsights.com/stats/constructors/toro-rosso,Monza
+56,Brawn GP,2009,Australia 2009,https://tracinginsights.com/stats/constructors/brawn,Albert Park
+57,Force India,2009,Belgium 2009,https://tracinginsights.com/stats/constructors/force-india,Spa-Francorchamps
+58,AlphaTauri,2020,Italy 2020,https://tracinginsights.com/stats/constructors/alphatauri,Monza
+59,Racing Point,2020,Italy 2020,https://tracinginsights.com/stats/constructors/racing-point,Monza
+60,Aston Martin,2021,Azerbaijan 2021,https://tracinginsights.com/stats/constructors/aston-martin,Baku
+61,Alpine,2021,Hungary 2021,https://tracinginsights.com/stats/constructors/alpine,Hungaroring
+62,Kick Sauber,2025,Great Britain 2025,https://tracinginsights.com/stats/constructors/kick-sauber,Silverstone
+63,Racing Bulls,2025,Netherlands 2025,https://tracinginsights.com/stats/constructors/racing-bulls,Zandvoort

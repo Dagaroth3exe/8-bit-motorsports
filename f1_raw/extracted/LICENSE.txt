@@ -1,0 +1,6 @@
+The files in this archive are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution: TracingInsights F1 stats (https://tracinginsights.com/stats), compiled from
+F1DB (https://github.com/f1db/f1db, CC BY 4.0).

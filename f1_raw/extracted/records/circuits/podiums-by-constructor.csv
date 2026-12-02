@@ -1,0 +1,80 @@
+rank,name,value,context,url
+1,Monza,72,Ferrari,https://tracinginsights.com/stats/circuits/monza
+2,Monaco,59,Ferrari,https://tracinginsights.com/stats/circuits/monaco
+3,Silverstone,49,Ferrari,https://tracinginsights.com/stats/circuits/silverstone
+4,Spa-Francorchamps,44,Ferrari,https://tracinginsights.com/stats/circuits/spa-francorchamps
+5,Nürburgring,41,Ferrari,https://tracinginsights.com/stats/circuits/nurburgring
+6,Montreal,35,Ferrari,https://tracinginsights.com/stats/circuits/montreal
+7,Interlagos,28,Ferrari,https://tracinginsights.com/stats/circuits/interlagos
+7,Hungaroring,28,McLaren,https://tracinginsights.com/stats/circuits/hungaroring
+9,Suzuka,27,McLaren,https://tracinginsights.com/stats/circuits/suzuka
+9,Barcelona,27,Ferrari,https://tracinginsights.com/stats/circuits/catalunya
+11,Zandvoort,26,Ferrari,https://tracinginsights.com/stats/circuits/zandvoort
+12,Imola,25,Ferrari,https://tracinginsights.com/stats/circuits/imola
+13,Hockenheim,24,Ferrari,https://tracinginsights.com/stats/circuits/hockenheimring
+14,Melbourne,23,Ferrari,https://tracinginsights.com/stats/circuits/melbourne
+15,Magny-Cours,20,Ferrari,https://tracinginsights.com/stats/circuits/magny-cours
+16,Spielberg,19,Ferrari,https://tracinginsights.com/stats/circuits/spielberg
+17,Juan y Oscar Gálvez,18,Ferrari,https://tracinginsights.com/stats/circuits/buenos-aires
+18,Sakhir,17,"Ferrari, Mercedes",https://tracinginsights.com/stats/circuits/bahrain
+18,Singapore,17,Red Bull,https://tracinginsights.com/stats/circuits/marina-bay
+20,Indianapolis,16,Kurtis Kraft,https://tracinginsights.com/stats/circuits/indianapolis
+20,Mexico City,16,Ferrari,https://tracinginsights.com/stats/circuits/mexico-city
+22,Shanghai,15,Mercedes,https://tracinginsights.com/stats/circuits/shanghai
+23,Yas Marina,14,"Mercedes, Red Bull",https://tracinginsights.com/stats/circuits/yas-marina
+23,Kuala Lumpur,14,Ferrari,https://tracinginsights.com/stats/circuits/sepang
+23,Austin,14,Red Bull,https://tracinginsights.com/stats/circuits/austin
+26,Reims-Gueux,13,Ferrari,https://tracinginsights.com/stats/circuits/reims
+26,Kyalami,13,McLaren,https://tracinginsights.com/stats/circuits/kyalami
+26,Estoril,13,Williams,https://tracinginsights.com/stats/circuits/estoril
+26,Sirius,13,Mercedes,https://tracinginsights.com/stats/circuits/sirius
+30,Watkins Glen,12,Lotus,https://tracinginsights.com/stats/circuits/watkins-glen
+31,Österreichring,10,Ferrari,https://tracinginsights.com/stats/circuits/osterreichring
+31,Le Castellet,10,McLaren,https://tracinginsights.com/stats/circuits/paul-ricard
+33,Adelaide,9,Williams,https://tracinginsights.com/stats/circuits/adelaide
+33,Jerez,9,McLaren,https://tracinginsights.com/stats/circuits/jerez
+33,Baku,9,"Mercedes, Red Bull",https://tracinginsights.com/stats/circuits/baku
+36,Jarama,8,Lotus,https://tracinginsights.com/stats/circuits/jarama
+36,Zolder,8,Ferrari,https://tracinginsights.com/stats/circuits/zolder
+36,Jacarepaguá,8,McLaren,https://tracinginsights.com/stats/circuits/jacarepagua
+36,İstanbul Park,8,Ferrari,https://tracinginsights.com/stats/circuits/istanbul
+40,Bremgarten,7,Ferrari,https://tracinginsights.com/stats/circuits/bremgarten
+40,Mosport,7,McLaren,https://tracinginsights.com/stats/circuits/mosport
+40,Brands Hatch,7,"Brabham, Ferrari, Lotus",https://tracinginsights.com/stats/circuits/brands-hatch
+40,Long Beach,7,Ferrari,https://tracinginsights.com/stats/circuits/long-beach
+40,Jeddah,7,Red Bull,https://tracinginsights.com/stats/circuits/jeddah
+45,Rouen-Les-Essarts,6,Ferrari,https://tracinginsights.com/stats/circuits/rouen
+45,Detroit,6,McLaren,https://tracinginsights.com/stats/circuits/detroit
+47,Aintree,5,Ferrari,https://tracinginsights.com/stats/circuits/aintree
+47,Anderstorp Raceway,5,Tyrrell,https://tracinginsights.com/stats/circuits/anderstorp
+47,Dijon-Prenois,5,Renault,https://tracinginsights.com/stats/circuits/dijon
+47,Yeongam,5,Red Bull,https://tracinginsights.com/stats/circuits/yeongam
+47,Miami,5,McLaren,https://tracinginsights.com/stats/circuits/miami
+47,Lusail,5,McLaren,https://tracinginsights.com/stats/circuits/lusail
+53,Valencia,4,"Ferrari, McLaren",https://tracinginsights.com/stats/circuits/valencia
+53,New Delhi,4,Red Bull,https://tracinginsights.com/stats/circuits/buddh
+53,Portimão,4,Mercedes,https://tracinginsights.com/stats/circuits/portimao
+53,Las Vegas,4,"Mercedes, Red Bull",https://tracinginsights.com/stats/circuits/las-vegas
+57,AVUS,3,Ferrari,https://tracinginsights.com/stats/circuits/avus
+57,Prince George,3,BRM,https://tracinginsights.com/stats/circuits/east-london
+57,Montjuïc,3,Matra,https://tracinginsights.com/stats/circuits/montjuic
+57,Charade,3,"Lotus, Matra",https://tracinginsights.com/stats/circuits/clermont-ferrand
+57,Phoenix,3,McLaren,https://tracinginsights.com/stats/circuits/phoenix
+57,Fuji,3,"Ferrari, McLaren",https://tracinginsights.com/stats/circuits/fuji
+63,Pedralbes,2,"Alfa Romeo, Ferrari",https://tracinginsights.com/stats/circuits/pedralbes
+63,Pescara,2,Maserati,https://tracinginsights.com/stats/circuits/pescara
+63,Boavista,2,"Cooper, Vanwall",https://tracinginsights.com/stats/circuits/porto
+63,Ain-Diab,2,Ferrari,https://tracinginsights.com/stats/circuits/ain-diab
+63,Monsanto,2,Cooper,https://tracinginsights.com/stats/circuits/monsanto
+63,Sebring,2,Cooper,https://tracinginsights.com/stats/circuits/sebring
+63,Riverside,2,Lotus,https://tracinginsights.com/stats/circuits/riverside
+63,Bugatti,2,Brabham,https://tracinginsights.com/stats/circuits/bugatti
+63,Mont-Tremblant,2,"Ferrari, McLaren",https://tracinginsights.com/stats/circuits/mont-tremblant
+63,Nivelles-Baulers,2,"McLaren, Tyrrell",https://tracinginsights.com/stats/circuits/nivelles
+63,Donington Park,2,Williams,https://tracinginsights.com/stats/circuits/donington
+63,Aida,2,"Benetton, Williams",https://tracinginsights.com/stats/circuits/aida
+63,Mugello,2,Mercedes,https://tracinginsights.com/stats/circuits/mugello
+76,Zeltweg,1,"BRM, Brabham, Ferrari",https://tracinginsights.com/stats/circuits/zeltweg
+76,Caesars Palace,1,"Alfa Romeo, Ligier, McLaren, Renault, Tyrrell, Williams",https://tracinginsights.com/stats/circuits/caesars-palace
+76,Fair Park,1,"Ferrari, Lotus, Williams",https://tracinginsights.com/stats/circuits/dallas
+76,Madring,1,"McLaren, Mercedes, Red Bull",https://tracinginsights.com/stats/circuits/madring

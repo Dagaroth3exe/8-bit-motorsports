@@ -1,0 +1,1503 @@
+// 8-bit F1 World - main UI.
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const el = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v === undefined || v === null || v === false) continue;
+    if (k === "class") e.className = v;
+    else if (k === "style") e.style.cssText = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) e.append(k instanceof Node ? k : document.createTextNode(k));
+  return e;
+};
+
+const store = {
+  get(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+};
+
+const S = {
+  drivers: [], byId: {}, teams: [], meta: {}, standings: null, towerMode: "teams",
+  fav: store.get("f1w.fav", null),
+  session: store.get("f1w.session", null) || Math.random().toString(36).slice(2),
+  filter: "grid", shown: 30,
+};
+store.set("f1w.session", S.session);
+const params = new URLSearchParams(location.search);
+const ASK_ENABLED = false;   // the Ask chat (needs the model); the home page is a dashboard without it
+
+const norm = (t) => (t || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const fmt = (v) => (typeof v === "number" && !Number.isInteger(v)) ? v.toFixed(1).replace(/\.0$/, "") : String(v);
+const lastSeason = (d) => Math.max(0, ...Object.keys(d.seasons || {}).map(Number));
+const favDriver = () => (S.fav && S.byId[S.fav.driver]) || S.byId["lewis-hamilton"] || S.drivers[0];
+const favTeam = () => (S.fav ? S.fav.team : (favDriver() || {}).team) || "Ferrari";
+const beep = (f, d = 0.05, t = "square", v = 0.05) => { try { EngineAudio.beep(f, d, t, v); } catch (e) {} };
+
+async function api(path, body) {
+  const r = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" },
+                                       body: JSON.stringify(body) } : {});
+  if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+  return r.json();
+}
+
+// ---------------------------------------------------------------- sprite helpers
+
+function spriteCanvas(driver, scale = 2, cls = "") {
+  const [c, g] = makeCanvas(24, 30, scale, cls);
+  const pal = driverPalette(driver);
+  let hover = false, since = 0;
+  c.addEventListener("mouseenter", () => { hover = true; since = Anim.frame; });
+  c.addEventListener("mouseleave", () => (hover = false));
+  Anim.add(c, (f) => {
+    g.clearRect(0, 0, c.width, c.height);
+    if (hover) drawCelebrating(g, 2, 2, scale, pal, driver.id, f - since, f);
+    else drawDriver(g, 2, 2, scale, pal, "idle", f);
+  });
+  return c;
+}
+
+function portrait(driver, scale = 4) {           // helmet + shoulders, RPG style
+  const [c, g] = makeCanvas(20, 16, scale, "portrait");
+  const pal = driverPalette(driver);
+  Anim.add(c, (f) => {
+    drawCleanScene(g, 20, 16, scale, f, { ground: false, decor: false });
+    drawDriver(g, 0, 2, scale, pal, "idle", f);
+  });
+  return c;
+}
+
+function seasonSpans(seasons) {
+  const ys = Object.keys(seasons || {}).map(Number).sort((a, b) => a - b);
+  const spans = [];
+  for (const y of ys) {
+    const t = seasons[y], last = spans[spans.length - 1];
+    if (last && last.team === t && last.to === y - 1) last.to = y;
+    else spans.push({ team: t, from: y, to: y });
+  }
+  return spans;
+}
+
+// ---------------------------------------------------------------- intro / title screen
+
+function runIntro() {
+  return new Promise((resolve) => {
+    const skip = (params.toString() && !params.get("intro")) || (sessionStorage.getItem("f1w.intro") && !params.get("intro"));
+    if (skip) { resolve(); return; }
+    const W = 320, H = 34, s = 4;
+    const [c, g] = makeCanvas(W, H, s, "intro-bg");
+    const rivals = S.drivers.filter(d => d.current);
+    Anim.add(c, (f) => {
+      g.clearRect(0, 0, c.width, c.height);
+      rect(g, 0, H - 6, W, 6, s, "#f2f2ee"); rect(g, 0, H - 6, W, 1, s, "#121212");
+      for (let x = -8; x < W + 8; x += 8) { rect(g, x - (f * 2) % 8, H - 5, 4, 1, s, "#e10600"); rect(g, x - (f * 2) % 8 + 4, H - 5, 4, 1, s, "#ffffff"); }
+      rivals.slice(0, 4).forEach((d, i) => {
+        const p = driverPalette(d);
+        const x = ((f * 4 + i * 105 + Math.round(10 * Math.sin(f / 11 + i))) % (W + 110)) - CAR_W - 10;
+        drawCar(g, x, H - 6 - CAR_H + 1 - (i % 2) * 2, s, teamColors(d.team), [p.H, p.S], f, false, { sparks: true });
+      });
+    });
+    const lights = el("div", { class: "intro-lights" }, [0, 1, 2, 3, 4].map(() => el("i")));
+    const prompt = el("div", { class: "press" }, "PRESS START");
+    const box = el("div", { id: "intro" }, c,
+      el("div", { class: "intro-ui" },
+        el("div", { class: "logo" }, el("span", { class: "l1" }, "8-BIT"), el("img", { class: "logo-f1", src: "logos/f1.png", alt: "F1" }), el("span", {}, "WORLD.")),
+        el("div", { class: "tag" }, "EVERY RACE · EVERY DRIVER · 1950 - 2026"),
+        lights, prompt,
+        el("div", { class: "credit" }, "PRESS ANY KEY OR CLICK")));
+    document.body.append(box);
+    let started = false;
+    const start = () => {
+      if (started) return; started = true;
+      prompt.textContent = "GET READY...";
+      const bulbs = $$("i", lights);
+      bulbs.forEach((b, i) => setTimeout(() => { b.classList.add("on"); beep(440, 0.12); }, 350 * (i + 1)));
+      setTimeout(() => {
+        bulbs.forEach(b => b.classList.remove("on"));
+        prompt.textContent = "LIGHTS OUT AND AWAY WE GO!";
+        beep(880, 0.25, "square", 0.08);
+        box.classList.add("leaving");
+        sessionStorage.setItem("f1w.intro", "1");
+        setTimeout(() => { box.remove(); resolve(); }, 900);
+      }, 350 * 6 + 400);
+    };
+    box.addEventListener("click", start);
+    const key = () => { document.removeEventListener("keydown", key); start(); };
+    document.addEventListener("keydown", key);
+  });
+}
+
+// ---------------------------------------------------------------- header, theme, hero
+
+function applyTheme() {
+  const team = favTeam();
+  const [c1, c2] = teamColors(team);
+  document.documentElement.style.setProperty("--team1", c1);
+  document.documentElement.style.setProperty("--team1d", shade(c1, -0.45));
+  document.documentElement.style.setProperty("--team2", c2 === "#111111" ? "#ffd200" : c2);
+  const d = favDriver();
+  const box = $("#favBox"); box.innerHTML = "";
+  if (!d) return;
+  box.append(spriteCanvas(d, 2),
+    el("div", { class: "who" }, el("span", { class: "fav-name" }, d.name.toUpperCase()),
+       el("span", { class: "fav-team" }, team)),
+    el("button", { class: "box-btn", onclick: openOnboarding }, "Change"));
+  renderShowcase();
+}
+
+const fmtK = (n) => n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, "") + "K" : String(n);
+
+function renderShowcase() {
+  const box = $("#showcase"); if (!box) return;
+  box.innerHTML = "";
+  const d = favDriver(); if (!d) return;
+  const team = favTeam();
+  const st = S.latest;
+  const standing = st && st.drivers.find(r => r.id === d.id);
+  const pal = driverPalette(d);
+  const [c, g] = makeCanvas(32, 30, 10, "show-sprite");
+  let until = 0, since = 0;
+  c.title = "Click to celebrate";
+  c.onclick = () => { until = performance.now() + 4000; since = Anim.frame; [523, 659, 784].forEach((f, i) => setTimeout(() => beep(f), i * 100)); };
+  Anim.add(c, (f) => {
+    g.clearRect(0, 0, c.width, c.height);
+    if (performance.now() < until) drawCelebrating(g, 6, 2, 10, pal, d.id, f - since, f);
+    else drawDriver(g, 6, 2, 10, pal, "idle", f);
+  });
+  box.append(
+    el("div", { class: "show-top" },
+      el("div", { class: "big-num" }, d.number ? String(d.number) : d.code),
+      el("div", { class: "show-team" }, d.team)),
+    c,
+    el("div", { class: "show-name" }, d.name),
+    el("div", { class: "show-stats" },
+      el("div", {}, el("b", {}, standing ? `P${standing.pos}` : "–"), el("small", {}, st ? `${st.year} position` : "Position")),
+      el("div", {}, el("b", {}, standing ? fmt(standing.points) : "–"), el("small", {}, "Points")),
+      el("div", {}, el("b", {}, d.stats["Race wins"]), el("small", {}, "Career wins"))),
+    el("div", { class: "show-hint" }, "Click your driver to celebrate"));
+}
+
+// ---------------------------------------------------------------- tabs
+
+function closeMenus() {
+  $$(".nav-group.open").forEach(g => { g.classList.remove("open"); $(".nav-trigger", g).setAttribute("aria-expanded", "false"); });
+}
+function closeMobileNav() {
+  $("#tabs").classList.remove("open");
+  const t = $("#navToggle"); if (t) t.setAttribute("aria-expanded", "false");
+}
+function setupTabs() {
+  $$("#tabs [data-tab]").forEach(b => b.addEventListener("click", () => { showTab(b.dataset.tab); closeMenus(); closeMobileNav(); }));
+  $$(".nav-trigger").forEach(t => t.addEventListener("click", (e) => {     // click/tap opens a menu; hover does too on desktop
+    e.stopPropagation();
+    const g = t.closest(".nav-group"), was = g.classList.contains("open");
+    closeMenus();
+    if (!was) { g.classList.add("open"); t.setAttribute("aria-expanded", "true"); }
+  }));
+  document.addEventListener("click", (e) => { if (!e.target.closest(".nav-group")) closeMenus(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeMenus(); closeMobileNav(); } });
+  $("#navToggle").addEventListener("click", (e) => {
+    e.stopPropagation();
+    const open = !$("#tabs").classList.contains("open");
+    $("#tabs").classList.toggle("open", open);
+    $("#navToggle").setAttribute("aria-expanded", String(open));
+  });
+}
+function showTab(name) {
+  window.scrollTo({ top: 0 });
+  $$("#tabs [data-tab]").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
+  $$(".nav-group").forEach(g => g.classList.toggle("active", g.dataset.tabs.split(" ").includes(name)));
+  const cur = $(`#tabs [data-tab="${name}"]`);
+  const tog = $("#navToggle");
+  if (tog) tog.firstChild.textContent = (cur ? (cur.querySelector("b") || cur).textContent.trim() : "Menu") + " ";
+  $$(".tab").forEach(t => t.classList.toggle("active", t.id === "tab-" + name));
+  if (name !== "engines") { EngineAudio.stop(); resetTachs(); }
+  if (name !== "highlights") stopOtherVideos(null);
+  beep(660);
+}
+
+// ---------------------------------------------------------------- timing tower
+
+async function loadStandings(year) {
+  try { S.standings = await api("/api/standings" + (year ? `?year=${year}` : "")); } catch (e) { S.standings = null; }
+  if (!year && S.standings) S.latest = S.standings;
+  renderTower();
+}
+
+function renderTower() {
+  const box = $("#tower"); box.innerHTML = "";
+  const st = S.standings;
+  if (!st || !st.year) { box.append(el("div", { class: "small" }, "Standings unavailable.")); return; }
+  const sel = el("select", { onchange: (e) => loadStandings(e.target.value) },
+    [...st.years].reverse().map(y => el("option", { value: y, selected: y === st.year ? "" : undefined }, y)));
+  const live = st.races_run < st.races_total;
+  box.append(
+    el("div", { class: "tower-head" },
+      el("span", { class: "tower-f1" }, "F1"), sel,
+      el("span", { class: "tower-sub" + (live ? " live" : "") }, live ? `● LIVE R${st.races_run}/${st.races_total}` : "FINAL")),
+    el("div", { class: "seg tower-seg" },
+      el("button", { class: S.towerMode === "drivers" ? "active" : "", onclick: () => { S.towerMode = "drivers"; renderTower(); } }, "DRIVERS"),
+      el("button", { class: S.towerMode === "teams" ? "active" : "", onclick: () => { S.towerMode = "teams"; renderTower(); } }, "TEAMS")));
+  const rows = S.towerMode === "drivers" ? st.drivers : st.teams;
+  const leader = rows.length ? rows[0].points : 0;
+  const list = el("div", { class: "tower-list" });
+  const shown = S.towerAll ? rows.slice(0, 22) : rows.slice(0, 10);
+  shown.forEach((r, i) => {
+    const team = S.towerMode === "drivers" ? r.team : r.name;
+    const isFav = S.fav && (r.id === S.fav.driver || (S.towerMode === "teams" && r.name === S.fav.team));
+    list.append(el("div", { class: "tower-row" + (isFav ? " fav" : ""), style: `--c:${teamColors(team)[0]};animation-delay:${i * 35}ms`,
+                            title: r.name, onclick: () => { if (S.byId[r.id]) openDriver(S.byId[r.id]); } },
+      el("span", { class: "pos" }, r.pos),
+      el("span", { class: "bar" }),
+      el("span", { class: "code" }, S.towerMode === "drivers" ? r.code : r.name.toUpperCase().slice(0, 12)),
+      r.champion ? el("span", { class: "crown" }, "♛") : null,
+      el("span", { class: "pts" }, i === 0 ? fmt(r.points) : `-${fmt(leader - r.points)}`)));
+  });
+  box.append(list);
+  if (rows.length > 10)
+    box.append(el("button", { class: "tower-more", type: "button", onclick: () => { S.towerAll = !S.towerAll; renderTower(); } },
+      S.towerAll ? "Show top 10" : `Show all ${Math.min(rows.length, 22)}`));
+}
+
+// ---------------------------------------------------------------- ASK
+
+function setupAsk() {
+  const d = favDriver();
+  const sur = d ? d.name.split(" ").slice(-1)[0] : "Hamilton";
+  const chips = [`${sur} stats`, "Who won the 2008 Monaco Grand Prix?", "Ferrari vs McLaren"];
+  const box = $("#chips"); box.innerHTML = "";
+  chips.forEach(q => box.append(el("button", { class: "chip", type: "button", onclick: () => ask(q) }, q)));
+  $("#askForm").onsubmit = (e) => { e.preventDefault(); const q = $("#askInput").value.trim(); if (q) ask(q); };
+  $("#resetChat").onclick = async () => {
+    $("#chatLog").innerHTML = "";
+    try { await api("/api/reset", { q: "", session: S.session }); } catch (e) {}
+    botSay("Fresh tyres, new stint. What do you want to know?");
+  };
+}
+
+function dialog() {
+  const d = favDriver();
+  const body = el("div", { class: "dlg-body" });
+  $("#chatLog").append(el("div", { class: "msg bot" },
+    el("div", { class: "dlg" },
+      el("div", { class: "dlg-face" }, d ? portrait(d) : null, el("div", { class: "nameplate" }, d ? (d.code || d.name) : "F1")),
+      body)));
+  return body;
+}
+function botSay(text) { typewrite(dialog(), text); }
+
+function typewrite(node, text, done) {
+  const span = el("span"); node.append(span);
+  const caret = el("i", { class: "caret" }, "▼");
+  let i = 0;
+  const step = Math.max(1, Math.round(text.length / 110));
+  const t = setInterval(() => {
+    i += step; span.textContent = text.slice(0, i);
+    if (i % 5 === 0) beep(1000 + (i % 7) * 30, 0.03, "square", 0.03);
+    if (i >= text.length) { clearInterval(t); span.textContent = text; node.append(caret); done && done(); }
+  }, 16);
+}
+
+function loadingCar() {
+  const [c, g] = makeCanvas(110, 24, 1, "loader");
+  const d = favDriver(), p = driverPalette(d), cols = teamColors(favTeam());
+  Anim.add(c, (f) => {
+    g.clearRect(0, 0, c.width, c.height);
+    rect(g, 0, 23, 110, 1, 1, "#121212");
+    drawCar(g, (f * 7) % 200 - CAR_W, 1, 1, cols, [p.H, p.S], f, false, { sparks: true });
+  });
+  return c;
+}
+
+// "A vs B - career totals..." text table -> HTML table with each row's leader highlighted
+function tableFromText(text) {
+  const lines = text.split("\n");
+  const title = lines[0];
+  const rows = lines.slice(1).filter(l => l.startsWith("  ")).map(l => l.trim().split(/\s{2,}/));
+  const summary = lines.slice(1).filter(l => !l.startsWith("  ")).join(" ");
+  const header = rows.shift() || [];
+  const t = el("table", { class: "pxtable" },
+    el("thead", {}, el("tr", {}, el("th"), header.map(h => {
+      const d = S.drivers.find(x => x.name === h);
+      return el("th", { style: `--c:${teamColors(d ? d.team : h)[0]}` }, h.toUpperCase());
+    }))),
+    el("tbody", {}, rows.map(r => {
+      const nums = r.slice(1).map(v => parseFloat(v));
+      const max = nums.every(n => !isNaN(n)) ? Math.max(...nums) : null;
+      const single = max !== null && nums.filter(n => n === max).length === 1 && header.length > 1;
+      return el("tr", {}, el("td", { class: "lbl" }, r[0]), r.slice(1).map((v, i) =>
+        el("td", { class: single && nums[i] === max ? "lead" : "" }, v)));
+    })));
+  return el("div", {}, el("div", { class: "tbl-title" }, title), el("div", { class: "tbl-wrap" }, t),
+            summary ? el("div", { class: "tbl-sum" }, summary) : null);
+}
+
+async function ask(q) {
+  if (!ASK_ENABLED || !$("#chatLog")) return;
+  showTab("ask");
+  $("#askInput").value = "";
+  $("#chatLog").append(el("div", { class: "msg user" }, el("div", { class: "bubble" }, q)));
+  const body = dialog();
+  body.closest(".msg").scrollIntoView({ block: "nearest", behavior: "smooth" });
+  const loader = el("div", { class: "loading" }, loadingCar(), el("span", { class: "small" }, "Box box... checking the timing screens"));
+  body.append(loader);
+  let r;
+  try {
+    r = await api("/api/ask", { q, session: S.session, mode: $("#verifyMode").checked ? "verify" : "fast" });
+  } catch (e) {
+    loader.remove();
+    body.append(el("span", {}, "Radio check failed: can't reach the model server. Is webui/server.py running?"));
+    return;
+  }
+  loader.remove();
+  const tags = el("div", { class: "tags" });
+  const status = { VERIFIED: ["ok", "✔ VERIFIED"], CORRECTED: ["fix", "✖ CORRECTED"], TABLE: ["data", "◆ FROM DATA"],
+                   UNCERTAIN: ["unk", "? UNVERIFIED"], "FROM FACTS": ["data", "◆ FROM DATA"], RAG: ["data", "◆ FROM DATA"],
+                   SCHEDULE: ["ok", "● LIVE CALENDAR"] }[r.status];
+  if (status) tags.append(el("span", { class: "tag " + status[0] }, status[1]));
+  const meta = el("div", { class: "meta" });
+  if (r.understood) meta.append(el("div", {}, `↳ understood as: ${r.understood}`));
+  if (r.status === "CORRECTED" && r.memory) meta.append(el("div", {}, `↳ memory said: "${r.memory}"`));
+  if ((r.sources || []).length) meta.append(el("div", { class: "srcs" }, r.sources.map(s =>
+    el("span", { class: "tag src" }, s.split(":")[0].toUpperCase() + " " + s.split(":")[1].replace(/-/g, " ")))));
+  body.append(tags);
+  if (r.table) {
+    body.append(tableFromText(r.answer), meta);
+    [784, 988].forEach((f, i) => setTimeout(() => beep(f), i * 90));
+  } else {
+    const text = el("div", { class: "answer" });
+    body.append(text, meta);
+    typewrite(text, r.answer);
+  }
+  setTimeout(() => body.closest(".msg").scrollIntoView({ block: "nearest", behavior: "smooth" }), 60);
+}
+
+// ---------------------------------------------------------------- DRIVERS (trading cards)
+
+function setupDrivers() {
+  $$("#driverFilter button").forEach(b => b.onclick = () => {
+    $$("#driverFilter button").forEach(x => x.classList.toggle("active", x === b));
+    S.filter = b.dataset.f; S.shown = 30; $("#driverSearch").value = ""; renderDrivers(); beep(520);
+  });
+  $("#driverSearch").oninput = () => { S.shown = 30; renderDrivers(); };
+  $("#driverMore").onclick = () => { S.shown += 30; renderDrivers(); };
+  renderDrivers();
+}
+
+function driverList() {
+  const q = norm($("#driverSearch").value.trim());
+  const list = S.drivers;
+  if (q) return list.filter(d => norm(d.name).includes(q)).sort((a, b) => b.stats["Race wins"] - a.stats["Race wins"]);
+  if (S.filter === "grid") {
+    const order = S.standings && S.standings.year === 2026 ? Object.fromEntries(S.standings.drivers.map((r, i) => [r.id, i])) : {};
+    return list.filter(d => d.current).sort((a, b) => (order[a.id] ?? 99) - (order[b.id] ?? 99) || a.name.localeCompare(b.name));
+  }
+  if (S.filter === "champions") return list.filter(d => d.stats["World championships"] > 0)
+    .sort((a, b) => b.stats["World championships"] - a.stats["World championships"] || b.stats["Race wins"] - a.stats["Race wins"]);
+  if (S.filter === "legends") return list.filter(d => d.stats["Race wins"] >= 10).sort((a, b) => b.stats["Race wins"] - a.stats["Race wins"]);
+  return [...list].sort((a, b) => b.stats["Race wins"] - a.stats["Race wins"] || b.stats["Race starts"] - a.stats["Race starts"]);
+}
+
+function rarity(d) {
+  if (d.stats["World championships"] > 0) return ["WORLD CHAMPION", "gold"];
+  if (d.stats["Race wins"] >= 10) return ["LEGEND", "silver"];
+  if (d.stats["Race wins"] > 0) return ["RACE WINNER", "bronze"];
+  if (d.current) return ["2026 GRID", "grid"];
+  return ["CLASSIC", "plain"];
+}
+
+function cardArt(d) {
+  const [c, g] = makeCanvas(40, 34, 3, "art");
+  const pal = driverPalette(d);
+  const [c1, c2] = teamColors(d.team);
+  let hover = false, since = 0;
+  c.addEventListener("mouseenter", () => { hover = true; since = Anim.frame; });
+  c.addEventListener("mouseleave", () => (hover = false));
+  Anim.add(c, (f) => {
+    if (hover) drawCleanScene(g, 40, 34, 3, f, { ground: false });
+    else for (let y = 0; y < 31; y++) rect(g, 0, y, 40, 1, 3, shade(c1, -0.45 - 0.4 * ((y >> 2) / 8)));   // team-coloured backdrop in pixel bands
+    rect(g, 0, 31, 40, 3, 3, hover ? "#ffd6c2" : "#0c0c10");
+    if (hover) drawCelebrating(g, 10, 3, 3, pal, d.id, f - since, f);
+    else drawDriver(g, 10, 3, 3, pal, "idle", f);
+  });
+  return c;
+}
+
+function driverCard(d) {
+  const [c1, c2] = teamColors(d.team);
+  const [rar, tier] = rarity(d);
+  const card = el("div", { class: `tcg ${tier}`, style: `--c1:${c1};--c2:${c2 === "#111111" ? "#ffd200" : c2}`, onclick: () => openDriver(d) },
+    el("div", { class: "tcg-top" },
+      el("span", { class: "num", title: d.number_year ? `Race number in ${d.number_year}` : "" }, d.number || "–",
+        d.number_year ? el("sup", {}, d.current ? "" : `'${String(d.number_year).slice(2)}`) : null),
+      el("span", { class: "code" }, d.code || ""),
+      S.fav && S.fav.driver === d.id ? el("span", { class: "star" }, "★") : null,
+      el("span", { class: "bar" })),
+    cardArt(d),
+    el("div", { class: "rar" }, rar),
+    el("div", { class: "tcg-name" }, d.name.toUpperCase()),
+    el("div", { class: "tcg-team" }, teamBadge(d.team, 18), `${d.team}${d.current ? "" : " · " + lastSeason(d)}`),
+    el("div", { class: "tcg-stats" },
+      el("span", {}, "★", el("b", {}, d.stats["World championships"])),
+      el("span", {}, "▲", el("b", {}, d.stats["Race wins"])),
+      el("span", {}, "◆", el("b", {}, d.stats["Pole positions"]))));
+  card.title = `${d.name}: ${d.stats["World championships"]} titles, ${d.stats["Race wins"]} wins, ${d.stats["Pole positions"]} poles`;
+  card.addEventListener("mousemove", (e) => {
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+    card.style.transform = `perspective(700px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translate(-3px, -3px)`;
+  });
+  card.addEventListener("mouseleave", () => (card.style.transform = ""));
+  return card;
+}
+
+function renderDrivers() {
+  const grid = $("#driverGrid"); grid.innerHTML = "";
+  const list = driverList();
+  list.slice(0, S.shown).forEach(d => grid.append(driverCard(d)));
+  if (!list.length) grid.append(el("p", { class: "intro" }, "No driver found."));
+  $("#driverMore").classList.toggle("hidden", list.length <= S.shown);
+  $("#driverCount").textContent = `${list.length} DRIVER${list.length === 1 ? "" : "S"}`;
+}
+
+function openModal(content) {
+  const body = $("#modalBody"); body.innerHTML = ""; body.append(content);
+  $("#modal").classList.remove("hidden");
+  beep(330, 0.06);
+}
+function closeModal() { $("#modal").classList.add("hidden"); $("#modalBody").innerHTML = ""; }
+
+function openDriver(d) {
+  const W = 150, H = 58, s = 4;
+  const [scene, g] = makeCanvas(W, H, s, "scene");
+  const pal = driverPalette(d);
+  const cols = teamColors(d.team);
+  const classic = lastSeason(d) && lastSeason(d) < 1968;
+  const seq = CELEB_SEQS[d.id];
+  const fromCar = !!(seq && seq.steps.some(([, , o = {}]) => o.at === "car")) && !classic;
+  const st = { mode: "idle", start: 0 };
+  const label = el("div", { class: "celebration-name" });
+  const carY = H - 8 - CAR_H + 1, drvY = H - 29, carX = 6, drvX = 102;
+
+  Anim.add(scene, (f) => {
+    const t = f - st.start;
+    drawCleanScene(g, W, H, s, f, { kerb: true, groundH: 8, scroll: st.mode === "celebrate" && t < 12 });
+    if (st.mode === "idle") {
+      drawCar(g, carX, carY, s, cols, [pal.H, pal.S], 0, classic, {});
+      drawDriver(g, drvX, drvY, s, pal, "idle", f);
+      return;
+    }
+    if (t < 12) {
+      const x = -CAR_W + (CAR_W + carX) * (1 - Math.pow(1 - t / 12, 3));
+      drawCar(g, x, carY, s, cols, [pal.H, pal.S], f, classic, { sparks: true });
+      return;
+    }
+    drawCar(g, carX, carY, s, cols, [pal.H, pal.S], 0, classic, {});
+    const ct = t - (fromCar ? 12 : 16);           // ticks into the driver's own celebration
+    if (!fromCar && t < 16) {                     // generic: hop out next to the car
+      drawDriver(g, drvX, drvY - [8, 5, 2, 0][t - 12], s, pal, "up", f);
+    } else {
+      const cs = celebState(d.id, ct, fromCar);
+      const onCar = [carX + 30, carY - 17];        // standing on the cockpit sides
+      let x = drvX, y = drvY;
+      if (cs.at === "car") [x, y] = onCar;
+      else if (cs.jump) {                          // arc from the car down to the ground
+        const p = cs.p;
+        x = onCar[0] + (drvX - onCar[0]) * p;
+        y = onCar[1] + (drvY - onCar[1]) * p - Math.sin(Math.PI * p) * 10;
+      }
+      drawDriver(g, Math.round(x), Math.round(y), s, pal, cs.pose, f,
+                 { crouch: cs.crouch, lift: cs.lift, shadow: !cs.at && !cs.jump });
+    }
+    if (ct >= (fromCar ? 15 : 0) && t >= 16) {
+      confetti(g, W, H, s, f, [cols[0], "#ffcc33", "#ffffff", "#121212"]);
+      drawTrophy(g, 128, H - 20, s);
+      if ((f >> 1) % 2) { g.font = `bold ${9 * s}px Silkscreen`; g.fillStyle = "#ffffff"; g.fillText("P1!", 6 * s, 14 * s); }
+    }
+    if (t > (fromCar ? 90 : 70)) { st.mode = "idle"; label.textContent = ""; }
+  });
+
+  const celebrate = () => {
+    st.mode = "celebrate"; st.start = Anim.frame;
+    label.textContent = `${celebName(d.id)}!`;
+    [392, 523, 659, 784, 1047].forEach((f, i) => setTimeout(() => beep(f, 0.08, "square", 0.07), 1300 + i * 110));
+  };
+  const wins = d.stats["Race wins"];
+  const isFav = S.fav && S.fav.driver === d.id;
+  const [rar, tier] = rarity(d);
+  const stats = [["WORLD TITLES", "World championships"], ["RACE WINS", "Race wins"], ["POLES", "Pole positions"],
+                 ["PODIUMS", "Podiums"], ["FASTEST LAPS", "Fastest laps"], ["POINTS", "Career points"], ["STARTS", "Race starts"]];
+  const info = d.info || {};
+  const moments = MOMENTS.filter(m => m.drivers.includes(d.id));
+  const standing = S.standings && S.standings.drivers.find(r => r.id === d.id);
+
+  const content = el("div", { class: "driver-modal", style: `--c1:${cols[0]}` },
+    scene, label,
+    el("div", { class: "d-head" },
+      el("div", { class: "d-num" }, d.number ? `#${d.number}` : (d.code || ""),
+        d.number_year ? el("small", {}, d.current ? `${d.number_year} NUMBER` : `NUMBER IN ${d.number_year}`) : null),
+      el("div", { class: "d-title" }, el("h2", {}, d.name.toUpperCase()),
+        el("div", { class: "sub" }, el("span", { class: `rar-chip ${tier}` }, rar), " ",
+          [info.Nationality, info.Born && `born ${info.Born}`].filter(Boolean).join(" · "))),
+      el("div", { class: "d-team" }, teamBadge(d.team, 44), el("span", {}, d.team.toUpperCase(),
+        el("br"), el("small", {}, info["Current team"] ? "CURRENT TEAM" : `LAST RACED ${lastSeason(d)}`)))),
+    standing ? el("div", { class: "now-strip" }, `${S.standings.year} STANDINGS · P${standing.pos} · ${fmt(standing.points)} PTS`) : null,
+    el("div", { class: "modal-actions" },
+      el("button", { class: "primary", onclick: celebrate, disabled: wins ? undefined : "" },
+        wins ? `▶ WIN CELEBRATION · ${wins} WINS` : "NO WINS YET"),
+      el("button", { onclick: () => { setFav(S.fav ? S.fav.team : d.team, d.id); closeModal(); } },
+        isFav ? "★ FAVOURITE" : "☆ MAKE FAVOURITE"),
+      ASK_ENABLED ? el("button", { onclick: () => { closeModal(); ask(`Tell me about ${d.name}`); } }, "ASK ›") : null),
+    el("div", { class: "statgrid" }, stats.map(([lbl, k]) =>
+      el("div", { class: "stat" }, el("small", {}, lbl), el("b", {}, fmt(d.stats[k] ?? 0))))),
+    el("h3", {}, "TEAM HISTORY"),
+    el("div", { class: "history" }, seasonSpans(d.seasons).map(sp =>
+      el("span", { style: `--c:${teamColors(sp.team)[0]}` }, `${sp.from === sp.to ? sp.from : sp.from + "–" + sp.to} ${sp.team}`))),
+    moments.length ? el("h3", {}, "⚠ CONTROVERSIAL MOMENTS") : null,
+    moments.map(m => el("div", { class: "mini-moment" },
+      el("b", {}, `${m.year} ${m.race.toUpperCase()}: ${m.title.toUpperCase()}`), el("div", {}, m.text))),
+    el("p", { class: "small" }, `Stats from F1DB, data through ${S.meta.data_through || "latest"}.`));
+  openModal(content);
+  return celebrate;
+}
+
+function setFav(team, driver) {
+  S.fav = { team, driver }; store.set("f1w.fav", S.fav);
+  applyTheme(); if (ASK_ENABLED) setupAsk(); renderDrivers(); renderTower(); setupLightsDriver(); renderDashboard();
+}
+
+
+// ---------------------------------------------------------------- HOME (streaming style)
+
+// a horizontal, scrollable row of cards with a title and arrow buttons
+function rail(id, title, sub, items, more) {
+  const box = $(id); if (!box) return;
+  box.innerHTML = "";
+  box.classList.toggle("hidden", !items.length);
+  if (!items.length) return;
+  const track = el("div", { class: "rail-track" }, items);
+  const nav = (dir) => el("button", { class: "rail-nav " + (dir < 0 ? "prev" : "next"), type: "button", "aria-label": dir < 0 ? "Scroll left" : "Scroll right",
+    onclick: () => track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: "smooth" }) }, dir < 0 ? "‹" : "›");
+  box.append(
+    el("div", { class: "rail-head" }, el("h2", { class: "rail-title" }, title), sub ? el("span", { class: "rail-sub" }, sub) : null,
+       more ? el("button", { class: "rail-more", type: "button", onclick: more[1] }, more[0] + " ›") : null),
+    el("div", { class: "rail-body" }, nav(-1), track, nav(1)));
+}
+
+function playHighlight(r) {
+  openModal(el("div", { class: "hl-modal" }, hlFrame(r, true)));
+  setTimeout(() => { const sc = $("#modalBody .hl-screen"); if (sc) sc.click(); }, 60);
+}
+
+const shortGP = (n) => n.replace(" Grand Prix", " GP");
+
+function renderHero(next, last, races) {
+  const box = $("#homeHero"); if (!box) return;
+  box.innerHTML = "";
+  const sch = S.schedule;
+  const feat = next || last;
+  if (!feat) {
+    box.append(el("div", { class: "hero-copy" }, el("h1", { class: "hero-title" }, "8-bit F1 World"),
+      el("p", { class: "hero-meta" }, "Standings, circuits, drivers and highlights since 1950.")));
+    return;
+  }
+  const circ = circuitById(feat.circuit_id);
+  const vids = S.hl ? S.hl.races.filter(r => r.video) : [];
+  const latestVid = vids[vids.length - 1];
+  let status;
+  if (next) {
+    const cd = el("div", { class: "countdown" }, countdownText(next.start));
+    clearInterval(S.dashTimer);
+    S.dashTimer = setInterval(() => { cd.textContent = countdownText(next.start); }, 1000);
+    status = el("div", { class: "hero-cd" }, el("small", {}, "LIGHTS OUT IN"), cd);
+  } else status = el("div", { class: "hero-cd" }, el("small", {}, "WINNER"), el("b", {}, feat.winner));
+  box.append(
+    el("div", { class: "hero-art" }, trackMapCanvas(feat.circuit_id, 150, 100, 4)),
+    el("div", { class: "hero-fade" }),
+    el("div", { class: "hero-copy" },
+      el("div", { class: "hero-kicker" }, el("span", { class: "pill" + (next ? " live" : "") }, next ? "NEXT RACE" : "LAST RACE"),
+         `Round ${feat.round} of ${races.length} · ${sch.season}`),
+      el("h1", { class: "hero-title" }, feat.name),
+      el("p", { class: "hero-meta" }, `${feat.circuit_name} · ${feat.locality}, ${feat.country}`, el("br"),
+         fmtLocal(feat.start, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })),
+      status,
+      el("div", { class: "hero-btns" },
+        latestVid ? el("button", { class: "btn-play", type: "button", onclick: () => playHighlight(latestVid) },
+          el("i", { class: "tri" }), `Watch ${shortGP(latestVid.name)} highlights`) : null,
+        el("button", { class: "btn-sec", type: "button", onclick: () => showTab("tracks") }, "Race weekend"),
+        circ ? el("button", { class: "btn-sec", type: "button", onclick: () => openCircuit(circ) }, "Circuit info") : null)));
+}
+
+function renderDashboard() {
+  if (!$("#homeHero")) return;
+  const sch = S.schedule, races = (sch && sch.races) || [];
+  const next = races.find(r => r.round === (sch && sch.next_round));
+  const done = races.filter(r => r.winner);
+  const last = done[done.length - 1];
+  renderHero(next, last, races);
+
+  // last race panel
+  const lb = $("#dashLast"); lb.innerHTML = "";
+  lb.append(el("h2", { class: "panel-title" }, "Last race"));
+  if (last) {
+    const w = S.drivers.find(x => x.name === last.winner);
+    const vid = S.hl && S.hl.season === sch.season && S.hl.races.find(r => r.round === last.round && r.video);
+    lb.append(
+      el("div", { class: "dash-last-name" }, shortGP(last.name)),
+      el("div", { class: "small" }, `Round ${last.round} · ${last.locality} · ${fmtLocal(last.start, { day: "numeric", month: "short" })}`),
+      el("div", { class: "dash-winner", style: `--c:${teamColors(w ? w.team : "")[0]}`, onclick: () => w && openDriver(w) },
+        w ? spriteCanvas(w, 3) : null,
+        el("div", {}, el("small", {}, "WINNER"), el("b", {}, last.winner), w ? el("span", { class: "small" }, w.team) : null)),
+      el("button", { class: "hi-btn", onclick: () => vid ? playHighlight(vid) : showTab("highlights") }, "▶ Watch highlights"));
+  } else lb.append(el("p", { class: "small" }, "No races run yet this season."));
+
+  // Top 10 in the championship
+  const st = S.latest;
+  rail("#railTop10", "Top 10 in the championship", st ? `${st.year} · after round ${st.races_run}` : "",
+    ((st && st.drivers) || []).slice(0, 10).map(r => {
+      const d = S.byId[r.id];
+      return el("button", { class: "top10", type: "button", style: `--c:${teamColors(r.team)[0]}`, onclick: () => d && openDriver(d) },
+        el("span", { class: "top10-num" }, r.pos),
+        el("div", { class: "top10-card" }, d ? spriteCanvas(d, 5, "top10-sprite") : null,
+          el("div", { class: "top10-info" }, el("b", {}, r.name), el("small", {}, `${fmt(r.points)} pts · ${r.team}`))));
+    }), ["The grid", () => showTab("drivers")]);
+
+  // highlights
+  const vids = S.hl ? S.hl.races.filter(r => r.video).reverse() : [];
+  rail("#railHighlights", "Race highlights", S.hl ? `${S.hl.season} season` : "",
+    vids.map(r => el("button", { class: "vid-card", type: "button", onclick: () => playHighlight(r) },
+      el("div", { class: "vid-thumb" }, el("img", { src: r.video.thumb, alt: "", loading: "lazy" }),
+        el("span", { class: "vid-play" }, el("i", { class: "tri" })), el("span", { class: "vid-round" }, `R${r.round}`)),
+      el("div", { class: "vid-info" }, el("b", {}, shortGP(r.name)), el("small", {}, r.winner ? `Winner: ${r.winner}` : r.circuit_name)))),
+    ["All highlights", () => showTab("highlights")]);
+
+  // the season's circuits as 3D islands, next race first
+  const order = next ? [...races.filter(r => r.round >= next.round), ...races.filter(r => r.round < next.round)] : races;
+  rail("#railCircuits", "This season's circuits", "Every track as an 8-bit island",
+    order.map(r => {
+      const c = circuitById(r.circuit_id);
+      const shape = S.trackShapes[r.circuit_id];
+      return el("button", { class: "trk-card" + (next && r.round === next.round ? " is-next" : "") + (r.winner ? " done" : ""), type: "button",
+                            onclick: () => c && openCircuit(c) },
+        shape ? trackThumb(r.circuit_id, shape, 90, 60, 3) : el("div", { class: "track-missing" }, el("b", {}, "LAYOUT COMING")),
+        el("div", { class: "trk-info" }, el("span", { class: "trk-round" }, String(r.round).padStart(2, "0")),
+          el("b", {}, shortGP(r.name)),
+          el("small", {}, r.winner ? `🏆 ${r.winner}` : (next && r.round === next.round ? "Next race · " : "") + fmtLocal(r.start, { day: "numeric", month: "short" }))));
+    }), ["Calendar", () => showTab("tracks")]);
+
+  // legends
+  rail("#railLegends", "Legends", "The greatest of all time",
+    (typeof LEGENDS !== "undefined" ? LEGENDS : []).slice(0, 12).map(L => { try { return legendCard(L); } catch (e) { return null; } }).filter(Boolean),
+    ["All legends", () => showTab("legends")]);
+
+  // explore tiles
+  const tiles = [["drivers", "☺", "The grid", "Every driver since 1950", "#7a1010"], ["liveries", "◆", "Liveries", "Famous paint jobs", "#14507a"],
+                 ["engines", "♪", "Engines", "Hear V8s, V10s and turbos", "#5a3a10"], ["moments", "!", "Controversies", "Moments that split the paddock", "#4a145a"],
+                 ["lights", "●", "Lights out", "Test your reactions", "#8a0a0a"], ["tracks", "▦", "Circuit library", "Every track since 1950", "#145a2a"]];
+  const ex = $("#railExplore"); ex.innerHTML = "";
+  ex.append(el("div", { class: "rail-head" }, el("h2", { class: "rail-title" }, "Explore")),
+    el("div", { class: "tiles" }, tiles.map(([tab, ico, name, sub, c]) =>
+      el("button", { class: "tile", type: "button", style: `--t1:${c}`, onclick: () => showTab(tab) },
+        el("i", {}, ico), el("b", {}, name), el("small", {}, sub)))));
+}
+
+// ---------------------------------------------------------------- TRACKS & CALENDAR
+
+const fmtLocal = (iso, opts) => new Date(iso).toLocaleString(undefined, opts);
+const yearSpans = (ys) => {
+  const out = [];
+  for (const y of ys) { const l = out[out.length - 1]; if (l && l[1] === y - 1) l[1] = y; else out.push([y, y]); }
+  return out.map(([a, b]) => a === b ? `${a}` : `${a}–${b}`).join(", ");
+};
+const circuitById = (id) => S.circuits.find(c => c.id === id);
+
+async function loadTracks() {
+  // Load each part on its own: one failing (e.g. an older server without these
+  // endpoints) must not blank the whole tab.
+  const [sch, circ, shapes] = await Promise.allSettled([
+    api("/api/schedule"), api("/api/circuits"), fetch("tracks/tracks.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })]);
+  S.schedule = sch.status === "fulfilled" ? sch.value : null;
+  S.trackShapes = shapes.status === "fulfilled" ? shapes.value : {};
+  S.circuits = circ.status === "fulfilled" ? circ.value
+    : Object.entries(S.trackShapes).map(([id, t]) => ({            // minimal cards from the outlines alone
+        id, name: t.name, full_name: t.name, type: "", direction: "", place: "", country: "", length_km: t.length_m ? (t.length_m / 1000).toFixed(3) : "",
+        turns: "", races_held: 0, years: [], last_winner: null, current: false, layout: true }));
+  S.tracksError = (sch.status === "rejected" || circ.status === "rejected")
+    ? "The server is missing the calendar/circuit data. Restart it (webui/server.py) to load the new Tracks features." : null;
+}
+
+function favCar() { const c = teamColors(favTeam()); return [c[0], c[1] === "#111111" ? "#ffd200" : c[1]]; }
+
+function trackMapCanvas(id, W, H, s, cls = "track-map") {
+  const shape = S.trackShapes[id];
+  if (!shape) return el("div", { class: "track-missing" }, el("b", {}, "LAYOUT COMING"), el("span", {}, "No outline in the dataset yet"));
+  const [c, g] = makeCanvas(W, H, s, cls);
+  Anim.add(c, (f) => drawTrackMap(g, id, shape, W, H, s, f, { car: favCar() }));
+  return c;
+}
+
+function countdownText(iso) {
+  let ms = new Date(iso) - Date.now();
+  if (ms <= 0) return "RACE DAY";
+  const d = Math.floor(ms / 864e5); ms -= d * 864e5;
+  const h = Math.floor(ms / 36e5); ms -= h * 36e5;
+  const m = Math.floor(ms / 6e4); ms -= m * 6e4;
+  const sec = Math.floor(ms / 1e3);
+  return `${String(d).padStart(2, "0")}D ${String(h).padStart(2, "0")}H ${String(m).padStart(2, "0")}M ${String(sec).padStart(2, "0")}S`;
+}
+
+function renderNextRace() {
+  const box = $("#nextRace"); box.innerHTML = "";
+  const sch = S.schedule;
+  box.classList.toggle("hidden", !sch || !sch.races || !sch.races.length);
+  if (!sch || !sch.races || !sch.races.length) return;
+  const next = sch.races.find(r => r.round === sch.next_round);
+  if (!next) { box.append(el("div", { class: "season-over" }, `The ${sch.season} season is complete. See you next year!`)); return; }
+  const circ = circuitById(next.circuit_id) || {};
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const cd = el("div", { class: "countdown" }, countdownText(next.start));
+  clearInterval(S.cdTimer);
+  S.cdTimer = setInterval(() => { cd.textContent = countdownText(next.start); }, 1000);
+  const now = Date.now();
+  const sessions = [...next.sessions, { name: "Race", start: next.start }];
+  box.append(
+    el("div", { class: "nr-left" },
+      el("div", { class: "nr-round" }, `ROUND ${next.round} OF ${sch.races.length} · NEXT RACE`),
+      el("h2", { class: "nr-name" }, next.name.toUpperCase()),
+      el("div", { class: "nr-venue" }, `${next.circuit_name} · ${next.locality}, ${next.country}`),
+      el("div", { class: "nr-label" }, "LIGHTS OUT IN"), cd,
+      el("div", { class: "sessions" }, sessions.map(ss => {
+        const done = new Date(ss.start) < now;
+        return el("div", { class: "sess" + (done ? " done" : "") + (ss.name === "Race" ? " race" : "") },
+          el("span", {}, ss.name),
+          el("b", {}, next.time_known ? fmtLocal(ss.start, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : ss.start.slice(0, 10)));
+      })),
+      el("div", { class: "nr-meta" }, `Times in your time zone (${tz}). Source: ${sch.source}, updated ${fmtLocal(sch.fetched_at * 1000, { hour: "2-digit", minute: "2-digit" })}. `,
+        el("button", { class: "link", onclick: async () => { S.schedule = await api("/api/schedule?refresh=true"); renderTracks(); } }, "Refresh"))),
+    el("div", { class: "nr-right" },
+      trackMapCanvas(next.circuit_id, 150, 100, 4),
+      el("div", { class: "nr-facts" },
+        circ.length_km ? el("span", {}, el("b", {}, `${circ.length_km} km`), "length") : null,
+        circ.turns ? el("span", {}, el("b", {}, circ.turns), "turns") : null,
+        circ.races_held ? el("span", {}, el("b", {}, circ.races_held), "races held") : null,
+        circ.last_winner ? el("span", {}, el("b", {}, circ.last_winner), `won here in ${circ.last_winner_year}`) : null),
+      (TRACK_SCENES[next.circuit_id] || {}).note ? el("div", { class: "small" }, "◆ " + TRACK_SCENES[next.circuit_id].note) : null));
+}
+
+function renderCalendar() {
+  const box = $("#calendar"); box.innerHTML = "";
+  const sch = S.schedule; if (!sch) return;
+  $("#calTitle").textContent = `${sch.season} CALENDAR`;
+  sch.races.forEach(r => {
+    const past = !!r.winner || new Date(r.start) < Date.now();
+    const isNext = r.round === sch.next_round;
+    box.append(el("button", { class: "cal-row" + (isNext ? " next" : "") + (past ? " past" : ""), type: "button",
+                              onclick: () => { const c = circuitById(r.circuit_id); if (c) openCircuit(c); } },
+      el("span", { class: "cal-round" }, String(r.round).padStart(2, "0")),
+      el("span", { class: "cal-name" }, r.name.replace(" Grand Prix", " GP"), el("small", {}, `${r.locality}, ${r.country}`)),
+      el("span", { class: "cal-date" }, fmtLocal(r.start, { day: "numeric", month: "short" })),
+      el("span", { class: "cal-status" }, isNext ? "NEXT" : r.winner ? `🏆 ${r.winner}` : past ? "—" : "")));
+  });
+}
+
+function trackList() {
+  const q = norm($("#trackSearch").value.trim());
+  let list = S.circuits || [];
+  if (q) return list.filter(c => norm(`${c.full_name} ${c.name} ${c.place} ${c.country}`).includes(q));
+  if (S.trackFilter === "current" && !S.tracksError) list = list.filter(c => c.current);
+  else if (S.trackFilter === "historic") list = list.filter(c => !c.current);
+  const order = S.schedule ? Object.fromEntries(S.schedule.races.map(r => [r.circuit_id, r.round])) : {};
+  return [...list].sort((a, b) => (order[a.id] ?? 999) - (order[b.id] ?? 999) || (b.layout - a.layout) || b.races_held - a.races_held);
+}
+
+function renderTrackGrid() {
+  const grid = $("#trackGrid"); grid.innerHTML = "";
+  const list = trackList();
+  $("#trackCount").textContent = `${list.length} CIRCUIT${list.length === 1 ? "" : "S"}`;
+  for (const c of list) {
+    const thumb = S.trackShapes[c.id] ? trackThumb(c.id, S.trackShapes[c.id], 90, 60, 3)
+                                      : el("div", { class: "track-missing" }, el("b", {}, "LAYOUT COMING"));
+    grid.append(el("div", { class: "track-card", onclick: () => openCircuit(c) },
+      thumb,
+      el("div", { class: "tc-body" },
+        el("div", { class: "tc-top" }, el("span", { class: c.current ? "tag-cur" : "tag-hist" }, c.current ? "2026" : "HISTORIC"),
+          el("span", { class: "tc-races" }, `${c.races_held} races`)),
+        el("h4", {}, c.name.toUpperCase()),
+        el("div", { class: "tc-place" }, `${c.place}, ${c.country}`),
+        el("div", { class: "tc-years" }, c.years.length ? yearSpans(c.years) : "—"),
+        (c.top_winners || []).length ? el("div", { class: "tc-king" }, "👑 ",
+          el("b", {}, c.top_winners.length > 2 ? `${c.top_winners.length} drivers` : listNames(c.top_winners.map(w => c.top_winners.length > 1 ? surname(w.name) : w.name))),
+          ` · ${c.top_winners[0].count} win${c.top_winners[0].count === 1 ? "" : "s"}${c.top_winners.length > 1 ? " each" : ""}`) : null)));
+  }
+}
+
+const listNames = (xs) => xs.length <= 1 ? (xs[0] || "") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`;
+const surname = (n) => n.split(" ").slice(-1)[0];
+
+// "Ayrton Senna (6 wins)" or "Hamilton and Schumacher (5 wins each)" when tied
+function leaderText(board, unit) {
+  if (!board || !board.length) return null;
+  const top = board.filter(x => x.count === board[0].count);
+  const n = board[0].count;
+  return top.length > 1 ? `${listNames(top.map(x => x.name))} (${n} ${unit}${n === 1 ? "" : "s"} each)`
+                        : `${top[0].name} (${n} ${unit}${n === 1 ? "" : "s"})`;
+}
+
+function historySummary(c, h) {
+  const run = h.races.filter(r => r.run);
+  if (!run.length) return `${c.full_name} has not hosted a championship race yet.`;
+  const first = run[0], last = run[run.length - 1];
+  const wn = (r) => listNames(r.winners.map(w => w.name));
+  const parts = [`${c.full_name} has hosted ${run.length} championship race${run.length === 1 ? "" : "s"}` +
+                 ` (${yearSpans([...new Set(run.map(r => r.year))])}).`];
+  if (h.grands_prix.length > 1) parts.push(`Grands Prix held here: ${h.grands_prix.map(g => `${g.name} ×${g.years.length}`).join(", ")}.`);
+  else parts.push(`It has always hosted the ${h.grands_prix[0].name}.`);
+  parts.push(`The first race here, in ${first.year}, was won by ${wn(first)}${first.team ? ` (${first.team})` : ""}.`);
+  if (last !== first) parts.push(`The most recent, in ${last.year}, was won by ${wn(last)}${last.team ? ` (${last.team})` : ""}.`);
+  const d = leaderText(h.top_drivers, "win"), t = leaderText(h.top_teams, "win"), p = leaderText(h.top_poles, "pole");
+  if (d) parts.push(`Most successful driver: ${d}.`);
+  if (t) parts.push(`Most successful team: ${t}.`);
+  if (p) parts.push(`Most pole positions: ${p}.`);
+  const upcoming = h.races.find(r => !r.run);
+  if (upcoming) parts.push(`Next race here: ${upcoming.year} ${upcoming.gp}.`);
+  return parts.join(" ");
+}
+
+function nameLink(person, back) {
+  const d = person && S.byId[person.id];
+  if (!d) return el("span", {}, person ? person.name : "—");
+  return el("button", { class: "name-link", type: "button", onclick: () => { openDriver(d); addBack(back); } }, person.name);
+}
+function addBack(c) {
+  $("#modalBody").prepend(el("button", { class: "link back-link", type: "button", onclick: () => openCircuit(c) }, `‹ Back to ${c.name}`));
+}
+
+function hallOfFame(h, c) {
+  const col = (title, board, unit) => {
+    const max = board.length ? board[0].count : 1;
+    return el("div", { class: "hof-col" }, el("h4", {}, title),
+      board.length ? board.map((x, i) => el("div", { class: "hof-row" },
+        el("span", { class: "hof-pos" }, i + 1),
+        unit === "team" ? el("span", {}, x.name) : nameLink(x, c),
+        el("span", { class: "hof-bar" }, el("i", { style: `width:${Math.max(8, x.count / max * 100)}%;--c:${teamColors(unit === "team" ? x.name : (S.byId[x.id] || {}).team)[0]}` })),
+        el("b", {}, x.count))) : el("p", { class: "small" }, "—"));
+  };
+  return el("div", { class: "hof" },
+    col("MOST WINS", h.top_drivers, "driver"), col("MOST WINS · TEAMS", h.top_teams, "team"), col("MOST POLES", h.top_poles, "driver"));
+}
+
+function raceTable(h, c) {
+  const multiGP = h.grands_prix.length > 1;
+  return el("div", { class: "race-table-wrap" }, el("table", { class: "pxtable race-table" },
+    el("thead", {}, el("tr", {}, el("th", {}, "YEAR"), multiGP ? el("th", {}, "GRAND PRIX") : null,
+      el("th", {}, "WINNER"), el("th", {}, "TEAM"), el("th", {}, "POLE"))),
+    el("tbody", {}, [...h.races].reverse().map(r => el("tr", { class: r.run ? "" : "upcoming" },
+      el("td", {}, r.year), multiGP ? el("td", {}, r.gp.replace(" Grand Prix", " GP")) : null,
+      el("td", {}, r.run ? r.winners.flatMap((w, i) => i ? [" & ", nameLink(w, c)] : [nameLink(w, c)]) : "scheduled"),
+      el("td", {}, r.team ? [el("i", { class: "team-tick", style: `--c:${teamColors(r.team)[0]}` }), r.team] : "—"),
+      el("td", {}, r.pole ? nameLink(r.pole, c) : "—"))))));
+}
+
+function openCircuit(c) {
+  const next = S.schedule && S.schedule.races.find(r => r.circuit_id === c.id && !r.winner && new Date(r.start) > Date.now());
+  const note = (TRACK_SCENES[c.id] || {}).note;
+  const history = el("div", { class: "circuit-history" }, el("p", { class: "small" }, "Loading the history of this circuit..."));
+  openModal(el("div", { class: "circuit-modal" },
+    trackMapCanvas(c.id, 150, 100, 4, "track-map big"),
+    el("div", { class: "d-head" },
+      el("div", { class: "d-num" }, c.current ? "★" : "◆"),
+      el("div", { class: "d-title" }, el("h2", {}, (c.full_name || c.name).toUpperCase()),
+        el("div", { class: "sub" }, [c.place && `${c.place}, ${c.country}`, c.type && `${c.type} circuit`, c.direction && `runs ${c.direction}`].filter(Boolean).join(" · "))),
+      el("div", {}, el("span", { class: c.current ? "tag-cur" : "tag-hist" }, c.current ? "ON THE 2026 CALENDAR" : "HISTORIC"))),
+    next ? el("div", { class: "now-strip" }, `NEXT RACE HERE: ${fmtLocal(next.start, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}`) : null,
+    note ? el("p", {}, "◆ " + note) : null,
+    el("div", { class: "statgrid" },
+      [["LENGTH", c.length_km ? `${c.length_km} km` : "—"], ["TURNS", c.turns || "—"], ["RACES HELD", c.races_held || "—"],
+       ["FIRST", c.years[0] || "—"], ["LATEST", c.years[c.years.length - 1] || "—"],
+       ["LAST WINNER", c.last_winner ? `${surname(c.last_winner)} '${String(c.last_winner_year).slice(2)}` : "—"]]
+        .map(([k, v]) => el("div", { class: "stat" }, el("small", {}, k), el("b", {}, v)))),
+    history,
+    el("p", { class: "small" }, S.trackShapes[c.id] ? "Layout: current configuration (bacinger/f1-circuits). Older layouts may differ." : "No outline for this circuit in the dataset yet.")));
+  api(`/api/circuit/${c.id}`).then(h => {
+    history.innerHTML = "";
+    history.append(
+      el("h3", {}, "HISTORY"), el("p", { class: "history-text" }, historySummary(c, h)),
+      el("h3", {}, "HALL OF FAME"), hallOfFame(h, c),
+      el("h3", {}, `EVERY RACE HERE (${h.races.filter(r => r.run).length})`), raceTable(h, c),
+      ASK_ENABLED ? el("div", { class: "modal-actions" },
+        el("button", { class: "primary", onclick: () => { closeModal(); ask(`Who won the ${c.years[c.years.length - 1]} race at ${c.name}?`); } }, "ASK ABOUT THE LAST RACE ›")) : null);
+  }).catch(() => { history.innerHTML = ""; history.append(el("p", { class: "small" }, "History unavailable: restart webui/server.py to load it.")); });
+}
+
+function renderTicker() {
+  const t = $("#nextTicker"); if (!t) return;
+  const sch = S.schedule, next = sch && sch.races.find(r => r.round === sch.next_round);
+  if (!next) { t.classList.add("hidden"); return; }
+  const upd = () => { t.innerHTML = ""; t.append(el("b", {}, "NEXT RACE"), ` ${next.name} · ${countdownText(next.start).toLowerCase()} `, el("span", {}, "›")); };
+  upd(); clearInterval(S.tickTimer); S.tickTimer = setInterval(upd, 1000);
+  t.classList.remove("hidden");
+  t.onclick = () => showTab("tracks");
+}
+
+function renderTracks() {
+  renderNextRace(); renderCalendar(); renderTrackGrid(); renderTicker();
+  const old = $("#tracksError"); if (old) old.remove();
+  if (S.tracksError) $("#nextRace").before(el("div", { id: "tracksError", class: "tracks-error" }, "⚠ " + S.tracksError));
+}
+
+function setupTracks() {
+  S.trackFilter = "current";
+  $$("#trackFilter button").forEach(b => b.onclick = () => {
+    $$("#trackFilter button").forEach(x => x.classList.toggle("active", x === b));
+    S.trackFilter = b.dataset.f; $("#trackSearch").value = ""; renderTrackGrid(); beep(520);
+  });
+  $("#trackSearch").oninput = renderTrackGrid;
+  renderTracks();
+}
+
+
+
+// ---------------------------------------------------------------- HIGHLIGHTS
+
+async function loadHighlights(season) {
+  try { S.hl = await api("/api/highlights" + (season ? `?season=${season}` : "")); }
+  catch (e) { S.hl = null; }
+  renderHighlights();
+}
+
+function tvStatic(W = 64, H = 36) {
+  const [c, g] = makeCanvas(W, H, 2, "tv-static");
+  Anim.add(c, (f) => {
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const n = hash2(x + f * 13, y * 7 + f * 31) % 100;
+      px(g, x, y, 2, n < 45 ? "#1b1b1f" : n < 80 ? "#55555c" : "#a8a8b0");
+    }
+    const band = (f * 3) % H;
+    rect(g, 0, band, W, 2, 2, "rgba(255,255,255,0.12)");
+  });
+  return c;
+}
+
+function stopOtherVideos(except) {
+  $$(".hl-screen.playing").forEach(sc => { if (sc !== except) sc._reset(); });
+}
+
+// One framed screen. big: featured layout.
+function hlFrame(r, big = false) {
+  const v = r.video;
+  const done = !!r.winner;
+  const screen = el("div", { class: "hl-screen" });
+  const showThumb = () => {
+    screen.classList.remove("playing"); screen.innerHTML = "";
+    if (v) {
+      screen.append(el("img", { src: v.thumb, alt: v.title, loading: "lazy" }), el("i", { class: "scan" }),
+        el("button", { class: "hl-play", type: "button", "aria-label": `Play ${v.title}` }, el("span")),
+        el("span", { class: "hl-badge" }, "HIGHLIGHTS"));
+    } else {
+      screen.append(tvStatic(), el("div", { class: "hl-wait" },
+        el("b", {}, done ? "NOT UPLOADED YET" : "AFTER THE RACE"),
+        el("span", {}, done ? "Check back soon" : fmtLocal(r.start, { weekday: "short", day: "numeric", month: "short" }))));
+    }
+  };
+  screen._reset = showThumb;
+  showThumb();
+  if (v) screen.addEventListener("click", () => {
+    if (screen.classList.contains("playing")) return;
+    stopOtherVideos(screen);
+    screen.classList.add("playing"); screen.innerHTML = "";
+    screen.append(el("iframe", { src: `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&modestbranding=1`,
+      title: v.title, allow: "autoplay; encrypted-media; picture-in-picture; fullscreen", allowfullscreen: "", loading: "lazy" }));
+    beep(880);
+  });
+  const winnerDriver = r.winner && S.drivers.find(d => d.name === r.winner);
+  const [wc] = teamColors(winnerDriver ? winnerDriver.team : "");
+  return el("div", { class: "hl-frame" + (big ? " big" : "") + (v ? "" : " empty") },
+    el("div", { class: "hl-top" },
+      el("span", { class: "hl-round" }, `R${String(r.round).padStart(2, "0")}`),
+      el("span", { class: "hl-flag" }),
+      el("span", { class: "hl-date" }, fmtLocal(r.start, { day: "numeric", month: "short", year: "numeric" }))),
+    el("div", { class: "hl-bezel" }, el("i", { class: "screw tl" }), el("i", { class: "screw tr" }), el("i", { class: "screw bl" }), el("i", { class: "screw br" }), screen),
+    el("div", { class: "hl-plate" },
+      el("div", { class: "hl-gp" }, r.name.toUpperCase()),
+      el("div", { class: "hl-venue" }, `${r.circuit_name} · ${r.locality}, ${r.country}`),
+      el("div", { class: "hl-foot" },
+        r.winner ? el("span", { class: "hl-winner", style: `--c:${wc}` }, "🏆 ", winnerDriver
+          ? el("button", { class: "name-link", type: "button", onclick: (e) => { e.stopPropagation(); openDriver(winnerDriver); } }, r.winner) : r.winner)
+          : el("span", { class: "hl-winner upcoming" }, "UPCOMING"),
+        v ? el("a", { class: "hl-yt", href: `https://www.youtube.com/watch?v=${v.id}`, target: "_blank", rel: "noopener" }, "Watch on YouTube ↗") : null)));
+}
+
+function renderHighlights() {
+  const seg = $("#hlSeasons"), feat = $("#hlFeatured"), grid = $("#hlGrid");
+  seg.innerHTML = ""; feat.innerHTML = ""; grid.innerHTML = "";
+  const H = S.hl;
+  if (!H) { grid.append(el("p", { class: "lede" }, "Highlights unavailable. Restart webui/server.py to load them.")); return; }
+  H.seasons.forEach(y => seg.append(el("button", { class: y === H.season ? "active" : "", onclick: () => loadHighlights(y) }, String(y))));
+  const withVid = H.races.filter(r => r.video);
+  $("#hlCount").textContent = `${withVid.length} / ${H.races.length} RACES`;
+  const latest = [...withVid].pop();
+  if (latest) {
+    const circ = circuitById(latest.circuit_id);
+    feat.append(el("div", { class: "hl-featured" },
+      hlFrame(latest, true),
+      el("div", { class: "hl-side" },
+        el("div", { class: "nr-round" }, "LATEST HIGHLIGHTS"),
+        el("h2", { class: "nr-name" }, latest.name.toUpperCase()),
+        el("div", { class: "nr-venue" }, `Round ${latest.round} · ${fmtLocal(latest.start, { day: "numeric", month: "long", year: "numeric" })}`),
+        trackMapCanvas(latest.circuit_id, 120, 80, 3),
+        el("div", { class: "nr-facts" },
+          latest.winner ? el("span", {}, el("b", {}, latest.winner), "winner") : null,
+          latest.pole ? el("span", {}, el("b", {}, latest.pole), "pole") : null),
+        circ ? el("button", { class: "hi-btn", onclick: () => openCircuit(circ) }, "CIRCUIT HISTORY ›") : null)));
+  }
+  H.races.filter(r => r !== latest).slice().reverse().forEach(r => grid.append(hlFrame(r)));
+  renderDashboard();
+}
+
+// ---------------------------------------------------------------- LEGENDS
+
+// palette in the legend's iconic team colours (Senna in McLaren red-and-white, not 1994 Williams blue)
+function legendPalette(d) {
+  const L = LEGENDS.find(x => x.id === d.id);
+  if (!L) return driverPalette(d);
+  const pal = driverPalette({ ...d, team: L.team || d.team });
+  if (L.suit) { pal.B = L.suit[0]; pal.b = shade(L.suit[0], -0.35); pal.P = L.suit[1]; pal.G = shade(L.suit[0], -0.15); }
+  return pal;
+}
+
+function legendSprite(d, scale = 6) {
+  const [c, g] = makeCanvas(32, 30, scale, "legend-sprite");
+  const pal = legendPalette(d);
+  let hover = false, since = 0;
+  c.addEventListener("mouseenter", () => { hover = true; since = Anim.frame; });
+  c.addEventListener("mouseleave", () => (hover = false));
+  c._hover = (on) => { hover = on; since = Anim.frame; };
+  Anim.add(c, (f) => {
+    g.clearRect(0, 0, c.width, c.height);
+    if (hover) drawCelebrating(g, 6, 2, scale, pal, d.id, f - since, f);
+    else drawDriver(g, 6, 2, scale, pal, "idle", f);
+  });
+  return c;
+}
+
+// Legend photo from Wikimedia Commons (credits in legends/credits.json).
+function legendPhoto(d, cls) {
+  const cr = (S.legendCredits || {})[d.id];
+  if (!cr) return legendSprite(d, cls === "lm-photo" ? 7 : 5);
+  const img = el("img", { class: cls, src: cr.src, alt: d.name, loading: "lazy",
+                          title: `Photo: ${cr.artist} · ${cr.license} · Wikimedia Commons` });
+  if (d.id === "gilles-villeneuve") img.classList.add("wide");   // an in-car photo, not a portrait
+  img.onerror = () => img.replaceWith(legendSprite(d, 5));
+  return img;
+}
+function photoCredit(d) {
+  const cr = (S.legendCredits || {})[d.id];
+  if (!cr) return null;
+  return el("div", { class: "photo-credit" }, "Photo: ", cr.artist, " · ",
+    el("a", { href: cr.page, target: "_blank", rel: "noopener" }, `${cr.license}, Wikimedia Commons`));
+}
+
+function legendCard(L) {
+  const d = S.byId[L.id]; if (!d) return null;
+  const era = LEGEND_ERAS.find(e => e.id === L.era);
+  const ys = Object.keys(d.seasons || {}).map(Number);
+  const [c1] = L.suit || teamColors(L.team || d.team);
+  const card = el("div", { class: "legend-card", style: `--c1:${c1}`, onclick: () => openLegend(L) },
+    el("div", { class: "lg-art" }, legendPhoto(d, "lg-photo"), el("span", { class: "lg-num" }, d.number ? `#${d.number}` : "")),
+    el("div", { class: "lg-body" },
+      el("div", { class: "lg-era" }, `${era.name.toUpperCase()} · ${ys.length ? `${Math.min(...ys)}–${Math.max(...ys)}` : ""} · ${(L.team || d.team).toUpperCase()}`),
+      el("div", { class: "lg-nick" }, `“${L.nickname}”`),
+      el("h3", { class: "lg-name" }, d.name.toUpperCase()),
+      el("p", { class: "lg-tag" }, L.tagline),
+      el("div", { class: "lg-stats" },
+        el("span", {}, el("b", {}, d.stats["World championships"]), "titles"),
+        el("span", {}, el("b", {}, d.stats["Race wins"]), "wins"),
+        el("span", {}, el("b", {}, d.stats["Pole positions"]), "poles"),
+        el("span", {}, el("b", {}, d.stats["Podiums"]), "podiums"))));
+  return card;
+}
+
+function renderLegends() {
+  const seg = $("#legendFilter"); seg.innerHTML = "";
+  const btn = (id, label) => el("button", { class: S.legendEra === id ? "active" : "", onclick: () => { S.legendEra = id; renderLegends(); beep(520); } }, label);
+  seg.append(btn("all", "All eras"), ...LEGEND_ERAS.map(e => btn(e.id, `${e.name} (${e.years})`)));
+  const grid = $("#legendGrid"); grid.innerHTML = "";
+  for (const era of LEGEND_ERAS) {
+    if (S.legendEra !== "all" && S.legendEra !== era.id) continue;
+    const cards = LEGENDS.filter(L => L.era === era.id).map(legendCard).filter(Boolean);
+    if (!cards.length) continue;
+    grid.append(el("div", { class: "era-head" }, el("h2", {}, era.name.toUpperCase()), el("span", {}, era.years)),
+                el("div", { class: "legend-row" }, cards));
+  }
+}
+
+function openLegend(L) {
+  const d = S.byId[L.id]; if (!d) return;
+  const era = LEGEND_ERAS.find(e => e.id === L.era);
+  const [c1] = teamColors(d.team);
+  const rivals = L.rivals.map(id => S.byId[id]).filter(Boolean);
+  const stats = [["WORLD TITLES", "World championships"], ["RACE WINS", "Race wins"], ["POLES", "Pole positions"],
+                 ["PODIUMS", "Podiums"], ["FASTEST LAPS", "Fastest laps"], ["STARTS", "Race starts"]];
+  openModal(el("div", { class: "legend-modal" },
+    el("div", { class: "lm-hero", style: `--c1:${c1}` },
+      el("div", { class: "lm-left" },
+        el("div", { class: "lg-era" }, `${era.name.toUpperCase()} LEGEND`),
+        el("div", { class: "lg-nick big" }, `“${L.nickname}”`),
+        el("h2", {}, d.name.toUpperCase()),
+        el("p", {}, L.tagline),
+        el("div", { class: "lm-num" }, d.number ? `#${d.number}` : "")),
+      el("div", { class: "lm-photo-wrap" }, legendPhoto(d, "lm-photo"), photoCredit(d))),
+    el("h3", {}, "THE STORY"), el("p", { class: "lm-bio" }, L.bio),
+    el("h3", {}, "DEFINING MOMENTS"),
+    el("div", { class: "lm-moments" }, L.moments.map(([y, t]) => el("div", { class: "lm-moment" }, el("b", {}, y), el("span", {}, t)))),
+    el("h3", {}, "BY THE NUMBERS"),
+    el("div", { class: "statgrid" }, stats.map(([k, f]) => el("div", { class: "stat" }, el("small", {}, k), el("b", {}, fmt(d.stats[f] ?? 0))))),
+    el("h3", {}, "TEAMS"),
+    el("div", { class: "history" }, seasonSpans(d.seasons).map(sp =>
+      el("span", { style: `--c:${teamColors(sp.team)[0]}` }, `${sp.from === sp.to ? sp.from : sp.from + "–" + sp.to} ${sp.team}`))),
+    rivals.length ? el("h3", {}, "GREAT RIVALS") : null,
+    el("div", { class: "lm-rivals" }, rivals.map(r => {
+      const isLegend = LEGENDS.find(x => x.id === r.id);
+      return el("button", { class: "pick", style: `--c1:${teamColors(r.team)[0]}`, onclick: () => isLegend ? openLegend(isLegend) : (openDriver(r)) },
+        spriteCanvas(r, 2), el("span", {}, r.name.toUpperCase(), el("br"), el("span", { class: "small" }, isLegend ? `“${isLegend.nickname}”` : `${r.stats["Race wins"]} wins`)));
+    })),
+    el("div", { class: "modal-actions" },
+      el("button", { class: "primary", onclick: () => openDriver(d) }, "FULL DRIVER CARD ›"),
+      ASK_ENABLED ? el("button", { onclick: () => { closeModal(); ask(`Tell me about ${d.name}`); } }, "ASK ›") : null,
+      ASK_ENABLED ? el("button", { onclick: () => { closeModal(); ask(`${d.name} vs ${rivals[0] ? rivals[0].name : "Lewis Hamilton"}`); } },
+        rivals[0] ? `COMPARE WITH ${surname(rivals[0].name).toUpperCase()} ›` : "COMPARE ›") : null),
+    el("p", { class: "small" }, "Stats from F1DB. Story and moments are a short hand-written summary.")));
+}
+
+// ---------------------------------------------------------------- MOMENTS
+
+function renderMoments() {
+  const box = $("#moments"); box.innerHTML = "";
+  [...MOMENTS].sort((a, b) => a.year - b.year).forEach(m => {
+    const who = el("div", { class: "who" }, m.drivers.map(id => S.byId[id]).filter(Boolean).map(d => {
+      const c = spriteCanvas(d, 2);
+      c.title = d.name;
+      c.addEventListener("click", (e) => { e.stopPropagation(); openDriver(d); });
+      return el("div", { class: "who-1" }, c, el("small", {}, d.code || ""));
+    }));
+    const item = el("div", { class: "moment" },
+      el("div", { class: "yr" }, el("i", {}, "!"), m.year),
+      el("div", { class: "m-body" },
+        el("div", { class: "race" }, m.race.toUpperCase()),
+        el("h4", {}, m.title.toUpperCase()),
+        who,
+        el("div", { class: "text" }, m.text,
+          ASK_ENABLED ? el("div", { style: "margin-top:10px" }, el("button", { class: "chip", onclick: (e) => {
+            e.stopPropagation(); ask(`Who won the ${m.year} ${m.race.replace(/\bGP\b/, "Grand Prix")}?`);
+          } }, `› Who won the ${m.year} ${m.race}?`)) : null),
+        el("div", { class: "more" }, "▼ READ THE STORY")));
+    item.onclick = () => { item.classList.toggle("open"); beep(440); };
+    box.append(item);
+  });
+}
+
+// ---------------------------------------------------------------- LIVERIES
+
+const TEAM_DISPLAY = { mclaren: "McLaren", brm: "BRM", bar: "BAR" };
+function teamDisplay(t) { return TEAM_DISPLAY[t] || t.replace(/\b\w/g, x => x.toUpperCase()); }
+
+function renderLiveries() {
+  const box = $("#liveries"); box.innerHTML = "";
+  LIVERIES.forEach((lv, i) => {
+    const W = 110, H = 36, s = 3;
+    const [c, g] = makeCanvas(W, H, s, "");
+    Anim.add(c, (f) => {
+      drawCleanScene(g, W, H, s, f + i * 7, { from: "#efeee9", to: "#dfded6", decor: false, kerb: true, groundH: 8 });
+      drawCar(g, 10 + ((f % 10) < 5 ? 0 : 1), H - 8 - CAR_H + 1, s, lv.colors, ["#f0f0f0", lv.colors[1]], f, lv.era === "classic",
+              { sparks: lv.year > 2014 });
+    });
+    const card = el("div", { class: "livery" }, c,
+      el("div", { class: "body" },
+        el("div", { class: "lv-top" }, el("span", { class: "yr" }, lv.year), el("span", { class: "lv-team" }, teamDisplay(lv.team).toUpperCase())),
+        el("h4", {}, lv.name.toUpperCase()),
+        el("div", { class: "swatches" }, lv.colors.map(col => el("i", { style: `background:${col}` }))),
+        el("div", { class: "story" }, lv.story),
+        el("div", { class: "more" }, "▼ THE STORY")));
+    card.onclick = () => { card.classList.toggle("open"); beep(520); };
+    box.append(card);
+  });
+}
+
+// ---------------------------------------------------------------- ENGINES (with pistons)
+
+const tachs = [];
+function drawTach(g, w, s, rpm, redline) {
+  const n = 20, lit = Math.round(Math.min(1, rpm / redline) * n);
+  rect(g, 0, 0, w, 8, s, "#ffffff");
+  for (let i = 0; i < n; i++) {
+    const col = i < 10 ? "#4fcf6b" : i < 15 ? "#e4c800" : i < 18 ? "#e10600" : "#8f7cf7";
+    rect(g, 1 + i * 3, 2, 2, 4, s, i < lit ? col : "#e7e7e1");
+  }
+}
+function resetTachs() { tachs.forEach(t => t.reset()); }
+
+function engineArt(en, state) {
+  const W = 64, H = 30, s = 4;
+  const [c, g] = makeCanvas(W, H, s, "engine-art");
+  const banks = en.cyl >= 6 ? 2 : 1;
+  const per = Math.ceil(en.cyl / banks);
+  let phase = 0;
+  Anim.add(c, (f) => {
+    rect(g, 0, 0, W, H, s, "#f2f2ee");
+    for (let x = 0; x < W; x += 4) for (let y = 0; y < H; y += 4) px(g, x, y, s, "#e2e1da");
+    const rpm = state.rpm || 0;
+    phase += 0.25 + rpm / 2500;
+    const cw = Math.min(6, Math.floor(52 / per)), x0 = Math.floor((W - per * cw) / 2);
+    for (let b = 0; b < banks; b++) {
+      const by = b === 0 ? 3 : 15, dark = b === 1;
+      for (let i = 0; i < per; i++) {
+        const x = x0 + i * cw + (b ? 1 : 0);
+        rect(g, x, by, cw - 1, 11, s, dark ? "#c9c8c0" : "#dcdbd3");
+        rect(g, x, by, cw - 1, 1, s, "#121212");
+        const off = Math.round(3 * (1 + Math.sin(phase + (i + b * 0.5) * (Math.PI * 2 / per) * 2)));
+        rect(g, x + 1, by + 2 + off, cw - 3, 3, s, "#121212");
+        rect(g, x + Math.floor((cw - 1) / 2), by + 5 + off, 1, 6 - off, s, "#6d6d68");
+        if (rpm > 0 && off === 0 && (f + i) % 2 === 0) px(g, x + 1, by + 1, s, "#ff6b1a");
+      }
+    }
+    rect(g, x0 - 2, 27, per * cw + 4, 2, s, en.color);
+    if (en.turbo) {
+      const tx = W - 9;
+      rect(g, tx, 6, 6, 6, s, "#8a6a3a");
+      const a = phase * 3;
+      px(g, tx + 3 + Math.round(Math.cos(a) * 2), 9 + Math.round(Math.sin(a) * 2), s, "#ffd200");
+    }
+  });
+  return c;
+}
+
+function renderEngines() {
+  const box = $("#engines"); box.innerHTML = "";
+  $("#volume").oninput = (e) => EngineAudio.setVolume(+e.target.value);
+  ENGINES.forEach(en => {
+    const W = 61, s = 5;
+    const state = { rpm: 0 };
+    const [c, g] = makeCanvas(W, 8, s, "tach");
+    const rpmLabel = el("div", { class: "rpm" }, "0 RPM");
+    const progress = el("i");
+    const bar = el("div", { class: "clip-progress" }, progress);
+    const buttons = [];
+    const reset = () => {
+      state.rpm = 0; drawTach(g, W, s, 0, en.redline); rpmLabel.textContent = "0 RPM";
+      progress.style.width = "0%"; buttons.forEach(b => b.classList.remove("playing"));
+    };
+    tachs.push({ reset });
+    reset();
+    const showRpm = (rpm) => {
+      rpm = Math.min(rpm, en.redline);
+      state.rpm = rpm;
+      drawTach(g, W, s, rpm, en.redline);
+      rpmLabel.textContent = `${(Math.round(rpm / 50) * 50).toLocaleString()} RPM`;
+    };
+    const playSynth = (prog) => { resetTachs(); EngineAudio.play(en, prog, showRpm, reset); };
+    const playClip = (clip, btn) => {
+      resetTachs();
+      btn.classList.add("playing");
+      EngineAudio.playClip(`sounds/${clip.file}.ogg`, (level, t, dur) => {
+        // the recording's loudness drives the rev lights (an estimate, not measured rpm)
+        showRpm(en.idle + level * (en.redline - en.idle));
+        progress.style.width = dur ? `${Math.min(100, (t / dur) * 100)}%` : "0%";
+      }, (failed) => { reset(); if (failed) rpmLabel.textContent = "COULDN'T PLAY"; });
+    };
+
+    let controls;
+    if (en.clips && en.clips.length) {
+      controls = el("div", { class: "clip-list" }, en.clips.map(clip => {
+        const btn = el("button", { class: "clip-btn" },
+          el("span", { class: "play" }, "▶"), el("span", {}, `${clip.car}`), el("small", {}, clip.year));
+        btn.onclick = () => (btn.classList.contains("playing") ? (EngineAudio.stop(), reset()) : playClip(clip, btn));
+        buttons.push(btn);
+        return btn;
+      }), bar);
+    } else {
+      controls = el("div", {},
+        el("div", { class: "eng-btns" },
+          el("button", { onclick: () => playSynth("idle") }, "IDLE"),
+          el("button", { onclick: () => playSynth("rev") }, "REV"),
+          el("button", { onclick: () => playSynth("lap") }, "LAP"),
+          el("button", { onclick: () => playSynth("flyby") }, "FLY-BY"),
+          el("button", { class: "stop", onclick: () => { EngineAudio.stop(); reset(); } }, "■")));
+    }
+    const source = en.clips && en.clips.length
+      ? el("div", { class: "credit" }, "Real recording · Goodwood Festival of Speed · by ",
+          el("a", { href: en.clips[0].page, target: "_blank", rel: "noopener" }, "Edvvc"), " / Wikimedia Commons · ",
+          el("a", { href: "https://creativecommons.org/licenses/by-sa/3.0/", target: "_blank", rel: "noopener" }, "CC BY-SA 3.0"))
+      : el("div", { class: "credit" }, "Synthesized · no freely licensed recording of this engine was available");
+
+    box.append(el("div", { class: "engine" + (en.synth ? " synth" : ""), style: `--c:${en.color}` },
+      el("div", { class: "eng-head" }, el("h4", {}, en.name.toUpperCase()),
+        el("span", { class: "layout" }, en.layout)),
+      el("div", { class: "era" }, en.era, " · ", el("b", { class: en.synth ? "src-synth" : "src-real" }, en.synth ? "SYNTH" : "REAL AUDIO")),
+      engineArt(en, state),
+      c, rpmLabel,
+      controls,
+      el("div", { class: "eng-story" }, en.story),
+      source));
+  });
+}
+
+// ---------------------------------------------------------------- LIGHTS OUT
+
+const L = { state: "ready", timers: [], t0: 0, best: store.get("f1w.best", null), hist: store.get("f1w.hist", []), pose: "idle", poseUntil: 0 };
+
+function setupLights() {
+  const gantry = $("#gantry"); gantry.innerHTML = "";
+  for (let i = 0; i < 5; i++) gantry.append(el("div", { class: "lamp-col" }, el("div", { class: "lamp" }), el("div", { class: "lamp" })));
+  $("#lightsGame").addEventListener("click", lightsPress);
+  document.addEventListener("keydown", (e) => {
+    if (e.code !== "Space" || !$("#tab-lights").classList.contains("active")) return;
+    if (document.activeElement && ["INPUT", "SELECT"].includes(document.activeElement.tagName)) return;
+    e.preventDefault(); lightsPress();
+  });
+  setupLightsDriver();
+  showLightStats();
+}
+
+function setupLightsDriver() {
+  const old = $("#lightsDriver");
+  const d = favDriver(); if (!d || !old) return;
+  const [c, g] = makeCanvas(32, 30, 5, "");
+  c.id = "lightsDriver";
+  old.replaceWith(c);
+  const pal = driverPalette(d);
+  Anim.add(c, (f) => {
+    g.clearRect(0, 0, c.width, c.height);
+    if (performance.now() < L.poseUntil) drawCelebrating(g, 6, 2, 5, pal, d.id, f - L.since, f);
+    else drawDriver(g, 6, 2, 5, pal, "idle", f);
+  });
+}
+
+function lamps(n) { $$("#gantry .lamp-col").forEach((col, i) => $$(".lamp", col).forEach(l => l.classList.toggle("on", i < n))); }
+function lightsMsg(t, cls = "") { const m = $("#lightsMsg"); m.textContent = t; m.className = "lights-msg " + cls; }
+
+function lightsPress() {
+  if (L.state === "ready") {
+    L.state = "arming"; lamps(0); lightsMsg("WAIT FOR LIGHTS OUT...");
+    $("#lightsGame").classList.add("armed");
+    for (let i = 1; i <= 5; i++) L.timers.push(setTimeout(() => { lamps(i); beep(440, 0.12, "square", 0.08); }, i * 1000));
+    const hold = 5000 + 200 + Math.random() * 2800;
+    L.timers.push(setTimeout(() => { lamps(0); L.state = "go"; L.t0 = performance.now(); }, hold));
+  } else if (L.state === "arming") {
+    L.timers.forEach(clearTimeout); L.timers = [];
+    L.state = "ready"; lamps(0); $("#lightsGame").classList.remove("armed");
+    lightsMsg("JUMP START! DRIVE-THROUGH PENALTY. CLICK TO TRY AGAIN", "bad");
+    beep(140, 0.35, "sawtooth", 0.08);
+  } else if (L.state === "go") {
+    const rt = (performance.now() - L.t0) / 1000;
+    L.state = "ready"; $("#lightsGame").classList.remove("armed");
+    L.hist = [rt, ...L.hist].slice(0, 5); store.set("f1w.hist", L.hist);
+    let msg, cls = "good";
+    if (rt < 0.1) { msg = "UNDER 0.1 S: THE FIA WOULD CALL THAT A JUMP START!"; cls = "bad"; }
+    else if (rt < 0.2) msg = "F1 DRIVER REFLEXES!";
+    else if (rt < 0.25) msg = "POLE-SITTER START!";
+    else if (rt < 0.35) msg = "SOLID GETAWAY.";
+    else { msg = "BOGGED DOWN. TRY AGAIN!"; cls = "bad"; }
+    if (rt >= 0.1 && (L.best === null || rt < L.best)) { L.best = rt; store.set("f1w.best", rt); msg += " NEW BEST!"; }
+    lightsMsg(`${rt.toFixed(3)} S · ${msg}`, cls);
+    if (cls === "good") {
+      L.since = Anim.frame; L.poseUntil = performance.now() + 3500;
+      [784, 988, 1175].forEach((f, i) => setTimeout(() => beep(f), i * 110));
+    }
+    showLightStats(rt);
+  }
+}
+
+function showLightStats(last) {
+  if (last !== undefined) $("#rtLast").textContent = last.toFixed(3) + " s";
+  $("#rtBest").textContent = L.best ? L.best.toFixed(3) + " s" : "-";
+  const ol = $("#rtHistory"); ol.innerHTML = "";
+  L.hist.forEach(t => ol.append(el("li", {}, `${t.toFixed(3)} s`)));
+}
+
+// ---------------------------------------------------------------- ONBOARDING
+
+function openOnboarding() {
+  const current = [...new Set(S.drivers.filter(d => d.current).flatMap(d => d.teams))].sort();
+  const classic = S.teams.filter(t => t.stats["Race wins"] > 0 && !current.includes(t.name))
+    .sort((a, b) => b.stats["Race wins"] - a.stats["Race wins"]).map(t => t.name);
+  const teamBtn = (name) => el("button", { class: "pick", style: `--c1:${teamColors(name)[0]}`, onclick: () => { beep(660); pickDriver(name); } },
+    teamBadge(name, 30), name.toUpperCase());
+  openModal(el("div", { class: "onboard" },
+    el("div", { class: "step" }, "PLAYER 1 · STEP 1 / 2"),
+    el("h2", {}, "WELCOME TO THE PADDOCK!"),
+    el("p", { class: "small" }, "Pick the team you support. It sets the colours of your whole garage."),
+    el("div", { class: "pick-grid" }, current.map(teamBtn)),
+    el("details", {}, el("summary", {}, "CLASSIC TEAMS"), el("div", { class: "pick-grid" }, classic.map(teamBtn)))));
+}
+
+function pickDriver(team) {
+  const nowDrivers = S.drivers.filter(d => d.current && d.teams.includes(team));
+  const legends = S.drivers.filter(d => !nowDrivers.includes(d) && Object.values(d.seasons || {}).some(t => t.split(" / ").includes(team)))
+    .sort((a, b) => b.stats["Race wins"] - a.stats["Race wins"] || b.stats["Race starts"] - a.stats["Race starts"]).slice(0, 12);
+  const btn = (d) => el("button", { class: "pick", style: `--c1:${teamColors(d.team)[0]}`, onclick: () => { setFav(team, d.id); closeModal(); beep(988); } },
+    spriteCanvas(d, 2), el("span", {}, d.name.toUpperCase(), el("br"), el("span", { class: "small" }, `${d.stats["Race wins"]} wins`)));
+  const results = el("div", { class: "pick-grid" });
+  const search = el("input", { class: "search", placeholder: "...or search any driver since 1950" });
+  search.oninput = () => {
+    results.innerHTML = "";
+    const q = norm(search.value.trim());
+    if (q.length < 2) return;
+    S.drivers.filter(d => norm(d.name).includes(q)).sort((a, b) => b.stats["Race wins"] - a.stats["Race wins"]).slice(0, 12)
+      .forEach(d => results.append(btn(d)));
+  };
+  openModal(el("div", { class: "onboard" },
+    el("div", { class: "step" }, "PLAYER 1 · STEP 2 / 2"),
+    el("h2", {}, `${team.toUpperCase()}: PICK YOUR DRIVER`),
+    nowDrivers.length ? el("h3", {}, "2026 DRIVERS") : null,
+    el("div", { class: "pick-grid" }, nowDrivers.map(btn)),
+    legends.length ? el("h3", {}, "TEAM LEGENDS") : null,
+    el("div", { class: "pick-grid" }, legends.map(btn)),
+    search, results,
+    el("button", { class: "btn", style: "margin-top:12px", onclick: openOnboarding }, "‹ BACK TO TEAMS")));
+}
+
+// ---------------------------------------------------------------- init
+
+async function init() {
+  try { await document.fonts.load('10px "Press Start 2P"'); } catch (e) {}
+  Anim.start();
+  $("#modal .close").onclick = closeModal;
+  $("#modal").addEventListener("click", (e) => { if (e.target.id === "modal") closeModal(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+  try {
+    [S.meta, S.drivers, S.teams] = await Promise.all([api("/api/meta"), api("/api/drivers"), api("/api/teams")]);
+  } catch (e) {
+    document.body.prepend(el("div", { class: "fatal" }, "Can't reach the server. Start it with: .venv/bin/python webui/server.py"));
+    return;
+  }
+  S.drivers.forEach(d => {
+    S.byId[d.id] = d;
+    d.teams = d.team.split(" / ");          // e.g. "Racing Bulls / Red Bull" after a mid-season swap
+    d.team = d.teams[0];
+  });
+  if (params.get("fav")) {
+    const [team, driver] = params.get("fav").split(",");
+    if (S.byId[driver]) { S.fav = { team, driver }; store.set("f1w.fav", S.fav); }
+  }
+  if (S.fav && !S.byId[S.fav.driver]) S.fav = null;
+  $("#dataNote").textContent = `Data through ${S.meta.data_through || "?"} · ${S.drivers.length} drivers`;
+
+  await runIntro();
+  await Promise.all([loadStandings(), loadTracks()]);
+
+  S.legendEra = "all";
+  try { S.legendCredits = await fetch("legends/credits.json").then(r => r.json()); } catch (e) { S.legendCredits = {}; }
+  setupTabs(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupLights();
+  if (ASK_ENABLED) botSay(S.fav ? `Radio check, ${favDriver().name.split(" ")[0]} here. Ask me anything about F1, from 1950 to today.` :
+                 "Welcome to 8-bit F1 World! Pick your team and driver to get started.");
+  if (!S.fav) openOnboarding();
+  if (params.get("tab")) showTab(params.get("tab"));
+  if (params.get("driver") && S.byId[params.get("driver")]) {
+    const celebrate = openDriver(S.byId[params.get("driver")]);
+    if (params.get("celebrate")) setTimeout(celebrate, 300);
+  }
+  if (ASK_ENABLED && params.get("q")) ask(params.get("q"));
+}
+init();

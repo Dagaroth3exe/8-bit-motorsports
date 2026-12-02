@@ -1,0 +1,331 @@
+rank,name,value,context,url
+1,Ferrari,1144,Ferrari,https://tracinginsights.com/stats/constructors/ferrari
+2,McLaren,486,Mercedes,https://tracinginsights.com/stats/constructors/mclaren
+3,Renault,400,Renault,https://tracinginsights.com/stats/constructors/renault
+4,Mercedes,363,Mercedes,https://tracinginsights.com/stats/constructors/mercedes
+5,Tyrrell,310,Ford Cosworth,https://tracinginsights.com/stats/constructors/tyrrell
+6,Williams,274,Mercedes,https://tracinginsights.com/stats/constructors/williams
+7,Lotus,257,Ford Cosworth,https://tracinginsights.com/stats/constructors/lotus
+8,McLaren,236,Ford Cosworth,https://tracinginsights.com/stats/constructors/mclaren
+8,Haas,236,Ferrari,https://tracinginsights.com/stats/constructors/haas
+10,Force India,194,Mercedes,https://tracinginsights.com/stats/constructors/force-india
+11,BRM,189,BRM,https://tracinginsights.com/stats/constructors/brm
+12,Williams,185,Renault,https://tracinginsights.com/stats/constructors/williams
+13,Red Bull,167,Renault,https://tracinginsights.com/stats/constructors/red-bull
+14,Sauber,158,Ferrari,https://tracinginsights.com/stats/constructors/sauber
+15,Sauber,151,Petronas,https://tracinginsights.com/stats/constructors/sauber
+16,Toro Rosso,150,Ferrari,https://tracinginsights.com/stats/constructors/toro-rosso
+17,March,149,Ford Cosworth,https://tracinginsights.com/stats/constructors/march
+18,Minardi,145,Ford Cosworth,https://tracinginsights.com/stats/constructors/minardi
+19,McLaren,140,Honda,https://tracinginsights.com/stats/constructors/mclaren
+20,Toyota,139,Toyota,https://tracinginsights.com/stats/constructors/toyota
+20,Lotus,139,Renault,https://tracinginsights.com/stats/constructors/lotus
+22,Brabham,131,Ford Cosworth,https://tracinginsights.com/stats/constructors/brabham
+23,Benetton,128,Ford Cosworth,https://tracinginsights.com/stats/constructors/benetton
+24,Arrows,125,Ford Cosworth,https://tracinginsights.com/stats/constructors/arrows
+25,Surtees,118,Ford Cosworth,https://tracinginsights.com/stats/constructors/surtees
+26,Williams,114,Ford Cosworth,https://tracinginsights.com/stats/constructors/williams
+26,Alpine,114,Renault,https://tracinginsights.com/stats/constructors/alpine
+26,Aston Martin,114,Mercedes,https://tracinginsights.com/stats/constructors/aston-martin
+29,Alfa Romeo,110,Alfa Romeo,https://tracinginsights.com/stats/constructors/alfa-romeo
+30,Shadow,104,Ford Cosworth,https://tracinginsights.com/stats/constructors/shadow
+30,Alfa Romeo,104,Ferrari,https://tracinginsights.com/stats/constructors/alfa-romeo
+32,Williams,103,BMW,https://tracinginsights.com/stats/constructors/williams
+33,BAR,101,Honda,https://tracinginsights.com/stats/constructors/bar
+34,Ensign,99,Ford Cosworth,https://tracinginsights.com/stats/constructors/ensign
+35,Ligier,95,Renault,https://tracinginsights.com/stats/constructors/ligier
+36,Brabham,91,BMW,https://tracinginsights.com/stats/constructors/brabham
+37,Honda,88,Honda,https://tracinginsights.com/stats/constructors/honda
+38,Jaguar,85,Cosworth,https://tracinginsights.com/stats/constructors/jaguar
+39,Lotus,82,Climax,https://tracinginsights.com/stats/constructors/lotus
+40,Cooper,80,Climax,https://tracinginsights.com/stats/constructors/cooper
+41,Ligier,79,Matra,https://tracinginsights.com/stats/constructors/ligier
+42,Lola,78,Ford Cosworth,https://tracinginsights.com/stats/constructors/lola
+43,Ligier,74,Ford Cosworth,https://tracinginsights.com/stats/constructors/ligier
+44,Copersucar,71,Ford Cosworth,https://tracinginsights.com/stats/constructors/copersucar
+45,BMW Sauber,70,BMW,https://tracinginsights.com/stats/constructors/bmw-sauber
+45,Red Bull,70,Honda RBPT,https://tracinginsights.com/stats/constructors/red-bull
+47,McLaren,68,TAG,https://tracinginsights.com/stats/constructors/mclaren
+48,Maserati,67,Maserati,https://tracinginsights.com/stats/constructors/maserati
+48,Benetton,67,Renault,https://tracinginsights.com/stats/constructors/benetton
+50,Osella,66,Alfa Romeo,https://tracinginsights.com/stats/constructors/osella
+51,Williams,65,Honda,https://tracinginsights.com/stats/constructors/williams
+51,Tyrrell,65,Yamaha,https://tracinginsights.com/stats/constructors/tyrrell
+53,Brabham,62,Alfa Romeo,https://tracinginsights.com/stats/constructors/brabham
+53,Red Bull,62,TAG Heuer,https://tracinginsights.com/stats/constructors/red-bull
+55,ATS,60,Ford Cosworth,https://tracinginsights.com/stats/constructors/ats-wheels
+55,Red Bull,60,Honda,https://tracinginsights.com/stats/constructors/red-bull
+57,McLaren,59,Renault,https://tracinginsights.com/stats/constructors/mclaren
+58,Toro Rosso,58,Renault,https://tracinginsights.com/stats/constructors/toro-rosso
+59,Toleman,57,Hart,https://tracinginsights.com/stats/constructors/toleman
+60,Osella,56,Ford Cosworth,https://tracinginsights.com/stats/constructors/osella
+60,Williams,56,Cosworth,https://tracinginsights.com/stats/constructors/williams
+60,HRT,56,Cosworth,https://tracinginsights.com/stats/constructors/hrt
+60,Caterham,56,Renault,https://tracinginsights.com/stats/constructors/caterham
+64,Minardi,53,Cosworth,https://tracinginsights.com/stats/constructors/minardi
+65,Hesketh,52,Ford Cosworth,https://tracinginsights.com/stats/constructors/hesketh
+65,Williams,52,Toyota,https://tracinginsights.com/stats/constructors/williams
+67,Zakspeed,51,Zakspeed,https://tracinginsights.com/stats/constructors/zakspeed
+68,Jordan,50,Peugeot,https://tracinginsights.com/stats/constructors/jordan
+68,Jordan,50,Ford Cosworth,https://tracinginsights.com/stats/constructors/jordan
+70,Lotus,49,BRM,https://tracinginsights.com/stats/constructors/lotus
+70,Stewart,49,Ford Cosworth,https://tracinginsights.com/stats/constructors/stewart
+70,Benetton,49,Playlife,https://tracinginsights.com/stats/constructors/benetton
+70,Jordan,49,Mugen-Honda,https://tracinginsights.com/stats/constructors/jordan
+70,Prost,49,Peugeot,https://tracinginsights.com/stats/constructors/prost
+75,Kick Sauber,48,Ferrari,https://tracinginsights.com/stats/constructors/kick-sauber
+76,Brabham,47,Climax,https://tracinginsights.com/stats/constructors/brabham
+76,Wolf,47,Ford Cosworth,https://tracinginsights.com/stats/constructors/wolf
+78,Dallara,46,Ford Cosworth,https://tracinginsights.com/stats/constructors/dallara
+79,Arrows,45,BMW,https://tracinginsights.com/stats/constructors/arrows
+79,AGS,45,Ford Cosworth,https://tracinginsights.com/stats/constructors/ags
+81,Cooper,44,Maserati,https://tracinginsights.com/stats/constructors/cooper
+81,Matra,44,Matra,https://tracinginsights.com/stats/constructors/matra
+81,Minardi,44,Motori Moderni,https://tracinginsights.com/stats/constructors/minardi
+84,Toro Rosso,42,Honda,https://tracinginsights.com/stats/constructors/toro-rosso
+85,Penske,40,Ford Cosworth,https://tracinginsights.com/stats/constructors/penske
+86,Super Aguri,39,Honda,https://tracinginsights.com/stats/constructors/super-aguri
+86,Marussia,39,Cosworth,https://tracinginsights.com/stats/constructors/marussia
+86,AlphaTauri,39,Honda,https://tracinginsights.com/stats/constructors/alphatauri
+89,Virgin,38,Cosworth,https://tracinginsights.com/stats/constructors/virgin
+89,Racing Point,38,BWT Mercedes,https://tracinginsights.com/stats/constructors/racing-point
+91,Brabham,35,Judd,https://tracinginsights.com/stats/constructors/brabham
+92,Jordan,34,Honda,https://tracinginsights.com/stats/constructors/jordan
+92,Marussia,34,Ferrari,https://tracinginsights.com/stats/constructors/marussia
+94,Gordini,33,Gordini,https://tracinginsights.com/stats/constructors/gordini
+94,Brabham,33,Repco,https://tracinginsights.com/stats/constructors/brabham
+94,Theodore,33,Ford Cosworth,https://tracinginsights.com/stats/constructors/theodore
+94,Footwork,33,Hart,https://tracinginsights.com/stats/constructors/footwork
+94,Ligier,33,Mugen-Honda,https://tracinginsights.com/stats/constructors/ligier
+94,Sauber,33,Ford Cosworth,https://tracinginsights.com/stats/constructors/sauber
+100,Fittipaldi,32,Ford Cosworth,https://tracinginsights.com/stats/constructors/fittipaldi
+100,Arrows,32,Megatron,https://tracinginsights.com/stats/constructors/arrows
+100,Lotus,32,Honda,https://tracinginsights.com/stats/constructors/lotus
+100,March,32,Judd,https://tracinginsights.com/stats/constructors/march
+100,Lola,32,Lamborghini,https://tracinginsights.com/stats/constructors/lola
+100,Footwork,32,Mugen-Honda,https://tracinginsights.com/stats/constructors/footwork
+100,Jordan,32,Hart,https://tracinginsights.com/stats/constructors/jordan
+100,Arrows,32,Arrows,https://tracinginsights.com/stats/constructors/arrows
+108,Porsche,31,Porsche,https://tracinginsights.com/stats/constructors/porsche
+108,Lotus,31,Judd,https://tracinginsights.com/stats/constructors/lotus
+110,Iso-Marlboro,30,Ford Cosworth,https://tracinginsights.com/stats/constructors/iso-marlboro
+111,ATS,29,BMW,https://tracinginsights.com/stats/constructors/ats-wheels
+112,Vanwall,28,Vanwall,https://tracinginsights.com/stats/constructors/vanwall
+112,RAM,28,Hart,https://tracinginsights.com/stats/constructors/ram
+114,Matra,26,Ford Cosworth,https://tracinginsights.com/stats/constructors/matra
+114,Tyrrell,26,Renault,https://tracinginsights.com/stats/constructors/tyrrell
+116,Brabham,24,BRM,https://tracinginsights.com/stats/constructors/brabham
+116,RB,24,Honda RBPT,https://tracinginsights.com/stats/constructors/rb
+116,Racing Bulls,24,Honda RBPT,https://tracinginsights.com/stats/constructors/racing-bulls
+119,Forti,23,Ford Cosworth,https://tracinginsights.com/stats/constructors/forti
+120,Footwork,22,Ford Cosworth,https://tracinginsights.com/stats/constructors/footwork
+120,AlphaTauri,22,RBPT,https://tracinginsights.com/stats/constructors/alphatauri
+120,Red Bull,22,RBPT,https://tracinginsights.com/stats/constructors/red-bull
+120,AlphaTauri,22,Honda RBPT,https://tracinginsights.com/stats/constructors/alphatauri
+120,Alpine,22,Mercedes,https://tracinginsights.com/stats/constructors/alpine
+120,Aston Martin,22,Honda,https://tracinginsights.com/stats/constructors/aston-martin
+120,Audi,22,Audi,https://tracinginsights.com/stats/constructors/audi
+120,Cadillac,22,Ferrari,https://tracinginsights.com/stats/constructors/cadillac
+120,Racing Bulls,22,Red Bull Ford,https://tracinginsights.com/stats/constructors/racing-bulls
+120,Red Bull,22,Red Bull Ford,https://tracinginsights.com/stats/constructors/red-bull
+130,Simtek,21,Ford Cosworth,https://tracinginsights.com/stats/constructors/simtek
+130,Manor,21,Mercedes,https://tracinginsights.com/stats/constructors/manor
+132,Rial,20,Ford Cosworth,https://tracinginsights.com/stats/constructors/rial
+133,Fondmetal,19,Ford Cosworth,https://tracinginsights.com/stats/constructors/fondmetal
+133,Jordan,19,Toyota,https://tracinginsights.com/stats/constructors/jordan
+133,BMW Sauber,19,Ferrari,https://tracinginsights.com/stats/constructors/bmw-sauber
+133,Lotus,19,Cosworth,https://tracinginsights.com/stats/constructors/lotus
+133,Lotus,19,Mercedes,https://tracinginsights.com/stats/constructors/lotus
+138,Lola,18,Climax,https://tracinginsights.com/stats/constructors/lola
+138,Eagle,18,Weslake,https://tracinginsights.com/stats/constructors/eagle
+138,Red Bull,18,Cosworth,https://tracinginsights.com/stats/constructors/red-bull
+138,Midland,18,Toyota,https://tracinginsights.com/stats/constructors/midland
+138,Red Bull,18,Ferrari,https://tracinginsights.com/stats/constructors/red-bull
+138,Toro Rosso,18,Cosworth,https://tracinginsights.com/stats/constructors/toro-rosso
+138,Force India,18,Ferrari,https://tracinginsights.com/stats/constructors/force-india
+145,Cooper,17,Bristol,https://tracinginsights.com/stats/constructors/cooper
+145,Spirit,17,Hart,https://tracinginsights.com/stats/constructors/spirit
+145,Pacific,17,Ford Cosworth,https://tracinginsights.com/stats/constructors/pacific
+145,Arrows,17,Yamaha,https://tracinginsights.com/stats/constructors/arrows
+145,Minardi,17,Hart,https://tracinginsights.com/stats/constructors/minardi
+145,Prost,17,Mugen-Honda,https://tracinginsights.com/stats/constructors/prost
+145,Arrows,17,Supertec,https://tracinginsights.com/stats/constructors/arrows
+145,Minardi,17,Fondmetal,https://tracinginsights.com/stats/constructors/minardi
+145,Arrows,17,Asiatech,https://tracinginsights.com/stats/constructors/arrows
+145,Minardi,17,European,https://tracinginsights.com/stats/constructors/minardi
+145,Prost,17,Acer,https://tracinginsights.com/stats/constructors/prost
+145,Spyker,17,Ferrari,https://tracinginsights.com/stats/constructors/spyker
+145,Brawn GP,17,Mercedes,https://tracinginsights.com/stats/constructors/brawn
+158,Parnelli,16,Ford Cosworth,https://tracinginsights.com/stats/constructors/parnelli
+158,Benetton,16,BMW,https://tracinginsights.com/stats/constructors/benetton
+158,Williams,16,Judd,https://tracinginsights.com/stats/constructors/williams
+158,Onyx,16,Ford Cosworth,https://tracinginsights.com/stats/constructors/onyx
+158,Lotus,16,Lamborghini,https://tracinginsights.com/stats/constructors/lotus
+158,Brabham,16,Yamaha,https://tracinginsights.com/stats/constructors/brabham
+158,Dallara,16,Judd,https://tracinginsights.com/stats/constructors/dallara
+158,Leyton House,16,Ilmor,https://tracinginsights.com/stats/constructors/leyton-house
+158,Ligier,16,Lamborghini,https://tracinginsights.com/stats/constructors/ligier
+158,Minardi,16,Ferrari,https://tracinginsights.com/stats/constructors/minardi
+158,Tyrrell,16,Honda,https://tracinginsights.com/stats/constructors/tyrrell
+158,Dallara,16,Ferrari,https://tracinginsights.com/stats/constructors/dallara
+158,Jordan,16,Yamaha,https://tracinginsights.com/stats/constructors/jordan
+158,March,16,Ilmor,https://tracinginsights.com/stats/constructors/march
+158,Tyrrell,16,Ilmor,https://tracinginsights.com/stats/constructors/tyrrell
+158,Venturi,16,Lamborghini,https://tracinginsights.com/stats/constructors/venturi
+158,Larrousse,16,Lamborghini,https://tracinginsights.com/stats/constructors/larrousse
+158,Sauber,16,Sauber,https://tracinginsights.com/stats/constructors/sauber
+158,Larrousse,16,Ford Cosworth,https://tracinginsights.com/stats/constructors/larrousse
+158,Lotus,16,Mugen-Honda,https://tracinginsights.com/stats/constructors/lotus
+158,McLaren,16,Peugeot,https://tracinginsights.com/stats/constructors/mclaren
+158,Williams,16,Mecachrome,https://tracinginsights.com/stats/constructors/williams
+158,BAR,16,Supertec,https://tracinginsights.com/stats/constructors/bar
+158,Williams,16,Supertec,https://tracinginsights.com/stats/constructors/williams
+158,Minardi,16,Asiatech,https://tracinginsights.com/stats/constructors/minardi
+183,Ligier,15,Megatron,https://tracinginsights.com/stats/constructors/ligier
+183,Minardi,15,Lamborghini,https://tracinginsights.com/stats/constructors/minardi
+183,Sauber,15,Mercedes,https://tracinginsights.com/stats/constructors/sauber
+186,Simca-Gordini,14,Gordini,https://tracinginsights.com/stats/constructors/simca-gordini
+186,HWM,14,Alta,https://tracinginsights.com/stats/constructors/hwm
+186,Ligier,14,Judd,https://tracinginsights.com/stats/constructors/ligier
+186,Leyton House,14,Judd,https://tracinginsights.com/stats/constructors/leyton-house
+186,Lola,14,Ferrari,https://tracinginsights.com/stats/constructors/lola
+191,Talbot-Lago,13,Talbot-Lago,https://tracinginsights.com/stats/constructors/talbot-lago
+191,BRP,13,BRM,https://tracinginsights.com/stats/constructors/brp
+191,McLaren,13,BRM,https://tracinginsights.com/stats/constructors/mclaren
+191,Coloni,13,Ford Cosworth,https://tracinginsights.com/stats/constructors/coloni
+195,Kurtis Kraft,12,Offenhauser,https://tracinginsights.com/stats/constructors/kurtis-kraft
+195,EuroBrun,12,Ford Cosworth,https://tracinginsights.com/stats/constructors/eurobrun
+197,Cooper,11,BRM,https://tracinginsights.com/stats/constructors/cooper
+197,Arrows,11,Cosworth,https://tracinginsights.com/stats/constructors/arrows
+199,Connaught,10,Lea Francis,https://tracinginsights.com/stats/constructors/connaught
+199,Kuzma,10,Offenhauser,https://tracinginsights.com/stats/constructors/kuzma
+199,Eagle,10,Climax,https://tracinginsights.com/stats/constructors/eagle
+199,Tecno,10,Tecno,https://tracinginsights.com/stats/constructors/tecno
+199,Hill,10,Ford Cosworth,https://tracinginsights.com/stats/constructors/hill
+199,Merzario,10,Ford Cosworth,https://tracinginsights.com/stats/constructors/merzario
+199,Osella,10,Osella,https://tracinginsights.com/stats/constructors/osella
+206,Lesovsky,9,Offenhauser,https://tracinginsights.com/stats/constructors/lesovsky
+206,Watson,9,Offenhauser,https://tracinginsights.com/stats/constructors/watson
+206,March,9,Alfa Romeo,https://tracinginsights.com/stats/constructors/march
+209,BRM,8,Climax,https://tracinginsights.com/stats/constructors/brm
+209,De Tomaso,8,Ford Cosworth,https://tracinginsights.com/stats/constructors/de-tomaso
+209,Eifelland,8,Ford Cosworth,https://tracinginsights.com/stats/constructors/eifelland
+212,Connaught,7,Alta,https://tracinginsights.com/stats/constructors/connaught
+212,Phillips,7,Offenhauser,https://tracinginsights.com/stats/constructors/phillips
+214,Veritas,6,Veritas,https://tracinginsights.com/stats/constructors/veritas
+214,Stevens,6,Offenhauser,https://tracinginsights.com/stats/constructors/stevens
+214,Kurtis Kraft,6,Novi,https://tracinginsights.com/stats/constructors/kurtis-kraft
+214,A-T-S,6,ATS,https://tracinginsights.com/stats/constructors/ats
+214,Trojan,6,Ford Cosworth,https://tracinginsights.com/stats/constructors/trojan
+214,Boro,6,Ford Cosworth,https://tracinginsights.com/stats/constructors/boro
+214,Spirit,6,Honda,https://tracinginsights.com/stats/constructors/spirit
+214,Lola,6,Hart,https://tracinginsights.com/stats/constructors/lola
+214,Modena,6,Lamborghini,https://tracinginsights.com/stats/constructors/modena
+223,Alta,5,Alta,https://tracinginsights.com/stats/constructors/alta
+223,Cooper,5,Alta,https://tracinginsights.com/stats/constructors/cooper
+223,Epperly,5,Offenhauser,https://tracinginsights.com/stats/constructors/epperly
+223,Aston Martin,5,Aston Martin,https://tracinginsights.com/stats/constructors/aston-martin
+223,Pacific,5,Ilmor,https://tracinginsights.com/stats/constructors/pacific
+228,ERA,4,ERA,https://tracinginsights.com/stats/constructors/era
+228,O.S.C.A.,4,OSCA,https://tracinginsights.com/stats/constructors/osca
+228,Bromme,4,Offenhauser,https://tracinginsights.com/stats/constructors/bromme
+228,Schroeder,4,Offenhauser,https://tracinginsights.com/stats/constructors/schroeder
+228,Lancia,4,Lancia,https://tracinginsights.com/stats/constructors/lancia
+228,Trevis,4,Offenhauser,https://tracinginsights.com/stats/constructors/trevis
+228,JBW,4,Maserati,https://tracinginsights.com/stats/constructors/jbw
+228,Scirocco,4,BRM,https://tracinginsights.com/stats/constructors/scirocco
+228,McLaren,4,Alfa Romeo,https://tracinginsights.com/stats/constructors/mclaren
+228,Martini,4,Ford Cosworth,https://tracinginsights.com/stats/constructors/martini
+228,Footwork,4,Porsche,https://tracinginsights.com/stats/constructors/footwork
+239,Maserati,3,Milano,https://tracinginsights.com/stats/constructors/maserati
+239,Deidt,3,Offenhauser,https://tracinginsights.com/stats/constructors/deidt
+239,Maserati,3,Platé,https://tracinginsights.com/stats/constructors/maserati
+239,ERA,3,Bristol,https://tracinginsights.com/stats/constructors/era
+239,Frazer-Nash,3,Bristol,https://tracinginsights.com/stats/constructors/frazer-nash
+239,Pawl,3,Offenhauser,https://tracinginsights.com/stats/constructors/pawl
+239,Dunn,3,Offenhauser,https://tracinginsights.com/stats/constructors/dunn
+239,Moore,3,Offenhauser,https://tracinginsights.com/stats/constructors/moore
+239,Cooper,3,Castellotti,https://tracinginsights.com/stats/constructors/cooper
+239,Emeryson,3,Climax,https://tracinginsights.com/stats/constructors/emeryson
+239,Brabham,3,Ford,https://tracinginsights.com/stats/constructors/brabham
+239,LDS,3,Alfa Romeo,https://tracinginsights.com/stats/constructors/lds
+239,Cooper,3,Ferrari,https://tracinginsights.com/stats/constructors/cooper
+239,McLaren,3,Ford,https://tracinginsights.com/stats/constructors/mclaren
+239,Lotus,3,Pratt & Whitney,https://tracinginsights.com/stats/constructors/lotus
+239,Token,3,Ford Cosworth,https://tracinginsights.com/stats/constructors/token
+239,LEC,3,Ford Cosworth,https://tracinginsights.com/stats/constructors/lec
+239,RAM March,3,Ford Cosworth,https://tracinginsights.com/stats/constructors/ram-march
+257,Marchese,2,Offenhauser,https://tracinginsights.com/stats/constructors/marchese
+257,Maserati,2,Offenhauser,https://tracinginsights.com/stats/constructors/maserati
+257,Kurtis Kraft,2,Cummins,https://tracinginsights.com/stats/constructors/kurtis-kraft
+257,Sherman,2,Offenhauser,https://tracinginsights.com/stats/constructors/sherman
+257,Aston Butterworth,2,Butterworth,https://tracinginsights.com/stats/constructors/aston-butterworth
+257,AFM,2,BMW,https://tracinginsights.com/stats/constructors/afm
+257,Heck,2,BMW,https://tracinginsights.com/stats/constructors/heck
+257,AFM,2,Bristol,https://tracinginsights.com/stats/constructors/afm
+257,Nichels,2,Offenhauser,https://tracinginsights.com/stats/constructors/nichels
+257,Pankratz,2,Offenhauser,https://tracinginsights.com/stats/constructors/pankratz
+257,Christensen,2,Offenhauser,https://tracinginsights.com/stats/constructors/christensen
+257,Ewing,2,Offenhauser,https://tracinginsights.com/stats/constructors/ewing
+257,Scarab,2,Scarab,https://tracinginsights.com/stats/constructors/scarab
+257,De Tomaso,2,OSCA,https://tracinginsights.com/stats/constructors/de-tomaso
+257,Gilby,2,BRM,https://tracinginsights.com/stats/constructors/gilby
+257,Alfa Special,2,Alfa Romeo,https://tracinginsights.com/stats/constructors/alfa-special
+257,Lola,2,BMW,https://tracinginsights.com/stats/constructors/lola
+257,Bellasi,2,Ford Cosworth,https://tracinginsights.com/stats/constructors/bellasi
+257,Shadow,2,Matra,https://tracinginsights.com/stats/constructors/shadow
+257,Kojima,2,Ford Cosworth,https://tracinginsights.com/stats/constructors/kojima
+257,AGS,2,Motori Moderni,https://tracinginsights.com/stats/constructors/ags
+257,Zakspeed,2,Yamaha,https://tracinginsights.com/stats/constructors/zakspeed
+257,EuroBrun,2,Judd,https://tracinginsights.com/stats/constructors/eurobrun
+280,Cooper,1,JAP,https://tracinginsights.com/stats/constructors/cooper
+280,Adams,1,Offenhauser,https://tracinginsights.com/stats/constructors/adams
+280,Langley,1,Offenhauser,https://tracinginsights.com/stats/constructors/langley
+280,Olson,1,Offenhauser,https://tracinginsights.com/stats/constructors/olson
+280,Rae,1,Offenhauser,https://tracinginsights.com/stats/constructors/rae
+280,Snowberger,1,Offenhauser,https://tracinginsights.com/stats/constructors/snowberger
+280,Wetteroth,1,Offenhauser,https://tracinginsights.com/stats/constructors/wetteroth
+280,Ferrari,1,Jaguar,https://tracinginsights.com/stats/constructors/ferrari
+280,Hall,1,Offenhauser,https://tracinginsights.com/stats/constructors/hall
+280,Maserati,1,OSCA,https://tracinginsights.com/stats/constructors/maserati
+280,AFM,1,Küchen,https://tracinginsights.com/stats/constructors/afm
+280,Frazer-Nash,1,BMW,https://tracinginsights.com/stats/constructors/frazer-nash
+280,Balsa,1,BMW,https://tracinginsights.com/stats/constructors/balsa
+280,Nacke,1,BMW,https://tracinginsights.com/stats/constructors/nacke
+280,Reif,1,BMW,https://tracinginsights.com/stats/constructors/reif
+280,Del Roy,1,Offenhauser,https://tracinginsights.com/stats/constructors/del-roy
+280,Turner,1,Offenhauser,https://tracinginsights.com/stats/constructors/turner
+280,EMW,1,EMW,https://tracinginsights.com/stats/constructors/emw
+280,Greifzu,1,BMW,https://tracinginsights.com/stats/constructors/greifzu
+280,Klenk,1,BMW,https://tracinginsights.com/stats/constructors/klenk
+280,Bugatti,1,Bugatti,https://tracinginsights.com/stats/constructors/bugatti
+280,Emeryson,1,Alta,https://tracinginsights.com/stats/constructors/emeryson
+280,Elder,1,Offenhauser,https://tracinginsights.com/stats/constructors/elder
+280,Sutton,1,Offenhauser,https://tracinginsights.com/stats/constructors/sutton
+280,Cooper,1,Borgward,https://tracinginsights.com/stats/constructors/cooper
+280,Cooper,1,OSCA,https://tracinginsights.com/stats/constructors/cooper
+280,Tec-Mec,1,Maserati,https://tracinginsights.com/stats/constructors/tec-mec
+280,Meskowski,1,Offenhauser,https://tracinginsights.com/stats/constructors/meskowski
+280,Ferguson,1,Climax,https://tracinginsights.com/stats/constructors/ferguson
+280,Gilby,1,Climax,https://tracinginsights.com/stats/constructors/gilby
+280,De Tomaso,1,Alfa Romeo,https://tracinginsights.com/stats/constructors/de-tomaso
+280,JBW,1,Climax,https://tracinginsights.com/stats/constructors/jbw
+280,Lotus,1,Maserati,https://tracinginsights.com/stats/constructors/lotus
+280,ENB,1,Maserati,https://tracinginsights.com/stats/constructors/enb
+280,Cooper,1,Alfa Romeo,https://tracinginsights.com/stats/constructors/cooper
+280,Stebro,1,Ford,https://tracinginsights.com/stats/constructors/stebro
+280,Lotus,1,Ford,https://tracinginsights.com/stats/constructors/lotus
+280,Scirocco,1,Climax,https://tracinginsights.com/stats/constructors/scirocco
+280,Cooper,1,Ford,https://tracinginsights.com/stats/constructors/cooper
+280,McLaren,1,Serenissima,https://tracinginsights.com/stats/constructors/mclaren
+280,Shannon,1,Climax,https://tracinginsights.com/stats/constructors/shannon
+280,LDS,1,Climax,https://tracinginsights.com/stats/constructors/lds
+280,Cooper,1,ATS,https://tracinginsights.com/stats/constructors/cooper
+280,LDS,1,Repco,https://tracinginsights.com/stats/constructors/lds
+280,Politoys,1,Ford Cosworth,https://tracinginsights.com/stats/constructors/politoys
+280,Connew,1,Ford Cosworth,https://tracinginsights.com/stats/constructors/connew
+280,Amon,1,Ford Cosworth,https://tracinginsights.com/stats/constructors/amon
+280,Lyncar,1,Ford Cosworth,https://tracinginsights.com/stats/constructors/lyncar
+280,Rebaque,1,Ford Cosworth,https://tracinginsights.com/stats/constructors/rebaque
+280,Monteverdi,1,Ford Cosworth,https://tracinginsights.com/stats/constructors/monteverdi
+280,Andrea Moda,1,Judd,https://tracinginsights.com/stats/constructors/andrea-moda

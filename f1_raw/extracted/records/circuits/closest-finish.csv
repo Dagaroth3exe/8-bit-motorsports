@@ -1,0 +1,79 @@
+rank,name,value,context,url
+1,Monza,10,Italy 1971,https://tracinginsights.com/stats/circuits/monza
+2,Indianapolis,11,United States 2002,https://tracinginsights.com/stats/circuits/indianapolis
+3,Jerez,14,Spain 1986,https://tracinginsights.com/stats/circuits/jerez
+4,Österreichring,50,Austria 1982,https://tracinginsights.com/stats/circuits/osterreichring
+5,Reims-Gueux,100,France 1954,https://tracinginsights.com/stats/circuits/reims
+6,Montreal,174,Canada 2000,https://tracinginsights.com/stats/circuits/montreal
+7,Melbourne,179,Australia 2023,https://tracinginsights.com/stats/circuits/melbourne
+8,Spielberg,182,Austria 2002,https://tracinginsights.com/stats/circuits/spielberg
+9,Baku,196,Azerbaijan 2026,https://tracinginsights.com/stats/circuits/baku
+10,Aintree,200,Great Britain 1955,https://tracinginsights.com/stats/circuits/aintree
+11,Monaco,215,Monaco 1992,https://tracinginsights.com/stats/circuits/monaco
+11,Imola,215,San Marino 2005,https://tracinginsights.com/stats/circuits/imola
+13,Jarama,220,Spain 1981,https://tracinginsights.com/stats/circuits/jarama
+14,Zandvoort,232,Netherlands 1985,https://tracinginsights.com/stats/circuits/zandvoort
+15,Hungaroring,288,Hungary 1990,https://tracinginsights.com/stats/circuits/hungaroring
+16,Singapore,293,Singapore 2010,https://tracinginsights.com/stats/circuits/marina-bay
+17,Nürburgring,294,Europe 2002,https://tracinginsights.com/stats/circuits/nurburgring
+18,Magny-Cours,342,France 1993,https://tracinginsights.com/stats/circuits/magny-cours
+19,Suzuka,344,Japan 1991,https://tracinginsights.com/stats/circuits/suzuka
+20,Nivelles-Baulers,350,Belgium 1974,https://tracinginsights.com/stats/circuits/nivelles
+21,Anderstorp Raceway,380,Sweden 1974,https://tracinginsights.com/stats/circuits/anderstorp
+22,Bremgarten,400,Switzerland 1950,https://tracinginsights.com/stats/circuits/bremgarten
+23,Hockenheim,427,Germany 1998,https://tracinginsights.com/stats/circuits/hockenheimring
+23,Silverstone,427,Great Britain 2026,https://tracinginsights.com/stats/circuits/silverstone
+25,Yas Marina,439,Abu Dhabi 2016,https://tracinginsights.com/stats/circuits/yas-marina
+26,Kyalami,466,South Africa 1978,https://tracinginsights.com/stats/circuits/kyalami
+27,Jeddah,549,Saudi Arabia 2022,https://tracinginsights.com/stats/circuits/jeddah
+28,Interlagos,588,Brazil 2002,https://tracinginsights.com/stats/circuits/interlagos
+29,Sebring,600,United States 1959,https://tracinginsights.com/stats/circuits/sebring
+30,Estoril,603,Portugal 1994,https://tracinginsights.com/stats/circuits/estoril
+31,Barcelona,616,Spain 2016,https://tracinginsights.com/stats/circuits/catalunya
+32,Sirius,617,Russia 2017,https://tracinginsights.com/stats/circuits/sirius
+33,Las Vegas,639,Las Vegas 2026,https://tracinginsights.com/stats/circuits/las-vegas
+34,Watkins Glen,668,United States 1973,https://tracinginsights.com/stats/circuits/watkins-glen
+35,Austin,675,United States 2012,https://tracinginsights.com/stats/circuits/austin
+36,Sakhir,699,Bahrain 2018,https://tracinginsights.com/stats/circuits/bahrain
+37,Spa-Francorchamps,700,Belgium 1961,https://tracinginsights.com/stats/circuits/spa-francorchamps
+38,Shanghai,714,China 2015,https://tracinginsights.com/stats/circuits/shanghai
+39,Kuala Lumpur,732,Malaysia 2000,https://tracinginsights.com/stats/circuits/sepang
+40,Adelaide,741,Australia 1992,https://tracinginsights.com/stats/circuits/adelaide
+41,Long Beach,773,United States West 1977,https://tracinginsights.com/stats/circuits/long-beach
+42,Mexico City,799,Mexico City 2026,https://tracinginsights.com/stats/circuits/mexico-city
+43,Juan y Oscar Gálvez,979,Argentina 1997,https://tracinginsights.com/stats/circuits/buenos-aires
+44,Montjuïc,1100,Spain 1975,https://tracinginsights.com/stats/circuits/montjuic
+45,Brands Hatch,1230,Great Britain 1978,https://tracinginsights.com/stats/circuits/brands-hatch
+46,Dijon-Prenois,1550,France 1977,https://tracinginsights.com/stats/circuits/dijon
+47,Le Castellet,1590,France 1975,https://tracinginsights.com/stats/circuits/paul-ricard
+48,AVUS,1900,Germany 1959,https://tracinginsights.com/stats/circuits/avus
+49,İstanbul Park,2275,Turkey 2007,https://tracinginsights.com/stats/circuits/istanbul
+50,Valencia,2358,Europe 2009,https://tracinginsights.com/stats/circuits/valencia
+51,Jacarepaguá,2990,Brazil 1982,https://tracinginsights.com/stats/circuits/jacarepagua
+52,Miami,3264,Miami 2026,https://tracinginsights.com/stats/circuits/miami
+53,Zolder,3460,Belgium 1976,https://tracinginsights.com/stats/circuits/zolder
+54,Yeongam,4224,Korea 2013,https://tracinginsights.com/stats/circuits/yeongam
+55,Madring,4351,Spain 2026,https://tracinginsights.com/stats/circuits/madring
+56,Lusail,4833,Qatar 2023,https://tracinginsights.com/stats/circuits/lusail
+57,Mugello,4880,Tuscany 2020,https://tracinginsights.com/stats/circuits/mugello
+58,Fuji,5283,Japan 2008,https://tracinginsights.com/stats/circuits/fuji
+59,Zeltweg,6180,Austria 1964,https://tracinginsights.com/stats/circuits/zeltweg
+60,Mosport,6331,Canada 1976,https://tracinginsights.com/stats/circuits/mosport
+61,Charade,7610,France 1970,https://tracinginsights.com/stats/circuits/clermont-ferrand
+62,Detroit,7702,Detroit 1983,https://tracinginsights.com/stats/circuits/detroit
+63,New Delhi,8433,India 2011,https://tracinginsights.com/stats/circuits/buddh
+64,Phoenix,8685,United States 1990,https://tracinginsights.com/stats/circuits/phoenix
+65,Mont-Tremblant,14800,Canada 1970,https://tracinginsights.com/stats/circuits/mont-tremblant
+66,Aida,14920,Pacific 1995,https://tracinginsights.com/stats/circuits/aida
+67,Caesars Palace,20050,Caesars Palace 1981,https://tracinginsights.com/stats/circuits/caesars-palace
+68,Fair Park,22464,Dallas 1984,https://tracinginsights.com/stats/circuits/dallas
+69,Rouen-Les-Essarts,24100,France 1964,https://tracinginsights.com/stats/circuits/rouen
+70,Portimão,25592,Portugal 2020,https://tracinginsights.com/stats/circuits/portimao
+71,Prince George,29000,South Africa 1965,https://tracinginsights.com/stats/circuits/east-london
+72,Riverside,38000,United States 1960,https://tracinginsights.com/stats/circuits/riverside
+73,Bugatti,49500,France 1967,https://tracinginsights.com/stats/circuits/bugatti
+74,Pedralbes,54280,Spain 1951,https://tracinginsights.com/stats/circuits/pedralbes
+75,Boavista,57970,Portugal 1960,https://tracinginsights.com/stats/circuits/porto
+76,Donington Park,83199,Europe 1993,https://tracinginsights.com/stats/circuits/donington
+77,Ain-Diab,84700,Morocco 1958,https://tracinginsights.com/stats/circuits/ain-diab
+78,Pescara,193900,Pescara 1957,https://tracinginsights.com/stats/circuits/pescara

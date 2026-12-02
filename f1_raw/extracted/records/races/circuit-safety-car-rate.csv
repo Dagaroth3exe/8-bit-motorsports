@@ -1,0 +1,47 @@
+rank,name,value,context,url
+1,Mugello,100,1,https://tracinginsights.com/stats/circuits/mugello
+1,Jeddah,100,5,https://tracinginsights.com/stats/circuits/jeddah
+3,Singapore,76.47,13,https://tracinginsights.com/stats/circuits/marina-bay
+4,Yeongam,75,3,https://tracinginsights.com/stats/circuits/yeongam
+5,Spa-Francorchamps,62.5,20,https://tracinginsights.com/stats/circuits/spa-francorchamps
+5,Sirius,62.5,5,https://tracinginsights.com/stats/circuits/sirius
+7,Baku,60,6,https://tracinginsights.com/stats/circuits/baku
+7,Lusail,60,3,https://tracinginsights.com/stats/circuits/lusail
+7,Miami,60,3,https://tracinginsights.com/stats/circuits/miami
+10,Melbourne,58.62,17,https://tracinginsights.com/stats/circuits/melbourne
+11,Silverstone,57.14,20,https://tracinginsights.com/stats/circuits/silverstone
+12,Mexico City,54.55,6,https://tracinginsights.com/stats/circuits/mexico-city
+12,Spielberg,54.55,12,https://tracinginsights.com/stats/circuits/spielberg
+14,Montreal,51.61,16,https://tracinginsights.com/stats/circuits/montreal
+15,Interlagos,51.52,17,https://tracinginsights.com/stats/circuits/interlagos
+16,Zandvoort,50,3,https://tracinginsights.com/stats/circuits/zandvoort
+16,Juan y Oscar Gálvez,50,2,https://tracinginsights.com/stats/circuits/buenos-aires
+16,Le Castellet,50,2,https://tracinginsights.com/stats/circuits/paul-ricard
+16,Fuji,50,1,https://tracinginsights.com/stats/circuits/fuji
+16,Portimão,50,1,https://tracinginsights.com/stats/circuits/portimao
+16,Las Vegas,50,2,https://tracinginsights.com/stats/circuits/las-vegas
+22,Monaco,48.48,16,https://tracinginsights.com/stats/circuits/monaco
+23,Shanghai,47.37,9,https://tracinginsights.com/stats/circuits/shanghai
+24,Sakhir,40.91,9,https://tracinginsights.com/stats/circuits/bahrain
+25,Suzuka,40,12,https://tracinginsights.com/stats/circuits/suzuka
+25,Valencia,40,2,https://tracinginsights.com/stats/circuits/valencia
+27,Austin,35.71,5,https://tracinginsights.com/stats/circuits/austin
+28,Imola,31.58,6,https://tracinginsights.com/stats/circuits/imola
+29,Kuala Lumpur,30,6,https://tracinginsights.com/stats/circuits/sepang
+30,Monza,29.41,10,https://tracinginsights.com/stats/circuits/monza
+30,Nürburgring,29.41,5,https://tracinginsights.com/stats/circuits/nurburgring
+30,Yas Marina,29.41,5,https://tracinginsights.com/stats/circuits/yas-marina
+33,Hockenheim,28.57,6,https://tracinginsights.com/stats/circuits/hockenheimring
+34,Indianapolis,25,2,https://tracinginsights.com/stats/circuits/indianapolis
+35,İstanbul Park,22.22,2,https://tracinginsights.com/stats/circuits/istanbul
+36,Barcelona,20.59,7,https://tracinginsights.com/stats/circuits/catalunya
+37,Hungaroring,17.65,6,https://tracinginsights.com/stats/circuits/hungaroring
+38,Magny-Cours,6.25,1,https://tracinginsights.com/stats/circuits/magny-cours
+39,Kyalami,0,0,https://tracinginsights.com/stats/circuits/kyalami
+39,Estoril,0,0,https://tracinginsights.com/stats/circuits/estoril
+39,Adelaide,0,0,https://tracinginsights.com/stats/circuits/adelaide
+39,Jerez,0,0,https://tracinginsights.com/stats/circuits/jerez
+39,Donington Park,0,0,https://tracinginsights.com/stats/circuits/donington
+39,Aida,0,0,https://tracinginsights.com/stats/circuits/aida
+39,New Delhi,0,0,https://tracinginsights.com/stats/circuits/buddh
+39,Madring,0,0,https://tracinginsights.com/stats/circuits/madring

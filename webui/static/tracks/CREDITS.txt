@@ -1,0 +1,3 @@
+Circuit outlines: bacinger/f1-circuits (MIT licence)
+https://github.com/bacinger/f1-circuits
+Rebuild with: .venv/bin/python webui/build_tracks.py --refresh

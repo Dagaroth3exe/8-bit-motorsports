@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+*.safetensors
+*.bin
+outputs/
+checkpoints/
+
+# real customer data - never commit
+customer_dataset*.jsonl

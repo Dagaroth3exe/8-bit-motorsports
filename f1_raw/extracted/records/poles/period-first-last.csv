@@ -1,0 +1,77 @@
+rank,name,value,context,url,gps_between
+1,Lewis Hamilton,19,,https://tracinginsights.com/stats/drivers/lewis-hamilton,393
+2,Kimi Räikkönen,15,,https://tracinginsights.com/stats/drivers/kimi-raikkonen,283
+3,Rubens Barrichello,15,,https://tracinginsights.com/stats/drivers/rubens-barrichello,259
+4,Mario Andretti,13,,https://tracinginsights.com/stats/drivers/mario-andretti,199
+5,Alain Prost,12,,https://tracinginsights.com/stats/drivers/alain-prost,194
+6,Michael Schumacher,12,,https://tracinginsights.com/stats/drivers/michael-schumacher,208
+7,Riccardo Patrese,11,,https://tracinginsights.com/stats/drivers/riccardo-patrese,183
+8,Giancarlo Fisichella,11,,https://tracinginsights.com/stats/drivers/giancarlo-fisichella,190
+9,Sebastian Vettel,11,,https://tracinginsights.com/stats/drivers/sebastian-vettel,214
+10,Jack Brabham,10,,https://tracinginsights.com/stats/drivers/jack-brabham,105
+11,Nigel Mansell,10,,https://tracinginsights.com/stats/drivers/nigel-mansell,166
+12,Gerhard Berger,9,,https://tracinginsights.com/stats/drivers/gerhard-berger,158
+13,Carlos Reutemann,9,,https://tracinginsights.com/stats/drivers/carlos-reutemann,147
+14,Fernando Alonso,9,,https://tracinginsights.com/stats/drivers/fernando-alonso,168
+15,Ayrton Senna,9,,https://tracinginsights.com/stats/drivers/ayrton-senna,144
+16,Jenson Button,8,,https://tracinginsights.com/stats/drivers/jenson-button,152
+17,John Surtees,8,,https://tracinginsights.com/stats/drivers/john-surtees,77
+18,Felipe Massa,7,,https://tracinginsights.com/stats/drivers/felipe-massa,140
+19,Juan Manuel Fangio,7,,https://tracinginsights.com/stats/drivers/juan-manuel-fangio,62
+20,Nelson Piquet,7,,https://tracinginsights.com/stats/drivers/nelson-piquet,116
+21,Max Verstappen,7,,https://tracinginsights.com/stats/drivers/max-verstappen,160
+22,Charles Leclerc,6,,https://tracinginsights.com/stats/drivers/charles-leclerc,139
+23,David Coulthard,6,,https://tracinginsights.com/stats/drivers/david-coulthard,103
+24,Graham Hill,6,,https://tracinginsights.com/stats/drivers/graham-hill,62
+25,Stirling Moss,5,,https://tracinginsights.com/stats/drivers/stirling-moss,47
+26,Jim Clark,5,,https://tracinginsights.com/stats/drivers/jim-clark,57
+27,Ronnie Peterson,5,,https://tracinginsights.com/stats/drivers/ronnie-peterson,86
+28,Clay Regazzoni,5,,https://tracinginsights.com/stats/drivers/clay-regazzoni,69
+29,Lando Norris,5,,https://tracinginsights.com/stats/drivers/lando-norris,118
+30,Jarno Trulli,4,,https://tracinginsights.com/stats/drivers/jarno-trulli,87
+31,Jacques Laffite,4,,https://tracinginsights.com/stats/drivers/jacques-laffite,71
+32,Valtteri Bottas,4,,https://tracinginsights.com/stats/drivers/valtteri-bottas,94
+33,Nico Rosberg,4,,https://tracinginsights.com/stats/drivers/nico-rosberg,90
+34,George Russell,4,,https://tracinginsights.com/stats/drivers/george-russell,100
+35,Mark Webber,4,,https://tracinginsights.com/stats/drivers/mark-webber,82
+36,Ralf Schumacher,4,,https://tracinginsights.com/stats/drivers/ralf-schumacher,75
+37,Jackie Stewart,4,,https://tracinginsights.com/stats/drivers/jackie-stewart,54
+38,Chris Amon,4,,https://tracinginsights.com/stats/drivers/chris-amon,50
+39,Juan Pablo Montoya,4,,https://tracinginsights.com/stats/drivers/juan-pablo-montoya,71
+40,Jacky Ickx,4,,https://tracinginsights.com/stats/drivers/jacky-ickx,48
+41,Keke Rosberg,4,,https://tracinginsights.com/stats/drivers/keke-rosberg,62
+42,Niki Lauda,3,,https://tracinginsights.com/stats/drivers/niki-lauda,61
+43,René Arnoux,3,,https://tracinginsights.com/stats/drivers/rene-arnoux,57
+44,Jean-Pierre Jarier,3,,https://tracinginsights.com/stats/drivers/jean-pierre-jarier,61
+45,Nino Farina,3,,https://tracinginsights.com/stats/drivers/nino-farina,31
+46,José Froilán González,3,,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez,29
+47,Alberto Ascari,3,,https://tracinginsights.com/stats/drivers/alberto-ascari,27
+48,Damon Hill,3,,https://tracinginsights.com/stats/drivers/damon-hill,55
+49,Jean Alesi,2,,https://tracinginsights.com/stats/drivers/jean-alesi,49
+50,Jody Scheckter,2,,https://tracinginsights.com/stats/drivers/jody-scheckter,48
+51,Mika Häkkinen,2,,https://tracinginsights.com/stats/drivers/mika-hakkinen,46
+52,Jo Siffert,2,,https://tracinginsights.com/stats/drivers/jo-siffert,31
+53,Daniel Ricciardo,2,,https://tracinginsights.com/stats/drivers/daniel-ricciardo,53
+54,Heinz-Harald Frentzen,2,,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen,41
+55,Emerson Fittipaldi,2,,https://tracinginsights.com/stats/drivers/emerson-fittipaldi,36
+56,Carlos Sainz Jr.,2,,https://tracinginsights.com/stats/drivers/carlos-sainz-jr,53
+57,Didier Pironi,2,,https://tracinginsights.com/stats/drivers/didier-pironi,34
+58,Jochen Rindt,2,,https://tracinginsights.com/stats/drivers/jochen-rindt,25
+59,Gilles Villeneuve,2,,https://tracinginsights.com/stats/drivers/gilles-villeneuve,28
+60,Dan Gurney,1,,https://tracinginsights.com/stats/drivers/dan-gurney,15
+61,Elio de Angelis,1,,https://tracinginsights.com/stats/drivers/elio-de-angelis,21
+62,James Hunt,1,,https://tracinginsights.com/stats/drivers/james-hunt,29
+63,Jacques Villeneuve,1,,https://tracinginsights.com/stats/drivers/jacques-villeneuve,31
+64,Tony Brooks,1,,https://tracinginsights.com/stats/drivers/tony-brooks,14
+65,Patrick Tambay,1,,https://tracinginsights.com/stats/drivers/patrick-tambay,17
+66,John Watson,1,,https://tracinginsights.com/stats/drivers/john-watson,19
+66,Sergio Pérez,1,,https://tracinginsights.com/stats/drivers/sergio-perez,24
+68,Teo Fabi,1,,https://tracinginsights.com/stats/drivers/teo-fabi,19
+69,Alan Jones,1,,https://tracinginsights.com/stats/drivers/alan-jones,14
+70,Jean-Pierre Jabouille,0,,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille,14
+71,Michele Alboreto,0,,https://tracinginsights.com/stats/drivers/michele-alboreto,13
+72,Phil Hill,0,,https://tracinginsights.com/stats/drivers/phil-hill,6
+73,Stuart Lewis-Evans,0,,https://tracinginsights.com/stats/drivers/stuart-lewis-evans,2
+74,Oscar Piastri,0,,https://tracinginsights.com/stats/drivers/oscar-piastri,20
+75,Kimi Antonelli,0,,https://tracinginsights.com/stats/drivers/kimi-antonelli,15
+76,Mike Hawthorn,0,,https://tracinginsights.com/stats/drivers/mike-hawthorn,5
