@@ -586,51 +586,87 @@ const APP_GROUPS = [
 ];
 const groupOf = (tab) => APP_GROUPS.find(g => g.tabs.includes(tab)) || APP_GROUPS[0];
 
-// tab bar icons: bold filled glyphs (holes cut with even-odd), like SF Symbols ".fill"
-const TAB_ICONS = {
-  home: "M12 2.8 2.4 10.9c-.5.4-.2 1.2.4 1.2H5V20a1 1 0 0 0 1 1h4.2v-5.6h3.6V21H18a1 1 0 0 0 1-1v-7.9h2.2c.6 0 .9-.8.4-1.2z",
-  race: "M4.6 2.6h1.9V21.4H4.6z M7.4 3.6h12.4l-2.6 4.7 2.6 4.7H7.4z M9 5.2h2.3v2.3H9z M13.6 5.2h2.3v2.3h-2.3z M11.3 7.5h2.3v2.3h-2.3z M9 9.8h2.3v2.3H9z M13.6 9.8h2.3v2.3h-2.3z",
-  drivers: "M2.6 13.6C2.6 8.1 6.8 3.6 12.6 3.6c5.2 0 8.8 3.6 8.8 8.3v3.7c0 .9-.7 1.6-1.6 1.6h-6.4l-2.1 3.2H5.2a2.6 2.6 0 0 1-2.6-2.6z M12.2 8.3h8.2c.4 1 .6 2 .6 3v.6h-8.8a1.8 1.8 0 0 1 0-3.6z",
-  garage: "M5 10.6 6.7 6a2.2 2.2 0 0 1 2-1.4h6.6a2.2 2.2 0 0 1 2 1.4l1.7 4.6a2.3 2.3 0 0 1 2 2.3v4.2c0 .6-.5 1-1 1h-1v1.4a1.6 1.6 0 0 1-3.2 0v-1.4H8.2v1.4a1.6 1.6 0 0 1-3.2 0v-1.4H4c-.6 0-1-.4-1-1v-4.2a2.3 2.3 0 0 1 2-2.3z M7.2 10.5h9.6l-1.2-3.3a1 1 0 0 0-.9-.7H9.3a1 1 0 0 0-.9.7z M5.6 14.2a1.3 1.3 0 1 0 2.6 0 1.3 1.3 0 1 0-2.6 0z M15.8 14.2a1.3 1.3 0 1 0 2.6 0 1.3 1.3 0 1 0-2.6 0z",
-  play: "M7.6 6.6h8.8a4.6 4.6 0 0 1 4.5 3.8l1 5.6a2.7 2.7 0 0 1-4.7 2.2L14.9 15.6H9.1L6.8 18.2a2.7 2.7 0 0 1-4.7-2.2l1-5.6a4.6 4.6 0 0 1 4.5-3.8z M6.9 9.6h1.7v1.7h1.7V13H8.6v1.7H6.9V13H5.2v-1.7h1.7z M15.1 10.8a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0z M17.2 13.1a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 1 0-2.2 0z",
+// menu icons: thin outline glyphs in the style of SF Symbols
+const ICONS = {
+  home: '<path d="M4 10.4 12 4.2l8 6.2V19a1.2 1.2 0 0 1-1.2 1.2h-4.3v-5.6h-5v5.6H5.2A1.2 1.2 0 0 1 4 19z"/>',
+  calendar: '<rect x="3.8" y="5.2" width="16.4" height="15" rx="2.6"/><path d="M3.8 9.6h16.4M8 3.4v3.4M16 3.4v3.4"/>',
+  tv: '<rect x="2.8" y="4.4" width="18.4" height="12.8" rx="2.4"/><path d="M8.6 20.4h6.8"/><path d="M10.4 8.4v5.2l4.2-2.6z"/>',
+  wheel: '<circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="1.7"/><path d="M3.8 11.2c2.6-.4 4.6-.6 6.5-.6M20.2 11.2c-2.6-.4-4.6-.6-6.5-.6M12 13.7v6.7"/>',
+  star: '<path d="m12 3.7 2.5 5.1 5.7.8-4.1 4 1 5.7L12 16.6l-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>',
+  bubble: '<path d="M4 6a2.2 2.2 0 0 1 2.2-2.2h11.6A2.2 2.2 0 0 1 20 6v8.2a2.2 2.2 0 0 1-2.2 2.2H10.2l-4.4 3.6v-3.6h-.4A2.2 2.2 0 0 1 4 14.2z"/><path d="M12 7.2v4.2"/><circle class="dot" cx="12" cy="13.7" r=".7"/>',
+  palette: '<path d="M12 3.6a8.4 8.4 0 1 0 0 16.8c1.2 0 1.8-.8 1.8-1.6 0-1.4-1.4-1.6-1.4-2.8 0-1 .8-1.6 1.8-1.6h2.2a3.6 3.6 0 0 0 3.6-3.6C20 6.8 16.4 3.6 12 3.6z"/><circle class="dot" cx="7.6" cy="11.6" r="1"/><circle class="dot" cx="9.6" cy="7.6" r="1"/><circle class="dot" cx="14.4" cy="7.4" r="1"/>',
+  gauge: '<path d="M4.3 17.6a8.6 8.6 0 1 1 15.4 0"/><path d="m12 14 4.2-4.6"/><circle cx="12" cy="14.2" r="1.4"/><path d="M6.3 13.2h1.3M16.4 13.2h1.3M12 6.9v1.3"/>',
+  play: '<path d="M7.8 7.4h8.4a4.4 4.4 0 0 1 4.3 3.6l.9 5.1a2.4 2.4 0 0 1-4.2 1.9l-1.9-2.5H8.7L6.8 18a2.4 2.4 0 0 1-4.2-1.9l.9-5.1a4.4 4.4 0 0 1 4.3-3.6z"/><path d="M8.2 10.3v3M6.7 11.8h3"/><circle class="dot" cx="15.6" cy="11" r=".6"/><circle class="dot" cx="17.4" cy="12.8" r=".6"/>',
+  person: '<circle cx="12" cy="8.4" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6"/>',
+  menu: '<path d="M4 7.5h16M4 12h16M4 16.5h16"/>',
+  close: '<path d="M6 6l12 12M18 6 6 18"/>',
 };
-function lineIcon(id) {
+function icon(id, cls = "ico") {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-  svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true");
-  svg.innerHTML = `<path fill-rule="evenodd" d="${TAB_ICONS[id] || ""}"/>`;
+  svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true"); svg.setAttribute("class", cls);
+  svg.innerHTML = ICONS[id] || "";
   return svg;
 }
+const MENU = [["home", "Home", "home"], ["tracks", "Calendar & tracks", "calendar"], ["highlights", "Highlights", "tv"],
+  ["drivers", "The grid", "wheel"], ["legends", "Legends", "star"], ["moments", "Controversies", "bubble"],
+  ["liveries", "Liveries", "palette"], ["engines", "Engines", "gauge"], ["lights", "Lights out", "play"]];
 
 function setupAppMode() {
   const mq = matchMedia("(max-width: 1024px), (pointer: coarse)");
-  const apply = () => document.body.classList.toggle("app", mq.matches);
+  const apply = () => { document.body.classList.toggle("app", mq.matches); if (!mq.matches) closeAppMenu(); };
   apply(); mq.addEventListener("change", apply);
   S.lastSub = {};
-  const bar = $("#tabbar"); bar.innerHTML = "";
-  const tap = (g) => () => {
-    const cur = groupOf(S.tab || "home");
-    if (cur.id === g.id) { window.scrollTo({ top: 0, behavior: "smooth" }); return; }   // tap again: back to top
-    showTab(S.lastSub[g.id] || g.tabs[0]);
-  };
-  // a glass capsule with the main tabs, and Play in its own glass circle (like iOS 26)
-  const pill = el("div", { class: "tab-pill" }, el("span", { class: "tab-glass", "aria-hidden": "true" }));
-  APP_GROUPS.filter(g => g.id !== "play").forEach(g => pill.append(el("button", { type: "button", "data-group": g.id, onclick: tap(g) },
-    lineIcon(g.id), el("span", {}, g.label))));
-  const play = APP_GROUPS.find(g => g.id === "play");
-  bar.append(pill, el("button", { class: "tab-orb", type: "button", "data-group": "play", "aria-label": "Play: Lights out", onclick: tap(play) },
-    lineIcon("play")));
-  addEventListener("resize", () => moveTabGlass(false));
+
+  // menu button in the header (app mode only), the brand moves to the centre
+  const btn = el("button", { id: "appMenuBtn", class: "app-menu-btn", type: "button", "aria-label": "Open menu",
+                             "aria-expanded": "false", "aria-controls": "appMenu", onclick: openAppMenu }, icon("menu"));
+  $("#top").prepend(btn);
+
+  // the menu: full screen on phones, a side panel on iPads
+  const list = el("nav", { class: "am-list", "aria-label": "Sections" });
+  MENU.forEach(([tab, label, ic]) => list.append(el("button", { type: "button", class: "am-item", "data-tab": tab,
+    onclick: () => { closeAppMenu(); if (S.tab !== tab) showTab(tab); } }, icon(ic), el("span", {}, label))));
+  list.append(el("hr", { class: "am-rule" }),
+    el("button", { type: "button", class: "am-item small", onclick: () => { closeAppMenu(); openOnboarding(); } },
+      icon("person"), el("span", {}, "Change team & driver")),
+    el("a", { class: "am-item small", href: "https://www.youtube.com/@Formula1", target: "_blank", rel: "noopener" },
+      icon("tv"), el("span", {}, "F1 on YouTube ↗")));
+  const menu = el("div", { id: "appMenu", class: "app-menu", "aria-hidden": "true", onclick: (e) => { if (e.target.id === "appMenu") closeAppMenu(); } },
+    el("div", { class: "am-panel", role: "dialog", "aria-modal": "true", "aria-label": "Menu" },
+      el("div", { class: "am-head" },
+        el("button", { class: "am-close", type: "button", "aria-label": "Close menu", onclick: closeAppMenu }, icon("close")),
+        el("div", { class: "am-title" }, "8-bit F1"),
+        el("div", { class: "am-avatar", id: "amAvatar" })),
+      list));
+  document.body.append(menu);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeAppMenu(); });
+
   let ticking = false;
   addEventListener("scroll", () => {
     if (ticking) return; ticking = true;
-    requestAnimationFrame(() => {
-      document.body.classList.toggle("scrolled", scrollY > 24);
-      bar.style.setProperty("--shine", `${(scrollY * 0.12) % 360}deg`);      // the glass reflection travels as you scroll
-      ticking = false;
-    });
+    requestAnimationFrame(() => { document.body.classList.toggle("scrolled", scrollY > 24); ticking = false; });
   }, { passive: true });
   setupSheetDrag();
   updateAppChrome("home");
+}
+
+function openAppMenu() {
+  const m = $("#appMenu"); if (!m) return;
+  const d = favDriver(), av = $("#amAvatar");
+  av.innerHTML = "";
+  if (d) { const c = spriteCanvas(d, 2); c.title = "Change your team and driver"; c.onclick = () => { closeAppMenu(); openOnboarding(); }; av.append(c); }
+  $$(".am-item[data-tab]", m).forEach(b => b.classList.toggle("active", b.dataset.tab === S.tab));
+  m.classList.add("open"); m.setAttribute("aria-hidden", "false");
+  $("#appMenuBtn").setAttribute("aria-expanded", "true");
+  document.documentElement.classList.add("menu-open");
+  setTimeout(() => { const a = $(".am-item.active", m) || $(".am-close", m); a && a.focus({ preventScroll: true }); }, 50);
+  beep(520, 0.03);
+}
+function closeAppMenu() {
+  const m = $("#appMenu"); if (!m || !m.classList.contains("open")) return;
+  m.classList.remove("open"); m.setAttribute("aria-hidden", "true");
+  $("#appMenuBtn").setAttribute("aria-expanded", "false");
+  document.documentElement.classList.remove("menu-open");
 }
 
 function updateAppChrome(name) {
@@ -638,8 +674,6 @@ function updateAppChrome(name) {
   const g = groupOf(name);
   S.lastSub = S.lastSub || {}; S.lastSub[g.id] = name;
   document.body.classList.toggle("on-home", name === "home");
-  $$("#tabbar button").forEach(b => b.classList.toggle("active", b.dataset.group === g.id));
-  requestAnimationFrame(() => moveTabGlass(true));
   const sub = g.names[g.tabs.indexOf(name)] || g.label;
   $("#largeTitle").textContent = g.tabs.length > 1 ? g.label : sub;
   $("#appTitle").textContent = g.tabs.length > 1 ? sub : g.label;
@@ -647,15 +681,6 @@ function updateAppChrome(name) {
   sn.classList.toggle("hidden", g.tabs.length < 2);
   g.tabs.forEach((t, i) => sn.append(el("button", { type: "button", role: "tab", class: t === name ? "active" : "",
     "aria-selected": String(t === name), onclick: () => t !== name && showTab(t) }, g.names[i])));
-}
-
-function moveTabGlass(animate) {
-  const bar = $("#tabbar"), glass = bar && $(".tab-glass", bar), b = bar && $(".tab-pill button.active", bar);
-  if (glass) glass.style.opacity = b ? "1" : "0";
-  if (!glass || !b || !b.offsetWidth) return;
-  glass.style.transition = animate ? "" : "none";
-  glass.style.width = b.offsetWidth + "px"; glass.style.height = b.offsetHeight + "px";
-  glass.style.transform = `translate(${b.offsetLeft}px, ${b.offsetTop}px)`;
 }
 
 // pop-ups: drag the sheet down from its top to close it

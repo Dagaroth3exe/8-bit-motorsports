@@ -1100,7 +1100,7 @@ img, canvas, video, iframe { max-width: 100%; }
    body.app is set on phones, iPads and other touch screens (see setupAppMode in app.js).
    San Francisco text, frosted bars, large titles, rounded cards, carousel, bottom sheets;
    the 8-bit sprites, islands and pixel digits stay. */
-.tabbar, .app-head, .carousel, .app-title { display: none; }
+.app-head, .carousel, .app-title, .app-menu-btn, .app-menu { display: none; }
 
 body.app {
   --pixel: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Titillium Web", system-ui, sans-serif;
@@ -1126,7 +1126,7 @@ body.app .app-title { display: block; position: absolute; left: 50%; bottom: 13p
 body.app.scrolled:not(.on-home) .app-title { opacity: 1; }
 body.app.scrolled:not(.on-home) .brand { opacity: 0; transition: opacity .2s; }
 
-body.app main { padding: calc(54px + env(safe-area-inset-top)) 16px calc(96px + env(safe-area-inset-bottom)); max-width: none; }
+body.app main { padding: calc(54px + env(safe-area-inset-top)) 16px calc(40px + env(safe-area-inset-bottom)); max-width: none; }
 body.app footer { display: none; }
 
 /* large title + segmented control */
@@ -1153,26 +1153,9 @@ body.app .tile, body.app .lights-stats, body.app .statgrid, body.app .hof-col { 
 body.app .tcg::after, body.app .m-body::after, body.app .livery::after, body.app .engine::after, body.app .track-card::after,
 body.app .legend-card::after { display: none; }
 
-/* tab bar (phones: bottom) */
-body.app .tabbar { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 45;
-  padding: 6px 4px calc(4px + env(safe-area-inset-bottom)); background: rgba(18, 18, 22, .78);
-  backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-top: .5px solid rgba(255, 255, 255, .12); }
-.tabbar button { display: grid; justify-items: center; align-content: center; gap: 3px; background: none; border: 0; color: #8e8e93;
-  font: 500 10px var(--mono); padding: 3px 0; cursor: pointer; transition: color .15s; }
-.tabbar svg { width: 24px; height: 24px; }
-.tabbar button.active { color: #fff; }
-.tabbar button.active svg { color: var(--accent); }
-
-/* iPads: floating capsule at the top, like iPadOS */
+/* iPads */
 @media (min-width: 700px) {
-  body.app .tabbar { grid-template-columns: none; grid-auto-flow: column; left: 50%; right: auto; bottom: auto; transform: translateX(-50%);
-    top: calc(7px + env(safe-area-inset-top)); padding: 4px; gap: 2px; border-radius: 999px; border: .5px solid rgba(255, 255, 255, .14);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, .4); }
-  .tabbar button { grid-auto-flow: column; align-items: center; gap: 7px; padding: 7px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; }
-  .tabbar svg { width: 16px; height: 16px; }
-  .tabbar button.active { background: rgba(255, 255, 255, .16); }
   body.app header { height: calc(58px + env(safe-area-inset-top)); padding-left: 24px; padding-right: 24px; }
-  body.app .app-title { display: none; }
   body.app main { padding: calc(70px + env(safe-area-inset-top)) 24px 40px; }
   body.app .large-title { font-size: 40px; }
   body.app .subnav { max-width: 520px; }
@@ -1290,118 +1273,47 @@ body.app .foryou .panel:last-child { grid-column: auto; }
   .car-slide.hl .car-shade { background: linear-gradient(90deg, rgba(0, 0, 0, .85) 0%, rgba(0, 0, 0, .35) 55%, rgba(0, 0, 0, .1) 100%); }
 }
 
-/* ---- tab bar: Apple "liquid glass" capsule with line icons (overrides the earlier bar) */
-body.app .tabbar { left: 14px; right: 14px; bottom: calc(10px + env(safe-area-inset-bottom)); padding: 5px; gap: 0; border-radius: 32px; border: 0;
-  background: linear-gradient(180deg, rgba(255, 255, 255, .16) 0%, rgba(255, 255, 255, .05) 48%, rgba(255, 255, 255, .09) 100%), rgba(28, 28, 34, .38);
-  backdrop-filter: blur(26px) saturate(200%) brightness(1.08); -webkit-backdrop-filter: blur(26px) saturate(200%) brightness(1.08);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .42), inset 0 -1px 0 rgba(255, 255, 255, .08), inset 0 0 0 .5px rgba(255, 255, 255, .2),
-              inset 0 10px 18px -12px rgba(255, 255, 255, .25), 0 16px 40px rgba(0, 0, 0, .5), 0 2px 8px rgba(0, 0, 0, .3); }
-.tabbar::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;           /* specular edge */
-  background: linear-gradient(115deg, rgba(255, 255, 255, .22) 0%, transparent 22%, transparent 70%, rgba(255, 255, 255, .1) 100%);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; padding: 1px; }
-.tab-glass { position: absolute; left: 0; top: 0; border-radius: 26px; pointer-events: none; z-index: 0;
-  background: linear-gradient(180deg, rgba(255, 255, 255, .26), rgba(255, 255, 255, .09));
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), inset 0 0 0 .5px rgba(255, 255, 255, .25), 0 4px 14px rgba(0, 0, 0, .25);
-  transition: transform .45s cubic-bezier(.3, 1.35, .45, 1), width .35s ease; }
-.tabbar button { position: relative; z-index: 1; gap: 2px; padding: 7px 0 6px; border-radius: 26px; color: rgba(255, 255, 255, .62);
-  font: 600 10.5px var(--mono); letter-spacing: .1px; transition: color .2s; }
-.tabbar svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
-  transition: transform .3s cubic-bezier(.3, 1.4, .5, 1); }
-.tabbar button.active { color: #fff; background: none; }
-.tabbar button.active svg { color: #fff; transform: scale(1.06); }
-.tabbar button.active svg .fillable { fill: currentColor; }
-.tabbar button.active svg .cut { stroke: #2a2a30; }
-.tabbar button.active span { color: #fff; }
-.tabbar button:active svg { transform: scale(.9); }
-body.app main { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
+/* ---- app mode: Apple TV (web) style top menu */
+body.app .app-menu-btn { display: grid; place-items: center; flex: none; width: 40px; height: 40px; margin-left: -8px; padding: 0;
+  border: 0; border-radius: 50%; background: none; color: #fff; cursor: pointer; }
+body.app .app-menu-btn:active { background: rgba(255, 255, 255, .12); }
+body.app .app-menu-btn svg { width: 24px; height: 24px; }
+body.app .brand { position: absolute; left: 50%; bottom: 15px; transform: translateX(-50%); }
+body.app.scrolled:not(.on-home) .brand { opacity: 0; }
 
-@media (min-width: 700px) {      /* iPads: the same glass, floating at the top */
-  body.app .tabbar { left: 50%; right: auto; bottom: auto; top: calc(8px + env(safe-area-inset-top)); padding: 4px; border-radius: 999px; }
-  .tab-glass { border-radius: 999px; }
-  .tabbar button { padding: 8px 17px; border-radius: 999px; font-size: 14px; gap: 7px; }
-  .tabbar svg { width: 18px; height: 18px; stroke-width: 1.8; }
-  .tabbar button.active { background: none; }
-  body.app main { padding-bottom: 40px; }
+svg.ico { width: 26px; height: 26px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+svg.ico .dot { fill: currentColor; stroke: none; }
+body.app .app-menu-btn svg.ico { stroke-width: 1.8; }
+
+body.app .app-menu { display: block; position: fixed; inset: 0; z-index: 80; visibility: hidden; pointer-events: none;
+  background: rgba(0, 0, 0, 0); transition: background .3s, visibility 0s .3s; }
+body.app .app-menu.open { visibility: visible; pointer-events: auto; background: rgba(0, 0, 0, .5); transition: background .3s; }
+.am-panel { position: absolute; inset: 0; background: #000; display: flex; flex-direction: column; overflow-y: auto;
+  padding: env(safe-area-inset-top) 16px calc(24px + env(safe-area-inset-bottom));
+  opacity: 0; transform: translateY(-8px); transition: opacity .22s ease, transform .3s cubic-bezier(.32, .72, 0, 1); }
+.app-menu.open .am-panel { opacity: 1; transform: none; }
+.am-head { position: relative; display: flex; align-items: center; justify-content: space-between; height: 52px; flex: none; margin-bottom: 4px; }
+.am-close { display: grid; place-items: center; width: 40px; height: 40px; margin-left: -8px; padding: 0; border: 0; border-radius: 50%;
+  background: none; color: var(--tint); cursor: pointer; }
+.am-close:active { background: rgba(255, 255, 255, .1); }
+.am-close svg.ico { width: 24px; height: 24px; stroke-width: 2; }
+.am-title { position: absolute; left: 50%; transform: translateX(-50%); font: 600 17px var(--mono); color: #fff; white-space: nowrap; }
+.am-avatar canvas { width: 32px !important; height: 40px !important; border-radius: 50%; background: #1c1c1e; padding: 2px 4px 0; box-sizing: content-box; cursor: pointer; }
+.am-list { display: grid; gap: 2px; }
+.am-item { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 48px; padding: 0 12px; border: 0; border-radius: 10px;
+  background: none; color: #fff; font: 500 17px var(--mono); text-align: left; text-decoration: none; cursor: pointer; transition: background .15s; }
+.am-item svg.ico { color: var(--tint); }
+.am-item:hover, .am-item:active { background: #111114; }
+.am-item.active { background: #1c1c1e; font-weight: 600; }
+.am-item.small { min-height: 42px; font-size: 14px; font-weight: 400; color: #a1a1a6; }
+.am-item.small svg.ico { width: 22px; height: 22px; color: #a1a1a6; }
+.am-rule { border: 0; border-top: .5px solid rgba(255, 255, 255, .16); margin: 8px 0; }
+:root { --tint: #ff453a; }                 /* iOS system red: the accent for menu icons */
+html.menu-open, html.menu-open body { overflow: hidden; }
+
+/* iPads: the menu is a side panel over the page */
+@media (min-width: 700px) {
+  .am-panel { right: auto; width: 380px; padding-left: 20px; padding-right: 20px; transform: translateX(-24px);
+    border-right: .5px solid rgba(255, 255, 255, .12); box-shadow: 20px 0 60px rgba(0, 0, 0, .5); }
+  .app-menu.open .am-panel { transform: none; }
 }
-
-/* ---- tab bar v3: iOS 26 style, a glass capsule + a separate glass circle for Play */
-body.app .tabbar { display: flex; align-items: center; gap: 10px; left: 12px; right: 12px; padding: 0; border-radius: 0;
-  background: none; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; border: 0; pointer-events: none; }
-body.app .tabbar::after { display: none; }
-.tab-pill, .tab-orb { pointer-events: auto; position: relative;
-  background: linear-gradient(180deg, rgba(255, 255, 255, .17) 0%, rgba(255, 255, 255, .06) 55%, rgba(255, 255, 255, .1) 100%), rgba(36, 36, 44, .34);
-  backdrop-filter: blur(22px) saturate(210%) brightness(1.12); -webkit-backdrop-filter: blur(22px) saturate(210%) brightness(1.12);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .26),          /* rim */
-              inset 0 2px 1.5px -1px rgba(255, 255, 255, .7),    /* bright top edge */
-              inset 0 -2px 3px -1px rgba(255, 255, 255, .22),    /* refracted bottom edge */
-              inset 0 12px 22px -14px rgba(255, 255, 255, .35),  /* inner sheen */
-              0 14px 34px rgba(0, 0, 0, .5), 0 2px 6px rgba(0, 0, 0, .3); }
-.tab-pill { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); height: 66px; padding: 5px; border-radius: 33px; }
-.tab-orb { flex: none; width: 66px; height: 66px; border: 0; border-radius: 50%; display: grid; place-items: center; cursor: pointer;
-  color: var(--accent); transition: transform .25s cubic-bezier(.3, 1.4, .5, 1); }
-.tab-orb svg { width: 30px; height: 30px; fill: currentColor; stroke: none; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .25)); }
-.tab-orb:active { transform: scale(.92); }
-.tab-orb.active { color: #fff; background: linear-gradient(180deg, rgba(255, 70, 60, .95), rgba(200, 10, 0, .9));
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .3), inset 0 2px 1.5px -1px rgba(255, 255, 255, .8), 0 14px 34px rgba(225, 6, 0, .35), 0 2px 6px rgba(0, 0, 0, .3); }
-.tab-pill .tab-glass { border-radius: 28px; background: linear-gradient(180deg, rgba(255, 255, 255, .2), rgba(255, 255, 255, .07));
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), inset 0 0 0 .5px rgba(255, 255, 255, .2); }
-.tab-pill button { display: grid; justify-items: center; align-content: center; gap: 3px; padding: 0; height: 56px; border-radius: 28px;
-  color: rgba(255, 255, 255, .9); font: 600 12.5px var(--mono); letter-spacing: .1px; }
-.tab-pill svg { width: 27px; height: 27px; fill: currentColor; stroke: none; }
-.tab-pill button.active, .tab-pill button.active svg, .tab-pill button.active span { color: var(--accent); }
-.tab-pill button.active svg { transform: scale(1.05); }
-.tab-pill button.active svg .fillable, .tab-pill button.active svg .cut { fill: currentColor; stroke: none; }
-
-@media (min-width: 700px) {      /* iPads: the capsule + circle float at the top centre */
-  body.app .tabbar { left: 50%; right: auto; transform: translateX(-50%); top: calc(8px + env(safe-area-inset-top)); bottom: auto; gap: 8px; }
-  .tab-pill { display: flex; height: 48px; padding: 4px; border-radius: 24px; }
-  .tab-pill button { grid-auto-flow: column; height: 40px; padding: 0 16px; gap: 7px; font-size: 14px; border-radius: 20px; }
-  .tab-pill svg { width: 19px; height: 19px; }
-  .tab-pill .tab-glass { border-radius: 20px; }
-  .tab-orb { width: 48px; height: 48px; }
-  .tab-orb svg { width: 22px; height: 22px; }
-}
-body.app .tabbar .tab-orb { color: var(--accent); }
-body.app .tabbar .tab-orb.active { color: #fff; background: linear-gradient(180deg, rgba(255, 70, 60, .95), rgba(200, 10, 0, .9)); }
-
-/* ---- tab bar v4: clear, reflective "liquid glass" (overrides the frosted version above) */
-.tab-pill, .tab-orb {
-  background:
-    radial-gradient(130% 100% at 18% -10%, rgba(255, 255, 255, .30), rgba(255, 255, 255, 0) 46%),   /* top-left specular bloom */
-    radial-gradient(90% 90% at 88% 115%, rgba(255, 255, 255, .18), rgba(255, 255, 255, 0) 50%),     /* bottom-right bounce light */
-    linear-gradient(180deg, rgba(255, 255, 255, .09), rgba(255, 255, 255, .02) 50%, rgba(255, 255, 255, .07)),
-    rgba(20, 20, 26, .16);
-  backdrop-filter: blur(6px) saturate(200%) brightness(1.2) contrast(1.06);
-  -webkit-backdrop-filter: blur(6px) saturate(200%) brightness(1.2) contrast(1.06);
-  box-shadow:
-    inset 1.5px 1.5px 0 -.5px rgba(255, 255, 255, .9),       /* hard highlight, top-left edge */
-    inset -1.5px -1.5px 0 -.5px rgba(255, 255, 255, .5),     /* softer highlight, bottom-right edge */
-    inset 0 0 0 .5px rgba(255, 255, 255, .32),
-    inset 0 0 8px 1px rgba(255, 255, 255, .14),              /* glass thickness: light caught in the edge */
-    inset 0 -12px 18px -14px rgba(255, 255, 255, .3),
-    0 12px 32px rgba(0, 0, 0, .38), 0 1px 3px rgba(0, 0, 0, .3);
-}
-/* specular rim: brightness changes around the edge and travels with --shine */
-.tab-pill::before, .tab-orb::before { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; padding: 1.5px; pointer-events: none;
-  background: conic-gradient(from calc(200deg + var(--shine, 0deg)), rgba(255, 255, 255, .95), rgba(255, 255, 255, .18) 14%,
-    rgba(255, 255, 255, .04) 32%, rgba(255, 255, 255, .55) 50%, rgba(255, 255, 255, .06) 66%, rgba(255, 255, 255, .2) 86%, rgba(255, 255, 255, .95));
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
-/* glossy streak across the top */
-.tab-pill::after, .tab-orb::after { content: ""; position: absolute; z-index: 0; left: 7%; right: 7%; top: 3px; height: 42%; border-radius: 999px;
-  pointer-events: none; background: linear-gradient(180deg, rgba(255, 255, 255, .24), rgba(255, 255, 255, .03) 80%, rgba(255, 255, 255, 0)); }
-.tab-orb::after { left: 16%; right: 16%; height: 40%; }
-.tab-orb svg { position: relative; z-index: 1; }
-/* the active tab: a small glass bead inside the capsule */
-.tab-pill .tab-glass {
-  background: radial-gradient(120% 100% at 30% 0%, rgba(255, 255, 255, .32), rgba(255, 255, 255, .06) 60%), rgba(255, 255, 255, .05);
-  box-shadow: inset 1px 1px 0 -.3px rgba(255, 255, 255, .85), inset -1px -1px 0 -.3px rgba(255, 255, 255, .4),
-              inset 0 0 6px rgba(255, 255, 255, .15), 0 4px 12px rgba(0, 0, 0, .25); }
-/* keep icons and labels readable over busy content */
-.tab-pill button, .tab-orb { text-shadow: 0 1px 2px rgba(0, 0, 0, .45); }
-.tab-pill svg, .tab-orb svg { filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, .4)); }
-/* Play in red glass when active */
-body.app .tabbar .tab-orb.active {
-  background: radial-gradient(130% 100% at 22% -5%, rgba(255, 255, 255, .45), rgba(255, 255, 255, 0) 50%),
-              linear-gradient(180deg, rgba(255, 60, 45, .82), rgba(200, 10, 0, .72));
-  box-shadow: inset 1.5px 1.5px 0 -.5px rgba(255, 255, 255, .9), inset -1.5px -1.5px 0 -.5px rgba(255, 255, 255, .45),
-              inset 0 0 8px 1px rgba(255, 255, 255, .2), 0 12px 30px rgba(225, 6, 0, .4), 0 1px 3px rgba(0, 0, 0, .3); }
