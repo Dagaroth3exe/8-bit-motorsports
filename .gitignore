@@ -9,3 +9,5 @@ checkpoints/
 
 # real customer data - never commit
 customer_dataset*.jsonl
+.vercel
+.env*
