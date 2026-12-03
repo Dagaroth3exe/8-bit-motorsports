@@ -778,7 +778,9 @@ function teamSlug(name) {
 function teamBadge(team, size = 28) {
   const wrap = document.createElement("span");
   wrap.className = "badge";
-  wrap.style.width = wrap.style.height = size + "px";
+  wrap.style.setProperty("--badge-size", size + "px");
+  const slug = teamSlug(team);
+  wrap.dataset.team = slug;
   const [c1, c2] = teamColors(team);
   const fallback = () => {
     wrap.innerHTML = "";
@@ -800,11 +802,10 @@ function teamBadge(team, size = 28) {
     img.alt = team;
     img.onload = () => {
       wrap.innerHTML = ""; wrap.appendChild(img); wrap.classList.add("logo");
-      img.style.maxWidth = Math.round(size * 2.6) + "px";
     };
     img.onerror = fallback;
     fallback();
-    img.src = `logos/${teamSlug(team)}.png`;
+    img.src = `logos/${slug}.png?v=smooth`;
   } else fallback();
   return wrap;
 }

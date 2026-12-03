@@ -4,11 +4,8 @@ For each logo:
   - optional crop (e.g. just the Ferrari shield out of the Ferrari/HP artwork)
   - background removal by flood fill from the image border (so white/red *inside*
     a logo survives), with soft alpha on the anti-aliased edge
-  - optional recolour of white parts (white text would vanish on the light UI)
-  - trim to content
-  - 8-bit it: shrink onto a small pixel grid ("cells" = pixels on the long side),
-    hard alpha, reduce to a few colours, scale back up with nearest neighbour
-  - save as <team-slug>.png
+  - trim to content and resize with antialiasing when needed
+  - save as <team-slug>.png, preserving the original colours
 
 Usage:
     .venv/bin/python webui/process_logos.py
@@ -26,22 +23,18 @@ DST = os.path.join(ROOT, "webui", "static", "logos")
 # output slug -> source file + processing options
 LOGOS = {
     "ferrari": {"file": "67587a0c4e5f24001074a2ca-scuderia-ferrari-cadillac-2026-news.avif",
-                "crop": (0.20, 0.22, 0.42, 0.78), "remove_bg": True, "cells": 30, "colors": 6},   # shield only
-    # few orange pixels in the source, so give the brand colours explicitly
-    "mclaren": {"file": "McLaren_Racing_primary_logo_new.webp", "cells": 84,
-                "palette": [(17, 17, 17), (255, 128, 0)]},
-    "mercedes": {"file": "Mercedes-AMG_Petronas_Formula_One_Team_Logo_(2026).webp", "cells": 48, "colors": 3},
-    "williams": {"file": "Williams_F1_logo_2026.png", "cells": 64, "colors": 2},
-    "alpine": {"file": "alpine-f1-team-logo-png_seeklogo-403886.png", "cells": 44, "colors": 2},
-    "audi": {"file": "images (1).png", "remove_bg": True, "cells": 52, "colors": 2},
-    "aston-martin": {"file": "images (2).png", "remove_bg": True, "clear_bg_everywhere": True, "white_to": (0, 111, 98), "cells": 60, "colors": 2},
-    "red-bull": {"file": "red-bull-oracle.png", "remove_bg": True, "clear_bg_everywhere": True, "white_to": (30, 42, 90), "cells": 72,
-                 "palette": [(30, 42, 90), (219, 10, 64), (255, 201, 6), (150, 154, 168)]},
-    "haas": {"file": "images (4).png", "remove_bg": True, "cells": 32, "colors": 3},
-    "racing-bulls": {"file": "f1_2026_rbu_logo.png", "cells": 76,
-                     "palette": [(24, 52, 200), (245, 245, 250)]},
-    "cadillac": {"file": "images.png", "remove_bg": True, "cells": 64, "colors": 2},
-    "f1": {"file": "f1-logo-png-red-large-900x231.png", "cells": 56, "colors": 2},             # app brand mark
+                "crop": (0.20, 0.22, 0.42, 0.78), "remove_bg": True},   # shield only
+    "mclaren": {"file": "McLaren_Racing_primary_logo_new.webp"},
+    "mercedes": {"file": "Mercedes-AMG_Petronas_Formula_One_Team_Logo_(2026).webp"},
+    "williams": {"file": "Williams_F1_logo_2026.png"},
+    "alpine": {"file": "alpine-f1-team-logo-png_seeklogo-403886.png"},
+    "audi": {"file": "audi-revolut-f1-team.png", "remove_bg": True},
+    "aston-martin": {"file": "images (2).png", "remove_bg": True, "clear_bg_everywhere": True},
+    "red-bull": {"file": "red-bull-oracle.png", "remove_bg": True, "clear_bg_everywhere": True},
+    "haas": {"file": "images (4).png", "remove_bg": True},
+    "racing-bulls": {"file": "f1_2026_rbu_logo.png"},
+    "cadillac": {"file": "cadillac-black-on-white.png"},
+    "motogp": {"file": "motogp-logo.png", "recolor": "#FFFFFF"},   # already transparent; black ink -> white for the dark UI
 }
 
 
@@ -108,12 +101,13 @@ def remove_background(im, tol=48, soft=40):
     return Image.fromarray(a.astype(np.uint8), "RGBA")
 
 
-def recolor_white(im, color, thresh=200):
-    a = np.array(im).astype(np.int32)
-    rgb = a[..., :3]
-    light = (rgb.min(-1) > thresh) & (a[..., 3] > 0)
-    a[light, 0], a[light, 1], a[light, 2] = color
-    return Image.fromarray(a.astype(np.uint8), "RGBA")
+def recolor(im, hex_colour):
+    """Repaint every (semi-)opaque pixel a single flat colour, keeping their alpha -
+    for a single-colour logo that needs to switch, e.g. black ink for a dark background."""
+    r, g, b = (int(hex_colour.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
+    a = np.array(im)
+    a[..., 0] = r; a[..., 1] = g; a[..., 2] = b
+    return Image.fromarray(a, "RGBA")
 
 
 def trim(im, pad=4, max_side=512):
@@ -122,49 +116,6 @@ def trim(im, pad=4, max_side=512):
         im = im.crop((max(0, bbox[0] - pad), max(0, bbox[1] - pad), min(im.width, bbox[2] + pad), min(im.height, bbox[3] + pad)))
     im.thumbnail((max_side, max_side), Image.LANCZOS)
     return im
-
-
-def brand_palette(im, colors):
-    """The logo's real colours: quantize only its fully opaque pixels."""
-    a = np.array(im)
-    solid = a[a[..., 3] > 230][:, :3]
-    if len(solid) == 0:
-        return np.array([[0, 0, 0]])
-    if len(solid) > 200000:
-        solid = solid[np.random.default_rng(0).choice(len(solid), 200000, replace=False)]
-    strip = Image.fromarray(solid.reshape(1, -1, 3), "RGB")
-    q = strip.quantize(colors=colors, method=Image.Quantize.MEDIANCUT)
-    pal = np.array(q.getpalette()[:colors * 3]).reshape(-1, 3)
-    used = np.unique(np.array(q))
-    return pal[used]
-
-
-def pixelate(im, cells=48, colors=4, alpha_cut=110, out_long=480, palette=None):
-    """Redraw the logo on a coarse grid: box-average down (keeps shapes), hard
-    alpha, snap every pixel to the logo's real colours, then nearest-neighbour back
-    up so pixels stay square."""
-    pal = np.array(palette) if palette else brand_palette(im, colors)
-    w, h = im.size
-    scale = cells / max(w, h)
-    sw, sh = max(1, round(w * scale)), max(1, round(h * scale))
-    a = np.array(im).astype(np.float32)
-    a[..., :3] *= a[..., 3:4] / 255.0            # premultiply: no fringe bleed
-    sa = np.array(Image.fromarray(a.astype(np.uint8), "RGBA").resize((sw, sh), Image.BOX)).astype(np.float32)
-    alpha = sa[..., 3]
-    opaque = alpha >= alpha_cut
-    rgb = np.zeros_like(sa[..., :3])
-    rgb[opaque] = np.clip(sa[..., :3][opaque] * 255.0 / alpha[opaque][:, None], 0, 255)
-    # colour distance + a penalty for saturation mismatch, so a grey anti-aliased
-    # edge never snaps to a vivid brand colour (and vice versa)
-    chroma = lambda c: c.max(-1) - c.min(-1)
-    d = ((rgb[:, :, None, :] - pal[None, None, :, :]) ** 2).sum(-1)
-    d += 2.0 * (chroma(rgb)[:, :, None] - chroma(pal.astype(np.float32))[None, None, :]) ** 2
-    snapped = pal[d.argmin(-1)]
-    out = np.zeros((sh, sw, 4), np.uint8)
-    out[..., :3] = snapped
-    out[..., 3] = np.where(opaque, 255, 0)
-    k = max(1, out_long // max(sw, sh))
-    return Image.fromarray(out, "RGBA").resize((sw * k, sh * k), Image.NEAREST)
 
 
 def main():
@@ -183,10 +134,9 @@ def main():
             im = remove_background(im)
             if opt.get("clear_bg_everywhere"):
                 im = clear_colour(im, bg)
-        if "white_to" in opt:
-            im = recolor_white(im, opt["white_to"])
-        im = trim(im, pad=0, max_side=1024)
-        im = pixelate(im, opt.get("cells", 48), opt.get("colors", 4), palette=opt.get("palette"))
+        if opt.get("recolor"):
+            im = recolor(im, opt["recolor"])
+        im = trim(im, pad=1, max_side=512)
         out = os.path.join(DST, f"{slug}.png")
         im.save(out, optimize=True)
         print(f"  {slug:13} <- {opt['file'][:50]:50} {im.size}")

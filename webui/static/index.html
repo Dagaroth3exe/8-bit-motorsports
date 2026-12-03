@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" href="icons/icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <title>8-bit F1 World</title>
+  <title>8bit Motorsports</title>
   <script>
     // YouTube refuses to play embedded videos on pages opened by IP address ("This video is
     // unavailable"), so move 127.0.0.1 to localhost, carrying the chosen driver across.
@@ -33,7 +33,11 @@
 <body>
   <div class="sheet">
     <header id="top">
-      <div class="brand"><span class="mark">8-BIT</span><img class="f1mark" src="logos/f1.png" alt="F1">WORLD.</div>
+      <button class="brand" type="button" id="brandHome"><span class="mark">8-BIT</span>MOTORSPORTS.</button>
+      <div class="seg sport-switch" id="sportSwitch">
+        <button class="active" data-sport="f1" aria-label="Formula 1"><img class="f1mark sport-logo" src="logos/f1.png" alt="F1"></button>
+        <button data-sport="motogp" aria-label="MotoGP"><img class="f1mark sport-logo" src="logos/motogp.png" alt="MotoGP"></button>
+      </div>
       <div id="appTitle" class="app-title" aria-hidden="true"></div>
       <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="tabs">Menu <span>▾</span></button>
       <nav id="tabs" class="mainnav" aria-label="Sections">
@@ -53,6 +57,7 @@
             <button data-tab="moments"><b>Controversies</b><small>The moments that split the paddock</small></button>
           </div>
         </div>
+        <button class="nav-item" data-tab="teams">Teams</button>
         <div class="nav-group" data-tabs="liveries engines">
           <button class="nav-item nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">Garage <span class="chev"></span></button>
           <div class="nav-menu">
@@ -60,6 +65,8 @@
             <button data-tab="engines"><b>Engines</b><small>Hear V8s, V10s, turbos and more</small></button>
           </div>
         </div>
+        <button class="nav-item" data-tab="movies">Movies</button>
+        <button class="nav-item" data-tab="learn" hidden>Learn F1</button>
         <button class="nav-item" data-tab="lights">Play <span class="nav-tag">Lights out</span></button>
       </nav>
       <div id="favBox"></div>
@@ -72,6 +79,21 @@
       <section id="tab-home" class="tab active">
         <div id="homeCarousel" class="carousel" aria-roledescription="carousel"></div>
         <div class="hero" id="homeHero"></div>
+        <div class="trackside">
+          <section class="panel track-weather" aria-labelledby="weatherTitle">
+            <div class="weather-place">
+              <h2 id="weatherTitle" class="panel-title">Track weather</h2>
+              <p id="weatherVenue"></p>
+            </div>
+            <div id="weatherConditions" class="weather-conditions" role="status">
+              <p class="small">Loading track weather…</p>
+            </div>
+          </section>
+          <section id="raceTyrePanel" class="panel race-tyres" aria-labelledby="raceTyreTitle" hidden>
+            <h2 id="raceTyreTitle" class="panel-title">Race-start tyre pick</h2>
+            <div id="raceTyreForecast" role="status"></div>
+          </section>
+        </div>
         <div class="foryou">
           <div class="panel driver-panel hero-right" id="showcase"></div>
           <div class="panel dash-last" id="dashLast"></div>
@@ -108,6 +130,15 @@
         </div>
         <div id="trackGrid" class="grid track-grid"></div>
         <p class="small" style="margin-top:18px">Circuit outlines: bacinger/f1-circuits (MIT). Calendar: Jolpica F1 API. Landmarks are hand-drawn and approximately placed.</p>
+      </section>
+
+      <!-- LEARN F1: a beginner's guide -->
+      <section id="tab-learn" class="tab">
+        <div class="page-head">
+          <h1 class="headline sm">Learn F1</h1>
+          <p class="lede">New to Formula 1? Start with the basics, then pick a topic whenever something on race day makes you curious.</p>
+        </div>
+        <div id="learnBody" class="learn-body"></div>
       </section>
 
       <!-- LIVE: timing, cars on the island, race control (OpenF1) -->
@@ -152,6 +183,14 @@
         <button id="driverMore" class="btn wide hidden">Load more</button>
       </section>
 
+      <section id="tab-teams" class="tab teams-page" aria-label="Teams">
+        <div class="page-head team-page-head">
+          <h1 class="headline sm">TEAMS.</h1>
+          <label class="team-select-label">Team <select id="teamSelect"></select></label>
+        </div>
+        <div id="teamProfile"></div>
+      </section>
+
       <!-- LEGENDS -->
       <section id="tab-legends" class="tab">
         <div class="page-head">
@@ -191,6 +230,21 @@
         <div id="engines" class="grid engines"></div>
       </section>
 
+      <!-- MOVIES -->
+      <section id="tab-movies" class="tab">
+        <div class="page-head">
+          <h1 class="headline sm">RACING AT THE MOVIES.</h1>
+          <p class="lede">Films and documentaries about motor racing, worth watching whenever there isn't a real race on.</p>
+        </div>
+        <div class="toolbar">
+          <div class="seg" id="movieFilter">
+            <button data-f="all" class="active">All</button>
+          </div>
+          <span id="movieCount" class="count"></span>
+        </div>
+        <div id="movies" class="grid liveries"></div>
+      </section>
+
       <!-- LIGHTS OUT -->
       <section id="tab-lights" class="tab">
         <div id="lightsGame" class="lights-game">
@@ -211,6 +265,15 @@
           </div>
         </div>
       </section>
+
+      <!-- MOTOGP (placeholder until there's real data for it) -->
+      <section id="tab-motogpsoon" class="tab motogp-soon">
+        <div id="motogpTicker" class="motogp-ticker" aria-hidden="true"></div>
+        <div class="motogp-soon-card">
+          <img class="motogp-logo" src="logos/motogp.png" alt="MotoGP">
+          <h1 class="headline">COMING SOON.</h1>
+        </div>
+      </section>
     </main>
 
     <footer>
@@ -227,10 +290,12 @@
     </div>
   </div>
 
-  <script src="curated.js"></script>
+  <script src="curated.js?v=legend-videos"></script>
   <script src="sprites.js"></script>
   <script src="tracks.js"></script>
   <script src="audio.js"></script>
+  <script src="learn.js"></script>
+  <script src="teams.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

@@ -24,11 +24,13 @@ const S = {
   fav: store.get("f1w.fav", null),
   session: store.get("f1w.session", null) || Math.random().toString(36).slice(2),
   filter: "grid", shown: 30,
+  sport: store.get("f1w.sport", "f1"), lastF1Tab: store.get("f1w.lastTab", "home"),
 };
 store.set("f1w.session", S.session);
 const params = new URLSearchParams(location.search);
 const ASK_ENABLED = false;
 const LIVE_ENABLED = false;  // the Live & replays page (OpenF1 / F1 live timing); hidden for now   // the Ask chat (needs the model); the home page is a dashboard without it
+const LEARN_ENABLED = false;  // Learn F1 is hidden for now.
 
 const norm = (t) => (t || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const fmt = (v) => (typeof v === "number" && !Number.isInteger(v)) ? v.toFixed(1).replace(/\.0$/, "") : String(v);
@@ -143,6 +145,7 @@ function closeMobileNav() {
   const t = $("#navToggle"); if (t) t.setAttribute("aria-expanded", "false");
 }
 function setupTabs() {
+  $("#tabs [data-tab='learn']").hidden = !LEARN_ENABLED;
   $$("#tabs [data-tab]").forEach(b => b.addEventListener("click", () => { showTab(b.dataset.tab); closeMenus(); closeMobileNav(); }));
   $$(".nav-trigger").forEach(t => t.addEventListener("click", (e) => {     // click/tap opens a menu; hover does too on desktop
     e.stopPropagation();
@@ -159,7 +162,38 @@ function setupTabs() {
     $("#navToggle").setAttribute("aria-expanded", String(open));
   });
 }
+
+// F1 / MotoGP switch. MotoGP has no data yet, so it's just a placeholder page -
+// picking it hides the F1 nav (nothing in it applies) and shows that page instead.
+function setupSportSwitch() {
+  $$("[data-sport]").forEach(b => b.addEventListener("click", () => setSport(b.dataset.sport)));
+  $("#brandHome").addEventListener("click", () => {
+    S.lastF1Tab = "home";
+    if (S.sport !== "f1") setSport("f1"); else showTab("home");
+  });
+}
+// Bottom-of-screen news ticker behind the MotoGP "coming soon" card: the logo and a
+// headline, repeated and scrolling right to left, built once and looped with CSS.
+function setupMotoGPTicker() {
+  const box = $("#motogpTicker");
+  const headline = "MARC MÁRQUEZ WINS THE 2026 MOTOGP WORLD CHAMPIONSHIP — HIS 8TH PREMIER-CLASS TITLE, EQUALLING AGOSTINI'S RECORD";
+  const item = () => [el("img", { src: "logos/motogp.png", alt: "" }), el("b", {}, headline)];
+  const half = el("div", { class: "motogp-ticker-half" }, item(), item(), item(), item());
+  const track = el("div", { class: "motogp-ticker-track" }, half, half.cloneNode(true));  // 2nd half is an exact
+  box.replaceChildren(track);                                                             // copy, so the loop has no seam
+}
+function setSport(sport) {
+  S.sport = sport;
+  store.set("f1w.sport", sport);
+  $$("#sportSwitch button").forEach(b => b.classList.toggle("active", b.dataset.sport === sport));
+  document.body.classList.toggle("on-motogp", sport === "motogp");
+  if (sport === "motogp") showTab("motogpsoon");
+  else showTab(S.lastF1Tab || "home");
+  beep(sport === "motogp" ? 440 : 660);
+}
 function showTab(name) {
+  if (name === "learn" && !LEARN_ENABLED) name = "home";
+  if (name !== "motogpsoon") { S.lastF1Tab = name; store.set("f1w.lastTab", name); }
   window.scrollTo({ top: 0 });
   $$("#tabs [data-tab]").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
   $$(".nav-group").forEach(g => g.classList.toggle("active", g.dataset.tabs.split(" ").includes(name)));
@@ -171,7 +205,10 @@ function showTab(name) {
   if (name !== "highlights") stopOtherVideos(null);
   if (name === "tracks" && !S.trackGridDrawn) { S.trackGridDrawn = true; renderTrackGrid(); }
   if (name === "live" && LIVE_ENABLED) startLive(); else stopLive();
+  if (name === "learn") renderLearn();
   updateAppChrome(name);
+  if (name === "teams") openTeamPage();
+  if (name === "home") refreshTrackWeather();
   beep(660);
 }
 
@@ -536,8 +573,12 @@ const APP_GROUPS = [
   LIVE_ENABLED ? { id: "race", label: "Race", tabs: ["tracks", "highlights", "live"], names: ["Calendar", "Highlights", "Live"] }
                : { id: "race", label: "Race", tabs: ["tracks", "highlights"], names: ["Calendar", "Highlights"] },
   { id: "drivers", label: "Drivers", tabs: ["drivers", "legends", "moments"], names: ["The grid", "Legends", "Controversies"] },
+  { id: "teams", label: "Teams", tabs: ["teams"], names: ["Teams"] },
   { id: "garage", label: "Garage", tabs: ["liveries", "engines"], names: ["Liveries", "Engines"] },
+  { id: "movies", label: "Movies", tabs: ["movies"], names: ["Movies"] },
+  ...(LEARN_ENABLED ? [{ id: "learn", label: "Learn F1", tabs: ["learn"], names: ["Learn F1"] }] : []),
   { id: "play", label: "Play", tabs: ["lights"], names: ["Lights out"] },
+  { id: "motogpsoon", label: "MotoGP", tabs: ["motogpsoon"], names: ["MotoGP"] },
 ];
 const groupOf = (tab) => APP_GROUPS.find(g => g.tabs.includes(tab)) || APP_GROUPS[0];
 
@@ -546,6 +587,7 @@ const ICONS = {
   home: '<path d="M4 10.4 12 4.2l8 6.2V19a1.2 1.2 0 0 1-1.2 1.2h-4.3v-5.6h-5v5.6H5.2A1.2 1.2 0 0 1 4 19z"/>',
   calendar: '<rect x="3.8" y="5.2" width="16.4" height="15" rx="2.6"/><path d="M3.8 9.6h16.4M8 3.4v3.4M16 3.4v3.4"/>',
   tv: '<rect x="2.8" y="4.4" width="18.4" height="12.8" rx="2.4"/><path d="M8.6 20.4h6.8"/><path d="M10.4 8.4v5.2l4.2-2.6z"/>',
+  book: '<path d="M12 6.4C10 5 7.6 4.6 4.2 4.8v13.4c3.4-.2 5.8.2 7.8 1.6 2-1.4 4.4-1.8 7.8-1.6V4.8c-3.4-.2-5.8.2-7.8 1.6z"/><path d="M12 6.4v13.4"/>',
   live: '<circle cx="12" cy="12" r="2.2"/><path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 5.3a9.5 9.5 0 0 0 0 13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/>',
   wheel: '<circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="1.7"/><path d="M3.8 11.2c2.6-.4 4.6-.6 6.5-.6M20.2 11.2c-2.6-.4-4.6-.6-6.5-.6M12 13.7v6.7"/>',
   star: '<path d="m12 3.7 2.5 5.1 5.7.8-4.1 4 1 5.7L12 16.6l-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>',
@@ -554,6 +596,7 @@ const ICONS = {
   gauge: '<path d="M4.3 17.6a8.6 8.6 0 1 1 15.4 0"/><path d="m12 14 4.2-4.6"/><circle cx="12" cy="14.2" r="1.4"/><path d="M6.3 13.2h1.3M16.4 13.2h1.3M12 6.9v1.3"/>',
   play: '<path d="M7.8 7.4h8.4a4.4 4.4 0 0 1 4.3 3.6l.9 5.1a2.4 2.4 0 0 1-4.2 1.9l-1.9-2.5H8.7L6.8 18a2.4 2.4 0 0 1-4.2-1.9l.9-5.1a4.4 4.4 0 0 1 4.3-3.6z"/><path d="M8.2 10.3v3M6.7 11.8h3"/><circle class="dot" cx="15.6" cy="11" r=".6"/><circle class="dot" cx="17.4" cy="12.8" r=".6"/>',
   person: '<circle cx="12" cy="8.4" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6"/>',
+  film: '<rect x="3.4" y="5.6" width="17.2" height="12.8" rx="1.8"/><path d="M3.4 9h17.2M7.6 5.6V9M12.4 5.6V9M17.2 5.6V9"/>',
   menu: '<path d="M4 7.5h16M4 12h16M4 16.5h16"/>',
   close: '<path d="M6 6l12 12M18 6 6 18"/>',
 };
@@ -565,8 +608,11 @@ function icon(id, cls = "ico") {
 }
 const MENU = [["home", "Home", "home"], ["tracks", "Calendar & tracks", "calendar"], ["highlights", "Highlights", "tv"],
   ...(LIVE_ENABLED ? [["live", "Live & replays", "live"]] : []),
-  ["drivers", "The grid", "wheel"], ["legends", "Legends", "star"], ["moments", "Controversies", "bubble"],
-  ["liveries", "Liveries", "palette"], ["engines", "Engines", "gauge"], ["lights", "Lights out", "play"]];
+  ["drivers", "The grid", "wheel"], ["legends", "Legends", "star"], ["moments", "Controversies", "bubble"], ["teams", "Teams", "person"],
+  ["liveries", "Liveries", "palette"], ["engines", "Engines", "gauge"],
+  ["movies", "Movies", "film"],
+  ...(LEARN_ENABLED ? [["learn", "Learn F1", "book"]] : []),
+  ["lights", "Lights out", "play"]];
 
 function setupAppMode() {
   const mq = matchMedia("(max-width: 1024px), (pointer: coarse)");
@@ -631,6 +677,7 @@ function updateAppChrome(name) {
   const g = groupOf(name);
   S.lastSub = S.lastSub || {}; S.lastSub[g.id] = name;
   document.body.classList.toggle("on-home", name === "home");
+  document.body.classList.toggle("on-teams", name === "teams");
   const sub = g.names[g.tabs.indexOf(name)] || g.label;
   $("#largeTitle").textContent = g.tabs.length > 1 ? g.label : sub;
   $("#appTitle").textContent = g.tabs.length > 1 ? sub : g.label;
@@ -662,6 +709,13 @@ function setupSheetDrag() {
 }
 
 // Home: featured carousel (next race, latest highlights, your driver, the leader)
+function raceWatchLinks() {
+  return el("div", { class: "race-watch-links", role: "group", "aria-label": "Watch Formula 1" },
+    [["FanCode", "https://www.fancode.com/formula1"], ["F1 TV", "https://f1tv.formula1.com/"]].map(([name, href]) =>
+      el("a", { href, target: "_blank", rel: "noopener", "aria-label": `Watch on ${name} (opens in a new tab)` },
+        name, el("span", { "aria-hidden": "true" }, "↗"))));
+}
+
 function renderCarousel(next, last, races) {
   const box = $("#homeCarousel"); if (!box) return;
   box.innerHTML = ""; clearInterval(S.carTimer); clearInterval(S.carCd);
@@ -672,7 +726,7 @@ function renderCarousel(next, last, races) {
     const circ = circuitById(feat.circuit_id);
     const cd = el("div", { class: "car-cd" }, next ? countdownText(next.start) : `Winner: ${feat.winner}`);
     if (next) S.carCd = setInterval(() => { cd.textContent = countdownText(next.start); }, 1000);
-    slides.push(el("div", { class: "car-slide" },
+    slides.push(el("div", { class: next ? "car-slide with-watch" : "car-slide" },
       el("div", { class: "car-bg" }, trackMapCanvas(feat.circuit_id, 150, 100, 4)),
       el("div", { class: "car-shade" }),
       el("div", { class: "car-copy" },
@@ -680,6 +734,7 @@ function renderCarousel(next, last, races) {
         el("h2", { class: "car-title" }, feat.name),
         el("div", { class: "car-sub" }, `${feat.circuit_name} · ${fmtLocal(feat.start, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}`),
         cd,
+        next ? raceWatchLinks() : null,
         el("div", { class: "car-btns" },
           el("button", { class: "car-btn", type: "button", onclick: () => showTab("tracks") }, "Race weekend"),
           circ ? el("button", { class: "car-btn ghost", type: "button", onclick: () => openCircuit(circ) }, "Circuit") : null))));
@@ -820,6 +875,7 @@ function renderHero(next, last, races) {
       el("p", { class: "hero-meta" }, `${feat.circuit_name} · ${feat.locality}, ${feat.country}`, el("br"),
          fmtLocal(feat.start, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })),
       status,
+      next ? raceWatchLinks() : null,
       el("div", { class: "hero-btns" },
         latestVid ? el("button", { class: "btn-play", type: "button", onclick: () => playHighlight(latestVid) },
           el("i", { class: "tri" }), `Watch ${shortGP(latestVid.name)} highlights ↗`) : null,
@@ -827,6 +883,168 @@ function renderHero(next, last, races) {
           sessionOnNow() ? "● Live timing" : "Replay last race") : null,
         el("button", { class: "btn-sec", type: "button", onclick: () => showTab("tracks") }, "Race weekend"),
         circ ? el("button", { class: "btn-sec", type: "button", onclick: () => openCircuit(circ) }, "Circuit info") : null)));
+}
+
+// Home weather uses the circuit coordinates from the race calendar.
+function weatherRace(schedule, now) {
+  const races = schedule?.races || [];
+  const running = races.find(race => {
+    const start = Date.parse(race.start);
+    return race.time_known && now >= start && now < start + 3 * 60 * 60 * 1000;
+  });
+  return running || races.find(race => Date.parse(race.start) > now) || races.at(-1);
+}
+
+function weatherLabel(code, isDay) {
+  if (code === 0) return [isDay ? "☀" : "☾", isDay ? "Sunny" : "Clear"];
+  if (code === 1 || code === 2) return ["☁", code === 1 ? "Mostly clear" : "Partly cloudy"];
+  if (code === 3) return ["☁", "Overcast"];
+  if (code === 45 || code === 48) return ["≋", "Fog"];
+  if (code >= 51 && code <= 57) return ["☂", "Drizzle"];
+  if ((code >= 61 && code <= 67) || (code >= 80 && code <= 82)) return ["☂", "Rain"];
+  if ((code >= 71 && code <= 77) || code === 85 || code === 86) return ["❄", "Snow"];
+  if (code >= 95 && code <= 99) return ["ϟ", "Thunderstorms"];
+  return ["", "Current conditions"];
+}
+
+function raceStartConditions(hourly, start) {
+  // Hourly precipitation is for the period ending at the timestamp. Check the
+  // hour containing the start and the one before it for a potentially damp track.
+  const startSeconds = start / 1000;
+  const i = hourly?.time?.findIndex(time => time > startSeconds) ?? -1;
+  if (i < 1 || hourly.time[i] - startSeconds > 3600) return null;
+  const precipitation = [hourly.precipitation?.[i - 1], hourly.precipitation?.[i]];
+  const probabilities = [hourly.precipitation_probability?.[i - 1], hourly.precipitation_probability?.[i]];
+  const codes = [hourly.weather_code?.[i - 1], hourly.weather_code?.[i]];
+  if (![...precipitation, ...probabilities, ...codes].every(Number.isFinite)) return null;
+  return { precipitation, chance: Math.max(...probabilities), codes, airTemp: hourly.temperature_2m?.[i - 1] };
+}
+
+function raceStartTyre({ precipitation: [recent, opening], chance, codes: [recentCode, openingCode] }) {
+  // The rainfall thresholds are heuristics. The forecast cannot see standing
+  // water, drainage or how much of the track has dried.
+  const frozen = (code) => [56, 57, 66, 67, 71, 73, 75, 77, 85, 86].includes(code);
+  const heavyRain = (code) => code === 65 || code === 82;
+  if (frozen(recentCode) || frozen(openingCode)) return ["uncertain", "Check track conditions", "Frozen precipitation is forecast. A tyre pick needs actual track conditions."];
+  if (opening >= 4 || heavyRain(openingCode)) return ["wet", "Full wet", "Heavy rain near lights out could leave standing water. Full wets suit a soaked track."];
+  if (recent >= 4 || heavyRain(recentCode)) return ["intermediate", "Intermediate if drying", "Heavy rain before the start could leave the track wet. Go to full wets if water is still pooling."];
+  if (opening >= 0.2 || recent >= 0.2) return ["intermediate", "Intermediate", "Rain around the start could leave the surface damp. Intermediates suit a damp or drying track."];
+  if (chance >= 40 || recentCode >= 95 || openingCode >= 95) return ["uncertain", "Medium slick if dry", "Showers are possible. Keep intermediates ready if the track gets damp before lights out."];
+  return ["medium", "Medium slick", "Dry conditions are favoured. Mediums balance grip and tyre life for the opening stint."];
+}
+
+function renderRaceTyre(box, hourly, start, timezone) {
+  const forecast = raceStartConditions(hourly, start);
+  if (!forecast) {
+    box.replaceChildren(el("p", { class: "small" }, "Race-start forecast is unavailable."));
+    return;
+  }
+  const [type, label, why] = raceStartTyre(forecast);
+  const localStart = new Intl.DateTimeFormat(undefined, {
+    weekday: "short", hour: "numeric", minute: "2-digit", timeZone: timezone || "UTC", timeZoneName: "short",
+  }).format(start);
+  const air = Number.isFinite(forecast.airTemp) ? ` · ${Math.round(forecast.airTemp)}°C air` : "";
+  box.replaceChildren(
+    el("div", { class: "race-tyre-pick" }, el("span", { class: `race-tyre-mark ${type}`, "aria-hidden": "true" }),
+      el("strong", {}, label)),
+    el("p", { class: "race-tyre-why" }, why),
+    el("p", { class: "small race-tyre-data" }, `${localStart} · ${forecast.chance}% chance of precipitation near start${air}`),
+    el("p", { class: "small race-tyre-note" }, "Forecast-based estimate. Teams make the call from the track surface and their race strategy."));
+}
+
+function isRaceTyreDay(race, now, timezone) {
+  if (!timezone) return false;
+  const formatDay = new Intl.DateTimeFormat("en-CA", { dateStyle: "short", timeZone: timezone });
+  const today = formatDay.format(now);
+  const isToday = (start) => {
+    const time = Date.parse(start);
+    return Number.isFinite(time) && formatDay.format(time) === today;
+  };
+  return isToday(race.start) || (race.sessions || []).some(session => session.name === "Qualifying" && isToday(session.start));
+}
+
+function updateRaceTyrePanel(race, now, forecast, refreshed = false) {
+  const panel = $("#raceTyrePanel");
+  const visible = !!forecast && isRaceTyreDay(race, now, forecast.timezone);
+  if (panel.hidden === !visible && !refreshed) return;
+  const box = $("#raceTyreForecast");
+  if (visible) renderRaceTyre(box, forecast.hourly, Date.parse(race.start), forecast.timezone);
+  else box.replaceChildren();
+  panel.hidden = !visible;
+}
+
+async function refreshTrackWeather() {
+  if (S.tab !== "home" || document.hidden) return;
+  const now = Date.now();
+  const race = weatherRace(S.schedule, now);
+  const hasCoords = Number.isFinite(race?.lat) && Number.isFinite(race?.lon);
+  const key = race ? `${race.start}:${race.circuit_id}:${race.lat}:${race.lon}` : "";
+  const previous = S.trackWeather?.key === key ? S.trackWeather : null;
+  const start = Date.parse(race?.start);
+  const ended = race?.winner || now >= start + 3 * 60 * 60 * 1000;
+  const canForecast = hasCoords && race.time_known && Number.isFinite(start) && !ended && start - now <= 7 * 24 * 60 * 60 * 1000;
+  const tyreForecast = canForecast ? previous?.tyreForecast : null;
+  updateRaceTyrePanel(race, now, tyreForecast);
+  if (previous && now < previous.refreshAt) return;
+
+  const box = $("#weatherConditions");
+  $("#weatherVenue").textContent = race ? race.circuit_name || race.locality || race.name : "";
+  const message = (text) => box.replaceChildren(el("p", { class: "small" }, text));
+  const request = S.trackWeather = { key, refreshAt: Infinity, tyreForecast };
+  if (!hasCoords) {
+    message(race ? "Weather is unavailable for this circuit." : "Weather will appear when a race venue is available.");
+    return;
+  }
+
+  if (!previous) message("Loading track weather…");
+  const query = new URLSearchParams({
+    latitude: race.lat, longitude: race.lon,
+    current: "temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m,is_day",
+    timezone: "auto", timeformat: "unixtime", forecast_days: 1,
+  });
+  if (canForecast) {
+    query.set("hourly", "precipitation,precipitation_probability,temperature_2m,weather_code");
+    query.set("forecast_days", "9");
+    if (start < now) query.set("past_days", "1");
+  }
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 8000);
+  try {
+    const response = await fetch(`https://api.open-meteo.com/v1/forecast?${query}`, { signal: controller.signal });
+    if (!response.ok) throw new Error(`Weather request failed: ${response.status}`);
+    const { current, hourly, timezone } = await response.json();
+    if (S.trackWeather !== request) return;
+    request.tyreForecast = canForecast ? { hourly, timezone } : null;
+    updateRaceTyrePanel(race, Date.now(), request.tyreForecast, true);
+    if (!Number.isFinite(current?.temperature_2m)) {
+      message("Current conditions are unavailable.");
+      request.refreshAt = Date.now() + 60 * 1000;
+      return;
+    }
+    const [symbol, condition] = weatherLabel(current.weather_code, current.is_day);
+    const localTime = Number.isFinite(current.time) && new Intl.DateTimeFormat(undefined, {
+      hour: "numeric", minute: "2-digit", timeZone: timezone || "UTC", timeZoneName: "short",
+    }).format(current.time * 1000);
+    box.replaceChildren(
+      el("div", { class: "weather-reading" },
+        el("span", { class: "weather-icon", "aria-hidden": "true" }, symbol),
+        el("div", {}, el("strong", {}, `${Math.round(current.temperature_2m)}°C`), el("span", {}, condition))),
+      el("div", { class: "weather-details" },
+        Number.isFinite(current.wind_speed_10m) ? el("span", {}, `Wind ${Math.round(current.wind_speed_10m)} km/h`) : null,
+        Number.isFinite(current.relative_humidity_2m) ? el("span", {}, `Humidity ${current.relative_humidity_2m}%`) : null),
+      el("div", { class: "weather-source" },
+        localTime ? el("span", {}, `As of ${localTime}`) : null,
+        el("a", { href: "https://open-meteo.com/" }, "Open-Meteo")));
+    request.refreshAt = Date.now() + 15 * 60 * 1000;
+  } catch (error) {
+    if (S.trackWeather !== request) return;
+    message("Track weather is temporarily unavailable.");
+    request.tyreForecast = tyreForecast ? { timezone: tyreForecast.timezone } : null;
+    updateRaceTyrePanel(race, Date.now(), request.tyreForecast, true);
+    request.refreshAt = Date.now() + 60 * 1000;
+  } finally {
+    clearTimeout(timeout);
+  }
 }
 
 function renderDashboard() {
@@ -837,6 +1055,7 @@ function renderDashboard() {
   const last = done[done.length - 1];
   renderHero(next, last, races);
   renderCarousel(next, last, races);
+  refreshTrackWeather();
 
   // last race panel
   const lb = $("#dashLast"); lb.innerHTML = "";
@@ -1499,6 +1718,7 @@ function openLegend(L) {
   const era = LEGEND_ERAS.find(e => e.id === L.era);
   const [c1] = teamColors(d.team);
   const rivals = L.rivals.map(id => S.byId[id]).filter(Boolean);
+  const videos = typeof LEGEND_MOMENT_VIDEOS === "undefined" ? {} : LEGEND_MOMENT_VIDEOS[L.id] || {};
   const stats = [["WORLD TITLES", "World championships"], ["RACE WINS", "Race wins"], ["POLES", "Pole positions"],
                  ["PODIUMS", "Podiums"], ["FASTEST LAPS", "Fastest laps"], ["STARTS", "Race starts"]];
   openModal(el("div", { class: "legend-modal" },
@@ -1512,7 +1732,13 @@ function openLegend(L) {
       el("div", { class: "lm-photo-wrap" }, legendPhoto(d, "lm-photo"), photoCredit(d))),
     el("h3", {}, "THE STORY"), el("p", { class: "lm-bio" }, L.bio),
     el("h3", {}, "DEFINING MOMENTS"),
-    el("div", { class: "lm-moments" }, L.moments.map(([y, t]) => el("div", { class: "lm-moment" }, el("b", {}, y), el("span", {}, t)))),
+    el("div", { class: "lm-moments" }, L.moments.map(([year, text]) => {
+      const video = videos[year];
+      return el("div", { class: "lm-moment" }, el("b", {}, year),
+        el("div", {}, el("span", {}, text), video && el("a", {
+          class: "lm-video", href: video[2], target: "_blank", rel: "noopener",
+        }, video[0], el("small", {}, video[1]), el("span", { "aria-hidden": "true" }, "↗"))));
+    })),
     el("h3", {}, "BY THE NUMBERS"),
     el("div", { class: "statgrid" }, stats.map(([k, f]) => el("div", { class: "stat" }, el("small", {}, k), el("b", {}, fmt(d.stats[f] ?? 0))))),
     el("h3", {}, "TEAMS"),
@@ -1584,6 +1810,83 @@ function renderLiveries() {
     card.onclick = () => { card.classList.toggle("open"); beep(520); };
     box.append(card);
   });
+}
+
+// ---------------------------------------------------------------- MOVIES
+
+// Search-page link per provider (not a guess at the exact title page, which needs a
+// per-platform catalogue ID we don't have) - verified these patterns resolve, India-region
+// where the platform has one. A search result is one click from the actual title either way.
+const PROVIDER_SEARCH = {
+  "Netflix": (q) => `https://www.netflix.com/search?q=${q}`,
+  "Prime Video": (q) => `https://www.primevideo.com/search?phrase=${q}`,
+  "Apple TV": (q) => `https://tv.apple.com/in/search?term=${q}`,
+  "Google Play": (q) => `https://play.google.com/store/search?q=${q}&c=movies`,
+  "JioHotstar": (q) => `https://www.hotstar.com/in/search?q=${q}`,
+};
+
+// Each platform's own brand colour, used only on hover so the row stays plain until touched.
+const PROVIDER_COLORS = {
+  "Netflix": "#E50914",
+  "Prime Video": "#00A8E1",
+  "Apple TV": "#000000",
+  "Google Play": "#4285F4",
+  "JioHotstar": "#0F3FA3",
+};
+
+function watchButtons(m) {
+  if (!m.providers.length) return el("p", { class: "movie-unavailable" }, "Not currently streaming in India.");
+  const q = encodeURIComponent(m.title);
+  return el("div", { class: "watch-btns" },
+    m.providers.map(p => el("a", { class: "watch-btn", href: (PROVIDER_SEARCH[p] || PROVIDER_SEARCH["Google Play"])(q),
+      style: `--pc:${PROVIDER_COLORS[p] || "var(--accent)"}`, target: "_blank", rel: "noopener" }, p)),
+    m.rent ? el("small", {}, "Rent or buy") : null);
+}
+
+function setupMovies() {
+  const bar = $("#movieFilter");
+  [...new Set(MOVIES.map(m => m.sport))].sort().forEach(sport =>
+    bar.append(el("button", { "data-f": sport }, sport)));
+  $$("button", bar).forEach(b => b.onclick = () => {
+    $$("button", bar).forEach(x => x.classList.toggle("active", x === b));
+    S.movieFilter = b.dataset.f; renderMovies(); beep(520);
+  });
+  renderMovies();
+}
+
+function renderMovies() {
+  const box = $("#movies"); box.innerHTML = "";
+  const filter = S.movieFilter || "all";
+  const list = [...MOVIES].filter(m => filter === "all" || m.sport === filter).sort((a, b) => b.year - a.year);
+  list.forEach(m => {
+    const [c1, c2] = MOVIE_SPORT_COLORS[m.sport] || ["#1a1a1f", "#2c2c34"];
+    const thumb = el("div", { class: "movie-thumb", style: `background:linear-gradient(135deg,${c1},${c2})` },
+      el("span", { class: "movie-thumb-letter" }, m.title[0]),
+      el("div", { class: "movie-thumb-shade" }),
+      el("div", { class: "movie-thumb-meta" }, icon("film", "ico"), el("span", { class: "yr" }, m.year)));
+    if (m.poster) {
+      const img = el("img", { class: "movie-thumb-poster", src: m.poster, alt: `${m.title} poster`, loading: "lazy" });
+      img.onerror = () => img.remove();                  // falls back to the colour field + letter underneath
+      thumb.insertBefore(img, thumb.querySelector(".movie-thumb-shade"));
+    }
+    const card = el("div", { class: "movie" },
+      thumb,
+      el("div", { class: "body" },
+        el("div", { class: "lv-top" }, el("span", { class: "lv-team" }, m.sport.toUpperCase()), el("span", { class: "movie-type" }, m.type)),
+        el("h4", {}, m.title.toUpperCase()),
+        el("div", { class: "small" }, `Directed by ${m.director}`),
+        el("div", { class: "movie-watch" + (m.providers.length ? "" : " unavailable") },
+          el("b", {}, "In India: "), m.providers.length ? m.providers.join(", ") : "Not currently streaming"),
+        el("div", { class: "story" },
+          el("p", {}, m.basedOn ? [el("b", {}, "Based on: "), m.basedOn] : "A fictional story, not based on real people or events."),
+          el("p", {}, m.blurb),
+          el("h5", {}, "Watch in India"),
+          watchButtons(m)),
+        el("div", { class: "more" }, "▼ MORE")));
+    card.onclick = (e) => { if (e.target.closest(".watch-btn")) return; card.classList.toggle("open"); beep(520); };
+    box.append(card);
+  });
+  $("#movieCount").textContent = `${list.length} FILM${list.length === 1 ? "" : "S"}`;
 }
 
 // ---------------------------------------------------------------- ENGINES (with pistons)
@@ -1783,8 +2086,8 @@ function openOnboarding() {
   const current = [...new Set(S.drivers.filter(d => d.current).flatMap(d => d.teams))].sort();
   const classic = S.teams.filter(t => t.stats["Race wins"] > 0 && !current.includes(t.name))
     .sort((a, b) => b.stats["Race wins"] - a.stats["Race wins"]).map(t => t.name);
-  const teamBtn = (name) => el("button", { class: "pick", style: `--c1:${teamColors(name)[0]}`, onclick: () => { beep(660); pickDriver(name); } },
-    teamBadge(name, 30), name.toUpperCase());
+  const teamBtn = (name) => el("button", { class: "pick team-pick", style: `--c1:${teamColors(name)[0]}`, onclick: () => { beep(660); pickDriver(name); } },
+    teamBadge(name, 36), el("span", { class: "team-pick-name" }, name.toUpperCase()));
   openModal(el("div", { class: "onboard" },
     el("div", { class: "step" }, "PLAYER 1 · STEP 1 / 2"),
     el("h2", {}, "WELCOME TO THE PADDOCK!"),
@@ -1849,7 +2152,10 @@ async function init() {
 
   S.legendEra = "all";
   try { S.legendCredits = await fetch("legends/credits.json").then(r => r.json()); } catch (e) { S.legendCredits = {}; }
-  setupTabs(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupLights();
+  setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
+  if (S.sport === "motogp") setSport("motogp");
+  else if (S.lastF1Tab !== "home") showTab(S.lastF1Tab);        // land back where you left off on refresh
+  setInterval(refreshTrackWeather, 60 * 1000);
   if (ASK_ENABLED) botSay(S.fav ? `Radio check, ${favDriver().name.split(" ")[0]} here. Ask me anything about F1, from 1950 to today.` :
                  "Welcome to 8-bit F1 World! Pick your team and driver to get started.");
   if (params.get("tab") && (LIVE_ENABLED || params.get("tab") !== "live")) showTab(params.get("tab"));

@@ -98,9 +98,12 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
     # Race number each driver actually used in their latest season (F1DB race results),
     # e.g. a defending champion racing as #1 instead of their permanent number.
     season_numbers = defaultdict(lambda: defaultdict(lambda: defaultdict(int)))
+    team_race_lineups = defaultdict(lambda: defaultdict(lambda: defaultdict(dict)))
     for r in read_csv(os.path.join(F1DB, "f1db-races-race-results.csv")):
+        year = int(r["year"])
+        team_race_lineups[r["constructorId"]][year][int(r["round"])][r["driverId"]] = r.get("driverNumber") or None
         if r.get("driverNumber"):
-            season_numbers[r["driverId"]][int(r["year"])][r["driverNumber"]] += 1
+            season_numbers[r["driverId"]][year][r["driverNumber"]] += 1
 
     def race_number(driver_id):
         seasons = season_numbers.get(driver_id)
@@ -140,6 +143,50 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
     team_rows = read_csv(os.path.join(F1DB, "f1db-seasons-constructor-standings.csv"))
     races = read_csv(RACES_CSV)
     by_slug = {slug(p["id"]): p for p in retriever.passages if p["kind"] in ("driver", "constructor")}
+    constructors = {slug(p["id"]): p for p in retriever.passages if p["kind"] == "constructor"}
+    team_entries = defaultdict(lambda: defaultdict(set))
+    for r in read_csv(os.path.join(F1DB, "f1db-seasons-entrants-drivers.csv")):
+        if r["testDriver"] != "true":
+            team_entries[r["constructorId"]][int(r["year"])].add(r["driverId"])
+    team_results = defaultdict(lambda: defaultdict(list))
+    for r in team_rows:
+        team_results[r["constructorId"]][int(r["year"])].append(r)
+    race_names = {(int(r["year"]), int(r["round"])): r["official_name"] for r in races}
+
+    @app.get("/api/teams/{team_id}")
+    def team_detail(team_id: str):
+        if team_id not in constructors:
+            return JSONResponse({"error": "unknown team"}, status_code=404)
+        entries = team_entries.get(team_id, {})
+        lineups = team_race_lineups.get(team_id, {})
+        results = team_results.get(team_id, {})
+        years = sorted(set(entries) | set(lineups) | set(results), reverse=True)
+        seasons = []
+        for year in years:
+            rounds = lineups.get(year, {})
+            latest = max(rounds, default=0)
+            roster = set(entries.get(year, ())) | {driver for lineup in rounds.values() for driver in lineup}
+            standings = results.get(year, ())
+            best = min(standings, key=lambda row: int(row["positionDisplayOrder"]), default=None)
+            seasons.append({
+                "year": year, "drivers": sorted(roster),
+                "lineup": [{"id": driver, "number": number} for driver, number in rounds.get(latest, {}).items()],
+                "lineup_race": race_names.get((year, latest)),
+                "position": best["positionText"] if best else None,
+                "points": float(best["points"]) if best else None,
+                "champion": any(r["championshipWon"] == "true" for r in standings),
+            })
+
+        first = None
+        if lineups:
+            year = min(lineups)
+            first = {"year": year, "race": race_names.get((year, min(lineups[year])))}
+        wins = [r for r in races if r["winning_constructor"] == team_id and r["winner"]]
+        first_win = min(wins, key=lambda r: r["date"], default=None)
+        return {
+            "seasons": seasons, "first_race": first,
+            "first_win": {"year": int(first_win["year"]), "race": first_win["official_name"]} if first_win else None,
+        }
 
     @app.get("/api/standings")
     def standings(year: int = 0):
