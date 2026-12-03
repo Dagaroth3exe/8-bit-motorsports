@@ -27,7 +27,8 @@ const S = {
 };
 store.set("f1w.session", S.session);
 const params = new URLSearchParams(location.search);
-const ASK_ENABLED = false;   // the Ask chat (needs the model); the home page is a dashboard without it
+const ASK_ENABLED = false;
+const LIVE_ENABLED = false;  // the Live & replays page (OpenF1 / F1 live timing); hidden for now   // the Ask chat (needs the model); the home page is a dashboard without it
 
 const norm = (t) => (t || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const fmt = (v) => (typeof v === "number" && !Number.isInteger(v)) ? v.toFixed(1).replace(/\.0$/, "") : String(v);
@@ -169,7 +170,7 @@ function showTab(name) {
   if (name !== "engines") { EngineAudio.stop(); resetTachs(); }
   if (name !== "highlights") stopOtherVideos(null);
   if (name === "tracks" && !S.trackGridDrawn) { S.trackGridDrawn = true; renderTrackGrid(); }
-  if (name === "live") startLive(); else stopLive();
+  if (name === "live" && LIVE_ENABLED) startLive(); else stopLive();
   updateAppChrome(name);
   beep(660);
 }
@@ -532,7 +533,8 @@ function setFav(team, driver) {
 
 const APP_GROUPS = [
   { id: "home", label: "Home", tabs: ["home"], names: ["Home"] },
-  { id: "race", label: "Race", tabs: ["tracks", "highlights", "live"], names: ["Calendar", "Highlights", "Live"] },
+  LIVE_ENABLED ? { id: "race", label: "Race", tabs: ["tracks", "highlights", "live"], names: ["Calendar", "Highlights", "Live"] }
+               : { id: "race", label: "Race", tabs: ["tracks", "highlights"], names: ["Calendar", "Highlights"] },
   { id: "drivers", label: "Drivers", tabs: ["drivers", "legends", "moments"], names: ["The grid", "Legends", "Controversies"] },
   { id: "garage", label: "Garage", tabs: ["liveries", "engines"], names: ["Liveries", "Engines"] },
   { id: "play", label: "Play", tabs: ["lights"], names: ["Lights out"] },
@@ -561,7 +563,8 @@ function icon(id, cls = "ico") {
   svg.innerHTML = ICONS[id] || "";
   return svg;
 }
-const MENU = [["home", "Home", "home"], ["tracks", "Calendar & tracks", "calendar"], ["highlights", "Highlights", "tv"], ["live", "Live & replays", "live"],
+const MENU = [["home", "Home", "home"], ["tracks", "Calendar & tracks", "calendar"], ["highlights", "Highlights", "tv"],
+  ...(LIVE_ENABLED ? [["live", "Live & replays", "live"]] : []),
   ["drivers", "The grid", "wheel"], ["legends", "Legends", "star"], ["moments", "Controversies", "bubble"],
   ["liveries", "Liveries", "palette"], ["engines", "Engines", "gauge"], ["lights", "Lights out", "play"]];
 
@@ -820,8 +823,8 @@ function renderHero(next, last, races) {
       el("div", { class: "hero-btns" },
         latestVid ? el("button", { class: "btn-play", type: "button", onclick: () => playHighlight(latestVid) },
           el("i", { class: "tri" }), `Watch ${shortGP(latestVid.name)} highlights ↗`) : null,
-        el("button", { class: "btn-sec" + (sessionOnNow() ? " live" : ""), type: "button", onclick: () => showTab("live") },
-          sessionOnNow() ? "● Live timing" : "Replay last race"),
+        LIVE_ENABLED ? el("button", { class: "btn-sec" + (sessionOnNow() ? " live" : ""), type: "button", onclick: () => showTab("live") },
+          sessionOnNow() ? "● Live timing" : "Replay last race") : null,
         el("button", { class: "btn-sec", type: "button", onclick: () => showTab("tracks") }, "Race weekend"),
         circ ? el("button", { class: "btn-sec", type: "button", onclick: () => openCircuit(circ) }, "Circuit info") : null)));
 }
@@ -1849,7 +1852,7 @@ async function init() {
   setupTabs(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupLights();
   if (ASK_ENABLED) botSay(S.fav ? `Radio check, ${favDriver().name.split(" ")[0]} here. Ask me anything about F1, from 1950 to today.` :
                  "Welcome to 8-bit F1 World! Pick your team and driver to get started.");
-  if (params.get("tab")) showTab(params.get("tab"));
+  if (params.get("tab") && (LIVE_ENABLED || params.get("tab") !== "live")) showTab(params.get("tab"));
   if (params.get("driver") && S.byId[params.get("driver")]) {
     const celebrate = openDriver(S.byId[params.get("driver")]);
     if (params.get("celebrate")) setTimeout(celebrate, 300);
