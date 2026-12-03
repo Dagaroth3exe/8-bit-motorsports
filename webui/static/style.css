@@ -1464,8 +1464,9 @@ body.app #sportSwitch { display: none; }         /* moved into the hamburger men
   color: rgba(255, 255, 255, .55); white-space: nowrap; margin-right: 20px; }
 @keyframes motogp-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .motogp-ticker-track { animation: none; } }
-body.on-motogp #favBox, body.on-motogp #tabs, body.on-motogp #navToggle, body.on-motogp #appMenuBtn,
-body.on-motogp footer { display: none !important; }
+body.on-motogp #favBox, body.on-motogp #tabs, body.on-motogp #navToggle,
+body.on-motogp footer { display: none !important; }      /* #appMenuBtn stays: it's the only way back on mobile */
+body.app.on-motogp .app-head { display: none; }           /* the page already has its own "MotoGP" logo + heading */
 
 /* ---------------------------------------------------------------- LEARN F1 */
 .learn-body { display: grid; gap: 26px; }
