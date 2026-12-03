@@ -185,7 +185,7 @@ function setupMotoGPTicker() {
 function setSport(sport) {
   S.sport = sport;
   store.set("f1w.sport", sport);
-  $$("#sportSwitch button").forEach(b => b.classList.toggle("active", b.dataset.sport === sport));
+  $$("[data-sport]").forEach(b => b.classList.toggle("active", b.dataset.sport === sport));
   document.body.classList.toggle("on-motogp", sport === "motogp");
   if (sport === "motogp") showTab("motogpsoon");
   else showTab(S.lastF1Tab || "home");
@@ -627,6 +627,10 @@ function setupAppMode() {
 
   // the menu: full screen on phones, a side panel on iPads
   const list = el("nav", { class: "am-list", "aria-label": "Sections" });
+  const sportBtn = (sport, logo) => el("button", { type: "button", "data-sport": sport, class: sport === S.sport ? "active" : "",
+    onclick: () => { closeAppMenu(); setSport(sport); } }, el("img", { class: "f1mark sport-logo", src: logo, alt: sport }));
+  list.append(el("div", { class: "seg sport-switch am-sport-switch" },
+    sportBtn("f1", "logos/f1.png"), sportBtn("motogp", "logos/motogp.png")));
   MENU.forEach(([tab, label, ic]) => list.append(el("button", { type: "button", class: "am-item", "data-tab": tab,
     onclick: () => { closeAppMenu(); if (S.tab !== tab) showTab(tab); } }, icon(ic), el("span", {}, label))));
   list.append(el("hr", { class: "am-rule" }),

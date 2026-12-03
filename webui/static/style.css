@@ -1444,6 +1444,10 @@ html.menu-open, html.menu-open body { overflow: hidden; }
 .sport-switch button.active { background: rgba(255, 255, 255, .1); }
 .sport-switch .sport-logo { height: 15px; width: auto; display: block; opacity: .5; }
 .sport-switch button.active .sport-logo { opacity: 1; }
+body.app #sportSwitch { display: none; }         /* moved into the hamburger menu on phones/tablets */
+.am-sport-switch { justify-self: center; margin-bottom: 10px; }
+.am-sport-switch button { padding: 8px 20px; }
+.am-sport-switch .sport-logo { height: 18px; }
 #tab-motogpsoon.tab.active { display: flex; }
 .motogp-soon { align-items: center; justify-content: center; min-height: 60vh; text-align: center; position: relative; padding-bottom: 56px; }
 .motogp-soon-card { display: grid; justify-items: center; gap: 4px; max-width: 480px; }
