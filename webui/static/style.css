@@ -1446,6 +1446,7 @@ html.menu-open, html.menu-open body { overflow: hidden; }
 .sport-switch button.active .sport-logo { opacity: 1; }
 body.app #sportSwitch { display: none; }         /* moved into the hamburger menu on phones/tablets */
 .am-sport-switch { justify-self: center; margin-bottom: 10px; }
+body.on-motogp .am-item, body.on-motogp .am-rule { display: none; }   /* nothing F1-specific applies here yet */
 .am-sport-switch button { padding: 8px 20px; }
 .am-sport-switch .sport-logo { height: 18px; }
 #tab-motogpsoon.tab.active { display: flex; }
