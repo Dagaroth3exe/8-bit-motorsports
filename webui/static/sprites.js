@@ -219,30 +219,203 @@ function armPose(pose, f) {
 // Pixel sprites cut from the user's reference artwork (webui/static/sprites/drivers/*.png).
 // rig.json says where the arms are, so the arms can swing at the shoulder for celebrations.
 const RIGGED = {};
+
+// A rigged sprite from an image or canvas: the body without arms, and each arm cut out so it
+// can rotate about the shoulder.
+function rigEntry(R, img) {
+  const part = (x0, x1, y0, y1, cutArms) => {
+    const c = document.createElement("canvas"); c.width = x1 - x0 + 1; c.height = y1 - y0 + 1;
+    const g = c.getContext("2d"); g.drawImage(img, -x0, -y0);
+    if (cutArms) {                                  // body without the arms
+      g.clearRect(R.armL[0], R.torso[0], R.armL[1] - R.armL[0] + 1, R.torso[1] - R.torso[0] + 1);
+      g.clearRect(R.armR[0], R.torso[0], R.armR[1] - R.armR[0] + 1, R.torso[1] - R.torso[0] + 1);
+    }
+    return c;
+  };
+  return { ...R, img,
+    body: part(0, R.w - 1, 0, R.h - 1, true),
+    armLImg: part(R.armL[0], R.armL[1], R.torso[0], R.torso[1]),
+    armRImg: part(R.armR[0], R.armR[1], R.torso[0], R.torso[1]) };
+}
+
 (function loadRigged() {
   fetch("sprites/drivers/rig.json").then(r => r.ok ? r.json() : {}).then(rig => {
     for (const [id, R] of Object.entries(rig)) {
       const img = new Image();
-      img.onload = () => {
-        const part = (x0, x1, y0, y1, cutArms) => {
-          const c = document.createElement("canvas"); c.width = x1 - x0 + 1; c.height = y1 - y0 + 1;
-          const g = c.getContext("2d"); g.drawImage(img, -x0, -y0);
-          if (cutArms) {                                  // body without the arms
-            g.clearRect(R.armL[0], R.torso[0], R.armL[1] - R.armL[0] + 1, R.torso[1] - R.torso[0] + 1);
-            g.clearRect(R.armR[0], R.torso[0], R.armR[1] - R.armR[0] + 1, R.torso[1] - R.torso[0] + 1);
-            // the hands' columns below the torso belong to the arms too; legs start lower
-          }
-          return c;
-        };
-        RIGGED[id] = { ...R, img,
-          body: part(0, R.w - 1, 0, R.h - 1, true),
-          armLImg: part(R.armL[0], R.armL[1], R.torso[0], R.torso[1]),
-          armRImg: part(R.armR[0], R.armR[1], R.torso[0], R.torso[1]) };
-      };
+      img.onload = () => { RIGGED[id] = rigEntry(R, img); };
       img.src = `sprites/drivers/${id}.png`;
     }
   }).catch(() => {});
 })();
+
+// ---------------------------------------------------------------- card-style sprites for everyone else
+// Drivers without card art get one built from the card sprites: a head with a similar hairstyle,
+// recoloured to their hair / skin / eyes, on the McLaren body recoloured to their team's suit.
+const CARD = {
+  skin: { fair: [240, 176, 146], light: [234, 170, 136], olive: [208, 148, 110], tan: [188, 130, 94], brown: [150, 98, 66], dark: [108, 68, 46] },
+  hair: { black: [30, 26, 26], darkbrown: [66, 44, 32], brown: [96, 64, 42], lightbrown: [132, 94, 60], darkblond: [158, 122, 78],
+          blond: [206, 172, 112], ginger: [176, 92, 48], grey: [150, 150, 152], white: [222, 222, 222] },
+  eyes: { brown: [86, 54, 34], dark: [42, 30, 26], blue: [78, 124, 176], grey: [104, 116, 120], green: [84, 120, 84] },
+  heads: { short: ["max-verstappen", "george-russell", "alexander-albon"], swept: ["carlos-sainz-jr", "charles-leclerc"],
+           fringe: ["isack-hadjar", "oscar-piastri"], curly: ["lando-norris", "kimi-antonelli"], buzz: ["lance-stroll", "george-russell"],
+           long: ["charles-leclerc"], locs: ["lewis-hamilton"], bald: ["lance-stroll"] },
+  body: "lando-norris",            // papaya suit with dark trim: one main colour, easy to recolour
+};
+const _cardCache = new Map(), _donorCache = new Map();
+const lum3 = (c) => 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2];
+const hexRgb = (h) => { const n = parseInt(String(h).replace("#", ""), 16); return [n >> 16, (n >> 8) & 255, n & 255]; };
+const clamp255 = (v) => Math.max(0, Math.min(255, Math.round(v)));
+const scaleTo = (target, l, ref) => target.map(v => clamp255(v * l / ref));
+// shade a colour by a relative brightness t (1 = as is): towards white above 1, towards black below
+const shadeTo = (c, t) => t >= 1 ? c.map(v => clamp255(v + (255 - v) * Math.min(1, (t - 1) * 0.6)))
+                                 : c.map(v => clamp255(v * (1 - (1 - t) * 0.85)));
+const isSkinPx = (r, g, b) => r > 120 && r - b > 30 && g > b - 5 && r > g;
+function hsvOf(r, g, b) {
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
+  let h = 0;
+  if (d) h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return [((h * 60 + 360) % 360) / 360, mx ? d / mx : 0, mx / 255];
+}
+const median = (a) => { if (!a.length) return 0; const b = [...a].sort((x, y) => x - y); return b[b.length >> 1]; };
+
+// a donor card sprite as pixels, mirrored to face the wanted way (wide 3/4-view arm on that side)
+function donor(id, wantLeft) {
+  const key = id + (wantLeft ? "L" : "R");
+  if (_donorCache.has(key)) return _donorCache.get(key);
+  const D = RIGGED[id]; if (!D) return null;
+  const facesLeft = (D.armL[1] - D.armL[0]) >= (D.armR[1] - D.armR[0]);
+  const flip = facesLeft !== wantLeft;
+  const c = document.createElement("canvas"); c.width = D.w; c.height = D.h;
+  const g = c.getContext("2d");
+  if (flip) { g.translate(D.w, 0); g.scale(-1, 1); }
+  g.drawImage(D.img, 0, 0);
+  const px = g.getImageData(0, 0, D.w, D.h).data;
+  const m = (r) => [D.w - 1 - r[1], D.w - 1 - r[0]];
+  const rig = flip ? { w: D.w, h: D.h, torso: D.torso, armL: m(D.armR), armR: m(D.armL), legs: m(D.legs) }
+                   : { w: D.w, h: D.h, torso: D.torso, armL: D.armL, armR: D.armR, legs: D.legs };
+  const out = { px, rig, w: D.w, h: D.h };
+  _donorCache.set(key, out);
+  return out;
+}
+
+// recolour a donor head (rows < rows) in place: skin, hair (incl. brows) and irises
+function recolorHead(px, w, rows, skin, hair, eyes) {
+  const cols = [], white = new Set();
+  for (let y = 0; y < rows; y++) for (let x = 0; x < w; x++) {
+    const i = (y * w + x) * 4; if (!px[i + 3]) continue;
+    const c = [px[i], px[i + 1], px[i + 2]];
+    if (Math.min(...c) > 185 && Math.max(...c) - Math.min(...c) < 45) white.add(y * w + x);
+    else cols.push([y * w + x, c, lum3(c)]);
+  }
+  // Otsu split of brightness: the bright side is skin, the dark side hair / brows / beard
+  let best = -1, thr = 120;
+  for (let t = 60; t < 200; t += 2) {
+    const lo = cols.filter(p => p[2] < t), hi = cols.filter(p => p[2] >= t);
+    if (lo.length < 5 || hi.length < 5) continue;
+    const ml = lo.reduce((a, p) => a + p[2], 0) / lo.length, mh = hi.reduce((a, p) => a + p[2], 0) / hi.length;
+    const v = lo.length * hi.length * (ml - mh) ** 2;
+    if (v > best) { best = v; thr = t; }
+  }
+  const skinSet = new Set(cols.filter(p => p[2] >= thr && isSkinPx(...p[1])).map(p => p[0]));
+  const iris = new Set();
+  for (const k of white) for (const dx of [-1, 1, -2, 2]) {
+    const q = k + dx;
+    if (Math.floor(q / w) === Math.floor(k / w) && !white.has(q) && !skinSet.has(q) && px[q * 4 + 3]) iris.add(q);
+  }
+  const sref = median(cols.filter(p => skinSet.has(p[0])).map(p => p[2])) || 180;
+  const hairPx = cols.filter(p => !skinSet.has(p[0]) && !iris.has(p[0]));
+  const href = Math.max(20, median(hairPx.map(p => p[2])));
+  const put = (k, c) => { px[k * 4] = c[0]; px[k * 4 + 1] = c[1]; px[k * 4 + 2] = c[2]; };
+  for (const p of cols) {
+    if (skinSet.has(p[0])) put(p[0], scaleTo(skin, p[2], sref));
+    else if (iris.has(p[0])) put(p[0], eyes);
+    else put(p[0], scaleTo(hair, p[2], href));
+  }
+  return { white, skinSet };
+}
+
+function addFacialHair(px, w, rows, white, skinSet, kind, hair, skin) {
+  if (!white.size) return;
+  const ys = [...white].map(k => Math.floor(k / w)), xs = [...white].map(k => k % w);
+  const eyeY = Math.max(...ys), cx = Math.round((Math.min(...xs) + Math.max(...xs)) / 2);
+  const dark = scaleTo(hair, 1, 1.15);
+  const put = (x, y, c) => { const k = y * w + x; if (y < rows && px[k * 4 + 3]) { px[k * 4] = c[0]; px[k * 4 + 1] = c[1]; px[k * 4 + 2] = c[2]; } };
+  if (kind === "moustache" || kind === "beard") {
+    for (let x = cx - 4; x <= cx + 4; x++) put(x, eyeY + 4, dark);
+    put(cx - 4, eyeY + 5, dark); put(cx + 4, eyeY + 5, dark);
+  }
+  if (kind === "beard" || kind === "stubble") {                       // the jaw: skin pixels below the mouth line
+    const mix = kind === "beard" ? 0.8 : 0.4;
+    for (let y = eyeY + 5; y < rows; y++) for (let x = 0; x < w; x++) {
+      if (!skinSet.has(y * w + x)) continue;
+      if (kind === "beard" && y === eyeY + 5 && Math.abs(x - cx) < 2) continue;    // keep the mouth
+      put(x, y, skin.map((v, i) => clamp255(v * (1 - mix) + hair[i] * mix * 0.9)));
+    }
+  }
+}
+
+// The card sprite for a palette (driverPalette / legendPalette), or null while the donors load.
+function cardSprite(pal) {
+  if (!pal || !pal.id || !pal.look) return null;
+  const key = `${pal.id}|${pal.B}|${pal.P}`;
+  if (_cardCache.has(key)) return _cardCache.get(key);
+  const look = pal.look, h = hashNum(pal.id);
+  const heads = (CARD.heads[look.style] || CARD.heads.short).filter(id => RIGGED[id]);
+  if (!heads.length || !RIGGED[CARD.body]) return null;
+  const wantLeft = ((h >> 3) & 1) === 0;
+  const H = donor(heads[h % heads.length], wantLeft), B = donor(CARD.body, wantLeft);
+  const th = H.rig.torso[0], tb = B.rig.torso[0];
+  const skin = CARD.skin[look.skin] || CARD.skin.light;
+  const hair = CARD.hair[look.hair] || (String(look.hair || "").startsWith("#") ? hexRgb(look.hair) : CARD.hair.darkbrown);
+  const eyes = CARD.eyes[look.eyes] || (["blond", "ginger", "lightbrown"].includes(look.hair) && look.skin === "fair" ? CARD.eyes.blue : CARD.eyes.brown);
+
+  // head
+  const hp = new Uint8ClampedArray(H.px);
+  const { white, skinSet } = recolorHead(hp, H.w, th, skin, hair, eyes);
+  if (look.beard) addFacialHair(hp, H.w, th, white, skinSet, look.beard, hair, skin);
+
+  // body: papaya -> suit colour, dark trim -> second colour, hands -> the driver's skin
+  const bp = new Uint8ClampedArray(B.px);
+  const c1 = hexRgb(pal.B), c2raw = hexRgb(pal.P || pal.B);
+  const c2 = lum3(c2raw) > 225 && lum3(c1) > 200 ? shadeTo(c1, 0.55) : c2raw;     // white-on-white: use a darker trim
+  const main = [], trim = [], faceSkin = [];
+  for (let y = 0; y < B.h; y++) for (let x = 0; x < B.w; x++) {
+    const i = (y * B.w + x) * 4; if (!bp[i + 3]) continue;
+    const r = bp[i], g = bp[i + 1], b = bp[i + 2], l = lum3([r, g, b]), [hu, sa] = hsvOf(r, g, b);
+    if (y < tb) { if (isSkinPx(r, g, b) && l > 120) faceSkin.push(l); continue; }
+    if (sa > 0.45 && hu > 0.02 && hu < 0.14 && l > 60 && !(isSkinPx(r, g, b) && sa < 0.6)) main.push([i, l]);
+    else if (sa < 0.3 && l >= 34 && l < 95) trim.push([i, l]);
+    else if (isSkinPx(r, g, b) && l > 110) {
+      const c = scaleTo(skin, l, 0); bp[i] = c[0];                              // placeholder, set below
+      trim.push([i, -l]);
+    }
+  }
+  const refMain = median(main.map(p => p[1])) || 139, refFace = median(faceSkin) || 180;
+  for (const [i, l] of main) { const c = shadeTo(c1, l / refMain); bp[i] = c[0]; bp[i + 1] = c[1]; bp[i + 2] = c[2]; }
+  for (const [i, l] of trim) {
+    const c = l < 0 ? scaleTo(skin, -l, refFace) : shadeTo(c2, l / 52);
+    bp[i] = c[0]; bp[i + 1] = c[1]; bp[i + 2] = c[2];
+  }
+
+  // compose: head rows from the head donor, the rest from the body donor
+  const w = Math.max(H.w, B.w), hx = (w - H.w) >> 1, bx = (w - B.w) >> 1, hgt = th + (B.h - tb);
+  const cv = document.createElement("canvas"); cv.width = w; cv.height = hgt;
+  const g = cv.getContext("2d"), img = g.createImageData(w, hgt), o = img.data;
+  for (let y = 0; y < th; y++) for (let x = 0; x < H.w; x++) {
+    const si = (y * H.w + x) * 4, di = (y * w + x + hx) * 4;
+    for (let k = 0; k < 4; k++) o[di + k] = hp[si + k];
+  }
+  for (let y = tb; y < B.h; y++) for (let x = 0; x < B.w; x++) {
+    const si = (y * B.w + x) * 4, di = ((th + y - tb) * w + x + bx) * 4;
+    for (let k = 0; k < 4; k++) o[di + k] = bp[si + k];
+  }
+  g.putImageData(img, 0, 0);
+  const sh = (r) => [r[0] + bx, r[1] + bx];
+  const R = { w, h: hgt, torso: [th, th + B.rig.torso[1] - tb], armL: sh(B.rig.armL), armR: sh(B.rig.armR), legs: sh(B.rig.legs) };
+  const entry = rigEntry(R, cv);
+  _cardCache.set(key, entry);
+  return entry;
+}
 
 // Arm angles per pose in degrees, [left, right]: 0 = hanging down, 90 = straight out
 // sideways, 180 = straight up; negative = swung in across the body.
@@ -302,7 +475,10 @@ function drawRigged(ctx, R, ox, oy, s, pose, f, opts) {
 
 // opts: { lift: px off the ground, crouch: bool, shadow: bool }
 function drawDriver(ctx, ox, oy, s, pal, pose = "idle", f = 0, opts = {}) {
-  if (pal.id && RIGGED[pal.id]) return drawRigged(ctx, RIGGED[pal.id], ox, oy, s, pose, f, opts);
+  if (pal.id) {
+    const R = RIGGED[pal.id] || cardSprite(pal);       // exact card art, or one built in the card style
+    if (R) return drawRigged(ctx, R, ox, oy, s, pose, f, opts);
+  }
   const lift = opts.lift !== undefined ? opts.lift : ((pose === "jump" || pose === "leap") ? [0, 3, 5, 3][f % 4] : 0);
   const breathe = pose === "idle" && f % 6 === 5 ? 1 : 0;
   const crouch = opts.crouch ? 2 : 0;

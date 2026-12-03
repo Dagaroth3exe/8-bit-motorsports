@@ -124,8 +124,33 @@ def get_season(season=None, force=False):
         return _finish(result)
 
 
+_jol = {}
+_jol_lock = threading.Lock()
+
+
+def jolpica(season, what, ttl=600):
+    """A Jolpica endpoint for a season (e.g. "results/1", "driverstandings"), cached for ttl
+    seconds in memory. None when unavailable."""
+    key = (season, what)
+    with _jol_lock:
+        hit = _jol.get(key)
+        if hit and time.time() - hit[0] < ttl:
+            return hit[1]
+    try:
+        url = f"https://api.jolpi.ca/ergast/f1/{season}/{what}.json?limit=100"
+        req = urllib.request.Request(url, headers={"User-Agent": "8bitF1World/1.0 (fan project)"})
+        with urllib.request.urlopen(req, timeout=12) as r:
+            data = json.load(r)["MRData"]
+    except Exception:
+        data = hit[1] if hit else None
+    with _jol_lock:
+        _jol[key] = (time.time(), data)
+    return data
+
+
 def _attach_results(result):
-    """Winners of rounds already run, from our local race data."""
+    """Winners of rounds already run, from our local race data; rounds the local data doesn't
+    have yet (the evening of a race) come straight from Jolpica."""
     drivers, _, _ = _local_names()
     local = {int(r["round"]): r for r in _read(RACES_CSV) if int(r["year"]) == result["season"]}
     for race in result["races"]:
@@ -133,6 +158,16 @@ def _attach_results(result):
         if r and r.get("winner"):
             race["winner"] = " and ".join(drivers.get(w, w) for w in r["winner"].split(";"))
             race["pole"] = drivers.get(r.get("pole_sitter", ""), "")
+    now = datetime.now(timezone.utc).isoformat()
+    if any(not r.get("winner") and (r.get("start") or "9") < now for r in result["races"]):
+        name = lambda d: f"{d['givenName']} {d['familyName']}"
+        won = jolpica(result["season"], "results/1") or {}
+        pole = jolpica(result["season"], "qualifying/1") or {}
+        winners = {int(x["round"]): name(x["Results"][0]["Driver"]) for x in won.get("RaceTable", {}).get("Races", []) if x.get("Results")}
+        poles = {int(x["round"]): name(x["QualifyingResults"][0]["Driver"]) for x in pole.get("RaceTable", {}).get("Races", []) if x.get("QualifyingResults")}
+        for race in result["races"]:
+            if not race.get("winner") and race["round"] in winners:
+                race["winner"], race["pole"] = winners[race["round"]], poles.get(race["round"], "")
 
 
 def _finish(result):

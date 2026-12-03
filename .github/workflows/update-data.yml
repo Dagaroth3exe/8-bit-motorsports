@@ -4,6 +4,9 @@ name: Update F1 data
 
 on:
   schedule:
+    - cron: "0 18 * * 0"    # race Sundays: soon after most races end (results reach the datasets within hours)
+    - cron: "0 21 * * 0"
+    - cron: "30 23 * * 0"   # late races (Americas, night races)
     - cron: "0 6 * * 1"     # Mondays 06:00 UTC, the morning after a race weekend
     - cron: "0 6 * * 3"     # Wednesdays, to pick up late data corrections
   workflow_dispatch:         # "Run workflow" button in the Actions tab

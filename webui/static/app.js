@@ -169,6 +169,7 @@ function showTab(name) {
   if (name !== "engines") { EngineAudio.stop(); resetTachs(); }
   if (name !== "highlights") stopOtherVideos(null);
   if (name === "tracks" && !S.trackGridDrawn) { S.trackGridDrawn = true; renderTrackGrid(); }
+  if (name === "live") startLive(); else stopLive();
   updateAppChrome(name);
   beep(660);
 }
@@ -531,7 +532,7 @@ function setFav(team, driver) {
 
 const APP_GROUPS = [
   { id: "home", label: "Home", tabs: ["home"], names: ["Home"] },
-  { id: "race", label: "Race", tabs: ["tracks", "highlights"], names: ["Calendar", "Highlights"] },
+  { id: "race", label: "Race", tabs: ["tracks", "highlights", "live"], names: ["Calendar", "Highlights", "Live"] },
   { id: "drivers", label: "Drivers", tabs: ["drivers", "legends", "moments"], names: ["The grid", "Legends", "Controversies"] },
   { id: "garage", label: "Garage", tabs: ["liveries", "engines"], names: ["Liveries", "Engines"] },
   { id: "play", label: "Play", tabs: ["lights"], names: ["Lights out"] },
@@ -543,6 +544,7 @@ const ICONS = {
   home: '<path d="M4 10.4 12 4.2l8 6.2V19a1.2 1.2 0 0 1-1.2 1.2h-4.3v-5.6h-5v5.6H5.2A1.2 1.2 0 0 1 4 19z"/>',
   calendar: '<rect x="3.8" y="5.2" width="16.4" height="15" rx="2.6"/><path d="M3.8 9.6h16.4M8 3.4v3.4M16 3.4v3.4"/>',
   tv: '<rect x="2.8" y="4.4" width="18.4" height="12.8" rx="2.4"/><path d="M8.6 20.4h6.8"/><path d="M10.4 8.4v5.2l4.2-2.6z"/>',
+  live: '<circle cx="12" cy="12" r="2.2"/><path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 5.3a9.5 9.5 0 0 0 0 13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/>',
   wheel: '<circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="1.7"/><path d="M3.8 11.2c2.6-.4 4.6-.6 6.5-.6M20.2 11.2c-2.6-.4-4.6-.6-6.5-.6M12 13.7v6.7"/>',
   star: '<path d="m12 3.7 2.5 5.1 5.7.8-4.1 4 1 5.7L12 16.6l-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>',
   bubble: '<path d="M4 6a2.2 2.2 0 0 1 2.2-2.2h11.6A2.2 2.2 0 0 1 20 6v8.2a2.2 2.2 0 0 1-2.2 2.2H10.2l-4.4 3.6v-3.6h-.4A2.2 2.2 0 0 1 4 14.2z"/><path d="M12 7.2v4.2"/><circle class="dot" cx="12" cy="13.7" r=".7"/>',
@@ -559,7 +561,7 @@ function icon(id, cls = "ico") {
   svg.innerHTML = ICONS[id] || "";
   return svg;
 }
-const MENU = [["home", "Home", "home"], ["tracks", "Calendar & tracks", "calendar"], ["highlights", "Highlights", "tv"],
+const MENU = [["home", "Home", "home"], ["tracks", "Calendar & tracks", "calendar"], ["highlights", "Highlights", "tv"], ["live", "Live & replays", "live"],
   ["drivers", "The grid", "wheel"], ["legends", "Legends", "star"], ["moments", "Controversies", "bubble"],
   ["liveries", "Liveries", "palette"], ["engines", "Engines", "gauge"], ["lights", "Lights out", "play"]];
 
@@ -818,6 +820,8 @@ function renderHero(next, last, races) {
       el("div", { class: "hero-btns" },
         latestVid ? el("button", { class: "btn-play", type: "button", onclick: () => playHighlight(latestVid) },
           el("i", { class: "tri" }), `Watch ${shortGP(latestVid.name)} highlights ↗`) : null,
+        el("button", { class: "btn-sec" + (sessionOnNow() ? " live" : ""), type: "button", onclick: () => showTab("live") },
+          sessionOnNow() ? "● Live timing" : "Replay last race"),
         el("button", { class: "btn-sec", type: "button", onclick: () => showTab("tracks") }, "Race weekend"),
         circ ? el("button", { class: "btn-sec", type: "button", onclick: () => openCircuit(circ) }, "Circuit info") : null)));
 }
@@ -894,6 +898,171 @@ function renderDashboard() {
     el("div", { class: "tiles" }, tiles.map(([tab, ico, name, sub, c]) =>
       el("button", { class: "tile", type: "button", style: `--t1:${c}`, onclick: () => showTab(tab) },
         el("i", {}, ico), el("b", {}, name), el("small", {}, sub)))));
+}
+
+// ---------------------------------------------------------------- LIVE & REPLAYS (OpenF1)
+// A snapshot of the race every few seconds (of race time): order, gaps, tyres, pits, flags and
+// each car's recent x/y, which is interpolated so the cars glide around the island.
+
+const LIVE = { info: null, fit: null, t: 0, playing: true, speed: 10, timer: null, samples: {}, snap: null, nextFetch: 0, fetching: false, key: null };
+const TYRE = { SOFT: ["S", "#ff3b30"], MEDIUM: ["M", "#ffd60a"], HARD: ["H", "#f2f2f7"], INTERMEDIATE: ["I", "#30d158"], WET: ["W", "#0a84ff"] };
+const STATUS = { GREEN: ["Green flag", "#30d158"], SC: ["Safety car", "#ffd60a"], VSC: ["Virtual safety car", "#ffd60a"], RED: ["Red flag", "#ff3b30"], CHEQUERED: ["Chequered flag", "#f2f2f7"] };
+
+function sessionOnNow() {                       // from our calendar: a session in progress right now
+  const sch = S.schedule, now = Date.now();
+  return !!(sch && sch.races.some(r => [...(r.sessions || []), { start: r.start }].some(x => {
+    const a = Date.parse(x.start); return a && now >= a - 5 * 60e3 && now <= a + 2.2 * 3600e3;
+  })));
+}
+
+function stopLive() { clearInterval(LIVE.timer); LIVE.timer = null; }
+
+async function startLive(sessionKey) {
+  const box = $("#liveBody"); if (!box) return;
+  stopLive();
+  if (!LIVE.info || (sessionKey && LIVE.info.session_key !== sessionKey)) {
+    box.innerHTML = ""; box.append(el("div", { class: "live-loading" }, loadingCar(), el("span", {}, "Loading the session...")));
+    let info;
+    try { info = await api("/api/live/session" + (sessionKey ? `?session_key=${sessionKey}` : "")); } catch (e) { info = { error: "server unavailable" }; }
+    if (info.error) { box.innerHTML = ""; box.append(el("div", { class: "live-empty" }, el("b", {}, "Live data unavailable"), el("span", {}, info.error))); return; }
+    LIVE.info = info; LIVE.samples = {}; LIVE.snap = null; LIVE.fit = null; LIVE.nextFetch = 0;
+    LIVE.mode = info.live && info.realtime ? "live" : "replay";
+    LIVE.t = LIVE.mode === "live" ? Date.now() : Date.parse(info.start + "Z");
+    LIVE.every = info.source === "f1" ? 2000 : 5000;            // F1's feed via the relay: every 2 s
+    LIVE.playing = true;
+    renderLiveShell();
+    const shape = info.circuit_id && S.trackShapes[info.circuit_id];
+    if (shape && info.source !== "f1") api(`/api/live/trace?session_key=${info.session_key}`).then(tr => {
+      const L = islandLayer(info.circuit_id, shape, 300, 200);
+      LIVE.fit = fitLocations(tr.points, L);
+    }).catch(() => {});
+  }
+  LIVE.timer = setInterval(liveTick, 250);
+  liveTick();
+}
+
+function liveTick() {
+  const I = LIVE.info; if (!I) return;
+  const end = Date.parse(I.finish + "Z");
+  if (LIVE.mode === "live") LIVE.t = Date.now();
+  else if (LIVE.playing) LIVE.t = Math.min(end, LIVE.t + 250 * LIVE.speed);
+  if (LIVE.t >= end && LIVE.mode !== "live") LIVE.playing = false;
+  const every = LIVE.mode === "live" ? (LIVE.every || 5000) : Math.max(5000, LIVE.speed * 1000);   // about one request per second
+  if (!LIVE.fetching && LIVE.t >= LIVE.nextFetch) fetchSnapshot(every);
+  const clock = $("#liveClock");
+  if (clock) clock.textContent = new Date(LIVE.t).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+}
+
+async function fetchSnapshot(every) {
+  const I = LIVE.info;
+  LIVE.fetching = true;
+  const w = Math.min(15, Math.max(6, Math.round(every / 1000)));
+  const at = Math.floor(LIVE.t / 5000) * 5000;
+  const q = LIVE.mode === "live" ? "" : `&t=${new Date(at).toISOString().slice(0, 19)}`;
+  try {
+    const snap = await api(`/api/live/state?session_key=${I.session_key}${q}&w=${w}`);
+    if (!snap.error && LIVE.info === I) {
+      const t0 = Date.parse(snap.t + "Z") - (snap.window || 0) * 1000;
+      for (const [n, arr] of Object.entries(snap.loc || {})) {
+        const list = (LIVE.samples[n] = LIVE.samples[n] || []);
+        for (const [ms, x, y] of arr) list.push([t0 + ms, x, y]);
+        list.sort((a, b) => a[0] - b[0]);
+        const cut = LIVE.t - 30000; while (list.length > 2 && list[0][0] < cut) list.shift();
+      }
+      LIVE.snap = snap; LIVE.lag = (snap.window || 6) * 1000;
+      renderLiveData();
+    }
+  } catch (e) {}
+  LIVE.nextFetch = LIVE.t + every; LIVE.fetching = false;
+}
+
+function liveCars() {
+  const I = LIVE.info, snap = LIVE.snap; if (!I || !snap) return [];
+  const rt = LIVE.t - (LIVE.lag || 6000);                  // positions trail the tower by the sample window
+  const pos = Object.fromEntries((snap.cars || []).map(c => [String(c.n), c.pos]));
+  const fav = S.fav && S.fav.driver;
+  const out = [];
+  for (const [n, list] of Object.entries(LIVE.samples)) {
+    if (!list.length) continue;
+    let i = list.findIndex(s => s[0] > rt);
+    let x, y;
+    if (i <= 0) [, x, y] = list[i === 0 ? 0 : list.length - 1];
+    else { const a = list[i - 1], b = list[i], r = (rt - a[0]) / Math.max(1, b[0] - a[0]); x = a[1] + (b[1] - a[1]) * r; y = a[2] + (b[2] - a[2]) * r; }
+    const d = I.drivers[n] || {};
+    out.push({ x, y, colour: d.colour, code: d.code, tag: pos[n] === 1 || (fav && d.id === fav), pos: pos[n] || 99 });
+  }
+  return out.sort((a, b) => b.pos - a.pos);                // leader drawn last, on top
+}
+
+function renderLiveShell() {
+  const I = LIVE.info, box = $("#liveBody");
+  box.innerHTML = "";
+  const shape = I.circuit_id && S.trackShapes[I.circuit_id];
+  let map;
+  if (shape) {
+    const [c, g] = makeCanvas(150, 100, 4, "track-map live-map");
+    Anim.add(c, (f) => drawTrackMap(g, I.circuit_id, shape, 150, 100, 4, f, { car: false, cars: liveCars(), fit: LIVE.fit }));
+    map = c;
+  } else map = el("div", { class: "track-missing" }, el("b", {}, "NO MAP"));
+  const lapMax = Math.max(1, I.laps || 1);
+  const scrub = el("input", { type: "range", min: 1, max: lapMax, value: 1, class: "live-scrub", "aria-label": "Jump to lap",
+    oninput: (e) => { $("#liveScrubLap").textContent = `Lap ${e.target.value}`; },
+    onchange: (e) => {
+      const ls = (I.lap_starts || []).find(x => x[0] === +e.target.value);
+      if (ls) { LIVE.t = Date.parse(ls[1]); LIVE.samples = {}; LIVE.nextFetch = 0; }
+    } });
+  const play = el("button", { class: "live-btn", type: "button", onclick: () => { LIVE.playing = !LIVE.playing; play.textContent = LIVE.playing ? "❚❚ Pause" : "▶ Play"; } }, "❚❚ Pause");
+  const speeds = el("div", { class: "seg live-speed" }, [1, 10, 30, 60].map(v => el("button", { type: "button", class: v === LIVE.speed ? "active" : "",
+    onclick: (e) => { LIVE.speed = v; LIVE.nextFetch = 0; $$(".live-speed button").forEach(b => b.classList.toggle("active", b === e.target)); } }, `${v}×`)));
+  const pick = el("select", { class: "live-pick", "aria-label": "Choose a race", onchange: (e) => { LIVE.info = null; startLive(+e.target.value); } },
+    (I.recent || []).map(r => el("option", { value: r.session_key, selected: r.session_key === I.session_key ? "" : undefined }, `${r.location} · ${r.date}`)));
+  box.append(
+    el("div", { class: "live-head" },
+      el("span", { class: "pill" + (LIVE.mode === "live" ? " live" : "") }, LIVE.mode === "live" ? "LIVE" : "REPLAY"),
+      el("div", { class: "live-title" }, el("b", {}, `${I.location} ${I.year}`), el("span", {}, `${I.name} · ${I.circuit}`)),
+      el("div", { class: "live-weather", id: "liveWeather" }),
+      el("div", { class: "live-lap", id: "liveLap" }, "Lap –"),
+      el("div", { class: "live-status", id: "liveStatus" }),
+      el("div", { class: "live-clock", id: "liveClock" })),
+    el("div", { class: "live-grid" },
+      el("div", { class: "live-map-wrap" }, map,
+        I.source === "f1" ? el("p", { class: "small" }, "Live timing from F1. Car positions aren't in F1's free feed; you'll see the cars move in replays.") : null,
+        LIVE.mode === "live" ? null : el("div", { class: "live-controls" }, play, speeds,
+          el("div", { class: "live-scrub-wrap" }, scrub, el("span", { id: "liveScrubLap" }, "Lap 1")), pick)),
+      el("div", { class: "live-tower", id: "liveTower" }, el("p", { class: "small" }, "Waiting for timing..."))),
+    el("div", { class: "live-rc" }, el("h3", {}, "Race control"), el("div", { id: "liveRC", class: "live-rc-list" })),
+    I.live && !I.realtime && I.source !== "f1" ? el("p", { class: "small live-note" }, "A session is on now. Real-time data needs an OpenF1 subscription (set OPENF1_API_KEY); until then it appears here shortly after the session.") : null);
+}
+
+function renderLiveData() {
+  const I = LIVE.info, snap = LIVE.snap; if (!I || !snap) return;
+  $("#liveLap").textContent = snap.lap ? `Lap ${snap.lap}/${snap.laps || I.laps || "?"}` : (snap.clock ? snap.clock : "Lap –");
+  const wx = $("#liveWeather");
+  if (wx) wx.textContent = snap.weather ? `Air ${Math.round(snap.weather.air)}° · Track ${Math.round(snap.weather.track)}°${snap.weather.rain ? " · Rain" : ""}` : "";
+  const [label, col] = STATUS[snap.status] || STATUS.GREEN;
+  const st = $("#liveStatus"); st.textContent = label; st.style.setProperty("--c", col);
+  const sc = $(".live-scrub"); if (sc && document.activeElement !== sc) { sc.value = Math.max(1, snap.lap); $("#liveScrubLap").textContent = `Lap ${Math.max(1, snap.lap)}`; }
+  const fav = S.fav && S.fav.driver;
+  const tower = $("#liveTower"); tower.innerHTML = "";
+  tower.append(el("div", { class: "lt-row lt-head" }, el("span", {}, "P"), el("span"), el("span", {}, "Driver"), el("span", {}, "Gap"), el("span", {}, "Tyre"), el("span", {}, "Pit")));
+  for (const c of snap.cars) {
+    const d = I.drivers[String(c.n)] || {}, me = S.byId[d.id];
+    const raceLike = /race/i.test(I.type || "") || /^sprint$/i.test(I.name || "");   // gaps in races, best laps otherwise
+    const gap = c.out ? "OUT" : c.pit ? "PIT"
+      : c.pos === 1 && (raceLike || !c.best) ? (snap.status === "CHEQUERED" ? "Winner" : "Leader")
+      : raceLike ? (typeof c.gap === "number" ? `+${c.gap.toFixed(3)}` : (c.gap || "–")) : (c.best || "–");
+    const [ty, tc] = TYRE[c.tyre] || ["–", "#8e8e93"];
+    tower.append(el("div", { class: "lt-row" + (fav && d.id === fav ? " fav" : ""), style: `--c:${d.colour || "#888"}`,
+                             onclick: () => me && openDriver(me), title: d.name || "" },
+      el("span", { class: "lt-pos" }, c.pos), el("span", { class: "lt-bar" }),
+      el("span", { class: "lt-name" }, el("b", {}, d.code || c.n), el("small", {}, d.team || "")),
+      el("span", { class: "lt-gap" }, gap),
+      el("span", { class: "lt-tyre", style: `--t:${tc}` }, el("i", {}, ty), c.age != null ? el("small", {}, c.age) : null),
+      el("span", { class: "lt-pit" }, c.pits || "")));
+  }
+  const rc = $("#liveRC"); rc.innerHTML = "";
+  for (const m of snap.messages || []) rc.append(el("div", { class: "rc-row" + (m.flag ? " flag-" + String(m.flag).toLowerCase() : "") },
+    el("span", { class: "rc-lap" }, m.lap ? `L${m.lap}` : ""), el("span", {}, m.msg)));
 }
 
 // ---------------------------------------------------------------- TRACKS & CALENDAR

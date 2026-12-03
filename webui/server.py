@@ -18,6 +18,7 @@ import re
 import sys
 import threading
 from collections import defaultdict
+from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -32,8 +33,9 @@ from pydantic import BaseModel
 import json as _json
 
 sys.path.insert(0, os.path.join(ROOT, "webui"))
-from schedule import get_season, schedule_answer
+from schedule import get_season, jolpica, schedule_answer
 import highlights
+import live
 
 from rag import (OFF_TOPIC_REPLY, Retriever, answer, build_messages, chat_reply, note_answer, route,
                  stats_answer)
@@ -68,6 +70,8 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
     async def cache_headers(request, call_next):
         resp = await call_next(request)
         parts = request.url.path.split("/")
+        if "cache-control" in resp.headers:                         # the route chose its own
+            return resp
         if request.method == "GET" and len(parts) > 2 and parts[1] == "api" and resp.status_code == 200:
             ttl = API_CACHE.get(parts[2])
             if ttl and "refresh" not in request.query_params:
@@ -158,7 +162,44 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
         teams = [{"pos": r["positionText"], "id": r["constructorId"], "name": name(r["constructorId"]),
                   "points": float(r["points"]), "champion": r["championshipWon"] == "true"}
                  for r in sorted((r for r in team_rows if int(r["year"]) == y), key=lambda r: int(r["positionDisplayOrder"]))]
+        fresh = fresh_standings(y, run, total, drivers, teams)
+        if fresh:
+            return {"year": y, "years": years, "races_run": fresh["round"], "races_total": total, **fresh["tables"]}
         return {"year": y, "years": years, "races_run": run, "races_total": total, "drivers": drivers, "teams": teams}
+
+    def fresh_standings(y, run, total, drivers, teams):
+        """Jolpica's standings when they include rounds our bundled F1DB data doesn't have yet."""
+        if y < datetime.now().year - 1:
+            return None
+        ds, cs = jolpica(y, "driverstandings"), jolpica(y, "constructorstandings")
+        try:
+            dl = ds["StandingsTable"]["StandingsLists"][0]
+            cl = cs["StandingsTable"]["StandingsLists"][0]
+        except (TypeError, KeyError, IndexError):
+            return None
+        rnd = int(dl["round"])
+        if rnd <= run:
+            return None
+        ours = {d["code"]: d for d in drivers}
+        known_teams = {t["name"].lower(): t for t in teams}
+
+        def team_name(n):
+            n = n.replace(" F1 Team", "")
+            n = {"RB": "Racing Bulls"}.get(n, n)
+            return next((t["name"] for k, t in known_teams.items() if k.startswith(n.lower()) or n.lower().startswith(k)), n)
+        done = rnd >= total
+        out_d = []
+        for x in dl["DriverStandings"]:
+            d, code = x["Driver"], x["Driver"].get("code", "")
+            prev = ours.get(code, {})
+            out_d.append({"pos": x.get("positionText") or x.get("position"), "id": prev.get("id") or d["driverId"],
+                          "name": prev.get("name") or f"{d['givenName']} {d['familyName']}", "code": code,
+                          "team": team_name(x["Constructors"][-1]["name"]) if x.get("Constructors") else prev.get("team", ""),
+                          "points": float(x["points"]), "champion": done and x.get("position") == "1"})
+        out_t = [{"pos": x.get("positionText") or x.get("position"), "id": x["Constructor"]["constructorId"],
+                  "name": team_name(x["Constructor"]["name"]), "points": float(x["points"]),
+                  "champion": done and x.get("position") == "1"} for x in cl["ConstructorStandings"]]
+        return {"round": rnd, "tables": {"drivers": out_d, "teams": out_t}}
 
     # ---------------------------------------------------------------- live calendar + circuits
     @app.get("/api/schedule")
@@ -247,6 +288,58 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
                             [w for r in rs for w in r["winner"].split(";") if w], drivers_by_id, 10)),
                         "current": c["id"] in current, "layout": c["id"] in with_layout})
         return JSONResponse(out)
+
+    # ---- live race feed / replays (OpenF1)
+    current_drivers = [(slug(p["id"]), p["name"]) for p in retriever.passages
+                       if p["kind"] == "driver" and p.get("info", {}).get("Current team")]
+
+    def circuit_for(date_iso):
+        """Our circuit id for the race weekend around an OpenF1 session date."""
+        try:
+            from datetime import datetime as _dt
+            from datetime import timezone as _tz
+            d = _dt.fromisoformat(date_iso.replace("Z", "+00:00"))
+            if d.tzinfo is None:
+                d = d.replace(tzinfo=_tz.utc)
+            for r in get_season(d.year)["races"]:
+                if r.get("start") and abs((_dt.fromisoformat(r["start"].replace("Z", "+00:00")) - d).days) <= 3:
+                    return r["circuit_id"]
+        except Exception:
+            pass
+        return None
+
+    def cached(data, seconds):
+        r = JSONResponse(data)
+        r.headers["Cache-Control"] = "no-store" if "error" in data or not seconds else \
+            f"public, max-age={min(seconds, 60)}, s-maxage={seconds}, stale-while-revalidate={seconds}"
+        return r
+
+    @app.get("/api/live/session")
+    def live_session(session_key: str = ""):
+        # a session on now, from F1's own live timing (the relay) - unless a replay was asked for
+        if not session_key or session_key == "f1":
+            snap = live.relay_snapshot()
+            if snap:
+                return cached(live.relay_info(snap, current_drivers, circuit_for), 5)
+        key = int(session_key) if session_key.isdigit() else None
+        info = live.session_info(key, current_drivers, circuit_for)
+        return cached(info, 5 if info.get("live") else (86400 if key else 60))
+
+    @app.get("/api/live/trace")
+    def live_trace(session_key: str):
+        if not session_key.isdigit():
+            return cached({"error": "no positions for this source"}, 0)
+        return cached(live.trace(int(session_key)), 86400)
+
+    @app.get("/api/live/state")
+    def live_state(session_key: str, t: str = "", w: int = 6):
+        if session_key == "f1":
+            snap = live.relay_snapshot(max_age=600) or {"error": "the live session has ended"}
+            return cached(snap, 2)
+        if not session_key.isdigit():
+            return cached({"error": "unknown session"}, 0)
+        snap = live.snapshot(int(session_key), t or None, w)
+        return cached(snap, 3 if not t else 86400)       # a moment of a finished session never changes
 
     @app.post("/api/ask")
     def ask(body: Ask):

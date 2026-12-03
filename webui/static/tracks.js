@@ -546,7 +546,7 @@ function islandLayer(id, track, AW, AH, night) {
     const i = yi * TW + xi;
     return [tx, yb(ty) - (land[i] ? Math.max(0, hgt[i]) : -CLIFF)];
   };
-  const layer = { canvas: cv, spec, dark, pal, AW, AH, pts, artPts: pts.map(p => toArt(p[0], p[1])), lms: lms.map(l => ({ ...l, art: toArt(l.tx, l.ty) })) };
+  const layer = { canvas: cv, spec, dark, pal, AW, AH, pts, toArt, artPts: pts.map(p => toArt(p[0], p[1])), lms: lms.map(l => ({ ...l, art: toArt(l.tx, l.ty) })) };
   _trackLayerCache.set(key, layer);
   return layer;
 }
@@ -621,6 +621,7 @@ function drawTrackMap(g, id, track, W, H, s, f, opts = {}) {
     rect(g, x - 2, y - 2, 5, 3, q, "#111");
     rect(g, x - 1, y - 2, 3, 2, q, cols[0]); px(g, x, y - 2, q, cols[1]);
   }
+  if (opts.cars && opts.fit) drawLiveCars(g, L, q, opts.cars, opts.fit);
   drawClouds(g, L, q, f);
   return L;
 }
@@ -631,3 +632,85 @@ function trackThumb(id, track, W, H, s) {
   drawTrackMap(g, id, track, W, H, s, 0, { car: false });
   return c;
 }
+
+// ---------------------------------------------------------------- live cars (OpenF1 positions)
+
+// Resample a polyline to n evenly spaced points.
+function resample(pts, n) {
+  const seg = [];
+  let total = 0;
+  for (let i = 0; i < pts.length - 1; i++) { const d = Math.hypot(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]); seg.push(d); total += d; }
+  const out = [];
+  let i = 0, acc = 0;
+  for (let k = 0; k < n; k++) {
+    const want = total * k / n;
+    while (i < seg.length - 1 && acc + seg[i] < want) { acc += seg[i]; i++; }
+    const r = seg[i] ? (want - acc) / seg[i] : 0;
+    out.push([pts[i][0] + (pts[i + 1][0] - pts[i][0]) * r, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * r]);
+  }
+  return out;
+}
+
+function normalise(pts) {
+  const cx = pts.reduce((a, p) => a + p[0], 0) / pts.length, cy = pts.reduce((a, p) => a + p[1], 0) / pts.length;
+  const rms = Math.sqrt(pts.reduce((a, p) => a + (p[0] - cx) ** 2 + (p[1] - cy) ** 2, 0) / pts.length) || 1;
+  return { cx, cy, rms, n: pts.map(p => [(p[0] - cx) / rms, (p[1] - cy) / rms]) };
+}
+
+// Fit OpenF1's local x/y frame onto the map's outline: rotation (+ mirror), scale and offset.
+// trace: one lap of [x, y] from /api/live/trace. Returns a fit for liveToGround().
+function fitLocations(trace, L) {
+  if (!trace || trace.length < 20 || !L) return null;
+  const A = normalise(resample(trace, 140)), B = normalise(resample(L.pts, 220));
+  const score = (ang, mir) => {
+    const c = Math.cos(ang), sn = Math.sin(ang);
+    let sum = 0;
+    for (const [x0, y0] of A.n) {
+      const x = mir ? -x0 : x0, rx = x * c - y0 * sn, ry = x * sn + y0 * c;
+      let best = 1e9;
+      for (const [bx, by] of B.n) { const d = (rx - bx) ** 2 + (ry - by) ** 2; if (d < best) best = d; }
+      sum += best;
+    }
+    return sum / A.n.length;
+  };
+  let best = { err: 1e9 };
+  for (const mir of [false, true]) for (let d = 0; d < 360; d += 3) {
+    const err = score(d * Math.PI / 180, mir);
+    if (err < best.err) best = { err, ang: d * Math.PI / 180, mir };
+  }
+  for (let d = -3; d <= 3; d += 0.25) {                       // refine
+    const ang = best.ang + d * Math.PI / 180, err = score(ang, best.mir);
+    if (err < best.err) best = { ...best, err, ang };
+  }
+  return { ax: A.cx, ay: A.cy, as: A.rms, bx: B.cx, by: B.cy, bs: B.rms, c: Math.cos(best.ang), s: Math.sin(best.ang), mir: best.mir, err: best.err };
+}
+
+function liveToGround(fit, x, y) {
+  let nx = (x - fit.ax) / fit.as, ny = (y - fit.ay) / fit.as;
+  if (fit.mir) nx = -nx;
+  const rx = nx * fit.c - ny * fit.s, ry = nx * fit.s + ny * fit.c;
+  return [fit.bx + rx * fit.bs, fit.by + ry * fit.bs];
+}
+
+// cars: [{x, y, colour, code, tag}] in OpenF1 coordinates; tagged cars get their 3-letter code
+function drawLiveCars(g, L, q, cars, fit) {
+  const tags = [];
+  for (const car of cars) {
+    const [tx, ty] = liveToGround(fit, car.x, car.y);
+    const [ax, ay] = L.toArt(tx, ty);
+    const x = Math.round(ax), y = Math.round(ay);
+    rect(g, x - 2, y - 3, 5, 4, q, "#0b0b0f");
+    rect(g, x - 1, y - 2, 3, 2, q, car.colour || "#e10600");
+    px(g, x, y - 3, q, "#ffffff");
+    if (car.tag) tags.push([x * q, (y - 4) * q, car.code, car.colour]);
+  }
+  g.font = `700 ${Math.max(10, Math.round(q * 5))}px "Titillium Web", system-ui, sans-serif`;
+  g.textAlign = "center"; g.textBaseline = "bottom";
+  for (const [x, y, code, col] of tags) {
+    const w = g.measureText(code).width + 8, h = Math.max(13, Math.round(q * 6.5));
+    g.fillStyle = "rgba(10,10,14,.85)"; g.fillRect(Math.round(x - w / 2), Math.round(y - h), Math.round(w), h);
+    g.fillStyle = col || "#fff"; g.fillRect(Math.round(x - w / 2), Math.round(y - h), 2, h);
+    g.fillStyle = "#fff"; g.fillText(code, x + 1, y - 1);
+  }
+}
+

@@ -11,3 +11,4 @@ checkpoints/
 customer_dataset*.jsonl
 .vercel
 .env*
+webui/cache/live.json
