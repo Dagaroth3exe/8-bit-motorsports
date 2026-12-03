@@ -8,6 +8,10 @@
 //   node webui/f1relay.mjs --once          connect, write one snapshot of the current state, exit
 //   node webui/f1relay.mjs --check         say whether a race/qualifying/sprint starts soon (GitHub job)
 //
+// Optional: the website pulls F1's live timing on demand without this relay (webui/f1pull.py).
+// Run it on a machine F1 accepts (not GitHub's cloud runners, which F1 refuses) for 2 s updates
+// pushed to Redis instead of pulled.
+//
 // Env: UPSTASH_REDIS_REST_URL + UPSTASH_REDIS_REST_TOKEN (else writes webui/cache/live.json).
 // Free, no login: timing, tyres, race control, track status, weather, lap count. Car positions
 // and telemetry are not served without an F1 TV login, so the map's cars come from OpenF1.
@@ -102,7 +106,14 @@ function connect() {
     try { nr = await fetch(`${BASE}/negotiate?negotiateVersion=1`, { method: "POST", headers: UA }); }
     catch (e) { log("negotiate failed", e.message); return resolve("error"); }
     const cookies = (nr.headers.getSetCookie ? nr.headers.getSetCookie() : []).map(c => c.split(";")[0]).join("; ");
-    const neg = await nr.json();
+    const body = await nr.text();
+    let neg;
+    try { neg = JSON.parse(body); }
+    catch (e) {                                   // e.g. an HTML error page when this network is refused
+      const title = (body.match(/<title>([^<]*)/i) || [])[1] || body.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 160);
+      log(`negotiate refused: HTTP ${nr.status} ${nr.headers.get("server") || ""} - ${title}`);
+      return resolve("refused");
+    }
     const ws = new WebSocket(`wss://livetiming.formula1.com/signalrcore?id=${neg.connectionToken}`, { headers: { ...UA, Cookie: cookies } });
     let ping;
     ws.onopen = () => {

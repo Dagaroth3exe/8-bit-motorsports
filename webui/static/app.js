@@ -923,7 +923,8 @@ async function startLive(sessionKey) {
   if (!LIVE.info || (sessionKey && LIVE.info.session_key !== sessionKey)) {
     box.innerHTML = ""; box.append(el("div", { class: "live-loading" }, loadingCar(), el("span", {}, "Loading the session...")));
     let info;
-    try { info = await api("/api/live/session" + (sessionKey ? `?session_key=${sessionKey}` : "")); } catch (e) { info = { error: "server unavailable" }; }
+    const q = sessionKey ? `?session_key=${sessionKey}` : (params.get("source") === "f1" ? "?source=f1" : "");   // ?source=f1: force F1's feed (testing)
+    try { info = await api("/api/live/session" + q); } catch (e) { info = { error: "server unavailable" }; }
     if (info.error) { box.innerHTML = ""; box.append(el("div", { class: "live-empty" }, el("b", {}, "Live data unavailable"), el("span", {}, info.error))); return; }
     LIVE.info = info; LIVE.samples = {}; LIVE.snap = null; LIVE.fit = null; LIVE.nextFetch = 0;
     LIVE.mode = info.live && info.realtime ? "live" : "replay";

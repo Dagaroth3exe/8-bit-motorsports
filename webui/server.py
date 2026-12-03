@@ -17,8 +17,9 @@ import os
 import re
 import sys
 import threading
+import time
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -35,6 +36,7 @@ import json as _json
 sys.path.insert(0, os.path.join(ROOT, "webui"))
 from schedule import get_season, jolpica, schedule_answer
 import highlights
+import f1pull
 import live
 
 from rag import (OFF_TOPIC_REPLY, Retriever, answer, build_messages, chat_reply, note_answer, route,
@@ -314,13 +316,43 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
             f"public, max-age={min(seconds, 60)}, s-maxage={seconds}, stale-while-revalidate={seconds}"
         return r
 
+    _pulled = {"t": 0, "snap": None}
+
+    def session_on():
+        """Our calendar says a session (practice, qualifying, sprint or race) is on right now."""
+        try:
+            now = datetime.now(timezone.utc)
+            for r in get_season()["races"]:
+                for x in [*(r.get("sessions") or []), {"start": r.get("start")}]:
+                    if x.get("start"):
+                        t = datetime.fromisoformat(x["start"].replace("Z", "+00:00"))
+                        if t - timedelta(minutes=10) <= now <= t + timedelta(hours=3):
+                            return True
+        except Exception:
+            pass
+        return False
+
+    def f1_live(force=False):
+        """F1's own live timing: the relay's snapshot if there is one, else pulled now (no relay
+        needed) while a session is on. Pulls are shared for 2 s; the CDN caches responses too."""
+        snap = live.relay_snapshot()
+        if snap:
+            return snap
+        if not (force or session_on()):
+            return None
+        if time.time() - _pulled["t"] > 2:
+            _pulled["snap"], _pulled["t"] = f1pull.pull(), time.time()
+        return _pulled["snap"]
+
     @app.get("/api/live/session")
-    def live_session(session_key: str = ""):
-        # a session on now, from F1's own live timing (the relay) - unless a replay was asked for
+    def live_session(session_key: str = "", source: str = ""):
+        # a session on now, from F1's own live timing - unless a replay was asked for
         if not session_key or session_key == "f1":
-            snap = live.relay_snapshot()
-            if snap:
+            snap = f1_live(force=source == "f1")
+            if snap and "error" not in snap:
                 return cached(live.relay_info(snap, current_drivers, circuit_for), 5)
+            if source == "f1":
+                return cached(snap or {"error": "no live timing"}, 0)
         key = int(session_key) if session_key.isdigit() else None
         info = live.session_info(key, current_drivers, circuit_for)
         return cached(info, 5 if info.get("live") else (86400 if key else 60))
@@ -334,8 +366,8 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
     @app.get("/api/live/state")
     def live_state(session_key: str, t: str = "", w: int = 6):
         if session_key == "f1":
-            snap = live.relay_snapshot(max_age=600) or {"error": "the live session has ended"}
-            return cached(snap, 2)
+            snap = live.relay_snapshot(max_age=600) or f1_live(force=True) or {"error": "the live session has ended"}
+            return cached(snap, 3)
         if not session_key.isdigit():
             return cached({"error": "unknown session"}, 0)
         snap = live.snapshot(int(session_key), t or None, w)
