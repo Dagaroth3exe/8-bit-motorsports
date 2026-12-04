@@ -58,6 +58,12 @@
           </div>
         </div>
         <button class="nav-item" data-tab="teams">Teams</button>
+        <div class="nav-group" data-tabs="stories">
+          <button class="nav-item nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">Stories <span class="chev"></span></button>
+          <div class="nav-menu">
+            <button data-tab="stories"><b>Hamilton vs Verstappen 2021</b><small>The title fight, story by story</small></button>
+          </div>
+        </div>
         <div class="nav-group" data-tabs="liveries engines">
           <button class="nav-item nav-trigger" type="button" aria-haspopup="true" aria-expanded="false">Garage <span class="chev"></span></button>
           <div class="nav-menu">
@@ -245,6 +251,15 @@
         <div id="movies" class="grid liveries"></div>
       </section>
 
+      <!-- STORIES -->
+      <section id="tab-stories" class="tab">
+        <div class="page-head">
+          <h1 class="headline sm">Stories</h1>
+          <p class="lede">The story of F1's greatest modern rivalry — Hamilton vs Verstappen, 2021 — with the real rules explained right where they happen.</p>
+        </div>
+        <div id="storiesBody" class="learn-body"></div>
+      </section>
+
       <!-- LIGHTS OUT -->
       <section id="tab-lights" class="tab">
         <div id="lightsGame" class="lights-game">
@@ -295,6 +310,7 @@
   <script src="tracks.js"></script>
   <script src="audio.js"></script>
   <script src="learn.js"></script>
+  <script src="story.js"></script>
   <script src="teams.js"></script>
   <script src="app.js"></script>
 </body>

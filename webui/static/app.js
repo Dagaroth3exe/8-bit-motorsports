@@ -206,6 +206,7 @@ function showTab(name) {
   if (name === "tracks" && !S.trackGridDrawn) { S.trackGridDrawn = true; renderTrackGrid(); }
   if (name === "live" && LIVE_ENABLED) startLive(); else stopLive();
   if (name === "learn") renderLearn();
+  if (name === "stories") renderStories();
   updateAppChrome(name);
   if (name === "teams") openTeamPage();
   if (name === "home") refreshTrackWeather();
@@ -574,6 +575,7 @@ const APP_GROUPS = [
                : { id: "race", label: "Race", tabs: ["tracks", "highlights"], names: ["Calendar", "Highlights"] },
   { id: "drivers", label: "Drivers", tabs: ["drivers", "legends", "moments"], names: ["The grid", "Legends", "Controversies"] },
   { id: "teams", label: "Teams", tabs: ["teams"], names: ["Teams"] },
+  { id: "stories", label: "Stories", tabs: ["stories"], names: ["Stories"] },
   { id: "garage", label: "Garage", tabs: ["liveries", "engines"], names: ["Liveries", "Engines"] },
   { id: "movies", label: "Movies", tabs: ["movies"], names: ["Movies"] },
   ...(LEARN_ENABLED ? [{ id: "learn", label: "Learn F1", tabs: ["learn"], names: ["Learn F1"] }] : []),
@@ -609,6 +611,7 @@ function icon(id, cls = "ico") {
 const MENU = [["home", "Home", "home"], ["tracks", "Calendar & tracks", "calendar"], ["highlights", "Highlights", "tv"],
   ...(LIVE_ENABLED ? [["live", "Live & replays", "live"]] : []),
   ["drivers", "The grid", "wheel"], ["legends", "Legends", "star"], ["moments", "Controversies", "bubble"], ["teams", "Teams", "person"],
+  ["stories", "Stories", "book", [["stories", "Hamilton vs Verstappen 2021"]]],
   ["liveries", "Liveries", "palette"], ["engines", "Engines", "gauge"],
   ["movies", "Movies", "film"],
   ...(LEARN_ENABLED ? [["learn", "Learn F1", "book"]] : []),
@@ -631,8 +634,24 @@ function setupAppMode() {
     onclick: () => { closeAppMenu(); setSport(sport); } }, el("img", { class: "f1mark sport-logo", src: logo, alt: sport }));
   list.append(el("div", { class: "seg sport-switch am-sport-switch" },
     sportBtn("f1", "logos/f1.png"), sportBtn("motogp", "logos/motogp.png")));
-  MENU.forEach(([tab, label, ic]) => list.append(el("button", { type: "button", class: "am-item", "data-tab": tab,
-    onclick: () => { closeAppMenu(); if (S.tab !== tab) showTab(tab); } }, icon(ic), el("span", {}, label))));
+  MENU.forEach(([tab, label, ic, children]) => {
+    if (children) {
+      const sub = el("div", { class: "am-submenu", hidden: "" },
+        children.map(([t, l]) => el("button", { type: "button", class: "am-item am-sub-item", "data-tab": t,
+          onclick: () => { closeAppMenu(); if (S.tab !== t) showTab(t); } }, el("span", {}, l))));
+      const trigger = el("button", { type: "button", class: "am-item am-trigger", "data-tab": tab, "aria-expanded": "false",
+        onclick: () => {
+          const open = trigger.getAttribute("aria-expanded") === "true";
+          trigger.setAttribute("aria-expanded", String(!open));
+          sub.hidden = open;
+          beep(open ? 460 : 560, 0.03);
+        } }, icon(ic), el("span", {}, label), el("span", { class: "chev" }));
+      list.append(trigger, sub);
+    } else {
+      list.append(el("button", { type: "button", class: "am-item", "data-tab": tab,
+        onclick: () => { closeAppMenu(); if (S.tab !== tab) showTab(tab); } }, icon(ic), el("span", {}, label)));
+    }
+  });
   list.append(el("hr", { class: "am-rule" }),
     el("button", { type: "button", class: "am-item small", onclick: () => { closeAppMenu(); openOnboarding(); } },
       icon("person"), el("span", {}, "Change team & driver")),
@@ -663,6 +682,11 @@ function openAppMenu() {
   av.innerHTML = "";
   if (d) { const c = spriteCanvas(d, 2); c.title = "Change your team and driver"; c.onclick = () => { closeAppMenu(); openOnboarding(); }; av.append(c); }
   $$(".am-item[data-tab]", m).forEach(b => b.classList.toggle("active", b.dataset.tab === S.tab));
+  $$(".am-trigger", m).forEach(t => {
+    const open = t.classList.contains("active") || [...t.nextElementSibling.children].some(c => c.classList.contains("active"));
+    t.setAttribute("aria-expanded", String(open));
+    t.nextElementSibling.hidden = !open;
+  });
   m.classList.add("open"); m.setAttribute("aria-hidden", "false");
   $("#appMenuBtn").setAttribute("aria-expanded", "true");
   document.documentElement.classList.add("menu-open");
@@ -1780,6 +1804,9 @@ function renderMoments() {
         el("h4", {}, m.title.toUpperCase()),
         who,
         el("div", { class: "text" }, m.text,
+          m.storyPart ? el("div", { style: "margin-top:10px" }, el("button", { class: "chip", onclick: (e) => {
+            e.stopPropagation(); showStoryPart(m.storyPart);
+          } }, "📖 Read this part of the story →")) : null,
           ASK_ENABLED ? el("div", { style: "margin-top:10px" }, el("button", { class: "chip", onclick: (e) => {
             e.stopPropagation(); ask(`Who won the ${m.year} ${m.race.replace(/\bGP\b/, "Grand Prix")}?`);
           } }, `› Who won the ${m.year} ${m.race}?`)) : null),
