@@ -115,7 +115,7 @@ function learnSeg(options, value, onChange, label) {
   const draw = (v) => {
     box.innerHTML = "";
     options.forEach(([val, text]) => box.append(el("button", { type: "button", role: "radio", class: val === v ? "active" : "",
-      "aria-checked": String(val === v), onclick: () => { if (val !== v) { draw(val); onChange(val); beep(520, 0.03); } } }, text)));
+      "aria-checked": String(val === v), onclick: () => { if (val !== v) { draw(val); onChange(val); beep(520, 0.03); vibrate(TAP); } } }, text)));
   };
   draw(value);
   return box;
@@ -131,7 +131,7 @@ function flipCard(front, back, cls = "") {
       card.setAttribute("aria-pressed", String(on));
       face.setAttribute("aria-hidden", String(on));
       answer.setAttribute("aria-hidden", String(!on));
-      beep(on ? 700 : 500, 0.03);
+      beep(on ? 700 : 500, 0.03); vibrate(TAP);
     } }, face, answer);
   return card;
 }
@@ -163,7 +163,7 @@ function learnCarArt() {
   });
   return el("button", { type: "button", class: "learn-car-boost",
     onclick: () => {
-      boost = 28;
+      boost = 28; vibrate(OK_PULSE);
       [523, 659, 784].forEach((f, i) => setTimeout(() => beep(f, 0.05), i * 70));
     } }, c, el("span", {}, "Give the car a boost"));
 }
@@ -197,7 +197,7 @@ function learnWeekend() {
     const n = [22, 16, 10][stage];
     const top = result.slice(0, n).map((d, i) => [d, i + Math.random() * 6]).sort((a, b) => a[1] - b[1]).map(x => x[0]);
     result = [...top, ...result.slice(n)];
-    stage++; draw(); beep(stage === 3 ? 880 : 620, 0.08);
+    stage++; draw(); beep(stage === 3 ? 880 : 620, 0.08); vibrate(stage === 3 ? OK_PULSE : TAP);
   };
   btn.disabled = !grid.length;
   draw();
@@ -268,7 +268,7 @@ function learnTiming() {
         $$(".quiz-opts button", box).forEach(b => { b.disabled = true; b.classList.toggle("right", b.textContent === ans); });
         if (!right) e.target.classList.add("wrong");
         fb.textContent = (right ? "Correct! " : "Not quite. ") + why; fb.className = "quiz-fb " + (right ? "ok" : "no");
-        next.hidden = false; beep(right ? 880 : 220, 0.1);
+        next.hidden = false; beep(right ? 880 : 220, 0.1); vibrate(right ? OK_PULSE : ERR_BUZZ);
       } }, o))), fb, next);
   };
   draw();
@@ -346,7 +346,7 @@ function learnPower() {
                               : "Deploying: the battery powers the MGU-K, adding about 350 kW on top of the engine.";
       }
     }
-    draw(); beep(kind === "brake" ? 330 : 660, 0.06);
+    draw(); beep(kind === "brake" ? 330 : 660, 0.06); vibrate(TAP);
   };
   draw();
   return el("div", { class: "learn-power" }, diagram,
@@ -394,7 +394,7 @@ function learnAero() {
     const part = CAR_PARTS.find(x => x[0] === n);
     pins.forEach(b => b.classList.toggle("active", b.textContent === n));
     info.innerHTML = ""; info.append(el("b", {}, `${part[0]} · ${part[1]}`), el("p", {}, part[4]));
-    beep(600, 0.03);
+    beep(600, 0.03); vibrate(TAP);
   };
   select("1");
   // active aero

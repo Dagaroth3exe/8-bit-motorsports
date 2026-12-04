@@ -29,7 +29,7 @@ function storySectorVisual() {
   const detail = el("p", { class: "story-sector-detail", role: "status" });
   const buttons = sectors.map((sector, index) => el("button", {
     type: "button", class: `story-sector story-sector--${sector.className}`,
-    "aria-pressed": "false", onclick: () => select(index),
+    "aria-pressed": "false", onclick: () => { vibrate(TAP); select(index); },
   }, el("small", {}, `SECTOR ${index + 1}`), el("b", {}, sector.label)));
 
   function select(index) {
@@ -186,7 +186,7 @@ function storyDrsVisual() {
       : "Closed. The gap is narrow, and the illustrated airflow passes over the flap. The wing produces more downforce and drag.";
   }
 
-  toggle.addEventListener("change", render);
+  toggle.addEventListener("change", () => { vibrate(TAP); render(); });
   render();
   Anim.add(air, renderAirflow);
   return el("div", { class: "story-visual" },
@@ -245,7 +245,7 @@ function storyTyreComparison(selected) {
       ? "On damp asphalt, intermediate grooves give water a path out. A slick has no channels to clear it."
       : "On dry asphalt, a slick’s smooth tread puts more rubber on the road.";
   }
-  wet.addEventListener("change", updateConditions);
+  wet.addEventListener("change", () => { vibrate(TAP); updateConditions(); });
   updateConditions();
   return el("div", { class: "story-visual" },
     el("label", { class: "story-visual-control" }, wet, "Show water on track"),
@@ -339,12 +339,12 @@ function toggleStoryTermCard(btn, id) {
     card.remove();
   });
   para.querySelectorAll(".story-term.open").forEach(b => { b.classList.remove("open"); b.setAttribute("aria-expanded", "false"); });
-  if (open) { beep(460, 0.03); return; }
+  if (open) { beep(460, 0.03); vibrate(TAP); return; }
   const t = STORY_TERMS[id];
   para.append(el("div", { class: "story-term-card", role: "note" }, el("p", {}, t.text), t.widget ? t.widget() : null));
   btn.classList.add("open");
   btn.setAttribute("aria-expanded", "true");
-  beep(720, 0.03);
+  beep(720, 0.03); vibrate(TAP);
 }
 
 // a paragraph that can hold tappable terms; parts are strings or storyTerm() buttons
@@ -361,7 +361,7 @@ function storyPhoto(src, alt, credit) {
 // Reuses the dashboard highlight card so story videos feel native to the app.
 function storyVideo(id, title, meta) {
   const video = { id };
-  return el("button", { class: "vid-card story-video", type: "button", onclick: () => openVideo(video),
+  return el("button", { class: "vid-card story-video", type: "button", onclick: () => { vibrate(TAP); openVideo(video); },
     "aria-label": `Watch ${title} on YouTube` },
     el("div", { class: "vid-thumb" }, wideThumb(video, true),
       el("span", { class: "vid-round" }, "OFFICIAL F1"),

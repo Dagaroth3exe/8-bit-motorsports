@@ -38,6 +38,9 @@ const lastSeason = (d) => Math.max(0, ...Object.keys(d.seasons || {}).map(Number
 const favDriver = () => (S.fav && S.byId[S.fav.driver]) || S.byId["lewis-hamilton"] || S.drivers[0];
 const favTeam = () => (S.fav ? S.fav.team : (favDriver() || {}).team) || "Ferrari";
 const beep = (f, d = 0.05, t = "square", v = 0.05) => { try { EngineAudio.beep(f, d, t, v); } catch (e) {} };
+// Haptics: a quiet no-op on devices/browsers without navigator.vibrate (most desktops).
+const vibrate = (pattern = 8) => { try { navigator.vibrate && navigator.vibrate(pattern); } catch (e) {} };
+const TAP = 8, SELECT = 16, ERR_BUZZ = 35, OK_PULSE = [12, 40, 16];
 
 async function api(path, body) {
   const r = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" },
@@ -116,7 +119,7 @@ function renderShowcase() {
   const [c, g] = makeCanvas(32, 30, 10, "show-sprite");
   let until = 0, since = 0;
   c.title = "Click to celebrate";
-  c.onclick = () => { until = performance.now() + 4000; since = Anim.frame; [523, 659, 784].forEach((f, i) => setTimeout(() => beep(f), i * 100)); };
+  c.onclick = () => { until = performance.now() + 4000; since = Anim.frame; vibrate(OK_PULSE); [523, 659, 784].forEach((f, i) => setTimeout(() => beep(f), i * 100)); };
   Anim.add(c, (f) => {
     g.clearRect(0, 0, c.width, c.height);
     if (performance.now() < until) drawCelebrating(g, 6, 2, 10, pal, d.id, f - since, f);
@@ -210,7 +213,7 @@ function showTab(name) {
   updateAppChrome(name);
   if (name === "teams") openTeamPage();
   if (name === "home") refreshTrackWeather();
-  beep(660);
+  beep(660); vibrate(TAP);
 }
 
 // ---------------------------------------------------------------- timing tower
@@ -374,7 +377,7 @@ async function ask(q) {
 function setupDrivers() {
   $$("#driverFilter button").forEach(b => b.onclick = () => {
     $$("#driverFilter button").forEach(x => x.classList.toggle("active", x === b));
-    S.filter = b.dataset.f; S.shown = 30; $("#driverSearch").value = ""; renderDrivers(); beep(520);
+    S.filter = b.dataset.f; S.shown = 30; $("#driverSearch").value = ""; renderDrivers(); beep(520); vibrate(TAP);
   });
   $("#driverSearch").oninput = () => { S.shown = 30; renderDrivers(); };
   $("#driverMore").onclick = () => { S.shown += 30; renderDrivers(); };
@@ -460,7 +463,7 @@ function renderDrivers() {
 function openModal(content) {
   const body = $("#modalBody"); body.innerHTML = ""; body.append(content);
   $("#modal").classList.remove("hidden");
-  beep(330, 0.06);
+  beep(330, 0.06); vibrate(TAP);
 }
 function closeModal() { $("#modal").classList.add("hidden"); $("#modalBody").innerHTML = ""; }
 
@@ -517,6 +520,7 @@ function openDriver(d) {
   const celebrate = () => {
     st.mode = "celebrate"; st.start = Anim.frame;
     label.textContent = `${celebName(d.id)}!`;
+    vibrate(OK_PULSE);
     [392, 523, 659, 784, 1047].forEach((f, i) => setTimeout(() => beep(f, 0.08, "square", 0.07), 1300 + i * 110));
   };
   const wins = d.stats["Race wins"];
@@ -644,7 +648,7 @@ function setupAppMode() {
           const open = trigger.getAttribute("aria-expanded") === "true";
           trigger.setAttribute("aria-expanded", String(!open));
           sub.hidden = open;
-          beep(open ? 460 : 560, 0.03);
+          beep(open ? 460 : 560, 0.03); vibrate(TAP);
         } }, icon(ic), el("span", {}, label), el("span", { class: "chev" }));
       list.append(trigger, sub);
     } else {
@@ -691,7 +695,7 @@ function openAppMenu() {
   $("#appMenuBtn").setAttribute("aria-expanded", "true");
   document.documentElement.classList.add("menu-open");
   setTimeout(() => { const a = $(".am-item.active", m) || $(".am-close", m); a && a.focus({ preventScroll: true }); }, 50);
-  beep(520, 0.03);
+  beep(520, 0.03); vibrate(TAP);
 }
 function closeAppMenu() {
   const m = $("#appMenu"); if (!m || !m.classList.contains("open")) return;
@@ -861,7 +865,7 @@ function rail(id, title, sub, items, more) {
 // F1 (Formula One Management) blocks its highlights from being embedded on other sites,
 // so every "watch" opens the video on YouTube in a new tab.
 function openVideo(v) { window.open(`https://www.youtube.com/watch?v=${v.id}`, "_blank", "noopener"); }
-function playHighlight(r) { if (r.video) { beep(880); openVideo(r.video); } }
+function playHighlight(r) { if (r.video) { beep(880); vibrate(TAP); openVideo(r.video); } }
 
 const shortGP = (n) => n.replace(" Grand Prix", " GP");
 function wideThumb(v, small = false) {
@@ -1565,7 +1569,7 @@ function setupTracks() {
   S.trackFilter = "current";
   $$("#trackFilter button").forEach(b => b.onclick = () => {
     $$("#trackFilter button").forEach(x => x.classList.toggle("active", x === b));
-    S.trackFilter = b.dataset.f; $("#trackSearch").value = ""; renderTrackGrid(); beep(520);
+    S.trackFilter = b.dataset.f; $("#trackSearch").value = ""; renderTrackGrid(); beep(520); vibrate(TAP);
   });
   $("#trackSearch").oninput = renderTrackGrid;
   renderTracks();
@@ -1618,7 +1622,7 @@ function hlFrame(r, big = false) {
   screen._reset = showThumb;
   showThumb();
   // F1 blocks its highlights from playing inside other websites, so open them on YouTube
-  if (v) screen.addEventListener("click", () => { beep(880); openVideo(v); });
+  if (v) screen.addEventListener("click", () => { beep(880); vibrate(TAP); openVideo(v); });
   const winnerDriver = r.winner && S.drivers.find(d => d.name === r.winner);
   const [wc] = teamColors(winnerDriver ? winnerDriver.team : "");
   return el("div", { class: "hl-frame" + (big ? " big" : "") + (v ? "" : " empty") },
@@ -1729,7 +1733,7 @@ function legendCard(L) {
 
 function renderLegends() {
   const seg = $("#legendFilter"); seg.innerHTML = "";
-  const btn = (id, label) => el("button", { class: S.legendEra === id ? "active" : "", onclick: () => { S.legendEra = id; renderLegends(); beep(520); } }, label);
+  const btn = (id, label) => el("button", { class: S.legendEra === id ? "active" : "", onclick: () => { S.legendEra = id; renderLegends(); beep(520); vibrate(TAP); } }, label);
   seg.append(btn("all", "All eras"), ...LEGEND_ERAS.map(e => btn(e.id, `${e.name} (${e.years})`)));
   const grid = $("#legendGrid"); grid.innerHTML = "";
   for (const era of LEGEND_ERAS) {
@@ -1811,7 +1815,7 @@ function renderMoments() {
             e.stopPropagation(); ask(`Who won the ${m.year} ${m.race.replace(/\bGP\b/, "Grand Prix")}?`);
           } }, `› Who won the ${m.year} ${m.race}?`)) : null),
         el("div", { class: "more" }, "▼ READ THE STORY")));
-    item.onclick = () => { item.classList.toggle("open"); beep(440); };
+    item.onclick = () => { item.classList.toggle("open"); beep(440); vibrate(TAP); };
     box.append(item);
   });
 }
@@ -1838,7 +1842,7 @@ function renderLiveries() {
         el("div", { class: "swatches" }, lv.colors.map(col => el("i", { style: `background:${col}` }))),
         el("div", { class: "story" }, lv.story),
         el("div", { class: "more" }, "▼ THE STORY")));
-    card.onclick = () => { card.classList.toggle("open"); beep(520); };
+    card.onclick = () => { card.classList.toggle("open"); beep(520); vibrate(TAP); };
     box.append(card);
   });
 }
@@ -1880,7 +1884,7 @@ function setupMovies() {
     bar.append(el("button", { "data-f": sport }, sport)));
   $$("button", bar).forEach(b => b.onclick = () => {
     $$("button", bar).forEach(x => x.classList.toggle("active", x === b));
-    S.movieFilter = b.dataset.f; renderMovies(); beep(520);
+    S.movieFilter = b.dataset.f; renderMovies(); beep(520); vibrate(TAP);
   });
   renderMovies();
 }
@@ -1914,7 +1918,7 @@ function renderMovies() {
           el("h5", {}, "Watch in India"),
           watchButtons(m)),
         el("div", { class: "more" }, "▼ MORE")));
-    card.onclick = (e) => { if (e.target.closest(".watch-btn")) return; card.classList.toggle("open"); beep(520); };
+    card.onclick = (e) => { if (e.target.closest(".watch-btn")) return; card.classList.toggle("open"); beep(520); vibrate(TAP); };
     box.append(card);
   });
   $("#movieCount").textContent = `${list.length} FILM${list.length === 1 ? "" : "S"}`;
@@ -2076,14 +2080,14 @@ function lightsPress() {
   if (L.state === "ready") {
     L.state = "arming"; lamps(0); lightsMsg("WAIT FOR LIGHTS OUT...");
     $("#lightsGame").classList.add("armed");
-    for (let i = 1; i <= 5; i++) L.timers.push(setTimeout(() => { lamps(i); beep(440, 0.12, "square", 0.08); }, i * 1000));
+    for (let i = 1; i <= 5; i++) L.timers.push(setTimeout(() => { lamps(i); beep(440, 0.12, "square", 0.08); vibrate(14); }, i * 1000));
     const hold = 5000 + 200 + Math.random() * 2800;
     L.timers.push(setTimeout(() => { lamps(0); L.state = "go"; L.t0 = performance.now(); }, hold));
   } else if (L.state === "arming") {
     L.timers.forEach(clearTimeout); L.timers = [];
     L.state = "ready"; lamps(0); $("#lightsGame").classList.remove("armed");
     lightsMsg("JUMP START! DRIVE-THROUGH PENALTY. CLICK TO TRY AGAIN", "bad");
-    beep(140, 0.35, "sawtooth", 0.08);
+    beep(140, 0.35, "sawtooth", 0.08); vibrate(ERR_BUZZ);
   } else if (L.state === "go") {
     const rt = (performance.now() - L.t0) / 1000;
     L.state = "ready"; $("#lightsGame").classList.remove("armed");
@@ -2098,8 +2102,9 @@ function lightsPress() {
     lightsMsg(`${rt.toFixed(3)} S · ${msg}`, cls);
     if (cls === "good") {
       L.since = Anim.frame; L.poseUntil = performance.now() + 3500;
+      vibrate(OK_PULSE);
       [784, 988, 1175].forEach((f, i) => setTimeout(() => beep(f), i * 110));
-    }
+    } else vibrate(ERR_BUZZ);
     showLightStats(rt);
   }
 }
@@ -2117,7 +2122,7 @@ function openOnboarding() {
   const current = [...new Set(S.drivers.filter(d => d.current).flatMap(d => d.teams))].sort();
   const classic = S.teams.filter(t => t.stats["Race wins"] > 0 && !current.includes(t.name))
     .sort((a, b) => b.stats["Race wins"] - a.stats["Race wins"]).map(t => t.name);
-  const teamBtn = (name) => el("button", { class: "pick team-pick", style: `--c1:${teamColors(name)[0]}`, onclick: () => { beep(660); pickDriver(name); } },
+  const teamBtn = (name) => el("button", { class: "pick team-pick", style: `--c1:${teamColors(name)[0]}`, onclick: () => { beep(660); vibrate(SELECT); pickDriver(name); } },
     teamBadge(name, 36), el("span", { class: "team-pick-name" }, name.toUpperCase()));
   openModal(el("div", { class: "onboard" },
     el("div", { class: "step" }, "PLAYER 1 · STEP 1 / 2"),
@@ -2131,7 +2136,7 @@ function pickDriver(team) {
   const nowDrivers = S.drivers.filter(d => d.current && d.teams.includes(team));
   const legends = S.drivers.filter(d => !nowDrivers.includes(d) && Object.values(d.seasons || {}).some(t => t.split(" / ").includes(team)))
     .sort((a, b) => b.stats["Race wins"] - a.stats["Race wins"] || b.stats["Race starts"] - a.stats["Race starts"]).slice(0, 12);
-  const btn = (d) => el("button", { class: "pick", style: `--c1:${teamColors(d.team)[0]}`, onclick: () => { setFav(team, d.id); closeModal(); beep(988); } },
+  const btn = (d) => el("button", { class: "pick", style: `--c1:${teamColors(d.team)[0]}`, onclick: () => { setFav(team, d.id); closeModal(); beep(988); vibrate(SELECT); } },
     spriteCanvas(d, 2), el("span", {}, d.name.toUpperCase(), el("br"), el("span", { class: "small" }, `${d.stats["Race wins"]} wins`)));
   const results = el("div", { class: "pick-grid" });
   const search = el("input", { class: "search", placeholder: "...or search any driver since 1950" });
