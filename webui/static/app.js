@@ -2166,6 +2166,10 @@ async function init() {
   $("#modal .close").onclick = closeModal;
   $("#modal").addEventListener("click", (e) => { if (e.target.id === "modal") closeModal(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+  // Fire every first-paint request at once instead of waterfalling: standings/tracks don't
+  // depend on meta/drivers/teams, so there's no reason to wait for one group before the other.
+  const standingsP = loadStandings();
+  const tracksP = loadTracks();
   try {
     [S.meta, S.drivers, S.teams] = await Promise.all([api("/api/meta"), api("/api/drivers"), api("/api/teams")]);
   } catch (e) {
@@ -2184,7 +2188,7 @@ async function init() {
   if (S.fav && !S.byId[S.fav.driver]) S.fav = null;
   $("#dataNote").textContent = `Data through ${S.meta.data_through || "?"} · ${S.drivers.length} drivers`;
 
-  await Promise.all([loadStandings(), loadTracks()]);
+  await Promise.all([standingsP, tracksP]);
 
   S.legendEra = "all";
   try { S.legendCredits = await fetch("legends/credits.json").then(r => r.json()); } catch (e) { S.legendCredits = {}; }
