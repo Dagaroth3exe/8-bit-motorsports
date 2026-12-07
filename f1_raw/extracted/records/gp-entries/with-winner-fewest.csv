@@ -132,7 +132,7 @@ rank,name,value,context,url,starters
 113,France 1969,6,,https://tracinginsights.com/stats/races/1969/5/france,13
 113,Germany 1982,6,,https://tracinginsights.com/stats/races/1982/12/germany,25
 113,San Marino 1987,6,,https://tracinginsights.com/stats/races/1987/2/san-marino,25
-113,San Marino 1989,6,,https://tracinginsights.com/stats/races/1989/2/san-marino,26
+113,San Marino 1989,6,,https://tracinginsights.com/stats/races/1989/2/san-marino,25
 113,Spain 1989,6,,https://tracinginsights.com/stats/races/1989/14/spain,26
 113,San Marino 1991,6,,https://tracinginsights.com/stats/races/1991/3/san-marino,25
 113,South Africa 1992,6,,https://tracinginsights.com/stats/races/1992/1/south-africa,26
@@ -331,7 +331,7 @@ rank,name,value,context,url,starters
 276,Portugal 1987,8,,https://tracinginsights.com/stats/races/1987/12/portugal,26
 276,Spain 1987,8,,https://tracinginsights.com/stats/races/1987/13/spain,26
 276,Mexico 1987,8,,https://tracinginsights.com/stats/races/1987/14/mexico,26
-276,Brazil 1988,8,,https://tracinginsights.com/stats/races/1988/1/brazil,26
+276,Brazil 1988,8,,https://tracinginsights.com/stats/races/1988/1/brazil,25
 276,Monaco 1988,8,,https://tracinginsights.com/stats/races/1988/3/monaco,25
 276,Mexico 1988,8,,https://tracinginsights.com/stats/races/1988/4/mexico,26
 276,Canada 1988,8,,https://tracinginsights.com/stats/races/1988/5/canada,26
@@ -1111,62 +1111,63 @@ rank,name,value,context,url,starters
 1064,Mexico City 2026,12,,https://tracinginsights.com/stats/races/2026/19/mexico-city,22
 1064,Las Vegas 2026,12,,https://tracinginsights.com/stats/races/2026/21/las-vegas,21
 1064,Qatar 2026,12,,https://tracinginsights.com/stats/races/2026/22/qatar,22
-1113,Italy 1976,13,,https://tracinginsights.com/stats/races/1976/13/italy,26
-1113,France 1977,13,,https://tracinginsights.com/stats/races/1977/9/france,22
-1113,Austria 1977,13,,https://tracinginsights.com/stats/races/1977/12/austria,26
-1113,Italy 1977,13,,https://tracinginsights.com/stats/races/1977/14/italy,24
-1113,Canada 1977,13,,https://tracinginsights.com/stats/races/1977/16/canada,25
-1113,Argentina 1978,13,,https://tracinginsights.com/stats/races/1978/1/argentina,24
-1113,United States West 1978,13,,https://tracinginsights.com/stats/races/1978/4/united-states-west,22
-1113,Germany 1978,13,,https://tracinginsights.com/stats/races/1978/11/germany,24
-1113,Austria 1978,13,,https://tracinginsights.com/stats/races/1978/12/austria,26
-1113,Italy 1978,13,,https://tracinginsights.com/stats/races/1978/14/italy,24
-1113,Argentina 1979,13,,https://tracinginsights.com/stats/races/1979/1/argentina,24
-1113,Brazil 1979,13,,https://tracinginsights.com/stats/races/1979/2/brazil,23
-1113,South Africa 1979,13,,https://tracinginsights.com/stats/races/1979/3/south-africa,24
-1113,United States West 1979,13,,https://tracinginsights.com/stats/races/1979/4/united-states-west,24
-1113,Spain 1979,13,,https://tracinginsights.com/stats/races/1979/5/spain,24
-1113,Belgium 1979,13,,https://tracinginsights.com/stats/races/1979/6/belgium,24
-1113,Monaco 1979,13,,https://tracinginsights.com/stats/races/1979/7/monaco,20
-1113,Great Britain 1979,13,,https://tracinginsights.com/stats/races/1979/9/great-britain,24
-1113,Germany 1979,13,,https://tracinginsights.com/stats/races/1979/10/germany,24
-1113,Austria 1979,13,,https://tracinginsights.com/stats/races/1979/11/austria,24
-1113,Netherlands 1979,13,,https://tracinginsights.com/stats/races/1979/12/netherlands,24
-1113,South Africa 1980,13,,https://tracinginsights.com/stats/races/1980/3/south-africa,24
-1113,United States West 1980,13,,https://tracinginsights.com/stats/races/1980/4/united-states-west,24
-1113,Belgium 1980,13,,https://tracinginsights.com/stats/races/1980/5/belgium,24
-1113,Monaco 1980,13,,https://tracinginsights.com/stats/races/1980/6/monaco,20
-1113,Germany 1980,13,,https://tracinginsights.com/stats/races/1980/9/germany,24
-1113,Netherlands 1980,13,,https://tracinginsights.com/stats/races/1980/11/netherlands,24
-1113,Italy 1980,13,,https://tracinginsights.com/stats/races/1980/12/italy,24
-1113,Belgium 2024,13,,https://tracinginsights.com/stats/races/2024/14/belgium,20
-1113,Netherlands 2024,13,,https://tracinginsights.com/stats/races/2024/15/netherlands,20
-1113,Italy 2024,13,,https://tracinginsights.com/stats/races/2024/16/italy,20
-1113,Azerbaijan 2024,13,,https://tracinginsights.com/stats/races/2024/17/azerbaijan,20
-1113,Singapore 2024,13,,https://tracinginsights.com/stats/races/2024/18/singapore,20
-1113,Japan 2026,13,,https://tracinginsights.com/stats/races/2026/3/japan,22
-1113,Miami 2026,13,,https://tracinginsights.com/stats/races/2026/4/miami,22
-1113,Canada 2026,13,,https://tracinginsights.com/stats/races/2026/5/canada,21
-1113,Monaco 2026,13,,https://tracinginsights.com/stats/races/2026/6/monaco,22
-1113,Barcelona-Catalunya 2026,13,,https://tracinginsights.com/stats/races/2026/7/barcelona-catalunya,22
-1113,Austria 2026,13,,https://tracinginsights.com/stats/races/2026/8/austria,22
-1113,Great Britain 2026,13,,https://tracinginsights.com/stats/races/2026/9/great-britain,22
-1113,Belgium 2026,13,,https://tracinginsights.com/stats/races/2026/10/belgium,22
-1113,Hungary 2026,13,,https://tracinginsights.com/stats/races/2026/11/hungary,22
-1113,Netherlands 2026,13,,https://tracinginsights.com/stats/races/2026/12/netherlands,22
-1113,Italy 2026,13,,https://tracinginsights.com/stats/races/2026/13/italy,22
-1113,Spain 2026,13,,https://tracinginsights.com/stats/races/2026/14/spain,22
-1113,Azerbaijan 2026,13,,https://tracinginsights.com/stats/races/2026/15/azerbaijan,22
-1113,Bahrain 2026,13,,https://tracinginsights.com/stats/races/2026/16/bahrain,22
-1113,Singapore 2026,13,,https://tracinginsights.com/stats/races/2026/17/singapore,22
-1113,United States 2026,13,,https://tracinginsights.com/stats/races/2026/18/united-states,22
-1162,Netherlands 1977,14,,https://tracinginsights.com/stats/races/1977/13/netherlands,26
-1162,United States 1977,14,,https://tracinginsights.com/stats/races/1977/15/united-states,26
-1162,Sweden 1978,14,,https://tracinginsights.com/stats/races/1978/8/sweden,24
-1162,France 1978,14,,https://tracinginsights.com/stats/races/1978/9/france,26
-1162,Great Britain 1978,14,,https://tracinginsights.com/stats/races/1978/10/great-britain,26
-1162,Italy 1979,14,,https://tracinginsights.com/stats/races/1979/13/italy,24
-1162,France 1980,14,,https://tracinginsights.com/stats/races/1980/7/france,24
-1162,Great Britain 1980,14,,https://tracinginsights.com/stats/races/1980/8/great-britain,24
-1170,Belgium 1978,15,,https://tracinginsights.com/stats/races/1978/6/belgium,24
-1170,Spain 1978,15,,https://tracinginsights.com/stats/races/1978/7/spain,24
+1064,Abu Dhabi 2026,12,,https://tracinginsights.com/stats/races/2026/23/abu-dhabi,22
+1114,Italy 1976,13,,https://tracinginsights.com/stats/races/1976/13/italy,26
+1114,France 1977,13,,https://tracinginsights.com/stats/races/1977/9/france,22
+1114,Austria 1977,13,,https://tracinginsights.com/stats/races/1977/12/austria,26
+1114,Italy 1977,13,,https://tracinginsights.com/stats/races/1977/14/italy,24
+1114,Canada 1977,13,,https://tracinginsights.com/stats/races/1977/16/canada,25
+1114,Argentina 1978,13,,https://tracinginsights.com/stats/races/1978/1/argentina,24
+1114,United States West 1978,13,,https://tracinginsights.com/stats/races/1978/4/united-states-west,22
+1114,Germany 1978,13,,https://tracinginsights.com/stats/races/1978/11/germany,24
+1114,Austria 1978,13,,https://tracinginsights.com/stats/races/1978/12/austria,26
+1114,Italy 1978,13,,https://tracinginsights.com/stats/races/1978/14/italy,24
+1114,Argentina 1979,13,,https://tracinginsights.com/stats/races/1979/1/argentina,24
+1114,Brazil 1979,13,,https://tracinginsights.com/stats/races/1979/2/brazil,23
+1114,South Africa 1979,13,,https://tracinginsights.com/stats/races/1979/3/south-africa,24
+1114,United States West 1979,13,,https://tracinginsights.com/stats/races/1979/4/united-states-west,24
+1114,Spain 1979,13,,https://tracinginsights.com/stats/races/1979/5/spain,24
+1114,Belgium 1979,13,,https://tracinginsights.com/stats/races/1979/6/belgium,24
+1114,Monaco 1979,13,,https://tracinginsights.com/stats/races/1979/7/monaco,20
+1114,Great Britain 1979,13,,https://tracinginsights.com/stats/races/1979/9/great-britain,24
+1114,Germany 1979,13,,https://tracinginsights.com/stats/races/1979/10/germany,24
+1114,Austria 1979,13,,https://tracinginsights.com/stats/races/1979/11/austria,24
+1114,Netherlands 1979,13,,https://tracinginsights.com/stats/races/1979/12/netherlands,24
+1114,South Africa 1980,13,,https://tracinginsights.com/stats/races/1980/3/south-africa,24
+1114,United States West 1980,13,,https://tracinginsights.com/stats/races/1980/4/united-states-west,24
+1114,Belgium 1980,13,,https://tracinginsights.com/stats/races/1980/5/belgium,24
+1114,Monaco 1980,13,,https://tracinginsights.com/stats/races/1980/6/monaco,20
+1114,Germany 1980,13,,https://tracinginsights.com/stats/races/1980/9/germany,24
+1114,Netherlands 1980,13,,https://tracinginsights.com/stats/races/1980/11/netherlands,24
+1114,Italy 1980,13,,https://tracinginsights.com/stats/races/1980/12/italy,24
+1114,Belgium 2024,13,,https://tracinginsights.com/stats/races/2024/14/belgium,20
+1114,Netherlands 2024,13,,https://tracinginsights.com/stats/races/2024/15/netherlands,20
+1114,Italy 2024,13,,https://tracinginsights.com/stats/races/2024/16/italy,20
+1114,Azerbaijan 2024,13,,https://tracinginsights.com/stats/races/2024/17/azerbaijan,20
+1114,Singapore 2024,13,,https://tracinginsights.com/stats/races/2024/18/singapore,20
+1114,Japan 2026,13,,https://tracinginsights.com/stats/races/2026/3/japan,22
+1114,Miami 2026,13,,https://tracinginsights.com/stats/races/2026/4/miami,22
+1114,Canada 2026,13,,https://tracinginsights.com/stats/races/2026/5/canada,21
+1114,Monaco 2026,13,,https://tracinginsights.com/stats/races/2026/6/monaco,22
+1114,Barcelona-Catalunya 2026,13,,https://tracinginsights.com/stats/races/2026/7/barcelona-catalunya,22
+1114,Austria 2026,13,,https://tracinginsights.com/stats/races/2026/8/austria,22
+1114,Great Britain 2026,13,,https://tracinginsights.com/stats/races/2026/9/great-britain,22
+1114,Belgium 2026,13,,https://tracinginsights.com/stats/races/2026/10/belgium,22
+1114,Hungary 2026,13,,https://tracinginsights.com/stats/races/2026/11/hungary,22
+1114,Netherlands 2026,13,,https://tracinginsights.com/stats/races/2026/12/netherlands,22
+1114,Italy 2026,13,,https://tracinginsights.com/stats/races/2026/13/italy,22
+1114,Spain 2026,13,,https://tracinginsights.com/stats/races/2026/14/spain,22
+1114,Azerbaijan 2026,13,,https://tracinginsights.com/stats/races/2026/15/azerbaijan,22
+1114,Bahrain 2026,13,,https://tracinginsights.com/stats/races/2026/16/bahrain,22
+1114,Singapore 2026,13,,https://tracinginsights.com/stats/races/2026/17/singapore,22
+1114,United States 2026,13,,https://tracinginsights.com/stats/races/2026/18/united-states,22
+1163,Netherlands 1977,14,,https://tracinginsights.com/stats/races/1977/13/netherlands,26
+1163,United States 1977,14,,https://tracinginsights.com/stats/races/1977/15/united-states,26
+1163,Sweden 1978,14,,https://tracinginsights.com/stats/races/1978/8/sweden,24
+1163,France 1978,14,,https://tracinginsights.com/stats/races/1978/9/france,26
+1163,Great Britain 1978,14,,https://tracinginsights.com/stats/races/1978/10/great-britain,26
+1163,Italy 1979,14,,https://tracinginsights.com/stats/races/1979/13/italy,24
+1163,France 1980,14,,https://tracinginsights.com/stats/races/1980/7/france,24
+1163,Great Britain 1980,14,,https://tracinginsights.com/stats/races/1980/8/great-britain,24
+1171,Belgium 1978,15,,https://tracinginsights.com/stats/races/1978/6/belgium,24
+1171,Spain 1978,15,,https://tracinginsights.com/stats/races/1978/7/spain,24

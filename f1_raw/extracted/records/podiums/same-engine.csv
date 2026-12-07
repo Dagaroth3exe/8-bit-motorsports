@@ -27,7 +27,7 @@ rank,name,value,context,url
 26,George Russell,33,Mercedes,https://tracinginsights.com/stats/drivers/george-russell
 27,Niki Lauda,32,Ferrari,https://tracinginsights.com/stats/drivers/niki-lauda
 27,Carlos Reutemann,32,Ford Cosworth,https://tracinginsights.com/stats/drivers/carlos-reutemann
-29,Oscar Piastri,30,Mercedes,https://tracinginsights.com/stats/drivers/oscar-piastri
+29,Oscar Piastri,31,Mercedes,https://tracinginsights.com/stats/drivers/oscar-piastri
 30,Alain Prost,29,Renault,https://tracinginsights.com/stats/drivers/alain-prost
 31,Graham Hill,27,BRM,https://tracinginsights.com/stats/drivers/graham-hill
 31,Jody Scheckter,27,Ford Cosworth,https://tracinginsights.com/stats/drivers/jody-scheckter
@@ -47,10 +47,10 @@ rank,name,value,context,url
 43,Juan Pablo Montoya,23,BMW,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
 47,Max Verstappen,22,TAG Heuer,https://tracinginsights.com/stats/drivers/max-verstappen
 48,Denny Hulme,21,Ford Cosworth,https://tracinginsights.com/stats/drivers/denny-hulme
-49,Bruce McLaren,20,Climax,https://tracinginsights.com/stats/drivers/bruce-mclaren
-49,Nelson Piquet,20,Ford Cosworth,https://tracinginsights.com/stats/drivers/nelson-piquet
-49,Fernando Alonso,20,Mercedes,https://tracinginsights.com/stats/drivers/fernando-alonso
-49,Kimi Antonelli,20,Mercedes,https://tracinginsights.com/stats/drivers/kimi-antonelli
+48,Kimi Antonelli,21,Mercedes,https://tracinginsights.com/stats/drivers/kimi-antonelli
+50,Bruce McLaren,20,Climax,https://tracinginsights.com/stats/drivers/bruce-mclaren
+50,Nelson Piquet,20,Ford Cosworth,https://tracinginsights.com/stats/drivers/nelson-piquet
+50,Fernando Alonso,20,Mercedes,https://tracinginsights.com/stats/drivers/fernando-alonso
 53,Patrick Depailler,19,Ford Cosworth,https://tracinginsights.com/stats/drivers/patrick-depailler
 53,Nigel Mansell,19,Honda,https://tracinginsights.com/stats/drivers/nigel-mansell
 53,Michele Alboreto,19,Ferrari,https://tracinginsights.com/stats/drivers/michele-alboreto
@@ -73,13 +73,13 @@ rank,name,value,context,url
 72,Jack Brabham,14,Climax,https://tracinginsights.com/stats/drivers/jack-brabham
 72,Ayrton Senna,14,Renault,https://tracinginsights.com/stats/drivers/ayrton-senna
 72,Alain Prost,14,Ferrari,https://tracinginsights.com/stats/drivers/alain-prost
-75,John Surtees,13,Ferrari,https://tracinginsights.com/stats/drivers/john-surtees
-75,François Cevert,13,Ford Cosworth,https://tracinginsights.com/stats/drivers/francois-cevert
-75,Carlos Reutemann,13,Ferrari,https://tracinginsights.com/stats/drivers/carlos-reutemann
-75,Gilles Villeneuve,13,Ferrari,https://tracinginsights.com/stats/drivers/gilles-villeneuve
-75,Jean Alesi,13,Renault,https://tracinginsights.com/stats/drivers/jean-alesi
-75,Sergio Pérez,13,Honda RBPT,https://tracinginsights.com/stats/drivers/sergio-perez
-75,Max Verstappen,13,Red Bull Ford,https://tracinginsights.com/stats/drivers/max-verstappen
+72,Max Verstappen,14,Red Bull Ford,https://tracinginsights.com/stats/drivers/max-verstappen
+76,John Surtees,13,Ferrari,https://tracinginsights.com/stats/drivers/john-surtees
+76,François Cevert,13,Ford Cosworth,https://tracinginsights.com/stats/drivers/francois-cevert
+76,Carlos Reutemann,13,Ferrari,https://tracinginsights.com/stats/drivers/carlos-reutemann
+76,Gilles Villeneuve,13,Ferrari,https://tracinginsights.com/stats/drivers/gilles-villeneuve
+76,Jean Alesi,13,Renault,https://tracinginsights.com/stats/drivers/jean-alesi
+76,Sergio Pérez,13,Honda RBPT,https://tracinginsights.com/stats/drivers/sergio-perez
 82,Nino Farina,12,Ferrari,https://tracinginsights.com/stats/drivers/nino-farina
 82,Juan Manuel Fangio,12,Maserati,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
 82,Denny Hulme,12,Repco,https://tracinginsights.com/stats/drivers/denny-hulme

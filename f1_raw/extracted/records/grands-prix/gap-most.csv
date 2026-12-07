@@ -998,174 +998,175 @@ rank,name,value,context,url,winner,second
 997,Singapore 2011,0,,https://tracinginsights.com/stats/races/2011/14/singapore,Sebastian Vettel,Jenson Button
 998,Australia 2001,0,,https://tracinginsights.com/stats/races/2001/1/australia,Michael Schumacher,David Coulthard
 999,San Marino 1991,0,,https://tracinginsights.com/stats/races/1991/3/san-marino,Ayrton Senna,Gerhard Berger
-1000,Europe 1997,0,,https://tracinginsights.com/stats/races/1997/17/europe,Mika Häkkinen,David Coulthard
-1001,Japan 2005,0,,https://tracinginsights.com/stats/races/2005/18/japan,Kimi Räikkönen,Giancarlo Fisichella
-1002,Austria 2026,0,,https://tracinginsights.com/stats/races/2026/8/austria,George Russell,Max Verstappen
-1003,Germany 1973,0,,https://tracinginsights.com/stats/races/1973/11/germany,Jackie Stewart,François Cevert
-1004,France 1975,0,,https://tracinginsights.com/stats/races/1975/9/france,Niki Lauda,James Hunt
-1005,Belgium 2010,0,,https://tracinginsights.com/stats/races/2010/13/belgium,Lewis Hamilton,Mark Webber
-1006,France 1977,0,,https://tracinginsights.com/stats/races/1977/9/france,Mario Andretti,John Watson
-1007,Austria 2022,0,,https://tracinginsights.com/stats/races/2022/11/austria,Charles Leclerc,Max Verstappen
-1008,China 2010,0,,https://tracinginsights.com/stats/races/2010/4/china,Jenson Button,Lewis Hamilton
-1009,São Paulo 2022,0,,https://tracinginsights.com/stats/races/2022/21/sao-paulo,George Russell,Lewis Hamilton
-1010,Azerbaijan 2019,0,,https://tracinginsights.com/stats/races/2019/4/azerbaijan,Valtteri Bottas,Lewis Hamilton
-1011,United States 2005,0,,https://tracinginsights.com/stats/races/2005/9/united-states,Michael Schumacher,Rubens Barrichello
-1012,United States 2007,0,,https://tracinginsights.com/stats/races/2007/7/united-states,Lewis Hamilton,Fernando Alonso
-1013,Austria 2018,0,,https://tracinginsights.com/stats/races/2018/9/austria,Max Verstappen,Kimi Räikkönen
-1014,Brazil 2007,0,,https://tracinginsights.com/stats/races/2007/17/brazil,Kimi Räikkönen,Felipe Massa
-1015,Italy 1978,0,,https://tracinginsights.com/stats/races/1978/14/italy,Niki Lauda,John Watson
-1016,Singapore 2015,0,,https://tracinginsights.com/stats/races/2015/13/singapore,Sebastian Vettel,Daniel Ricciardo
-1017,Great Britain 2000,0,,https://tracinginsights.com/stats/races/2000/4/great-britain,David Coulthard,Mika Häkkinen
-1018,Brazil 2018,0,,https://tracinginsights.com/stats/races/2018/20/brazil,Lewis Hamilton,Max Verstappen
-1019,Great Britain 2024,0,,https://tracinginsights.com/stats/races/2024/12/great-britain,Lewis Hamilton,Max Verstappen
-1020,Brazil 2014,0,,https://tracinginsights.com/stats/races/2014/18/brazil,Nico Rosberg,Lewis Hamilton
-1021,Japan 2025,0,,https://tracinginsights.com/stats/races/2025/3/japan,Max Verstappen,Lando Norris
-1022,Italy 1953,0,,https://tracinginsights.com/stats/races/1953/9/italy,Juan Manuel Fangio,Nino Farina
-1023,Azerbaijan 2021,0,,https://tracinginsights.com/stats/races/2021/6/azerbaijan,Sergio Pérez,Sebastian Vettel
-1024,Japan 1997,0,,https://tracinginsights.com/stats/races/1997/16/japan,Michael Schumacher,Heinz-Harald Frentzen
-1025,Bahrain 2004,0,,https://tracinginsights.com/stats/races/2004/3/bahrain,Michael Schumacher,Rubens Barrichello
-1026,Great Britain 2010,0,,https://tracinginsights.com/stats/races/2010/10/great-britain,Mark Webber,Lewis Hamilton
-1026,Australia 2015,0,,https://tracinginsights.com/stats/races/2015/1/australia,Lewis Hamilton,Nico Rosberg
-1028,Italy 2004,0,,https://tracinginsights.com/stats/races/2004/15/italy,Rubens Barrichello,Michael Schumacher
-1029,Mexico 1991,0,,https://tracinginsights.com/stats/races/1991/6/mexico,Riccardo Patrese,Nigel Mansell
-1030,United States 2021,0,,https://tracinginsights.com/stats/races/2021/17/united-states,Max Verstappen,Lewis Hamilton
-1031,Belgium 1989,0,,https://tracinginsights.com/stats/races/1989/11/belgium,Ayrton Senna,Alain Prost
-1032,Monaco 1962,0,,https://tracinginsights.com/stats/races/1962/2/monaco,Bruce McLaren,Phil Hill
-1032,Monaco 1973,0,,https://tracinginsights.com/stats/races/1973/6/monaco,Jackie Stewart,Emerson Fittipaldi
-1032,South Africa 1976,0,,https://tracinginsights.com/stats/races/1976/2/south-africa,Niki Lauda,James Hunt
-1035,United States 2018,0,,https://tracinginsights.com/stats/races/2018/18/united-states,Kimi Räikkönen,Max Verstappen
-1036,Netherlands 2025,0,,https://tracinginsights.com/stats/races/2025/15/netherlands,Oscar Piastri,Max Verstappen
-1037,Australia 1991,0,,https://tracinginsights.com/stats/races/1991/16/australia,Ayrton Senna,Nigel Mansell
-1038,Bahrain 2020,0,,https://tracinginsights.com/stats/races/2020/15/bahrain,Lewis Hamilton,Max Verstappen
-1039,Bahrain 2006,0,,https://tracinginsights.com/stats/races/2006/1/bahrain,Fernando Alonso,Michael Schumacher
-1040,San Marino 1997,0,,https://tracinginsights.com/stats/races/1997/4/san-marino,Heinz-Harald Frentzen,Michael Schumacher
-1041,Great Britain 1978,0,,https://tracinginsights.com/stats/races/1978/10/great-britain,Carlos Reutemann,Niki Lauda
-1042,Japan 2017,0,,https://tracinginsights.com/stats/races/2017/16/japan,Lewis Hamilton,Max Verstappen
-1043,Austria 1972,0,,https://tracinginsights.com/stats/races/1972/9/austria,Emerson Fittipaldi,Denny Hulme
-1044,Belgium 2024,0,,https://tracinginsights.com/stats/races/2024/14/belgium,Lewis Hamilton,Oscar Piastri
-1045,San Marino 2000,0,,https://tracinginsights.com/stats/races/2000/3/san-marino,Michael Schumacher,Mika Häkkinen
-1046,Japan 2011,0,,https://tracinginsights.com/stats/races/2011/15/japan,Jenson Button,Fernando Alonso
-1047,Monaco 2022,0,,https://tracinginsights.com/stats/races/2022/7/monaco,Sergio Pérez,Carlos Sainz Jr.
-1048,Monaco 2011,0,,https://tracinginsights.com/stats/races/2011/6/monaco,Sebastian Vettel,Fernando Alonso
-1049,Canada 2005,0,,https://tracinginsights.com/stats/races/2005/8/canada,Kimi Räikkönen,Michael Schumacher
-1050,Canada 2002,0,,https://tracinginsights.com/stats/races/2002/8/canada,Michael Schumacher,David Coulthard
-1051,France 2002,0,,https://tracinginsights.com/stats/races/2002/11/france,Michael Schumacher,Kimi Räikkönen
-1052,Belgium 2000,0,,https://tracinginsights.com/stats/races/2000/13/belgium,Mika Häkkinen,Michael Schumacher
-1053,Brazil 1998,0,,https://tracinginsights.com/stats/races/1998/2/brazil,Mika Häkkinen,David Coulthard
-1054,Belgium 1970,0,,https://tracinginsights.com/stats/races/1970/4/belgium,Pedro Rodríguez,Chris Amon
-1054,Spain 1975,0,,https://tracinginsights.com/stats/races/1975/4/spain,Jochen Mass,Jacky Ickx
-1056,Monaco 1990,0,,https://tracinginsights.com/stats/races/1990/4/monaco,Ayrton Senna,Jean Alesi
-1057,Bahrain 2014,0,,https://tracinginsights.com/stats/races/2014/3/bahrain,Lewis Hamilton,Nico Rosberg
-1058,Canada 1979,0,,https://tracinginsights.com/stats/races/1979/14/canada,Alan Jones,Gilles Villeneuve
-1059,Netherlands 1975,0,,https://tracinginsights.com/stats/races/1975/8/netherlands,James Hunt,Niki Lauda
-1060,Monaco 2002,0,,https://tracinginsights.com/stats/races/2002/7/monaco,David Coulthard,Michael Schumacher
-1061,Malaysia 1999,0,,https://tracinginsights.com/stats/races/1999/15/malaysia,Eddie Irvine,Michael Schumacher
-1062,China 2004,0,,https://tracinginsights.com/stats/races/2004/16/china,Rubens Barrichello,Jenson Button
-1063,Hungary 2012,0,,https://tracinginsights.com/stats/races/2012/11/hungary,Lewis Hamilton,Kimi Räikkönen
-1064,Australia 1999,0,,https://tracinginsights.com/stats/races/1999/1/australia,Eddie Irvine,Heinz-Harald Frentzen
-1065,Brazil 2004,0,,https://tracinginsights.com/stats/races/2004/18/brazil,Juan Pablo Montoya,Kimi Räikkönen
-1066,Germany 2013,0,,https://tracinginsights.com/stats/races/2013/9/germany,Sebastian Vettel,Kimi Räikkönen
-1067,Germany 1999,0,,https://tracinginsights.com/stats/races/1999/10/germany,Eddie Irvine,Mika Salo
-1068,France 1953,0,,https://tracinginsights.com/stats/races/1953/5/france,Mike Hawthorn,Juan Manuel Fangio
-1069,Canada 2022,0,,https://tracinginsights.com/stats/races/2022/9/canada,Max Verstappen,Carlos Sainz Jr.
-1070,Portugal 1993,0,,https://tracinginsights.com/stats/races/1993/14/portugal,Michael Schumacher,Alain Prost
-1071,Belgium 2019,0,,https://tracinginsights.com/stats/races/2019/13/belgium,Charles Leclerc,Lewis Hamilton
-1072,Argentina 1997,0,,https://tracinginsights.com/stats/races/1997/3/argentina,Jacques Villeneuve,Eddie Irvine
-1073,Brazil 2003,0,,https://tracinginsights.com/stats/races/2003/3/brazil,Giancarlo Fisichella,Kimi Räikkönen
-1074,Belgium 2009,0,,https://tracinginsights.com/stats/races/2009/12/belgium,Kimi Räikkönen,Giancarlo Fisichella
-1075,Belgium 1998,0,,https://tracinginsights.com/stats/races/1998/13/belgium,Damon Hill,Ralf Schumacher
-1076,Netherlands 1976,0,,https://tracinginsights.com/stats/races/1976/12/netherlands,James Hunt,Clay Regazzoni
-1077,Hungary 2017,0,,https://tracinginsights.com/stats/races/2017/11/hungary,Sebastian Vettel,Kimi Räikkönen
-1078,Japan 2010,0,,https://tracinginsights.com/stats/races/2010/16/japan,Sebastian Vettel,Mark Webber
-1079,Netherlands 1961,0,,https://tracinginsights.com/stats/races/1961/2/netherlands,Wolfgang von Trips,Phil Hill
-1080,Australia 2025,0,,https://tracinginsights.com/stats/races/2025/1/australia,Lando Norris,Max Verstappen
-1081,Monaco 1977,0,,https://tracinginsights.com/stats/races/1977/6/monaco,Jody Scheckter,Niki Lauda
-1082,Abu Dhabi 2012,0,,https://tracinginsights.com/stats/races/2012/18/abu-dhabi,Kimi Räikkönen,Fernando Alonso
-1083,Italy 2019,0,,https://tracinginsights.com/stats/races/2019/14/italy,Charles Leclerc,Valtteri Bottas
-1084,Austria 1980,0,,https://tracinginsights.com/stats/races/1980/10/austria,Jean-Pierre Jabouille,Alan Jones
-1085,Singapore 2023,0,,https://tracinginsights.com/stats/races/2023/15/singapore,Carlos Sainz Jr.,Lando Norris
-1086,Australia 2009,0,,https://tracinginsights.com/stats/races/2009/1/australia,Jenson Button,Rubens Barrichello
-1087,Italy 1973,0,,https://tracinginsights.com/stats/races/1973/13/italy,Ronnie Peterson,Emerson Fittipaldi
-1087,Italy 1974,0,,https://tracinginsights.com/stats/races/1974/13/italy,Ronnie Peterson,Emerson Fittipaldi
-1089,Mexico City 2026,0,,https://tracinginsights.com/stats/races/2026/19/mexico-city,Max Verstappen,Lewis Hamilton
-1090,Canada 2003,0,,https://tracinginsights.com/stats/races/2003/8/canada,Michael Schumacher,Ralf Schumacher
-1091,Canada 1999,0,,https://tracinginsights.com/stats/races/1999/6/canada,Mika Häkkinen,Giancarlo Fisichella
-1092,United States West 1977,0,,https://tracinginsights.com/stats/races/1977/4/united-states-west,Mario Andretti,Niki Lauda
-1093,Hungary 1996,0,,https://tracinginsights.com/stats/races/1996/12/hungary,Jacques Villeneuve,Damon Hill
-1094,Great Britain 2013,0,,https://tracinginsights.com/stats/races/2013/8/great-britain,Nico Rosberg,Mark Webber
-1095,Europe 1996,0,,https://tracinginsights.com/stats/races/1996/4/europe,Jacques Villeneuve,Michael Schumacher
-1096,Bahrain 2021,0,,https://tracinginsights.com/stats/races/2021/1/bahrain,Lewis Hamilton,Max Verstappen
-1097,Australia 1992,0,,https://tracinginsights.com/stats/races/1992/16/australia,Gerhard Berger,Michael Schumacher
-1098,Malaysia 2000,0,,https://tracinginsights.com/stats/races/2000/17/malaysia,Michael Schumacher,David Coulthard
-1099,Emilia Romagna 2024,0,,https://tracinginsights.com/stats/races/2024/7/emilia-romagna,Max Verstappen,Lando Norris
-1100,Germany 2006,0,,https://tracinginsights.com/stats/races/2006/12/germany,Michael Schumacher,Felipe Massa
-1101,Hungary 2007,0,,https://tracinginsights.com/stats/races/2007/11/hungary,Lewis Hamilton,Kimi Räikkönen
-1102,China 2015,0,,https://tracinginsights.com/stats/races/2015/3/china,Lewis Hamilton,Nico Rosberg
-1103,Australia 1998,0,,https://tracinginsights.com/stats/races/1998/1/australia,Mika Häkkinen,David Coulthard
-1104,Italy 1955,0,,https://tracinginsights.com/stats/races/1955/7/italy,Juan Manuel Fangio,Piero Taruffi
-1104,Belgium 1961,0,,https://tracinginsights.com/stats/races/1961/3/belgium,Phil Hill,Wolfgang von Trips
-1104,Germany 1970,0,,https://tracinginsights.com/stats/races/1970/8/germany,Jochen Rindt,Jacky Ickx
-1107,Bahrain 2018,0,,https://tracinginsights.com/stats/races/2018/2/bahrain,Sebastian Vettel,Valtteri Bottas
-1108,Hungary 2025,0,,https://tracinginsights.com/stats/races/2025/14/hungary,Lando Norris,Oscar Piastri
-1109,United States 2012,0,,https://tracinginsights.com/stats/races/2012/19/united-states,Lewis Hamilton,Sebastian Vettel
-1110,United States 1973,0,,https://tracinginsights.com/stats/races/1973/15/united-states,Ronnie Peterson,James Hunt
-1111,Austria 2017,0,,https://tracinginsights.com/stats/races/2017/9/austria,Valtteri Bottas,Sebastian Vettel
-1112,Monaco 2012,0,,https://tracinginsights.com/stats/races/2012/6/monaco,Mark Webber,Nico Rosberg
-1113,Las Vegas 2026,0,,https://tracinginsights.com/stats/races/2026/21/las-vegas,Max Verstappen,Lando Norris
-1114,Spain 2014,0,,https://tracinginsights.com/stats/races/2014/5/spain,Lewis Hamilton,Nico Rosberg
-1115,Spain 2011,0,,https://tracinginsights.com/stats/races/2011/5/spain,Sebastian Vettel,Lewis Hamilton
-1116,Russia 2017,0,,https://tracinginsights.com/stats/races/2017/4/russia,Valtteri Bottas,Sebastian Vettel
-1117,Spain 2016,0,,https://tracinginsights.com/stats/races/2016/5/spain,Max Verstappen,Kimi Räikkönen
-1118,Austria 1970,0,,https://tracinginsights.com/stats/races/1970/9/austria,Jacky Ickx,Clay Regazzoni
-1119,Portugal 1994,0,,https://tracinginsights.com/stats/races/1994/13/portugal,Damon Hill,David Coulthard
-1120,Monaco 2003,0,,https://tracinginsights.com/stats/races/2003/7/monaco,Juan Pablo Montoya,Kimi Räikkönen
-1121,United States 1959,0,,https://tracinginsights.com/stats/races/1959/9/united-states,Bruce McLaren,Maurice Trintignant
-1122,Brazil 2002,0,,https://tracinginsights.com/stats/races/2002/3/brazil,Michael Schumacher,Ralf Schumacher
-1123,Saudi Arabia 2022,0,,https://tracinginsights.com/stats/races/2022/2/saudi-arabia,Max Verstappen,Charles Leclerc
-1124,Hungary 1988,0,,https://tracinginsights.com/stats/races/1988/10/hungary,Ayrton Senna,Alain Prost
-1125,Japan 2002,0,,https://tracinginsights.com/stats/races/2002/17/japan,Michael Schumacher,Rubens Barrichello
-1126,Italy 1988,0,,https://tracinginsights.com/stats/races/1988/12/italy,Gerhard Berger,Michele Alboreto
-1127,Monaco 2004,0,,https://tracinginsights.com/stats/races/2004/6/monaco,Jarno Trulli,Jenson Button
-1128,Singapore 2016,0,,https://tracinginsights.com/stats/races/2016/15/singapore,Nico Rosberg,Daniel Ricciardo
-1129,South Africa 1978,0,,https://tracinginsights.com/stats/races/1978/3/south-africa,Ronnie Peterson,Patrick Depailler
-1130,Italy 1979,0,,https://tracinginsights.com/stats/races/1979/13/italy,Jody Scheckter,Gilles Villeneuve
-1131,Monaco 2010,0,,https://tracinginsights.com/stats/races/2010/6/monaco,Mark Webber,Sebastian Vettel
-1132,Monaco 1979,0,,https://tracinginsights.com/stats/races/1979/7/monaco,Jody Scheckter,Clay Regazzoni
-1133,Abu Dhabi 2016,0,,https://tracinginsights.com/stats/races/2016/21/abu-dhabi,Lewis Hamilton,Nico Rosberg
-1134,Hungary 2002,0,,https://tracinginsights.com/stats/races/2002/13/hungary,Rubens Barrichello,Michael Schumacher
-1135,Monaco 2001,0,,https://tracinginsights.com/stats/races/2001/7/monaco,Michael Schumacher,Rubens Barrichello
-1136,Germany 1998,0,,https://tracinginsights.com/stats/races/1998/11/germany,Mika Häkkinen,David Coulthard
-1136,Great Britain 2026,0,,https://tracinginsights.com/stats/races/2026/9/great-britain,Charles Leclerc,George Russell
-1138,Italy 2020,0,,https://tracinginsights.com/stats/races/2020/8/italy,Pierre Gasly,Carlos Sainz Jr.
-1139,Switzerland 1950,0,,https://tracinginsights.com/stats/races/1950/4/switzerland,Nino Farina,Luigi Fagioli
-1140,Sweden 1974,0,,https://tracinginsights.com/stats/races/1974/7/sweden,Jody Scheckter,Patrick Depailler
-1141,San Marino 1982,0,,https://tracinginsights.com/stats/races/1982/4/san-marino,Didier Pironi,Gilles Villeneuve
-1142,Belgium 1974,0,,https://tracinginsights.com/stats/races/1974/5/belgium,Emerson Fittipaldi,Niki Lauda
-1143,Japan 1991,0,,https://tracinginsights.com/stats/races/1991/15/japan,Gerhard Berger,Ayrton Senna
-1144,France 1993,0,,https://tracinginsights.com/stats/races/1993/8/france,Alain Prost,Damon Hill
-1145,Netherlands 1978,0,,https://tracinginsights.com/stats/races/1978/13/netherlands,Mario Andretti,Ronnie Peterson
-1146,Austria 1999,0,,https://tracinginsights.com/stats/races/1999/9/austria,Eddie Irvine,David Coulthard
-1147,Netherlands 1955,0,,https://tracinginsights.com/stats/races/1955/5/netherlands,Juan Manuel Fangio,Stirling Moss
-1147,France 1956,0,,https://tracinginsights.com/stats/races/1956/5/france,Peter Collins,Eugenio Castellotti
-1149,Europe 2002,0,,https://tracinginsights.com/stats/races/2002/9/europe,Rubens Barrichello,Michael Schumacher
-1150,Singapore 2010,0,,https://tracinginsights.com/stats/races/2010/15/singapore,Fernando Alonso,Sebastian Vettel
-1151,Hungary 1990,0,,https://tracinginsights.com/stats/races/1990/10/hungary,Thierry Boutsen,Ayrton Senna
-1152,Italy 2002,0,,https://tracinginsights.com/stats/races/2002/15/italy,Rubens Barrichello,Michael Schumacher
-1153,Netherlands 1985,0,,https://tracinginsights.com/stats/races/1985/11/netherlands,Niki Lauda,Alain Prost
-1154,Canada 2025,0,,https://tracinginsights.com/stats/races/2025/10/canada,George Russell,Max Verstappen
-1155,Spain 1981,0,,https://tracinginsights.com/stats/races/1981/7/spain,Gilles Villeneuve,Jacques Laffite
-1156,Monaco 1992,0,,https://tracinginsights.com/stats/races/1992/6/monaco,Ayrton Senna,Nigel Mansell
-1156,San Marino 2005,0,,https://tracinginsights.com/stats/races/2005/4/san-marino,Fernando Alonso,Michael Schumacher
-1158,Great Britain 1955,0,,https://tracinginsights.com/stats/races/1955/6/great-britain,Stirling Moss,Juan Manuel Fangio
-1158,Italy 1967,0,,https://tracinginsights.com/stats/races/1967/9/italy,John Surtees,Jack Brabham
-1160,Azerbaijan 2026,0,,https://tracinginsights.com/stats/races/2026/15/azerbaijan,George Russell,Max Verstappen
-1161,Austria 2002,0,,https://tracinginsights.com/stats/races/2002/6/austria,Michael Schumacher,Rubens Barrichello
-1162,Australia 2023,0,,https://tracinginsights.com/stats/races/2023/3/australia,Max Verstappen,Lewis Hamilton
-1163,Canada 2000,0,,https://tracinginsights.com/stats/races/2000/8/canada,Michael Schumacher,Rubens Barrichello
-1164,France 1954,0,,https://tracinginsights.com/stats/races/1954/4/france,Juan Manuel Fangio,Karl Kling
-1164,France 1961,0,,https://tracinginsights.com/stats/races/1961/4/france,Giancarlo Baghetti,Dan Gurney
-1166,Italy 1969,0,,https://tracinginsights.com/stats/races/1969/8/italy,Jackie Stewart,Jochen Rindt
-1167,Austria 1982,0,,https://tracinginsights.com/stats/races/1982/13/austria,Elio de Angelis,Keke Rosberg
-1168,Spain 1986,0,,https://tracinginsights.com/stats/races/1986/2/spain,Ayrton Senna,Nigel Mansell
-1169,United States 2002,0,,https://tracinginsights.com/stats/races/2002/16/united-states,Rubens Barrichello,Michael Schumacher
-1170,Italy 1971,0,,https://tracinginsights.com/stats/races/1971/9/italy,Peter Gethin,Ronnie Peterson
+1000,Abu Dhabi 2026,0,,https://tracinginsights.com/stats/races/2026/23/abu-dhabi,Max Verstappen,Oscar Piastri
+1001,Europe 1997,0,,https://tracinginsights.com/stats/races/1997/17/europe,Mika Häkkinen,David Coulthard
+1002,Japan 2005,0,,https://tracinginsights.com/stats/races/2005/18/japan,Kimi Räikkönen,Giancarlo Fisichella
+1003,Austria 2026,0,,https://tracinginsights.com/stats/races/2026/8/austria,George Russell,Max Verstappen
+1004,Germany 1973,0,,https://tracinginsights.com/stats/races/1973/11/germany,Jackie Stewart,François Cevert
+1005,France 1975,0,,https://tracinginsights.com/stats/races/1975/9/france,Niki Lauda,James Hunt
+1006,Belgium 2010,0,,https://tracinginsights.com/stats/races/2010/13/belgium,Lewis Hamilton,Mark Webber
+1007,France 1977,0,,https://tracinginsights.com/stats/races/1977/9/france,Mario Andretti,John Watson
+1008,Austria 2022,0,,https://tracinginsights.com/stats/races/2022/11/austria,Charles Leclerc,Max Verstappen
+1009,China 2010,0,,https://tracinginsights.com/stats/races/2010/4/china,Jenson Button,Lewis Hamilton
+1010,São Paulo 2022,0,,https://tracinginsights.com/stats/races/2022/21/sao-paulo,George Russell,Lewis Hamilton
+1011,Azerbaijan 2019,0,,https://tracinginsights.com/stats/races/2019/4/azerbaijan,Valtteri Bottas,Lewis Hamilton
+1012,United States 2005,0,,https://tracinginsights.com/stats/races/2005/9/united-states,Michael Schumacher,Rubens Barrichello
+1013,United States 2007,0,,https://tracinginsights.com/stats/races/2007/7/united-states,Lewis Hamilton,Fernando Alonso
+1014,Austria 2018,0,,https://tracinginsights.com/stats/races/2018/9/austria,Max Verstappen,Kimi Räikkönen
+1015,Brazil 2007,0,,https://tracinginsights.com/stats/races/2007/17/brazil,Kimi Räikkönen,Felipe Massa
+1016,Italy 1978,0,,https://tracinginsights.com/stats/races/1978/14/italy,Niki Lauda,John Watson
+1017,Singapore 2015,0,,https://tracinginsights.com/stats/races/2015/13/singapore,Sebastian Vettel,Daniel Ricciardo
+1018,Great Britain 2000,0,,https://tracinginsights.com/stats/races/2000/4/great-britain,David Coulthard,Mika Häkkinen
+1019,Brazil 2018,0,,https://tracinginsights.com/stats/races/2018/20/brazil,Lewis Hamilton,Max Verstappen
+1020,Great Britain 2024,0,,https://tracinginsights.com/stats/races/2024/12/great-britain,Lewis Hamilton,Max Verstappen
+1021,Brazil 2014,0,,https://tracinginsights.com/stats/races/2014/18/brazil,Nico Rosberg,Lewis Hamilton
+1022,Japan 2025,0,,https://tracinginsights.com/stats/races/2025/3/japan,Max Verstappen,Lando Norris
+1023,Italy 1953,0,,https://tracinginsights.com/stats/races/1953/9/italy,Juan Manuel Fangio,Nino Farina
+1024,Azerbaijan 2021,0,,https://tracinginsights.com/stats/races/2021/6/azerbaijan,Sergio Pérez,Sebastian Vettel
+1025,Japan 1997,0,,https://tracinginsights.com/stats/races/1997/16/japan,Michael Schumacher,Heinz-Harald Frentzen
+1026,Bahrain 2004,0,,https://tracinginsights.com/stats/races/2004/3/bahrain,Michael Schumacher,Rubens Barrichello
+1027,Great Britain 2010,0,,https://tracinginsights.com/stats/races/2010/10/great-britain,Mark Webber,Lewis Hamilton
+1027,Australia 2015,0,,https://tracinginsights.com/stats/races/2015/1/australia,Lewis Hamilton,Nico Rosberg
+1029,Italy 2004,0,,https://tracinginsights.com/stats/races/2004/15/italy,Rubens Barrichello,Michael Schumacher
+1030,Mexico 1991,0,,https://tracinginsights.com/stats/races/1991/6/mexico,Riccardo Patrese,Nigel Mansell
+1031,United States 2021,0,,https://tracinginsights.com/stats/races/2021/17/united-states,Max Verstappen,Lewis Hamilton
+1032,Belgium 1989,0,,https://tracinginsights.com/stats/races/1989/11/belgium,Ayrton Senna,Alain Prost
+1033,Monaco 1962,0,,https://tracinginsights.com/stats/races/1962/2/monaco,Bruce McLaren,Phil Hill
+1033,Monaco 1973,0,,https://tracinginsights.com/stats/races/1973/6/monaco,Jackie Stewart,Emerson Fittipaldi
+1033,South Africa 1976,0,,https://tracinginsights.com/stats/races/1976/2/south-africa,Niki Lauda,James Hunt
+1036,United States 2018,0,,https://tracinginsights.com/stats/races/2018/18/united-states,Kimi Räikkönen,Max Verstappen
+1037,Netherlands 2025,0,,https://tracinginsights.com/stats/races/2025/15/netherlands,Oscar Piastri,Max Verstappen
+1038,Australia 1991,0,,https://tracinginsights.com/stats/races/1991/16/australia,Ayrton Senna,Nigel Mansell
+1039,Bahrain 2020,0,,https://tracinginsights.com/stats/races/2020/15/bahrain,Lewis Hamilton,Max Verstappen
+1040,Bahrain 2006,0,,https://tracinginsights.com/stats/races/2006/1/bahrain,Fernando Alonso,Michael Schumacher
+1041,San Marino 1997,0,,https://tracinginsights.com/stats/races/1997/4/san-marino,Heinz-Harald Frentzen,Michael Schumacher
+1042,Great Britain 1978,0,,https://tracinginsights.com/stats/races/1978/10/great-britain,Carlos Reutemann,Niki Lauda
+1043,Japan 2017,0,,https://tracinginsights.com/stats/races/2017/16/japan,Lewis Hamilton,Max Verstappen
+1044,Austria 1972,0,,https://tracinginsights.com/stats/races/1972/9/austria,Emerson Fittipaldi,Denny Hulme
+1045,Belgium 2024,0,,https://tracinginsights.com/stats/races/2024/14/belgium,Lewis Hamilton,Oscar Piastri
+1046,San Marino 2000,0,,https://tracinginsights.com/stats/races/2000/3/san-marino,Michael Schumacher,Mika Häkkinen
+1047,Japan 2011,0,,https://tracinginsights.com/stats/races/2011/15/japan,Jenson Button,Fernando Alonso
+1048,Monaco 2022,0,,https://tracinginsights.com/stats/races/2022/7/monaco,Sergio Pérez,Carlos Sainz Jr.
+1049,Monaco 2011,0,,https://tracinginsights.com/stats/races/2011/6/monaco,Sebastian Vettel,Fernando Alonso
+1050,Canada 2005,0,,https://tracinginsights.com/stats/races/2005/8/canada,Kimi Räikkönen,Michael Schumacher
+1051,Canada 2002,0,,https://tracinginsights.com/stats/races/2002/8/canada,Michael Schumacher,David Coulthard
+1052,France 2002,0,,https://tracinginsights.com/stats/races/2002/11/france,Michael Schumacher,Kimi Räikkönen
+1053,Belgium 2000,0,,https://tracinginsights.com/stats/races/2000/13/belgium,Mika Häkkinen,Michael Schumacher
+1054,Brazil 1998,0,,https://tracinginsights.com/stats/races/1998/2/brazil,Mika Häkkinen,David Coulthard
+1055,Belgium 1970,0,,https://tracinginsights.com/stats/races/1970/4/belgium,Pedro Rodríguez,Chris Amon
+1055,Spain 1975,0,,https://tracinginsights.com/stats/races/1975/4/spain,Jochen Mass,Jacky Ickx
+1057,Monaco 1990,0,,https://tracinginsights.com/stats/races/1990/4/monaco,Ayrton Senna,Jean Alesi
+1058,Bahrain 2014,0,,https://tracinginsights.com/stats/races/2014/3/bahrain,Lewis Hamilton,Nico Rosberg
+1059,Canada 1979,0,,https://tracinginsights.com/stats/races/1979/14/canada,Alan Jones,Gilles Villeneuve
+1060,Netherlands 1975,0,,https://tracinginsights.com/stats/races/1975/8/netherlands,James Hunt,Niki Lauda
+1061,Monaco 2002,0,,https://tracinginsights.com/stats/races/2002/7/monaco,David Coulthard,Michael Schumacher
+1062,Malaysia 1999,0,,https://tracinginsights.com/stats/races/1999/15/malaysia,Eddie Irvine,Michael Schumacher
+1063,China 2004,0,,https://tracinginsights.com/stats/races/2004/16/china,Rubens Barrichello,Jenson Button
+1064,Hungary 2012,0,,https://tracinginsights.com/stats/races/2012/11/hungary,Lewis Hamilton,Kimi Räikkönen
+1065,Australia 1999,0,,https://tracinginsights.com/stats/races/1999/1/australia,Eddie Irvine,Heinz-Harald Frentzen
+1066,Brazil 2004,0,,https://tracinginsights.com/stats/races/2004/18/brazil,Juan Pablo Montoya,Kimi Räikkönen
+1067,Germany 2013,0,,https://tracinginsights.com/stats/races/2013/9/germany,Sebastian Vettel,Kimi Räikkönen
+1068,Germany 1999,0,,https://tracinginsights.com/stats/races/1999/10/germany,Eddie Irvine,Mika Salo
+1069,France 1953,0,,https://tracinginsights.com/stats/races/1953/5/france,Mike Hawthorn,Juan Manuel Fangio
+1070,Canada 2022,0,,https://tracinginsights.com/stats/races/2022/9/canada,Max Verstappen,Carlos Sainz Jr.
+1071,Portugal 1993,0,,https://tracinginsights.com/stats/races/1993/14/portugal,Michael Schumacher,Alain Prost
+1072,Belgium 2019,0,,https://tracinginsights.com/stats/races/2019/13/belgium,Charles Leclerc,Lewis Hamilton
+1073,Argentina 1997,0,,https://tracinginsights.com/stats/races/1997/3/argentina,Jacques Villeneuve,Eddie Irvine
+1074,Brazil 2003,0,,https://tracinginsights.com/stats/races/2003/3/brazil,Giancarlo Fisichella,Kimi Räikkönen
+1075,Belgium 2009,0,,https://tracinginsights.com/stats/races/2009/12/belgium,Kimi Räikkönen,Giancarlo Fisichella
+1076,Belgium 1998,0,,https://tracinginsights.com/stats/races/1998/13/belgium,Damon Hill,Ralf Schumacher
+1077,Netherlands 1976,0,,https://tracinginsights.com/stats/races/1976/12/netherlands,James Hunt,Clay Regazzoni
+1078,Hungary 2017,0,,https://tracinginsights.com/stats/races/2017/11/hungary,Sebastian Vettel,Kimi Räikkönen
+1079,Japan 2010,0,,https://tracinginsights.com/stats/races/2010/16/japan,Sebastian Vettel,Mark Webber
+1080,Netherlands 1961,0,,https://tracinginsights.com/stats/races/1961/2/netherlands,Wolfgang von Trips,Phil Hill
+1081,Australia 2025,0,,https://tracinginsights.com/stats/races/2025/1/australia,Lando Norris,Max Verstappen
+1082,Monaco 1977,0,,https://tracinginsights.com/stats/races/1977/6/monaco,Jody Scheckter,Niki Lauda
+1083,Abu Dhabi 2012,0,,https://tracinginsights.com/stats/races/2012/18/abu-dhabi,Kimi Räikkönen,Fernando Alonso
+1084,Italy 2019,0,,https://tracinginsights.com/stats/races/2019/14/italy,Charles Leclerc,Valtteri Bottas
+1085,Austria 1980,0,,https://tracinginsights.com/stats/races/1980/10/austria,Jean-Pierre Jabouille,Alan Jones
+1086,Singapore 2023,0,,https://tracinginsights.com/stats/races/2023/15/singapore,Carlos Sainz Jr.,Lando Norris
+1087,Australia 2009,0,,https://tracinginsights.com/stats/races/2009/1/australia,Jenson Button,Rubens Barrichello
+1088,Italy 1973,0,,https://tracinginsights.com/stats/races/1973/13/italy,Ronnie Peterson,Emerson Fittipaldi
+1088,Italy 1974,0,,https://tracinginsights.com/stats/races/1974/13/italy,Ronnie Peterson,Emerson Fittipaldi
+1090,Mexico City 2026,0,,https://tracinginsights.com/stats/races/2026/19/mexico-city,Max Verstappen,Lewis Hamilton
+1091,Canada 2003,0,,https://tracinginsights.com/stats/races/2003/8/canada,Michael Schumacher,Ralf Schumacher
+1092,Canada 1999,0,,https://tracinginsights.com/stats/races/1999/6/canada,Mika Häkkinen,Giancarlo Fisichella
+1093,United States West 1977,0,,https://tracinginsights.com/stats/races/1977/4/united-states-west,Mario Andretti,Niki Lauda
+1094,Hungary 1996,0,,https://tracinginsights.com/stats/races/1996/12/hungary,Jacques Villeneuve,Damon Hill
+1095,Great Britain 2013,0,,https://tracinginsights.com/stats/races/2013/8/great-britain,Nico Rosberg,Mark Webber
+1096,Europe 1996,0,,https://tracinginsights.com/stats/races/1996/4/europe,Jacques Villeneuve,Michael Schumacher
+1097,Bahrain 2021,0,,https://tracinginsights.com/stats/races/2021/1/bahrain,Lewis Hamilton,Max Verstappen
+1098,Australia 1992,0,,https://tracinginsights.com/stats/races/1992/16/australia,Gerhard Berger,Michael Schumacher
+1099,Malaysia 2000,0,,https://tracinginsights.com/stats/races/2000/17/malaysia,Michael Schumacher,David Coulthard
+1100,Emilia Romagna 2024,0,,https://tracinginsights.com/stats/races/2024/7/emilia-romagna,Max Verstappen,Lando Norris
+1101,Germany 2006,0,,https://tracinginsights.com/stats/races/2006/12/germany,Michael Schumacher,Felipe Massa
+1102,Hungary 2007,0,,https://tracinginsights.com/stats/races/2007/11/hungary,Lewis Hamilton,Kimi Räikkönen
+1103,China 2015,0,,https://tracinginsights.com/stats/races/2015/3/china,Lewis Hamilton,Nico Rosberg
+1104,Australia 1998,0,,https://tracinginsights.com/stats/races/1998/1/australia,Mika Häkkinen,David Coulthard
+1105,Italy 1955,0,,https://tracinginsights.com/stats/races/1955/7/italy,Juan Manuel Fangio,Piero Taruffi
+1105,Belgium 1961,0,,https://tracinginsights.com/stats/races/1961/3/belgium,Phil Hill,Wolfgang von Trips
+1105,Germany 1970,0,,https://tracinginsights.com/stats/races/1970/8/germany,Jochen Rindt,Jacky Ickx
+1108,Bahrain 2018,0,,https://tracinginsights.com/stats/races/2018/2/bahrain,Sebastian Vettel,Valtteri Bottas
+1109,Hungary 2025,0,,https://tracinginsights.com/stats/races/2025/14/hungary,Lando Norris,Oscar Piastri
+1110,United States 2012,0,,https://tracinginsights.com/stats/races/2012/19/united-states,Lewis Hamilton,Sebastian Vettel
+1111,United States 1973,0,,https://tracinginsights.com/stats/races/1973/15/united-states,Ronnie Peterson,James Hunt
+1112,Austria 2017,0,,https://tracinginsights.com/stats/races/2017/9/austria,Valtteri Bottas,Sebastian Vettel
+1113,Monaco 2012,0,,https://tracinginsights.com/stats/races/2012/6/monaco,Mark Webber,Nico Rosberg
+1114,Las Vegas 2026,0,,https://tracinginsights.com/stats/races/2026/21/las-vegas,Max Verstappen,Lando Norris
+1115,Spain 2014,0,,https://tracinginsights.com/stats/races/2014/5/spain,Lewis Hamilton,Nico Rosberg
+1116,Spain 2011,0,,https://tracinginsights.com/stats/races/2011/5/spain,Sebastian Vettel,Lewis Hamilton
+1117,Russia 2017,0,,https://tracinginsights.com/stats/races/2017/4/russia,Valtteri Bottas,Sebastian Vettel
+1118,Spain 2016,0,,https://tracinginsights.com/stats/races/2016/5/spain,Max Verstappen,Kimi Räikkönen
+1119,Austria 1970,0,,https://tracinginsights.com/stats/races/1970/9/austria,Jacky Ickx,Clay Regazzoni
+1120,Portugal 1994,0,,https://tracinginsights.com/stats/races/1994/13/portugal,Damon Hill,David Coulthard
+1121,Monaco 2003,0,,https://tracinginsights.com/stats/races/2003/7/monaco,Juan Pablo Montoya,Kimi Räikkönen
+1122,United States 1959,0,,https://tracinginsights.com/stats/races/1959/9/united-states,Bruce McLaren,Maurice Trintignant
+1123,Brazil 2002,0,,https://tracinginsights.com/stats/races/2002/3/brazil,Michael Schumacher,Ralf Schumacher
+1124,Saudi Arabia 2022,0,,https://tracinginsights.com/stats/races/2022/2/saudi-arabia,Max Verstappen,Charles Leclerc
+1125,Hungary 1988,0,,https://tracinginsights.com/stats/races/1988/10/hungary,Ayrton Senna,Alain Prost
+1126,Japan 2002,0,,https://tracinginsights.com/stats/races/2002/17/japan,Michael Schumacher,Rubens Barrichello
+1127,Italy 1988,0,,https://tracinginsights.com/stats/races/1988/12/italy,Gerhard Berger,Michele Alboreto
+1128,Monaco 2004,0,,https://tracinginsights.com/stats/races/2004/6/monaco,Jarno Trulli,Jenson Button
+1129,Singapore 2016,0,,https://tracinginsights.com/stats/races/2016/15/singapore,Nico Rosberg,Daniel Ricciardo
+1130,South Africa 1978,0,,https://tracinginsights.com/stats/races/1978/3/south-africa,Ronnie Peterson,Patrick Depailler
+1131,Italy 1979,0,,https://tracinginsights.com/stats/races/1979/13/italy,Jody Scheckter,Gilles Villeneuve
+1132,Monaco 2010,0,,https://tracinginsights.com/stats/races/2010/6/monaco,Mark Webber,Sebastian Vettel
+1133,Monaco 1979,0,,https://tracinginsights.com/stats/races/1979/7/monaco,Jody Scheckter,Clay Regazzoni
+1134,Abu Dhabi 2016,0,,https://tracinginsights.com/stats/races/2016/21/abu-dhabi,Lewis Hamilton,Nico Rosberg
+1135,Hungary 2002,0,,https://tracinginsights.com/stats/races/2002/13/hungary,Rubens Barrichello,Michael Schumacher
+1136,Monaco 2001,0,,https://tracinginsights.com/stats/races/2001/7/monaco,Michael Schumacher,Rubens Barrichello
+1137,Germany 1998,0,,https://tracinginsights.com/stats/races/1998/11/germany,Mika Häkkinen,David Coulthard
+1137,Great Britain 2026,0,,https://tracinginsights.com/stats/races/2026/9/great-britain,Charles Leclerc,George Russell
+1139,Italy 2020,0,,https://tracinginsights.com/stats/races/2020/8/italy,Pierre Gasly,Carlos Sainz Jr.
+1140,Switzerland 1950,0,,https://tracinginsights.com/stats/races/1950/4/switzerland,Nino Farina,Luigi Fagioli
+1141,Sweden 1974,0,,https://tracinginsights.com/stats/races/1974/7/sweden,Jody Scheckter,Patrick Depailler
+1142,San Marino 1982,0,,https://tracinginsights.com/stats/races/1982/4/san-marino,Didier Pironi,Gilles Villeneuve
+1143,Belgium 1974,0,,https://tracinginsights.com/stats/races/1974/5/belgium,Emerson Fittipaldi,Niki Lauda
+1144,Japan 1991,0,,https://tracinginsights.com/stats/races/1991/15/japan,Gerhard Berger,Ayrton Senna
+1145,France 1993,0,,https://tracinginsights.com/stats/races/1993/8/france,Alain Prost,Damon Hill
+1146,Netherlands 1978,0,,https://tracinginsights.com/stats/races/1978/13/netherlands,Mario Andretti,Ronnie Peterson
+1147,Austria 1999,0,,https://tracinginsights.com/stats/races/1999/9/austria,Eddie Irvine,David Coulthard
+1148,Netherlands 1955,0,,https://tracinginsights.com/stats/races/1955/5/netherlands,Juan Manuel Fangio,Stirling Moss
+1148,France 1956,0,,https://tracinginsights.com/stats/races/1956/5/france,Peter Collins,Eugenio Castellotti
+1150,Europe 2002,0,,https://tracinginsights.com/stats/races/2002/9/europe,Rubens Barrichello,Michael Schumacher
+1151,Singapore 2010,0,,https://tracinginsights.com/stats/races/2010/15/singapore,Fernando Alonso,Sebastian Vettel
+1152,Hungary 1990,0,,https://tracinginsights.com/stats/races/1990/10/hungary,Thierry Boutsen,Ayrton Senna
+1153,Italy 2002,0,,https://tracinginsights.com/stats/races/2002/15/italy,Rubens Barrichello,Michael Schumacher
+1154,Netherlands 1985,0,,https://tracinginsights.com/stats/races/1985/11/netherlands,Niki Lauda,Alain Prost
+1155,Canada 2025,0,,https://tracinginsights.com/stats/races/2025/10/canada,George Russell,Max Verstappen
+1156,Spain 1981,0,,https://tracinginsights.com/stats/races/1981/7/spain,Gilles Villeneuve,Jacques Laffite
+1157,Monaco 1992,0,,https://tracinginsights.com/stats/races/1992/6/monaco,Ayrton Senna,Nigel Mansell
+1157,San Marino 2005,0,,https://tracinginsights.com/stats/races/2005/4/san-marino,Fernando Alonso,Michael Schumacher
+1159,Great Britain 1955,0,,https://tracinginsights.com/stats/races/1955/6/great-britain,Stirling Moss,Juan Manuel Fangio
+1159,Italy 1967,0,,https://tracinginsights.com/stats/races/1967/9/italy,John Surtees,Jack Brabham
+1161,Azerbaijan 2026,0,,https://tracinginsights.com/stats/races/2026/15/azerbaijan,George Russell,Max Verstappen
+1162,Austria 2002,0,,https://tracinginsights.com/stats/races/2002/6/austria,Michael Schumacher,Rubens Barrichello
+1163,Australia 2023,0,,https://tracinginsights.com/stats/races/2023/3/australia,Max Verstappen,Lewis Hamilton
+1164,Canada 2000,0,,https://tracinginsights.com/stats/races/2000/8/canada,Michael Schumacher,Rubens Barrichello
+1165,France 1954,0,,https://tracinginsights.com/stats/races/1954/4/france,Juan Manuel Fangio,Karl Kling
+1165,France 1961,0,,https://tracinginsights.com/stats/races/1961/4/france,Giancarlo Baghetti,Dan Gurney
+1167,Italy 1969,0,,https://tracinginsights.com/stats/races/1969/8/italy,Jackie Stewart,Jochen Rindt
+1168,Austria 1982,0,,https://tracinginsights.com/stats/races/1982/13/austria,Elio de Angelis,Keke Rosberg
+1169,Spain 1986,0,,https://tracinginsights.com/stats/races/1986/2/spain,Ayrton Senna,Nigel Mansell
+1170,United States 2002,0,,https://tracinginsights.com/stats/races/2002/16/united-states,Rubens Barrichello,Michael Schumacher
+1171,Italy 1971,0,,https://tracinginsights.com/stats/races/1971/9/italy,Peter Gethin,Ronnie Peterson

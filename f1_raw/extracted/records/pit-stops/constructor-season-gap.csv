@@ -93,10 +93,10 @@ rank,name,value,context,url
 92,Mercedes,-0.041,2019,https://tracinginsights.com/stats/constructors/mercedes
 93,Mercedes,-0.04,2023,https://tracinginsights.com/stats/constructors/mercedes
 93,Toyota,-0.04,2004,https://tracinginsights.com/stats/constructors/toyota
-95,Force India,-0.037,2016,https://tracinginsights.com/stats/constructors/force-india
-95,Toro Rosso,-0.037,2009,https://tracinginsights.com/stats/constructors/toro-rosso
-97,McLaren,-0.024,1996,https://tracinginsights.com/stats/constructors/mclaren
-98,Racing Bulls,-0.022,2026,https://tracinginsights.com/stats/constructors/racing-bulls
+95,Racing Bulls,-0.038,2026,https://tracinginsights.com/stats/constructors/racing-bulls
+96,Force India,-0.037,2016,https://tracinginsights.com/stats/constructors/force-india
+96,Toro Rosso,-0.037,2009,https://tracinginsights.com/stats/constructors/toro-rosso
+98,McLaren,-0.024,1996,https://tracinginsights.com/stats/constructors/mclaren
 99,Jordan,-0.017,1999,https://tracinginsights.com/stats/constructors/jordan
 100,AlphaTauri,-0.008,2020,https://tracinginsights.com/stats/constructors/alphatauri
 101,Mercedes,-0.003,2014,https://tracinginsights.com/stats/constructors/mercedes
@@ -122,8 +122,8 @@ rank,name,value,context,url
 121,Mercedes,0.108,2022,https://tracinginsights.com/stats/constructors/mercedes
 122,Renault,0.11,2011,https://tracinginsights.com/stats/constructors/renault
 123,McLaren,0.112,2025,https://tracinginsights.com/stats/constructors/mclaren
-124,Alpine,0.118,2026,https://tracinginsights.com/stats/constructors/alpine
-125,McLaren,0.121,2008,https://tracinginsights.com/stats/constructors/mclaren
+124,McLaren,0.121,2008,https://tracinginsights.com/stats/constructors/mclaren
+125,Alpine,0.126,2026,https://tracinginsights.com/stats/constructors/alpine
 126,Force India,0.137,2009,https://tracinginsights.com/stats/constructors/force-india
 127,Williams,0.138,2015,https://tracinginsights.com/stats/constructors/williams
 128,Ferrari,0.143,2015,https://tracinginsights.com/stats/constructors/ferrari
@@ -131,10 +131,10 @@ rank,name,value,context,url
 130,Ferrari,0.147,1999,https://tracinginsights.com/stats/constructors/ferrari
 131,Alpine,0.15,2022,https://tracinginsights.com/stats/constructors/alpine
 131,Sauber,0.15,2013,https://tracinginsights.com/stats/constructors/sauber
-133,Williams,0.158,2006,https://tracinginsights.com/stats/constructors/williams
-134,Red Bull,0.159,2021,https://tracinginsights.com/stats/constructors/red-bull
-135,Mercedes,0.162,2024,https://tracinginsights.com/stats/constructors/mercedes
-136,Mercedes,0.166,2026,https://tracinginsights.com/stats/constructors/mercedes
+133,Mercedes,0.152,2026,https://tracinginsights.com/stats/constructors/mercedes
+134,Williams,0.158,2006,https://tracinginsights.com/stats/constructors/williams
+135,Red Bull,0.159,2021,https://tracinginsights.com/stats/constructors/red-bull
+136,Mercedes,0.162,2024,https://tracinginsights.com/stats/constructors/mercedes
 137,Sauber,0.177,2005,https://tracinginsights.com/stats/constructors/sauber
 138,Ferrari,0.181,2019,https://tracinginsights.com/stats/constructors/ferrari
 139,Alpine,0.191,2024,https://tracinginsights.com/stats/constructors/alpine
@@ -159,10 +159,10 @@ rank,name,value,context,url
 158,Williams,0.286,2012,https://tracinginsights.com/stats/constructors/williams
 159,Williams,0.295,2020,https://tracinginsights.com/stats/constructors/williams
 160,Toro Rosso,0.301,2014,https://tracinginsights.com/stats/constructors/toro-rosso
-161,Williams,0.309,2026,https://tracinginsights.com/stats/constructors/williams
-162,Jordan,0.31,1995,https://tracinginsights.com/stats/constructors/jordan
-163,Racing Point,0.314,2020,https://tracinginsights.com/stats/constructors/racing-point
-164,Red Bull,0.317,2024,https://tracinginsights.com/stats/constructors/red-bull
+161,Jordan,0.31,1995,https://tracinginsights.com/stats/constructors/jordan
+162,Racing Point,0.314,2020,https://tracinginsights.com/stats/constructors/racing-point
+163,Red Bull,0.317,2024,https://tracinginsights.com/stats/constructors/red-bull
+164,Williams,0.321,2026,https://tracinginsights.com/stats/constructors/williams
 165,Williams,0.322,2014,https://tracinginsights.com/stats/constructors/williams
 166,Renault,0.337,2003,https://tracinginsights.com/stats/constructors/renault
 167,Ferrari,0.347,2009,https://tracinginsights.com/stats/constructors/ferrari
@@ -173,11 +173,11 @@ rank,name,value,context,url
 172,Toro Rosso,0.367,2008,https://tracinginsights.com/stats/constructors/toro-rosso
 173,Toro Rosso,0.372,2016,https://tracinginsights.com/stats/constructors/toro-rosso
 174,McLaren,0.383,2021,https://tracinginsights.com/stats/constructors/mclaren
-175,BMW Sauber,0.39,2010,https://tracinginsights.com/stats/constructors/bmw-sauber
-176,Williams,0.391,1997,https://tracinginsights.com/stats/constructors/williams
-177,Williams,0.411,2018,https://tracinginsights.com/stats/constructors/williams
-178,Aston Martin,0.423,2021,https://tracinginsights.com/stats/constructors/aston-martin
-179,McLaren,0.442,2026,https://tracinginsights.com/stats/constructors/mclaren
+174,McLaren,0.383,2026,https://tracinginsights.com/stats/constructors/mclaren
+176,BMW Sauber,0.39,2010,https://tracinginsights.com/stats/constructors/bmw-sauber
+177,Williams,0.391,1997,https://tracinginsights.com/stats/constructors/williams
+178,Williams,0.411,2018,https://tracinginsights.com/stats/constructors/williams
+179,Aston Martin,0.423,2021,https://tracinginsights.com/stats/constructors/aston-martin
 180,Sauber,0.446,2004,https://tracinginsights.com/stats/constructors/sauber
 181,Jordan,0.45,2005,https://tracinginsights.com/stats/constructors/jordan
 182,Williams,0.452,2007,https://tracinginsights.com/stats/constructors/williams
@@ -197,17 +197,17 @@ rank,name,value,context,url
 196,Toyota,0.579,2008,https://tracinginsights.com/stats/constructors/toyota
 197,McLaren,0.599,2023,https://tracinginsights.com/stats/constructors/mclaren
 197,Renault,0.599,2018,https://tracinginsights.com/stats/constructors/renault
+199,Ferrari,0.614,2026,https://tracinginsights.com/stats/constructors/ferrari
 199,Red Bull,0.614,2006,https://tracinginsights.com/stats/constructors/red-bull
 199,Williams,0.614,2024,https://tracinginsights.com/stats/constructors/williams
-201,BAR,0.618,2005,https://tracinginsights.com/stats/constructors/bar
-201,Racing Point,0.618,2019,https://tracinginsights.com/stats/constructors/racing-point
-203,Marussia,0.628,2013,https://tracinginsights.com/stats/constructors/marussia
-204,Alpine,0.638,2025,https://tracinginsights.com/stats/constructors/alpine
-205,McLaren,0.639,2015,https://tracinginsights.com/stats/constructors/mclaren
-206,Williams,0.651,2025,https://tracinginsights.com/stats/constructors/williams
-207,Minardi,0.666,2000,https://tracinginsights.com/stats/constructors/minardi
-208,Ferrari,0.668,2026,https://tracinginsights.com/stats/constructors/ferrari
-208,Williams,0.668,2000,https://tracinginsights.com/stats/constructors/williams
+202,BAR,0.618,2005,https://tracinginsights.com/stats/constructors/bar
+202,Racing Point,0.618,2019,https://tracinginsights.com/stats/constructors/racing-point
+204,Marussia,0.628,2013,https://tracinginsights.com/stats/constructors/marussia
+205,Alpine,0.638,2025,https://tracinginsights.com/stats/constructors/alpine
+206,McLaren,0.639,2015,https://tracinginsights.com/stats/constructors/mclaren
+207,Williams,0.651,2025,https://tracinginsights.com/stats/constructors/williams
+208,Minardi,0.666,2000,https://tracinginsights.com/stats/constructors/minardi
+209,Williams,0.668,2000,https://tracinginsights.com/stats/constructors/williams
 210,Jordan,0.678,1997,https://tracinginsights.com/stats/constructors/jordan
 211,Jordan,0.683,1994,https://tracinginsights.com/stats/constructors/jordan
 212,Force India,0.695,2010,https://tracinginsights.com/stats/constructors/force-india
@@ -216,10 +216,10 @@ rank,name,value,context,url
 215,Haas,0.697,2019,https://tracinginsights.com/stats/constructors/haas
 216,Kick Sauber,0.703,2025,https://tracinginsights.com/stats/constructors/kick-sauber
 217,Sauber,0.712,2014,https://tracinginsights.com/stats/constructors/sauber
-218,Alfa Romeo,0.731,2022,https://tracinginsights.com/stats/constructors/alfa-romeo
-219,Toro Rosso,0.749,2018,https://tracinginsights.com/stats/constructors/toro-rosso
-220,Sauber,0.754,2018,https://tracinginsights.com/stats/constructors/sauber
-221,Audi,0.758,2026,https://tracinginsights.com/stats/constructors/audi
+218,Audi,0.721,2026,https://tracinginsights.com/stats/constructors/audi
+219,Alfa Romeo,0.731,2022,https://tracinginsights.com/stats/constructors/alfa-romeo
+220,Toro Rosso,0.749,2018,https://tracinginsights.com/stats/constructors/toro-rosso
+221,Sauber,0.754,2018,https://tracinginsights.com/stats/constructors/sauber
 222,BAR,0.766,2001,https://tracinginsights.com/stats/constructors/bar
 223,McLaren,0.773,1999,https://tracinginsights.com/stats/constructors/mclaren
 224,Williams,0.78,2001,https://tracinginsights.com/stats/constructors/williams
@@ -250,9 +250,9 @@ rank,name,value,context,url
 249,Benetton,0.963,2001,https://tracinginsights.com/stats/constructors/benetton
 250,Toro Rosso,0.966,2011,https://tracinginsights.com/stats/constructors/toro-rosso
 251,Force India,0.975,2018,https://tracinginsights.com/stats/constructors/force-india
-252,Lotus,1.01,1994,https://tracinginsights.com/stats/constructors/lotus
-253,McLaren,1.018,2002,https://tracinginsights.com/stats/constructors/mclaren
-254,Haas,1.029,2026,https://tracinginsights.com/stats/constructors/haas
+252,Haas,0.992,2026,https://tracinginsights.com/stats/constructors/haas
+253,Lotus,1.01,1994,https://tracinginsights.com/stats/constructors/lotus
+254,McLaren,1.018,2002,https://tracinginsights.com/stats/constructors/mclaren
 255,Lotus,1.043,2015,https://tracinginsights.com/stats/constructors/lotus
 256,Jordan,1.048,1996,https://tracinginsights.com/stats/constructors/jordan
 257,Super Aguri,1.054,2007,https://tracinginsights.com/stats/constructors/super-aguri
@@ -287,8 +287,8 @@ rank,name,value,context,url
 286,Sauber,1.257,2016,https://tracinginsights.com/stats/constructors/sauber
 287,Arrows,1.321,1998,https://tracinginsights.com/stats/constructors/arrows
 288,Benetton,1.325,1997,https://tracinginsights.com/stats/constructors/benetton
-289,McLaren,1.35,2006,https://tracinginsights.com/stats/constructors/mclaren
-290,Aston Martin,1.351,2026,https://tracinginsights.com/stats/constructors/aston-martin
+289,Aston Martin,1.344,2026,https://tracinginsights.com/stats/constructors/aston-martin
+290,McLaren,1.35,2006,https://tracinginsights.com/stats/constructors/mclaren
 291,Caterham,1.358,2014,https://tracinginsights.com/stats/constructors/caterham
 292,Jaguar,1.36,2003,https://tracinginsights.com/stats/constructors/jaguar
 293,Marussia,1.366,2014,https://tracinginsights.com/stats/constructors/marussia
@@ -302,7 +302,7 @@ rank,name,value,context,url
 301,Haas,1.526,2020,https://tracinginsights.com/stats/constructors/haas
 302,Sauber,1.542,2017,https://tracinginsights.com/stats/constructors/sauber
 303,Jaguar,1.619,2000,https://tracinginsights.com/stats/constructors/jaguar
-304,Cadillac,1.706,2026,https://tracinginsights.com/stats/constructors/cadillac
+304,Cadillac,1.636,2026,https://tracinginsights.com/stats/constructors/cadillac
 305,Haas,1.708,2022,https://tracinginsights.com/stats/constructors/haas
 306,Williams,1.73,2023,https://tracinginsights.com/stats/constructors/williams
 307,Toro Rosso,1.768,2015,https://tracinginsights.com/stats/constructors/toro-rosso

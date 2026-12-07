@@ -3,9 +3,9 @@ rank,name,value,context,url
 2,Lewis Hamilton,11,,https://tracinginsights.com/stats/drivers/lewis-hamilton
 3,Alain Prost,8,,https://tracinginsights.com/stats/drivers/alain-prost
 3,Sebastian Vettel,8,,https://tracinginsights.com/stats/drivers/sebastian-vettel
-5,Juan Manuel Fangio,7,,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-5,Stirling Moss,7,,https://tracinginsights.com/stats/drivers/stirling-moss
-5,Max Verstappen,7,,https://tracinginsights.com/stats/drivers/max-verstappen
+3,Max Verstappen,8,,https://tracinginsights.com/stats/drivers/max-verstappen
+6,Juan Manuel Fangio,7,,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+6,Stirling Moss,7,,https://tracinginsights.com/stats/drivers/stirling-moss
 8,Jackie Stewart,6,,https://tracinginsights.com/stats/drivers/jackie-stewart
 8,Nelson Piquet,6,,https://tracinginsights.com/stats/drivers/nelson-piquet
 8,Ayrton Senna,6,,https://tracinginsights.com/stats/drivers/ayrton-senna
@@ -70,3 +70,5 @@ rank,name,value,context,url
 54,Michele Alboreto,1,,https://tracinginsights.com/stats/drivers/michele-alboreto
 54,Eddie Irvine,1,,https://tracinginsights.com/stats/drivers/eddie-irvine
 54,Oscar Piastri,1,,https://tracinginsights.com/stats/drivers/oscar-piastri
+54,Kimi Antonelli,1,,https://tracinginsights.com/stats/drivers/kimi-antonelli
+54,George Russell,1,,https://tracinginsights.com/stats/drivers/george-russell

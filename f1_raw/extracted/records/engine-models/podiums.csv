@@ -7,11 +7,11 @@ rank,name,value,context,url
 5,Ferrari 050 3.0 L V10,51,,https://tracinginsights.com/stats/engines/ferrari-050-30-v10
 7,Mercedes-AMG F1 M16 1.6 L V6 turbo hybrid,48,,https://tracinginsights.com/stats/engines/mercedes-amg-f1-m16-16-v6-t-h
 8,Mercedes PU106A Hybrid 1.6 L V6 turbo hybrid,43,,https://tracinginsights.com/stats/engines/mercedes-pu106a-16-v6-t-h
-9,Ferrari 053 3.0 L V10,38,,https://tracinginsights.com/stats/engines/ferrari-053-30-v10
-9,Renault RS27-2013 2.4 L V8,38,,https://tracinginsights.com/stats/engines/renault-rs27-2013-24-v8
-9,Mercedes PU106B Hybrid 1.6 L V6 turbo hybrid,38,,https://tracinginsights.com/stats/engines/mercedes-pu106b-16-v6-t-h
-12,BRM P56 1.5 L V8,37,,https://tracinginsights.com/stats/engines/brm-p56-15-v8
-12,Mercedes-AMG F1 M17 1.6 L V6 turbo hybrid,37,,https://tracinginsights.com/stats/engines/mercedes-amg-f1-m17-16-v6-t-h
+9,Mercedes-AMG F1 M17 1.6 L V6 turbo hybrid,39,,https://tracinginsights.com/stats/engines/mercedes-amg-f1-m17-16-v6-t-h
+10,Ferrari 053 3.0 L V10,38,,https://tracinginsights.com/stats/engines/ferrari-053-30-v10
+10,Renault RS27-2013 2.4 L V8,38,,https://tracinginsights.com/stats/engines/renault-rs27-2013-24-v8
+10,Mercedes PU106B Hybrid 1.6 L V6 turbo hybrid,38,,https://tracinginsights.com/stats/engines/mercedes-pu106b-16-v6-t-h
+13,BRM P56 1.5 L V8,37,,https://tracinginsights.com/stats/engines/brm-p56-15-v8
 14,Honda RA109E 3.5 L V10,36,,https://tracinginsights.com/stats/engines/honda-ra109e-35-v10
 14,Mercedes PU106C Hybrid 1.6 L V6 turbo hybrid,36,,https://tracinginsights.com/stats/engines/mercedes-pu106c-16-v6-t-h
 16,Renault-Gordini EF1 1.5 L V6 turbo,35,,https://tracinginsights.com/stats/engines/renault-gordini-ef1-15-v6-t
@@ -75,13 +75,13 @@ rank,name,value,context,url
 73,Ford Cosworth DFR 3.5 L V8,17,,https://tracinginsights.com/stats/engines/ford-cosworth-dfr-35-v8
 73,Renault RS3 3.5 L V10,17,,https://tracinginsights.com/stats/engines/renault-rs3-35-v10
 73,Ferrari 048 3.0 L V10,17,,https://tracinginsights.com/stats/engines/ferrari-048-30-v10
-77,Ferrari 001 3.0 L flat-12,16,,https://tracinginsights.com/stats/engines/ferrari-001-30-f12
-77,Mercedes FO 110H 3.0 L V10,16,,https://tracinginsights.com/stats/engines/mercedes-fo-110h-30-v10
-77,Ferrari 051B 3.0 L V10,16,,https://tracinginsights.com/stats/engines/ferrari-051b-30-v10
-77,Mercedes FO 108Z 2.4 L V8,16,,https://tracinginsights.com/stats/engines/mercedes-fo-108z-24-v8
-77,Ferrari 060 1.6 L V6 turbo hybrid,16,,https://tracinginsights.com/stats/engines/ferrari-060-16-v6-t-h
-77,TAG Heuer F1-2016 1.6 L V6 turbo hybrid,16,,https://tracinginsights.com/stats/engines/tag-heuer-f1-2016-16-v6-t-h
-77,Red Bull Ford DM01 1.6 L V6 turbo hybrid,16,,https://tracinginsights.com/stats/engines/red-bull-ford-dm01-16-v6-t-h
+73,Red Bull Ford DM01 1.6 L V6 turbo hybrid,17,,https://tracinginsights.com/stats/engines/red-bull-ford-dm01-16-v6-t-h
+78,Ferrari 001 3.0 L flat-12,16,,https://tracinginsights.com/stats/engines/ferrari-001-30-f12
+78,Mercedes FO 110H 3.0 L V10,16,,https://tracinginsights.com/stats/engines/mercedes-fo-110h-30-v10
+78,Ferrari 051B 3.0 L V10,16,,https://tracinginsights.com/stats/engines/ferrari-051b-30-v10
+78,Mercedes FO 108Z 2.4 L V8,16,,https://tracinginsights.com/stats/engines/mercedes-fo-108z-24-v8
+78,Ferrari 060 1.6 L V6 turbo hybrid,16,,https://tracinginsights.com/stats/engines/ferrari-060-16-v6-t-h
+78,TAG Heuer F1-2016 1.6 L V6 turbo hybrid,16,,https://tracinginsights.com/stats/engines/tag-heuer-f1-2016-16-v6-t-h
 84,Ferrari 555 2.5 L inline-4,15,,https://tracinginsights.com/stats/engines/ferrari-555-25-l4
 84,Renault RS6 3.5 L V10,15,,https://tracinginsights.com/stats/engines/renault-rs6-35-v10
 86,Ferrari 143 2.4 L V6,14,,https://tracinginsights.com/stats/engines/ferrari-143-24-v6

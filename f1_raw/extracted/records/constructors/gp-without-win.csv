@@ -2,10 +2,10 @@ rank,name,value,context,url
 1,Sauber,373,,https://tracinginsights.com/stats/constructors/sauber
 2,Minardi,340,,https://tracinginsights.com/stats/constructors/minardi
 3,Arrows,291,,https://tracinginsights.com/stats/constructors/arrows
-4,Haas,236,,https://tracinginsights.com/stats/constructors/haas
+4,Haas,237,,https://tracinginsights.com/stats/constructors/haas
 5,Force India,212,,https://tracinginsights.com/stats/constructors/force-india
 6,Lola,149,,https://tracinginsights.com/stats/constructors/lola
-7,Aston Martin,141,,https://tracinginsights.com/stats/constructors/aston-martin
+7,Aston Martin,142,,https://tracinginsights.com/stats/constructors/aston-martin
 8,Toyota,139,,https://tracinginsights.com/stats/constructors/toyota
 9,Osella,132,,https://tracinginsights.com/stats/constructors/osella
 10,Surtees,118,,https://tracinginsights.com/stats/constructors/surtees
@@ -24,7 +24,7 @@ rank,name,value,context,url
 23,Zakspeed,53,,https://tracinginsights.com/stats/constructors/zakspeed
 24,Kick Sauber,48,,https://tracinginsights.com/stats/constructors/kick-sauber
 25,AGS,47,,https://tracinginsights.com/stats/constructors/ags
-26,Racing Bulls,46,,https://tracinginsights.com/stats/constructors/racing-bulls
+25,Racing Bulls,47,,https://tracinginsights.com/stats/constructors/racing-bulls
 27,Super Aguri,39,,https://tracinginsights.com/stats/constructors/super-aguri
 28,Virgin,38,,https://tracinginsights.com/stats/constructors/virgin
 29,Gordini,33,,https://tracinginsights.com/stats/constructors/gordini
@@ -35,11 +35,11 @@ rank,name,value,context,url
 33,Leyton House,30,,https://tracinginsights.com/stats/constructors/leyton-house
 35,RAM,28,,https://tracinginsights.com/stats/constructors/ram
 36,RB,24,,https://tracinginsights.com/stats/constructors/rb
+37,Audi,23,,https://tracinginsights.com/stats/constructors/audi
+37,Cadillac,23,,https://tracinginsights.com/stats/constructors/cadillac
 37,Forti,23,,https://tracinginsights.com/stats/constructors/forti
 37,Spirit,23,,https://tracinginsights.com/stats/constructors/spirit
-39,Audi,22,,https://tracinginsights.com/stats/constructors/audi
-39,Cadillac,22,,https://tracinginsights.com/stats/constructors/cadillac
-39,Pacific,22,,https://tracinginsights.com/stats/constructors/pacific
+41,Pacific,22,,https://tracinginsights.com/stats/constructors/pacific
 42,Manor,21,,https://tracinginsights.com/stats/constructors/manor
 42,Simtek,21,,https://tracinginsights.com/stats/constructors/simtek
 44,Rial,20,,https://tracinginsights.com/stats/constructors/rial

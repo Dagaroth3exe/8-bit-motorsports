@@ -1,24 +1,24 @@
 rank,name,value,context,url
 1,Lewis Hamilton,246,Mercedes,https://tracinginsights.com/stats/drivers/lewis-hamilton
-2,Max Verstappen,232,Red Bull,https://tracinginsights.com/stats/drivers/max-verstappen
+2,Max Verstappen,233,Red Bull,https://tracinginsights.com/stats/drivers/max-verstappen
 3,Michael Schumacher,180,Ferrari,https://tracinginsights.com/stats/drivers/michael-schumacher
-4,Lando Norris,173,McLaren,https://tracinginsights.com/stats/drivers/lando-norris
-5,Charles Leclerc,172,Ferrari,https://tracinginsights.com/stats/drivers/charles-leclerc
+4,Lando Norris,174,McLaren,https://tracinginsights.com/stats/drivers/lando-norris
+5,Charles Leclerc,173,Ferrari,https://tracinginsights.com/stats/drivers/charles-leclerc
 6,Kimi Räikkönen,151,Ferrari,https://tracinginsights.com/stats/drivers/kimi-raikkonen
 7,David Coulthard,150,McLaren,https://tracinginsights.com/stats/drivers/david-coulthard
 8,Kevin Magnussen,145,Haas,https://tracinginsights.com/stats/drivers/kevin-magnussen
 9,Felipe Massa,139,Ferrari,https://tracinginsights.com/stats/drivers/felipe-massa
 10,Nico Rosberg,136,Mercedes,https://tracinginsights.com/stats/drivers/nico-rosberg
 10,Jenson Button,136,McLaren,https://tracinginsights.com/stats/drivers/jenson-button
-12,Lance Stroll,133,Aston Martin,https://tracinginsights.com/stats/drivers/lance-stroll
+12,Lance Stroll,134,Aston Martin,https://tracinginsights.com/stats/drivers/lance-stroll
 13,Jacques Laffite,132,Ligier,https://tracinginsights.com/stats/drivers/jacques-laffite
 14,Mika Häkkinen,131,McLaren,https://tracinginsights.com/stats/drivers/mika-hakkinen
 15,Mark Webber,129,Red Bull,https://tracinginsights.com/stats/drivers/mark-webber
 16,Sebastian Vettel,118,Ferrari,https://tracinginsights.com/stats/drivers/sebastian-vettel
-17,George Russell,115,Mercedes,https://tracinginsights.com/stats/drivers/george-russell
+17,George Russell,116,Mercedes,https://tracinginsights.com/stats/drivers/george-russell
 18,Sebastian Vettel,113,Red Bull,https://tracinginsights.com/stats/drivers/sebastian-vettel
-19,Lewis Hamilton,110,McLaren,https://tracinginsights.com/stats/drivers/lewis-hamilton
-19,Alexander Albon,110,Williams,https://tracinginsights.com/stats/drivers/alexander-albon
+19,Alexander Albon,111,Williams,https://tracinginsights.com/stats/drivers/alexander-albon
+20,Lewis Hamilton,110,McLaren,https://tracinginsights.com/stats/drivers/lewis-hamilton
 21,Alain Prost,107,McLaren,https://tracinginsights.com/stats/drivers/alain-prost
 22,Nelson Piquet,106,Brabham,https://tracinginsights.com/stats/drivers/nelson-piquet
 23,Fernando Alonso,105,Renault,https://tracinginsights.com/stats/drivers/fernando-alonso
@@ -34,13 +34,13 @@ rank,name,value,context,url
 33,Nigel Mansell,95,Williams,https://tracinginsights.com/stats/drivers/nigel-mansell
 34,Ralf Schumacher,94,Williams,https://tracinginsights.com/stats/drivers/ralf-schumacher
 34,Fernando Alonso,94,McLaren,https://tracinginsights.com/stats/drivers/fernando-alonso
-36,Adrian Sutil,92,Force India,https://tracinginsights.com/stats/drivers/adrian-sutil
-36,Fernando Alonso,92,Aston Martin,https://tracinginsights.com/stats/drivers/fernando-alonso
-38,Pierre Gasly,91,Alpine,https://tracinginsights.com/stats/drivers/pierre-gasly
-39,Elio de Angelis,90,Lotus,https://tracinginsights.com/stats/drivers/elio-de-angelis
-39,Jarno Trulli,90,Toyota,https://tracinginsights.com/stats/drivers/jarno-trulli
-39,Sergio Pérez,90,Red Bull,https://tracinginsights.com/stats/drivers/sergio-perez
-39,Oscar Piastri,90,McLaren,https://tracinginsights.com/stats/drivers/oscar-piastri
+36,Fernando Alonso,93,Aston Martin,https://tracinginsights.com/stats/drivers/fernando-alonso
+37,Adrian Sutil,92,Force India,https://tracinginsights.com/stats/drivers/adrian-sutil
+37,Pierre Gasly,92,Alpine,https://tracinginsights.com/stats/drivers/pierre-gasly
+39,Oscar Piastri,91,McLaren,https://tracinginsights.com/stats/drivers/oscar-piastri
+40,Elio de Angelis,90,Lotus,https://tracinginsights.com/stats/drivers/elio-de-angelis
+40,Jarno Trulli,90,Toyota,https://tracinginsights.com/stats/drivers/jarno-trulli
+40,Sergio Pérez,90,Red Bull,https://tracinginsights.com/stats/drivers/sergio-perez
 43,Esteban Ocon,89,Alpine,https://tracinginsights.com/stats/drivers/esteban-ocon
 44,Carlos Sainz Jr.,88,Ferrari,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
 45,Kimi Räikkönen,87,McLaren,https://tracinginsights.com/stats/drivers/kimi-raikkonen
@@ -124,30 +124,30 @@ rank,name,value,context,url
 116,Eddie Irvine,49,Jaguar,https://tracinginsights.com/stats/drivers/eddie-irvine
 116,Giancarlo Fisichella,49,Jordan,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
 116,Jenson Button,49,BAR,https://tracinginsights.com/stats/drivers/jenson-button
-126,Ayrton Senna,48,Lotus,https://tracinginsights.com/stats/drivers/ayrton-senna
-126,Gerhard Berger,48,McLaren,https://tracinginsights.com/stats/drivers/gerhard-berger
-126,Jarno Trulli,48,Renault,https://tracinginsights.com/stats/drivers/jarno-trulli
-126,Oliver Bearman,48,Haas,https://tracinginsights.com/stats/drivers/oliver-bearman
+116,Oliver Bearman,49,Haas,https://tracinginsights.com/stats/drivers/oliver-bearman
+127,Ayrton Senna,48,Lotus,https://tracinginsights.com/stats/drivers/ayrton-senna
+127,Gerhard Berger,48,McLaren,https://tracinginsights.com/stats/drivers/gerhard-berger
+127,Jarno Trulli,48,Renault,https://tracinginsights.com/stats/drivers/jarno-trulli
 130,Ronnie Peterson,47,March,https://tracinginsights.com/stats/drivers/ronnie-peterson
 130,Marc Surer,47,Arrows,https://tracinginsights.com/stats/drivers/marc-surer
 130,Derek Warwick,47,Arrows,https://tracinginsights.com/stats/drivers/derek-warwick
 130,Piercarlo Ghinzani,47,Osella,https://tracinginsights.com/stats/drivers/piercarlo-ghinzani
-134,Alain Prost,46,Renault,https://tracinginsights.com/stats/drivers/alain-prost
-134,Michele Alboreto,46,Tyrrell,https://tracinginsights.com/stats/drivers/michele-alboreto
-134,Eddie Cheever,46,Arrows,https://tracinginsights.com/stats/drivers/eddie-cheever
-134,Ivan Capelli,46,March,https://tracinginsights.com/stats/drivers/ivan-capelli
-134,Philippe Alliot,46,Lola,https://tracinginsights.com/stats/drivers/philippe-alliot
-134,Alessandro Nannini,46,Benetton,https://tracinginsights.com/stats/drivers/alessandro-nannini
-134,Gerhard Berger,46,Benetton,https://tracinginsights.com/stats/drivers/gerhard-berger
-134,Jaime Alguersuari,46,Toro Rosso,https://tracinginsights.com/stats/drivers/jaime-alguersuari
-134,Nico Hülkenberg,46,Haas,https://tracinginsights.com/stats/drivers/nico-hulkenberg
-134,Kimi Antonelli,46,Mercedes,https://tracinginsights.com/stats/drivers/kimi-antonelli
-134,Lewis Hamilton,46,Ferrari,https://tracinginsights.com/stats/drivers/lewis-hamilton
-145,Jean-Pierre Beltoise,45,Matra,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
-145,Jody Scheckter,45,Tyrrell,https://tracinginsights.com/stats/drivers/jody-scheckter
-145,Jean-Pierre Jabouille,45,Renault,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-145,Jonathan Palmer,45,Tyrrell,https://tracinginsights.com/stats/drivers/jonathan-palmer
-145,Carlos Sainz Jr.,45,Williams,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+130,Kimi Antonelli,47,Mercedes,https://tracinginsights.com/stats/drivers/kimi-antonelli
+130,Lewis Hamilton,47,Ferrari,https://tracinginsights.com/stats/drivers/lewis-hamilton
+136,Alain Prost,46,Renault,https://tracinginsights.com/stats/drivers/alain-prost
+136,Michele Alboreto,46,Tyrrell,https://tracinginsights.com/stats/drivers/michele-alboreto
+136,Eddie Cheever,46,Arrows,https://tracinginsights.com/stats/drivers/eddie-cheever
+136,Ivan Capelli,46,March,https://tracinginsights.com/stats/drivers/ivan-capelli
+136,Philippe Alliot,46,Lola,https://tracinginsights.com/stats/drivers/philippe-alliot
+136,Alessandro Nannini,46,Benetton,https://tracinginsights.com/stats/drivers/alessandro-nannini
+136,Gerhard Berger,46,Benetton,https://tracinginsights.com/stats/drivers/gerhard-berger
+136,Jaime Alguersuari,46,Toro Rosso,https://tracinginsights.com/stats/drivers/jaime-alguersuari
+136,Nico Hülkenberg,46,Haas,https://tracinginsights.com/stats/drivers/nico-hulkenberg
+136,Carlos Sainz Jr.,46,Williams,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+146,Jean-Pierre Beltoise,45,Matra,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
+146,Jody Scheckter,45,Tyrrell,https://tracinginsights.com/stats/drivers/jody-scheckter
+146,Jean-Pierre Jabouille,45,Renault,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+146,Jonathan Palmer,45,Tyrrell,https://tracinginsights.com/stats/drivers/jonathan-palmer
 150,Jean-Pierre Jarier,44,Shadow,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
 150,Daniel Ricciardo,44,McLaren,https://tracinginsights.com/stats/drivers/daniel-ricciardo
 150,Fernando Alonso,44,Alpine,https://tracinginsights.com/stats/drivers/fernando-alonso
@@ -160,22 +160,22 @@ rank,name,value,context,url
 158,Olivier Panis,42,Prost,https://tracinginsights.com/stats/drivers/olivier-panis
 158,Sebastian Vettel,42,Aston Martin,https://tracinginsights.com/stats/drivers/sebastian-vettel
 158,Esteban Ocon,42,Haas,https://tracinginsights.com/stats/drivers/esteban-ocon
-162,Vittorio Brambilla,41,March,https://tracinginsights.com/stats/drivers/vittorio-brambilla
-162,Tom Pryce,41,Shadow,https://tracinginsights.com/stats/drivers/tom-pryce
-162,Esteban Ocon,41,Force India,https://tracinginsights.com/stats/drivers/esteban-ocon
-162,Lance Stroll,41,Williams,https://tracinginsights.com/stats/drivers/lance-stroll
-162,Stoffel Vandoorne,41,McLaren,https://tracinginsights.com/stats/drivers/stoffel-vandoorne
-162,Liam Lawson,41,Racing Bulls,https://tracinginsights.com/stats/drivers/liam-lawson
+158,Liam Lawson,42,Racing Bulls,https://tracinginsights.com/stats/drivers/liam-lawson
+163,Vittorio Brambilla,41,March,https://tracinginsights.com/stats/drivers/vittorio-brambilla
+163,Tom Pryce,41,Shadow,https://tracinginsights.com/stats/drivers/tom-pryce
+163,Esteban Ocon,41,Force India,https://tracinginsights.com/stats/drivers/esteban-ocon
+163,Lance Stroll,41,Williams,https://tracinginsights.com/stats/drivers/lance-stroll
+163,Stoffel Vandoorne,41,McLaren,https://tracinginsights.com/stats/drivers/stoffel-vandoorne
 168,Jean-Pierre Beltoise,40,BRM,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
-169,Jackie Stewart,39,Tyrrell,https://tracinginsights.com/stats/drivers/jackie-stewart
-169,Carlos Pace,39,Brabham,https://tracinginsights.com/stats/drivers/carlos-pace
-169,Jacques Laffite,39,Williams,https://tracinginsights.com/stats/drivers/jacques-laffite
-169,Takuma Sato,39,Super Aguri,https://tracinginsights.com/stats/drivers/takuma-sato
-169,Kamui Kobayashi,39,Sauber,https://tracinginsights.com/stats/drivers/kamui-kobayashi
-169,Daniel Ricciardo,39,Toro Rosso,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-169,Heikki Kovalainen,39,Lotus,https://tracinginsights.com/stats/drivers/heikki-kovalainen
-169,Felipe Nasr,39,Sauber,https://tracinginsights.com/stats/drivers/felipe-nasr
-169,Franco Colapinto,39,Alpine,https://tracinginsights.com/stats/drivers/franco-colapinto
+168,Franco Colapinto,40,Alpine,https://tracinginsights.com/stats/drivers/franco-colapinto
+170,Jackie Stewart,39,Tyrrell,https://tracinginsights.com/stats/drivers/jackie-stewart
+170,Carlos Pace,39,Brabham,https://tracinginsights.com/stats/drivers/carlos-pace
+170,Jacques Laffite,39,Williams,https://tracinginsights.com/stats/drivers/jacques-laffite
+170,Takuma Sato,39,Super Aguri,https://tracinginsights.com/stats/drivers/takuma-sato
+170,Kamui Kobayashi,39,Sauber,https://tracinginsights.com/stats/drivers/kamui-kobayashi
+170,Daniel Ricciardo,39,Toro Rosso,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+170,Heikki Kovalainen,39,Lotus,https://tracinginsights.com/stats/drivers/heikki-kovalainen
+170,Felipe Nasr,39,Sauber,https://tracinginsights.com/stats/drivers/felipe-nasr
 178,Manfred Winkelhock,38,ATS,https://tracinginsights.com/stats/drivers/manfred-winkelhock
 178,Martin Brundle,38,Tyrrell,https://tracinginsights.com/stats/drivers/martin-brundle
 178,Jarno Trulli,38,Prost,https://tracinginsights.com/stats/drivers/jarno-trulli
@@ -340,31 +340,31 @@ rank,name,value,context,url
 335,Jean Alesi,23,Tyrrell,https://tracinginsights.com/stats/drivers/jean-alesi
 335,Max Verstappen,23,Toro Rosso,https://tracinginsights.com/stats/drivers/max-verstappen
 335,Nico Hülkenberg,23,Kick Sauber,https://tracinginsights.com/stats/drivers/nico-hulkenberg
-342,Carlos Pace,22,Surtees,https://tracinginsights.com/stats/drivers/carlos-pace
-342,Yuki Tsunoda,22,Red Bull,https://tracinginsights.com/stats/drivers/yuki-tsunoda
-342,Sergio Pérez,22,Cadillac,https://tracinginsights.com/stats/drivers/sergio-perez
-345,Harry Schell,21,Maserati,https://tracinginsights.com/stats/drivers/harry-schell
-345,Roy Salvadori,21,Cooper,https://tracinginsights.com/stats/drivers/roy-salvadori
-345,John Surtees,21,Honda,https://tracinginsights.com/stats/drivers/john-surtees
-345,Jackie Stewart,21,Matra,https://tracinginsights.com/stats/drivers/jackie-stewart
-345,Chris Amon,21,Matra,https://tracinginsights.com/stats/drivers/chris-amon
-345,Héctor Rebaque,21,Brabham,https://tracinginsights.com/stats/drivers/hector-rebaque
-345,Patrick Tambay,21,Ferrari,https://tracinginsights.com/stats/drivers/patrick-tambay
-345,Philippe Alliot,21,Ligier,https://tracinginsights.com/stats/drivers/philippe-alliot
-345,Alex Zanardi,21,Lotus,https://tracinginsights.com/stats/drivers/alex-zanardi
-345,Anthony Davidson,21,Super Aguri,https://tracinginsights.com/stats/drivers/anthony-davidson
-345,Daniil Kvyat,21,Red Bull,https://tracinginsights.com/stats/drivers/daniil-kvyat
-345,Esteban Gutiérrez,21,Haas,https://tracinginsights.com/stats/drivers/esteban-gutierrez
-345,Kevin Magnussen,21,Renault,https://tracinginsights.com/stats/drivers/kevin-magnussen
-345,Pascal Wehrlein,21,Manor,https://tracinginsights.com/stats/drivers/pascal-wehrlein
-345,Charles Leclerc,21,Sauber,https://tracinginsights.com/stats/drivers/charles-leclerc
-345,Sergey Sirotkin,21,Williams,https://tracinginsights.com/stats/drivers/sergey-sirotkin
-345,Robert Kubica,21,Williams,https://tracinginsights.com/stats/drivers/robert-kubica
-345,Nikita Mazepin,21,Haas,https://tracinginsights.com/stats/drivers/nikita-mazepin
-345,Arvid Lindblad,21,Racing Bulls,https://tracinginsights.com/stats/drivers/arvid-lindblad
-345,Gabriel Bortoleto,21,Audi,https://tracinginsights.com/stats/drivers/gabriel-bortoleto
-345,Nico Hülkenberg,21,Audi,https://tracinginsights.com/stats/drivers/nico-hulkenberg
-345,Valtteri Bottas,21,Cadillac,https://tracinginsights.com/stats/drivers/valtteri-bottas
+335,Sergio Pérez,23,Cadillac,https://tracinginsights.com/stats/drivers/sergio-perez
+343,Carlos Pace,22,Surtees,https://tracinginsights.com/stats/drivers/carlos-pace
+343,Yuki Tsunoda,22,Red Bull,https://tracinginsights.com/stats/drivers/yuki-tsunoda
+343,Arvid Lindblad,22,Racing Bulls,https://tracinginsights.com/stats/drivers/arvid-lindblad
+343,Gabriel Bortoleto,22,Audi,https://tracinginsights.com/stats/drivers/gabriel-bortoleto
+343,Nico Hülkenberg,22,Audi,https://tracinginsights.com/stats/drivers/nico-hulkenberg
+343,Valtteri Bottas,22,Cadillac,https://tracinginsights.com/stats/drivers/valtteri-bottas
+349,Harry Schell,21,Maserati,https://tracinginsights.com/stats/drivers/harry-schell
+349,Roy Salvadori,21,Cooper,https://tracinginsights.com/stats/drivers/roy-salvadori
+349,John Surtees,21,Honda,https://tracinginsights.com/stats/drivers/john-surtees
+349,Jackie Stewart,21,Matra,https://tracinginsights.com/stats/drivers/jackie-stewart
+349,Chris Amon,21,Matra,https://tracinginsights.com/stats/drivers/chris-amon
+349,Héctor Rebaque,21,Brabham,https://tracinginsights.com/stats/drivers/hector-rebaque
+349,Patrick Tambay,21,Ferrari,https://tracinginsights.com/stats/drivers/patrick-tambay
+349,Philippe Alliot,21,Ligier,https://tracinginsights.com/stats/drivers/philippe-alliot
+349,Alex Zanardi,21,Lotus,https://tracinginsights.com/stats/drivers/alex-zanardi
+349,Anthony Davidson,21,Super Aguri,https://tracinginsights.com/stats/drivers/anthony-davidson
+349,Daniil Kvyat,21,Red Bull,https://tracinginsights.com/stats/drivers/daniil-kvyat
+349,Esteban Gutiérrez,21,Haas,https://tracinginsights.com/stats/drivers/esteban-gutierrez
+349,Kevin Magnussen,21,Renault,https://tracinginsights.com/stats/drivers/kevin-magnussen
+349,Pascal Wehrlein,21,Manor,https://tracinginsights.com/stats/drivers/pascal-wehrlein
+349,Charles Leclerc,21,Sauber,https://tracinginsights.com/stats/drivers/charles-leclerc
+349,Sergey Sirotkin,21,Williams,https://tracinginsights.com/stats/drivers/sergey-sirotkin
+349,Robert Kubica,21,Williams,https://tracinginsights.com/stats/drivers/robert-kubica
+349,Nikita Mazepin,21,Haas,https://tracinginsights.com/stats/drivers/nikita-mazepin
 367,Luigi Villoresi,20,Ferrari,https://tracinginsights.com/stats/drivers/luigi-villoresi
 367,Jean Behra,20,Gordini,https://tracinginsights.com/stats/drivers/jean-behra
 367,Nino Farina,20,Ferrari,https://tracinginsights.com/stats/drivers/nino-farina
@@ -380,31 +380,31 @@ rank,name,value,context,url
 367,Bruno Senna,20,Williams,https://tracinginsights.com/stats/drivers/bruno-senna
 367,Charles Pic,20,Marussia,https://tracinginsights.com/stats/drivers/charles-pic
 367,Heikki Kovalainen,20,Caterham,https://tracinginsights.com/stats/drivers/heikki-kovalainen
-382,Emmanuel de Graffenried,19,Maserati,https://tracinginsights.com/stats/drivers/emmanuel-de-graffenried
-382,Juan Manuel Fangio,19,Maserati,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-382,Tony Maggs,19,Cooper,https://tracinginsights.com/stats/drivers/tony-maggs
-382,Jochen Rindt,19,Lotus,https://tracinginsights.com/stats/drivers/jochen-rindt
-382,John Surtees,19,Surtees,https://tracinginsights.com/stats/drivers/john-surtees
-382,Howden Ganley,19,BRM,https://tracinginsights.com/stats/drivers/howden-ganley
-382,Henri Pescarolo,19,March,https://tracinginsights.com/stats/drivers/henri-pescarolo
-382,Clay Regazzoni,19,Ensign,https://tracinginsights.com/stats/drivers/clay-regazzoni
-382,Alan Jones,19,Lola,https://tracinginsights.com/stats/drivers/alan-jones
-382,Christijan Albers,19,Minardi,https://tracinginsights.com/stats/drivers/christijan-albers
-382,Narain Karthikeyan,19,Jordan,https://tracinginsights.com/stats/drivers/narain-karthikeyan
-382,Tiago Monteiro,19,Jordan,https://tracinginsights.com/stats/drivers/tiago-monteiro
-382,Kamui Kobayashi,19,BMW Sauber,https://tracinginsights.com/stats/drivers/kamui-kobayashi
-382,Nico Hülkenberg,19,Williams,https://tracinginsights.com/stats/drivers/nico-hulkenberg
-382,Robert Kubica,19,Renault,https://tracinginsights.com/stats/drivers/robert-kubica
-382,Jérôme d'Ambrosio,19,Virgin,https://tracinginsights.com/stats/drivers/jerome-dambrosio
-382,Pedro de la Rosa,19,HRT,https://tracinginsights.com/stats/drivers/pedro-de-la-rosa
-382,Timo Glock,19,Marussia,https://tracinginsights.com/stats/drivers/timo-glock
-382,Vitaly Petrov,19,Caterham,https://tracinginsights.com/stats/drivers/vitaly-petrov
-382,Charles Pic,19,Caterham,https://tracinginsights.com/stats/drivers/charles-pic
-382,Giedo van der Garde,19,Caterham,https://tracinginsights.com/stats/drivers/giedo-van-der-garde
-382,Sergio Pérez,19,McLaren,https://tracinginsights.com/stats/drivers/sergio-perez
-382,Adrian Sutil,19,Sauber,https://tracinginsights.com/stats/drivers/adrian-sutil
-382,Kevin Magnussen,19,McLaren,https://tracinginsights.com/stats/drivers/kevin-magnussen
-382,Isack Hadjar,19,Red Bull,https://tracinginsights.com/stats/drivers/isack-hadjar
+367,Isack Hadjar,20,Red Bull,https://tracinginsights.com/stats/drivers/isack-hadjar
+383,Emmanuel de Graffenried,19,Maserati,https://tracinginsights.com/stats/drivers/emmanuel-de-graffenried
+383,Juan Manuel Fangio,19,Maserati,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+383,Tony Maggs,19,Cooper,https://tracinginsights.com/stats/drivers/tony-maggs
+383,Jochen Rindt,19,Lotus,https://tracinginsights.com/stats/drivers/jochen-rindt
+383,John Surtees,19,Surtees,https://tracinginsights.com/stats/drivers/john-surtees
+383,Howden Ganley,19,BRM,https://tracinginsights.com/stats/drivers/howden-ganley
+383,Henri Pescarolo,19,March,https://tracinginsights.com/stats/drivers/henri-pescarolo
+383,Clay Regazzoni,19,Ensign,https://tracinginsights.com/stats/drivers/clay-regazzoni
+383,Alan Jones,19,Lola,https://tracinginsights.com/stats/drivers/alan-jones
+383,Christijan Albers,19,Minardi,https://tracinginsights.com/stats/drivers/christijan-albers
+383,Narain Karthikeyan,19,Jordan,https://tracinginsights.com/stats/drivers/narain-karthikeyan
+383,Tiago Monteiro,19,Jordan,https://tracinginsights.com/stats/drivers/tiago-monteiro
+383,Kamui Kobayashi,19,BMW Sauber,https://tracinginsights.com/stats/drivers/kamui-kobayashi
+383,Nico Hülkenberg,19,Williams,https://tracinginsights.com/stats/drivers/nico-hulkenberg
+383,Robert Kubica,19,Renault,https://tracinginsights.com/stats/drivers/robert-kubica
+383,Jérôme d'Ambrosio,19,Virgin,https://tracinginsights.com/stats/drivers/jerome-dambrosio
+383,Pedro de la Rosa,19,HRT,https://tracinginsights.com/stats/drivers/pedro-de-la-rosa
+383,Timo Glock,19,Marussia,https://tracinginsights.com/stats/drivers/timo-glock
+383,Vitaly Petrov,19,Caterham,https://tracinginsights.com/stats/drivers/vitaly-petrov
+383,Charles Pic,19,Caterham,https://tracinginsights.com/stats/drivers/charles-pic
+383,Giedo van der Garde,19,Caterham,https://tracinginsights.com/stats/drivers/giedo-van-der-garde
+383,Sergio Pérez,19,McLaren,https://tracinginsights.com/stats/drivers/sergio-perez
+383,Adrian Sutil,19,Sauber,https://tracinginsights.com/stats/drivers/adrian-sutil
+383,Kevin Magnussen,19,McLaren,https://tracinginsights.com/stats/drivers/kevin-magnussen
 407,Jo Siffert,18,Cooper,https://tracinginsights.com/stats/drivers/jo-siffert
 407,Héctor Rebaque,18,Lotus,https://tracinginsights.com/stats/drivers/hector-rebaque
 407,Jean-Pierre Jarier,18,Ligier,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
@@ -433,7 +433,6 @@ rank,name,value,context,url
 425,Derek Daly,17,Tyrrell,https://tracinginsights.com/stats/drivers/derek-daly
 425,Christian Danner,17,Zakspeed,https://tracinginsights.com/stats/drivers/christian-danner
 425,Adrián Campos,17,Minardi,https://tracinginsights.com/stats/drivers/adrian-campos
-425,Yannick Dalmas,17,Lola,https://tracinginsights.com/stats/drivers/yannick-dalmas
 425,Andrea de Cesaris,17,Jordan,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
 425,Pedro Diniz,17,Forti,https://tracinginsights.com/stats/drivers/pedro-diniz
 425,Roberto Moreno,17,Forti,https://tracinginsights.com/stats/drivers/roberto-moreno
@@ -456,56 +455,57 @@ rank,name,value,context,url
 425,Will Stevens,17,Marussia,https://tracinginsights.com/stats/drivers/will-stevens
 425,Daniil Kvyat,17,AlphaTauri,https://tracinginsights.com/stats/drivers/daniil-kvyat
 425,Esteban Ocon,17,Renault,https://tracinginsights.com/stats/drivers/esteban-ocon
-458,Robert Manzon,16,Gordini,https://tracinginsights.com/stats/drivers/robert-manzon
-458,Harry Schell,16,BRM,https://tracinginsights.com/stats/drivers/harry-schell
-458,Tony Brooks,16,Vanwall,https://tracinginsights.com/stats/drivers/tony-brooks
-458,Mario Andretti,16,Parnelli,https://tracinginsights.com/stats/drivers/mario-andretti
-458,Rolf Stommelen,16,Brabham,https://tracinginsights.com/stats/drivers/rolf-stommelen
-458,Gerhard Berger,16,Arrows,https://tracinginsights.com/stats/drivers/gerhard-berger
-458,Keke Rosberg,16,McLaren,https://tracinginsights.com/stats/drivers/keke-rosberg
-458,Andrea de Cesaris,16,Brabham,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
-458,Martin Brundle,16,Zakspeed,https://tracinginsights.com/stats/drivers/martin-brundle
-458,Stefan Johansson,16,McLaren,https://tracinginsights.com/stats/drivers/stefan-johansson
-458,Andrea de Cesaris,16,Rial,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
-458,Derek Warwick,16,Lotus,https://tracinginsights.com/stats/drivers/derek-warwick
-458,Nicola Larini,16,Ligier,https://tracinginsights.com/stats/drivers/nicola-larini
-458,Stefano Modena,16,Tyrrell,https://tracinginsights.com/stats/drivers/stefano-modena
-458,Bertrand Gachot,16,Venturi,https://tracinginsights.com/stats/drivers/bertrand-gachot
-458,Martin Brundle,16,Benetton,https://tracinginsights.com/stats/drivers/martin-brundle
-458,Maurício Gugelmin,16,Jordan,https://tracinginsights.com/stats/drivers/mauricio-gugelmin
-458,Olivier Grouillard,16,Tyrrell,https://tracinginsights.com/stats/drivers/olivier-grouillard
-458,Pierluigi Martini,16,Dallara,https://tracinginsights.com/stats/drivers/pierluigi-martini
-458,Alain Prost,16,Williams,https://tracinginsights.com/stats/drivers/alain-prost
-458,Derek Warwick,16,Footwork,https://tracinginsights.com/stats/drivers/derek-warwick
-458,Mark Blundell,16,Ligier,https://tracinginsights.com/stats/drivers/mark-blundell
-458,Riccardo Patrese,16,Benetton,https://tracinginsights.com/stats/drivers/riccardo-patrese
-458,Christian Fittipaldi,16,Footwork,https://tracinginsights.com/stats/drivers/christian-fittipaldi
-458,David Brabham,16,Simtek,https://tracinginsights.com/stats/drivers/david-brabham
-458,Mark Blundell,16,Tyrrell,https://tracinginsights.com/stats/drivers/mark-blundell
-458,Martin Brundle,16,McLaren,https://tracinginsights.com/stats/drivers/martin-brundle
-458,Michele Alboreto,16,Minardi,https://tracinginsights.com/stats/drivers/michele-alboreto
-458,Andrea Montermini,16,Pacific,https://tracinginsights.com/stats/drivers/andrea-montermini
-458,Bertrand Gachot,16,Pacific,https://tracinginsights.com/stats/drivers/bertrand-gachot
-458,Jos Verstappen,16,Footwork,https://tracinginsights.com/stats/drivers/jos-verstappen
-458,Martin Brundle,16,Jordan,https://tracinginsights.com/stats/drivers/martin-brundle
-458,Pedro Diniz,16,Ligier,https://tracinginsights.com/stats/drivers/pedro-diniz
-458,Ricardo Rosset,16,Footwork,https://tracinginsights.com/stats/drivers/ricardo-rosset
-458,Damon Hill,16,Arrows,https://tracinginsights.com/stats/drivers/damon-hill
-458,Esteban Tuero,16,Minardi,https://tracinginsights.com/stats/drivers/esteban-tuero
-458,Mika Salo,16,Arrows,https://tracinginsights.com/stats/drivers/mika-salo
-458,Shinji Nakano,16,Minardi,https://tracinginsights.com/stats/drivers/shinji-nakano
-458,Toranosuke Takagi,16,Tyrrell,https://tracinginsights.com/stats/drivers/toranosuke-takagi
-458,Alex Zanardi,16,Williams,https://tracinginsights.com/stats/drivers/alex-zanardi
-458,Toranosuke Takagi,16,Arrows,https://tracinginsights.com/stats/drivers/toranosuke-takagi
-458,Mika Salo,16,Sauber,https://tracinginsights.com/stats/drivers/mika-salo
-458,Nick Heidfeld,16,Prost,https://tracinginsights.com/stats/drivers/nick-heidfeld
-458,Fernando Alonso,16,Minardi,https://tracinginsights.com/stats/drivers/fernando-alonso
-458,Kimi Räikkönen,16,Sauber,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-458,Allan McNish,16,Toyota,https://tracinginsights.com/stats/drivers/allan-mcnish
-458,Mark Webber,16,Minardi,https://tracinginsights.com/stats/drivers/mark-webber
-458,Jos Verstappen,16,Minardi,https://tracinginsights.com/stats/drivers/jos-verstappen
-458,Alexander Wurz,16,Williams,https://tracinginsights.com/stats/drivers/alexander-wurz
-458,Marcus Ericsson,16,Caterham,https://tracinginsights.com/stats/drivers/marcus-ericsson
+457,Robert Manzon,16,Gordini,https://tracinginsights.com/stats/drivers/robert-manzon
+457,Harry Schell,16,BRM,https://tracinginsights.com/stats/drivers/harry-schell
+457,Tony Brooks,16,Vanwall,https://tracinginsights.com/stats/drivers/tony-brooks
+457,Mario Andretti,16,Parnelli,https://tracinginsights.com/stats/drivers/mario-andretti
+457,Rolf Stommelen,16,Brabham,https://tracinginsights.com/stats/drivers/rolf-stommelen
+457,Gerhard Berger,16,Arrows,https://tracinginsights.com/stats/drivers/gerhard-berger
+457,Keke Rosberg,16,McLaren,https://tracinginsights.com/stats/drivers/keke-rosberg
+457,Andrea de Cesaris,16,Brabham,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
+457,Martin Brundle,16,Zakspeed,https://tracinginsights.com/stats/drivers/martin-brundle
+457,Stefan Johansson,16,McLaren,https://tracinginsights.com/stats/drivers/stefan-johansson
+457,Yannick Dalmas,16,Lola,https://tracinginsights.com/stats/drivers/yannick-dalmas
+457,Andrea de Cesaris,16,Rial,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
+457,Derek Warwick,16,Lotus,https://tracinginsights.com/stats/drivers/derek-warwick
+457,Nicola Larini,16,Ligier,https://tracinginsights.com/stats/drivers/nicola-larini
+457,Stefano Modena,16,Tyrrell,https://tracinginsights.com/stats/drivers/stefano-modena
+457,Bertrand Gachot,16,Venturi,https://tracinginsights.com/stats/drivers/bertrand-gachot
+457,Martin Brundle,16,Benetton,https://tracinginsights.com/stats/drivers/martin-brundle
+457,Maurício Gugelmin,16,Jordan,https://tracinginsights.com/stats/drivers/mauricio-gugelmin
+457,Olivier Grouillard,16,Tyrrell,https://tracinginsights.com/stats/drivers/olivier-grouillard
+457,Pierluigi Martini,16,Dallara,https://tracinginsights.com/stats/drivers/pierluigi-martini
+457,Alain Prost,16,Williams,https://tracinginsights.com/stats/drivers/alain-prost
+457,Derek Warwick,16,Footwork,https://tracinginsights.com/stats/drivers/derek-warwick
+457,Mark Blundell,16,Ligier,https://tracinginsights.com/stats/drivers/mark-blundell
+457,Riccardo Patrese,16,Benetton,https://tracinginsights.com/stats/drivers/riccardo-patrese
+457,Christian Fittipaldi,16,Footwork,https://tracinginsights.com/stats/drivers/christian-fittipaldi
+457,David Brabham,16,Simtek,https://tracinginsights.com/stats/drivers/david-brabham
+457,Mark Blundell,16,Tyrrell,https://tracinginsights.com/stats/drivers/mark-blundell
+457,Martin Brundle,16,McLaren,https://tracinginsights.com/stats/drivers/martin-brundle
+457,Michele Alboreto,16,Minardi,https://tracinginsights.com/stats/drivers/michele-alboreto
+457,Andrea Montermini,16,Pacific,https://tracinginsights.com/stats/drivers/andrea-montermini
+457,Bertrand Gachot,16,Pacific,https://tracinginsights.com/stats/drivers/bertrand-gachot
+457,Jos Verstappen,16,Footwork,https://tracinginsights.com/stats/drivers/jos-verstappen
+457,Martin Brundle,16,Jordan,https://tracinginsights.com/stats/drivers/martin-brundle
+457,Pedro Diniz,16,Ligier,https://tracinginsights.com/stats/drivers/pedro-diniz
+457,Ricardo Rosset,16,Footwork,https://tracinginsights.com/stats/drivers/ricardo-rosset
+457,Damon Hill,16,Arrows,https://tracinginsights.com/stats/drivers/damon-hill
+457,Esteban Tuero,16,Minardi,https://tracinginsights.com/stats/drivers/esteban-tuero
+457,Mika Salo,16,Arrows,https://tracinginsights.com/stats/drivers/mika-salo
+457,Shinji Nakano,16,Minardi,https://tracinginsights.com/stats/drivers/shinji-nakano
+457,Toranosuke Takagi,16,Tyrrell,https://tracinginsights.com/stats/drivers/toranosuke-takagi
+457,Alex Zanardi,16,Williams,https://tracinginsights.com/stats/drivers/alex-zanardi
+457,Toranosuke Takagi,16,Arrows,https://tracinginsights.com/stats/drivers/toranosuke-takagi
+457,Mika Salo,16,Sauber,https://tracinginsights.com/stats/drivers/mika-salo
+457,Nick Heidfeld,16,Prost,https://tracinginsights.com/stats/drivers/nick-heidfeld
+457,Fernando Alonso,16,Minardi,https://tracinginsights.com/stats/drivers/fernando-alonso
+457,Kimi Räikkönen,16,Sauber,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+457,Allan McNish,16,Toyota,https://tracinginsights.com/stats/drivers/allan-mcnish
+457,Mark Webber,16,Minardi,https://tracinginsights.com/stats/drivers/mark-webber
+457,Jos Verstappen,16,Minardi,https://tracinginsights.com/stats/drivers/jos-verstappen
+457,Alexander Wurz,16,Williams,https://tracinginsights.com/stats/drivers/alexander-wurz
+457,Marcus Ericsson,16,Caterham,https://tracinginsights.com/stats/drivers/marcus-ericsson
 508,Louis Rosier,15,Ferrari,https://tracinginsights.com/stats/drivers/louis-rosier
 508,Luigi Musso,15,Ferrari,https://tracinginsights.com/stats/drivers/luigi-musso
 508,José Froilán González,15,Ferrari,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
@@ -761,7 +761,6 @@ rank,name,value,context,url
 733,Jo Gartner,8,Osella,https://tracinginsights.com/stats/drivers/jo-gartner
 733,Manfred Winkelhock,8,RAM,https://tracinginsights.com/stats/drivers/manfred-winkelhock
 733,Gabriele Tarquini,8,Coloni,https://tracinginsights.com/stats/drivers/gabriele-tarquini
-733,Oscar Larrauri,8,EuroBrun,https://tracinginsights.com/stats/drivers/oscar-larrauri
 733,Piercarlo Ghinzani,8,Zakspeed,https://tracinginsights.com/stats/drivers/piercarlo-ghinzani
 733,Stefan Johansson,8,Onyx,https://tracinginsights.com/stats/drivers/stefan-johansson
 733,Bernd Schneider,8,Zakspeed,https://tracinginsights.com/stats/drivers/bernd-schneider
@@ -771,49 +770,50 @@ rank,name,value,context,url
 733,Giancarlo Fisichella,8,Minardi,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
 733,Robert Doornbos,8,Minardi,https://tracinginsights.com/stats/drivers/robert-doornbos
 733,Bruno Senna,8,Renault,https://tracinginsights.com/stats/drivers/bruno-senna
-773,Luigi Fagioli,7,Alfa Romeo,https://tracinginsights.com/stats/drivers/luigi-fagioli
-773,Robert Manzon,7,Simca-Gordini,https://tracinginsights.com/stats/drivers/robert-manzon
-773,Peter Whitehead,7,Ferrari,https://tracinginsights.com/stats/drivers/peter-whitehead
-773,Rudi Fischer,7,Ferrari,https://tracinginsights.com/stats/drivers/rudi-fischer
-773,Harry Schell,7,Gordini,https://tracinginsights.com/stats/drivers/harry-schell
-773,Sergio Mantovani,7,Maserati,https://tracinginsights.com/stats/drivers/sergio-mantovani
-773,Kenneth McAlpine,7,Connaught,https://tracinginsights.com/stats/drivers/kenneth-mcalpine
-773,Sam Hanks,7,Kurtis Kraft,https://tracinginsights.com/stats/drivers/sam-hanks
-773,Harry Schell,7,Vanwall,https://tracinginsights.com/stats/drivers/harry-schell
-773,Hermano da Silva Ramos,7,Gordini,https://tracinginsights.com/stats/drivers/hermano-da-silva-ramos
-773,Juan Manuel Fangio,7,Ferrari,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-773,Fred Agabashian,7,Kurtis Kraft,https://tracinginsights.com/stats/drivers/fred-agabashian
-773,Paul Russo,7,Kurtis Kraft,https://tracinginsights.com/stats/drivers/paul-russo
-773,Tony Brooks,7,Ferrari,https://tracinginsights.com/stats/drivers/tony-brooks
-773,Alan Stacey,7,Lotus,https://tracinginsights.com/stats/drivers/alan-stacey
-773,Dan Gurney,7,BRM,https://tracinginsights.com/stats/drivers/dan-gurney
-773,Roy Salvadori,7,Lola,https://tracinginsights.com/stats/drivers/roy-salvadori
-773,Maurice Trintignant,7,Lotus,https://tracinginsights.com/stats/drivers/maurice-trintignant
-773,Guy Ligier,7,Cooper,https://tracinginsights.com/stats/drivers/guy-ligier
-773,Andrea de Adamich,7,March,https://tracinginsights.com/stats/drivers/andrea-de-adamich
-773,Nanni Galli,7,March,https://tracinginsights.com/stats/drivers/nanni-galli
-773,Guy Edwards,7,Lola,https://tracinginsights.com/stats/drivers/guy-edwards
-773,Rolf Stommelen,7,Lola,https://tracinginsights.com/stats/drivers/rolf-stommelen
-773,Henri Pescarolo,7,Surtees,https://tracinginsights.com/stats/drivers/henri-pescarolo
-773,Patrick Tambay,7,Ensign,https://tracinginsights.com/stats/drivers/patrick-tambay
-773,James Hunt,7,Wolf,https://tracinginsights.com/stats/drivers/james-hunt
-773,Patrick Depailler,7,Ligier,https://tracinginsights.com/stats/drivers/patrick-depailler
-773,Marc Surer,7,Ensign,https://tracinginsights.com/stats/drivers/marc-surer
-773,Slim Borgudd,7,ATS,https://tracinginsights.com/stats/drivers/slim-borgudd
-773,Huub Rothengatter,7,Spirit,https://tracinginsights.com/stats/drivers/huub-rothengatter
-773,Huub Rothengatter,7,Osella,https://tracinginsights.com/stats/drivers/huub-rothengatter
-773,Piercarlo Ghinzani,7,Toleman,https://tracinginsights.com/stats/drivers/piercarlo-ghinzani
-773,Jean-Marc Gounon,7,Simtek,https://tracinginsights.com/stats/drivers/jean-marc-gounon
-773,Domenico Schiattarella,7,Simtek,https://tracinginsights.com/stats/drivers/domenico-schiattarella
-773,Max Papis,7,Footwork,https://tracinginsights.com/stats/drivers/max-papis
-773,Gianni Morbidelli,7,Sauber,https://tracinginsights.com/stats/drivers/gianni-morbidelli
-773,Franck Montagny,7,Super Aguri,https://tracinginsights.com/stats/drivers/franck-montagny
-773,Sakon Yamamoto,7,Super Aguri,https://tracinginsights.com/stats/drivers/sakon-yamamoto
-773,Sakon Yamamoto,7,Spyker,https://tracinginsights.com/stats/drivers/sakon-yamamoto
-773,Romain Grosjean,7,Renault,https://tracinginsights.com/stats/drivers/romain-grosjean
-773,Sakon Yamamoto,7,HRT,https://tracinginsights.com/stats/drivers/sakon-yamamoto
-773,Daniel Ricciardo,7,AlphaTauri,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-773,Jack Doohan,7,Alpine,https://tracinginsights.com/stats/drivers/jack-doohan
+772,Luigi Fagioli,7,Alfa Romeo,https://tracinginsights.com/stats/drivers/luigi-fagioli
+772,Robert Manzon,7,Simca-Gordini,https://tracinginsights.com/stats/drivers/robert-manzon
+772,Peter Whitehead,7,Ferrari,https://tracinginsights.com/stats/drivers/peter-whitehead
+772,Rudi Fischer,7,Ferrari,https://tracinginsights.com/stats/drivers/rudi-fischer
+772,Harry Schell,7,Gordini,https://tracinginsights.com/stats/drivers/harry-schell
+772,Sergio Mantovani,7,Maserati,https://tracinginsights.com/stats/drivers/sergio-mantovani
+772,Kenneth McAlpine,7,Connaught,https://tracinginsights.com/stats/drivers/kenneth-mcalpine
+772,Sam Hanks,7,Kurtis Kraft,https://tracinginsights.com/stats/drivers/sam-hanks
+772,Harry Schell,7,Vanwall,https://tracinginsights.com/stats/drivers/harry-schell
+772,Hermano da Silva Ramos,7,Gordini,https://tracinginsights.com/stats/drivers/hermano-da-silva-ramos
+772,Juan Manuel Fangio,7,Ferrari,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+772,Fred Agabashian,7,Kurtis Kraft,https://tracinginsights.com/stats/drivers/fred-agabashian
+772,Paul Russo,7,Kurtis Kraft,https://tracinginsights.com/stats/drivers/paul-russo
+772,Tony Brooks,7,Ferrari,https://tracinginsights.com/stats/drivers/tony-brooks
+772,Alan Stacey,7,Lotus,https://tracinginsights.com/stats/drivers/alan-stacey
+772,Dan Gurney,7,BRM,https://tracinginsights.com/stats/drivers/dan-gurney
+772,Roy Salvadori,7,Lola,https://tracinginsights.com/stats/drivers/roy-salvadori
+772,Maurice Trintignant,7,Lotus,https://tracinginsights.com/stats/drivers/maurice-trintignant
+772,Guy Ligier,7,Cooper,https://tracinginsights.com/stats/drivers/guy-ligier
+772,Andrea de Adamich,7,March,https://tracinginsights.com/stats/drivers/andrea-de-adamich
+772,Nanni Galli,7,March,https://tracinginsights.com/stats/drivers/nanni-galli
+772,Guy Edwards,7,Lola,https://tracinginsights.com/stats/drivers/guy-edwards
+772,Rolf Stommelen,7,Lola,https://tracinginsights.com/stats/drivers/rolf-stommelen
+772,Henri Pescarolo,7,Surtees,https://tracinginsights.com/stats/drivers/henri-pescarolo
+772,Patrick Tambay,7,Ensign,https://tracinginsights.com/stats/drivers/patrick-tambay
+772,James Hunt,7,Wolf,https://tracinginsights.com/stats/drivers/james-hunt
+772,Patrick Depailler,7,Ligier,https://tracinginsights.com/stats/drivers/patrick-depailler
+772,Marc Surer,7,Ensign,https://tracinginsights.com/stats/drivers/marc-surer
+772,Slim Borgudd,7,ATS,https://tracinginsights.com/stats/drivers/slim-borgudd
+772,Huub Rothengatter,7,Spirit,https://tracinginsights.com/stats/drivers/huub-rothengatter
+772,Huub Rothengatter,7,Osella,https://tracinginsights.com/stats/drivers/huub-rothengatter
+772,Piercarlo Ghinzani,7,Toleman,https://tracinginsights.com/stats/drivers/piercarlo-ghinzani
+772,Oscar Larrauri,7,EuroBrun,https://tracinginsights.com/stats/drivers/oscar-larrauri
+772,Jean-Marc Gounon,7,Simtek,https://tracinginsights.com/stats/drivers/jean-marc-gounon
+772,Domenico Schiattarella,7,Simtek,https://tracinginsights.com/stats/drivers/domenico-schiattarella
+772,Max Papis,7,Footwork,https://tracinginsights.com/stats/drivers/max-papis
+772,Gianni Morbidelli,7,Sauber,https://tracinginsights.com/stats/drivers/gianni-morbidelli
+772,Franck Montagny,7,Super Aguri,https://tracinginsights.com/stats/drivers/franck-montagny
+772,Sakon Yamamoto,7,Super Aguri,https://tracinginsights.com/stats/drivers/sakon-yamamoto
+772,Sakon Yamamoto,7,Spyker,https://tracinginsights.com/stats/drivers/sakon-yamamoto
+772,Romain Grosjean,7,Renault,https://tracinginsights.com/stats/drivers/romain-grosjean
+772,Sakon Yamamoto,7,HRT,https://tracinginsights.com/stats/drivers/sakon-yamamoto
+772,Daniel Ricciardo,7,AlphaTauri,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+772,Jack Doohan,7,Alpine,https://tracinginsights.com/stats/drivers/jack-doohan
 816,Louis Chiron,6,Maserati,https://tracinginsights.com/stats/drivers/louis-chiron
 816,Pierre Levegh,6,Talbot-Lago,https://tracinginsights.com/stats/drivers/pierre-levegh
 816,Louis Chiron,6,Talbot-Lago,https://tracinginsights.com/stats/drivers/louis-chiron
@@ -993,109 +993,109 @@ rank,name,value,context,url
 918,Timo Glock,4,Jordan,https://tracinginsights.com/stats/drivers/timo-glock
 918,Vitantonio Liuzzi,4,Red Bull,https://tracinginsights.com/stats/drivers/vitantonio-liuzzi
 918,Yuji Ide,4,Super Aguri,https://tracinginsights.com/stats/drivers/yuji-ide
-995,Cuth Harrison,3,ERA,https://tracinginsights.com/stats/drivers/cuth-harrison
-995,Raymond Sommer,3,Talbot-Lago,https://tracinginsights.com/stats/drivers/raymond-sommer
-995,Eugène Chaboud,3,Talbot-Lago,https://tracinginsights.com/stats/drivers/eugene-chaboud
-995,Guy Mairesse,3,Talbot-Lago,https://tracinginsights.com/stats/drivers/guy-mairesse
-995,Bob Gerard,3,ERA,https://tracinginsights.com/stats/drivers/bob-gerard
-995,David Murray,3,Maserati,https://tracinginsights.com/stats/drivers/david-murray
-995,Toni Branca,3,Maserati,https://tracinginsights.com/stats/drivers/toni-branca
-995,Emmanuel de Graffenried,3,Alfa Romeo,https://tracinginsights.com/stats/drivers/emmanuel-de-graffenried
-995,Tony Gaze,3,HWM,https://tracinginsights.com/stats/drivers/tony-gaze
-995,Ken Wharton,3,Frazer-Nash,https://tracinginsights.com/stats/drivers/ken-wharton
-995,Stirling Moss,3,ERA,https://tracinginsights.com/stats/drivers/stirling-moss
-995,Eitel Cantoni,3,Maserati,https://tracinginsights.com/stats/drivers/eitel-cantoni
-995,Duke Nalon,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/duke-nalon
-995,Duncan Hamilton,3,HWM,https://tracinginsights.com/stats/drivers/duncan-hamilton
-995,Birabongse Bhanudej,3,Connaught,https://tracinginsights.com/stats/drivers/birabongse-bhanudej
-995,Élie Bayol,3,O.S.C.A.,https://tracinginsights.com/stats/drivers/elie-bayol
-995,Hans Stuck,3,AFM,https://tracinginsights.com/stats/drivers/hans-stuck
-995,Piero Carini,3,Ferrari,https://tracinginsights.com/stats/drivers/piero-carini
-995,Roberto Mieres,3,Gordini,https://tracinginsights.com/stats/drivers/roberto-mieres
-995,Yves Giraud-Cabantous,3,HWM,https://tracinginsights.com/stats/drivers/yves-giraud-cabantous
-995,Jerry Hoyt,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/jerry-hoyt
-995,Paul Frère,3,Gordini,https://tracinginsights.com/stats/drivers/paul-frere
-995,Fred Wacker,3,Gordini,https://tracinginsights.com/stats/drivers/fred-wacker
-995,Alberto Ascari,3,Lancia,https://tracinginsights.com/stats/drivers/alberto-ascari
-995,Luigi Villoresi,3,Lancia,https://tracinginsights.com/stats/drivers/luigi-villoresi
-995,Bob Sweikert,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/bob-sweikert
-995,Jimmy Davies,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/jimmy-davies
-995,Walt Faulkner,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/walt-faulkner
-995,Eugenio Castellotti,3,Lancia,https://tracinginsights.com/stats/drivers/eugenio-castellotti
-995,Duke Dinsmore,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/duke-dinsmore
-995,Troy Ruttman,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/troy-ruttman
-995,Paul Frère,3,Ferrari,https://tracinginsights.com/stats/drivers/paul-frere
-995,Mike Hawthorn,3,Vanwall,https://tracinginsights.com/stats/drivers/mike-hawthorn
-995,Umberto Maglioli,3,Maserati,https://tracinginsights.com/stats/drivers/umberto-maglioli
-995,Ed Elisian,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/ed-elisian
-995,Johnny Thomson,3,Kuzma,https://tracinginsights.com/stats/drivers/johnny-thomson
-995,Marshall Teague,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/marshall-teague
-995,André Simon,3,Maserati,https://tracinginsights.com/stats/drivers/andre-simon
-995,Ottorino Volonterio,3,Maserati,https://tracinginsights.com/stats/drivers/ottorino-volonterio
-995,Jim Rathmann,3,Epperly,https://tracinginsights.com/stats/drivers/jim-rathmann
-995,Maria Teresa de Filippis,3,Maserati,https://tracinginsights.com/stats/drivers/maria-teresa-de-filippis
-995,Duane Carter,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/duane-carter
-995,Eddie Sachs,3,Kuzma,https://tracinginsights.com/stats/drivers/eddie-sachs
-995,Gene Hartley,3,Kuzma,https://tracinginsights.com/stats/drivers/gene-hartley
-995,Jean Behra,3,Ferrari,https://tracinginsights.com/stats/drivers/jean-behra
-995,Harry Schell,3,Cooper,https://tracinginsights.com/stats/drivers/harry-schell
-995,Don Freeland,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/don-freeland
-995,Eddie Johnson,3,Trevis,https://tracinginsights.com/stats/drivers/eddie-johnson
-995,Eddie Russo,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/eddie-russo
-995,Gene Hartley,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/gene-hartley
-995,Jimmy Bryan,3,Epperly,https://tracinginsights.com/stats/drivers/jimmy-bryan
-995,Gino Munaron,3,Cooper,https://tracinginsights.com/stats/drivers/gino-munaron
-995,Gerry Ashmore,3,Lotus,https://tracinginsights.com/stats/drivers/gerry-ashmore
-995,Henry Taylor,3,Lotus,https://tracinginsights.com/stats/drivers/henry-taylor
-995,Bernard Collomb,3,Cooper,https://tracinginsights.com/stats/drivers/bernard-collomb
-995,Lorenzo Bandini,3,BRM,https://tracinginsights.com/stats/drivers/lorenzo-bandini
-995,Mário de Araújo Cabral,3,Cooper,https://tracinginsights.com/stats/drivers/mario-de-araujo-cabral
-995,Tony Maggs,3,BRM,https://tracinginsights.com/stats/drivers/tony-maggs
-995,Tony Maggs,3,Lotus,https://tracinginsights.com/stats/drivers/tony-maggs
-995,Bruce McLaren,3,Eagle,https://tracinginsights.com/stats/drivers/bruce-mclaren
-995,Ludovico Scarfiotti,3,Cooper,https://tracinginsights.com/stats/drivers/ludovico-scarfiotti
-995,Brian Redman,3,Cooper,https://tracinginsights.com/stats/drivers/brian-redman
-995,Dave Charlton,3,Brabham,https://tracinginsights.com/stats/drivers/dave-charlton
-995,Jackie Oliver,3,McLaren,https://tracinginsights.com/stats/drivers/jackie-oliver
-995,Brian Redman,3,McLaren,https://tracinginsights.com/stats/drivers/brian-redman
-995,Richard Robarts,3,Brabham,https://tracinginsights.com/stats/drivers/richard-robarts
-995,Derek Bell,3,Surtees,https://tracinginsights.com/stats/drivers/derek-bell
-995,David Hobbs,3,McLaren,https://tracinginsights.com/stats/drivers/david-hobbs
-995,Gijs van Lennep,3,Ensign,https://tracinginsights.com/stats/drivers/gijs-van-lennep
-995,Rolf Stommelen,3,Hill,https://tracinginsights.com/stats/drivers/rolf-stommelen
-995,Brett Lunger,3,Hesketh,https://tracinginsights.com/stats/drivers/brett-lunger
-995,Roelof Wunderink,3,Ensign,https://tracinginsights.com/stats/drivers/roelof-wunderink
-995,Loris Kessel,3,Brabham,https://tracinginsights.com/stats/drivers/loris-kessel
-995,Alessandro Pesenti-Rossi,3,Tyrrell,https://tracinginsights.com/stats/drivers/alessandro-pesenti-rossi
-995,Larry Perkins,3,Brabham,https://tracinginsights.com/stats/drivers/larry-perkins
-995,Ingo Hoffmann,3,Copersucar,https://tracinginsights.com/stats/drivers/ingo-hoffmann
-995,Brett Lunger,3,March,https://tracinginsights.com/stats/drivers/brett-lunger
-995,David Purley,3,LEC,https://tracinginsights.com/stats/drivers/david-purley
-995,Vern Schuppan,3,Surtees,https://tracinginsights.com/stats/drivers/vern-schuppan
-995,Jean-Pierre Jarier,3,ATS,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
-995,Nelson Piquet,3,McLaren,https://tracinginsights.com/stats/drivers/nelson-piquet
-995,Jan Lammers,3,Ensign,https://tracinginsights.com/stats/drivers/jan-lammers
-995,Beppe Gabbiani,3,Osella,https://tracinginsights.com/stats/drivers/beppe-gabbiani
-995,Jean-Pierre Jabouille,3,Ligier,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-995,Derek Daly,3,Theodore,https://tracinginsights.com/stats/drivers/derek-daly
-995,Slim Borgudd,3,Tyrrell,https://tracinginsights.com/stats/drivers/slim-borgudd
-995,Rupert Keegan,3,March,https://tracinginsights.com/stats/drivers/rupert-keegan
-995,Corrado Fabi,3,Brabham,https://tracinginsights.com/stats/drivers/corrado-fabi
-995,Stefan Johansson,3,Toleman,https://tracinginsights.com/stats/drivers/stefan-johansson
-995,François Hesnault,3,Brabham,https://tracinginsights.com/stats/drivers/francois-hesnault
-995,Alex Zanardi,3,Jordan,https://tracinginsights.com/stats/drivers/alex-zanardi
-995,Andrea Chiesa,3,Fondmetal,https://tracinginsights.com/stats/drivers/andrea-chiesa
-995,Eric van de Poele,3,Fondmetal,https://tracinginsights.com/stats/drivers/eric-van-de-poele
-995,Ayrton Senna,3,Williams,https://tracinginsights.com/stats/drivers/ayrton-senna
-995,Hideki Noda,3,Larrousse,https://tracinginsights.com/stats/drivers/hideki-noda
-995,Giovanni Lavaggi,3,Minardi,https://tracinginsights.com/stats/drivers/giovanni-lavaggi
-995,Mika Salo,3,BAR,https://tracinginsights.com/stats/drivers/mika-salo
-995,Tomáš Enge,3,Prost,https://tracinginsights.com/stats/drivers/tomas-enge
-995,Marc Gené,3,Williams,https://tracinginsights.com/stats/drivers/marc-gene
-995,Jacques Villeneuve,3,Renault,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-995,Robert Doornbos,3,Red Bull,https://tracinginsights.com/stats/drivers/robert-doornbos
-995,Christian Klien,3,HRT,https://tracinginsights.com/stats/drivers/christian-klien
-995,Rafael Câmara,3,Haas,https://tracinginsights.com/stats/drivers/rafael-camara
+918,Rafael Câmara,4,Haas,https://tracinginsights.com/stats/drivers/rafael-camara
+996,Cuth Harrison,3,ERA,https://tracinginsights.com/stats/drivers/cuth-harrison
+996,Raymond Sommer,3,Talbot-Lago,https://tracinginsights.com/stats/drivers/raymond-sommer
+996,Eugène Chaboud,3,Talbot-Lago,https://tracinginsights.com/stats/drivers/eugene-chaboud
+996,Guy Mairesse,3,Talbot-Lago,https://tracinginsights.com/stats/drivers/guy-mairesse
+996,Bob Gerard,3,ERA,https://tracinginsights.com/stats/drivers/bob-gerard
+996,David Murray,3,Maserati,https://tracinginsights.com/stats/drivers/david-murray
+996,Toni Branca,3,Maserati,https://tracinginsights.com/stats/drivers/toni-branca
+996,Emmanuel de Graffenried,3,Alfa Romeo,https://tracinginsights.com/stats/drivers/emmanuel-de-graffenried
+996,Tony Gaze,3,HWM,https://tracinginsights.com/stats/drivers/tony-gaze
+996,Ken Wharton,3,Frazer-Nash,https://tracinginsights.com/stats/drivers/ken-wharton
+996,Stirling Moss,3,ERA,https://tracinginsights.com/stats/drivers/stirling-moss
+996,Eitel Cantoni,3,Maserati,https://tracinginsights.com/stats/drivers/eitel-cantoni
+996,Duke Nalon,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/duke-nalon
+996,Duncan Hamilton,3,HWM,https://tracinginsights.com/stats/drivers/duncan-hamilton
+996,Birabongse Bhanudej,3,Connaught,https://tracinginsights.com/stats/drivers/birabongse-bhanudej
+996,Élie Bayol,3,O.S.C.A.,https://tracinginsights.com/stats/drivers/elie-bayol
+996,Hans Stuck,3,AFM,https://tracinginsights.com/stats/drivers/hans-stuck
+996,Piero Carini,3,Ferrari,https://tracinginsights.com/stats/drivers/piero-carini
+996,Roberto Mieres,3,Gordini,https://tracinginsights.com/stats/drivers/roberto-mieres
+996,Yves Giraud-Cabantous,3,HWM,https://tracinginsights.com/stats/drivers/yves-giraud-cabantous
+996,Jerry Hoyt,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/jerry-hoyt
+996,Paul Frère,3,Gordini,https://tracinginsights.com/stats/drivers/paul-frere
+996,Fred Wacker,3,Gordini,https://tracinginsights.com/stats/drivers/fred-wacker
+996,Alberto Ascari,3,Lancia,https://tracinginsights.com/stats/drivers/alberto-ascari
+996,Luigi Villoresi,3,Lancia,https://tracinginsights.com/stats/drivers/luigi-villoresi
+996,Bob Sweikert,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/bob-sweikert
+996,Jimmy Davies,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/jimmy-davies
+996,Walt Faulkner,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/walt-faulkner
+996,Eugenio Castellotti,3,Lancia,https://tracinginsights.com/stats/drivers/eugenio-castellotti
+996,Duke Dinsmore,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/duke-dinsmore
+996,Troy Ruttman,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/troy-ruttman
+996,Paul Frère,3,Ferrari,https://tracinginsights.com/stats/drivers/paul-frere
+996,Mike Hawthorn,3,Vanwall,https://tracinginsights.com/stats/drivers/mike-hawthorn
+996,Umberto Maglioli,3,Maserati,https://tracinginsights.com/stats/drivers/umberto-maglioli
+996,Ed Elisian,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/ed-elisian
+996,Johnny Thomson,3,Kuzma,https://tracinginsights.com/stats/drivers/johnny-thomson
+996,Marshall Teague,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/marshall-teague
+996,André Simon,3,Maserati,https://tracinginsights.com/stats/drivers/andre-simon
+996,Ottorino Volonterio,3,Maserati,https://tracinginsights.com/stats/drivers/ottorino-volonterio
+996,Jim Rathmann,3,Epperly,https://tracinginsights.com/stats/drivers/jim-rathmann
+996,Maria Teresa de Filippis,3,Maserati,https://tracinginsights.com/stats/drivers/maria-teresa-de-filippis
+996,Duane Carter,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/duane-carter
+996,Eddie Sachs,3,Kuzma,https://tracinginsights.com/stats/drivers/eddie-sachs
+996,Gene Hartley,3,Kuzma,https://tracinginsights.com/stats/drivers/gene-hartley
+996,Jean Behra,3,Ferrari,https://tracinginsights.com/stats/drivers/jean-behra
+996,Harry Schell,3,Cooper,https://tracinginsights.com/stats/drivers/harry-schell
+996,Don Freeland,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/don-freeland
+996,Eddie Johnson,3,Trevis,https://tracinginsights.com/stats/drivers/eddie-johnson
+996,Eddie Russo,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/eddie-russo
+996,Gene Hartley,3,Kurtis Kraft,https://tracinginsights.com/stats/drivers/gene-hartley
+996,Jimmy Bryan,3,Epperly,https://tracinginsights.com/stats/drivers/jimmy-bryan
+996,Gino Munaron,3,Cooper,https://tracinginsights.com/stats/drivers/gino-munaron
+996,Gerry Ashmore,3,Lotus,https://tracinginsights.com/stats/drivers/gerry-ashmore
+996,Henry Taylor,3,Lotus,https://tracinginsights.com/stats/drivers/henry-taylor
+996,Bernard Collomb,3,Cooper,https://tracinginsights.com/stats/drivers/bernard-collomb
+996,Lorenzo Bandini,3,BRM,https://tracinginsights.com/stats/drivers/lorenzo-bandini
+996,Mário de Araújo Cabral,3,Cooper,https://tracinginsights.com/stats/drivers/mario-de-araujo-cabral
+996,Tony Maggs,3,BRM,https://tracinginsights.com/stats/drivers/tony-maggs
+996,Tony Maggs,3,Lotus,https://tracinginsights.com/stats/drivers/tony-maggs
+996,Bruce McLaren,3,Eagle,https://tracinginsights.com/stats/drivers/bruce-mclaren
+996,Ludovico Scarfiotti,3,Cooper,https://tracinginsights.com/stats/drivers/ludovico-scarfiotti
+996,Brian Redman,3,Cooper,https://tracinginsights.com/stats/drivers/brian-redman
+996,Dave Charlton,3,Brabham,https://tracinginsights.com/stats/drivers/dave-charlton
+996,Jackie Oliver,3,McLaren,https://tracinginsights.com/stats/drivers/jackie-oliver
+996,Brian Redman,3,McLaren,https://tracinginsights.com/stats/drivers/brian-redman
+996,Richard Robarts,3,Brabham,https://tracinginsights.com/stats/drivers/richard-robarts
+996,Derek Bell,3,Surtees,https://tracinginsights.com/stats/drivers/derek-bell
+996,David Hobbs,3,McLaren,https://tracinginsights.com/stats/drivers/david-hobbs
+996,Gijs van Lennep,3,Ensign,https://tracinginsights.com/stats/drivers/gijs-van-lennep
+996,Rolf Stommelen,3,Hill,https://tracinginsights.com/stats/drivers/rolf-stommelen
+996,Brett Lunger,3,Hesketh,https://tracinginsights.com/stats/drivers/brett-lunger
+996,Roelof Wunderink,3,Ensign,https://tracinginsights.com/stats/drivers/roelof-wunderink
+996,Loris Kessel,3,Brabham,https://tracinginsights.com/stats/drivers/loris-kessel
+996,Alessandro Pesenti-Rossi,3,Tyrrell,https://tracinginsights.com/stats/drivers/alessandro-pesenti-rossi
+996,Larry Perkins,3,Brabham,https://tracinginsights.com/stats/drivers/larry-perkins
+996,Ingo Hoffmann,3,Copersucar,https://tracinginsights.com/stats/drivers/ingo-hoffmann
+996,Brett Lunger,3,March,https://tracinginsights.com/stats/drivers/brett-lunger
+996,David Purley,3,LEC,https://tracinginsights.com/stats/drivers/david-purley
+996,Vern Schuppan,3,Surtees,https://tracinginsights.com/stats/drivers/vern-schuppan
+996,Jean-Pierre Jarier,3,ATS,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
+996,Nelson Piquet,3,McLaren,https://tracinginsights.com/stats/drivers/nelson-piquet
+996,Jan Lammers,3,Ensign,https://tracinginsights.com/stats/drivers/jan-lammers
+996,Beppe Gabbiani,3,Osella,https://tracinginsights.com/stats/drivers/beppe-gabbiani
+996,Jean-Pierre Jabouille,3,Ligier,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+996,Derek Daly,3,Theodore,https://tracinginsights.com/stats/drivers/derek-daly
+996,Slim Borgudd,3,Tyrrell,https://tracinginsights.com/stats/drivers/slim-borgudd
+996,Rupert Keegan,3,March,https://tracinginsights.com/stats/drivers/rupert-keegan
+996,Corrado Fabi,3,Brabham,https://tracinginsights.com/stats/drivers/corrado-fabi
+996,Stefan Johansson,3,Toleman,https://tracinginsights.com/stats/drivers/stefan-johansson
+996,François Hesnault,3,Brabham,https://tracinginsights.com/stats/drivers/francois-hesnault
+996,Alex Zanardi,3,Jordan,https://tracinginsights.com/stats/drivers/alex-zanardi
+996,Andrea Chiesa,3,Fondmetal,https://tracinginsights.com/stats/drivers/andrea-chiesa
+996,Eric van de Poele,3,Fondmetal,https://tracinginsights.com/stats/drivers/eric-van-de-poele
+996,Ayrton Senna,3,Williams,https://tracinginsights.com/stats/drivers/ayrton-senna
+996,Hideki Noda,3,Larrousse,https://tracinginsights.com/stats/drivers/hideki-noda
+996,Giovanni Lavaggi,3,Minardi,https://tracinginsights.com/stats/drivers/giovanni-lavaggi
+996,Mika Salo,3,BAR,https://tracinginsights.com/stats/drivers/mika-salo
+996,Tomáš Enge,3,Prost,https://tracinginsights.com/stats/drivers/tomas-enge
+996,Marc Gené,3,Williams,https://tracinginsights.com/stats/drivers/marc-gene
+996,Jacques Villeneuve,3,Renault,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+996,Robert Doornbos,3,Red Bull,https://tracinginsights.com/stats/drivers/robert-doornbos
+996,Christian Klien,3,HRT,https://tracinginsights.com/stats/drivers/christian-klien
 1098,Eugène Martin,2,Talbot-Lago,https://tracinginsights.com/stats/drivers/eugene-martin
 1098,Raymond Sommer,2,Ferrari,https://tracinginsights.com/stats/drivers/raymond-sommer
 1098,Geoffrey Crossley,2,Alta,https://tracinginsights.com/stats/drivers/geoffrey-crossley

@@ -10,13 +10,13 @@ rank,name,value,context,url
 9,Melbourne,10,Ferrari,https://tracinginsights.com/stats/circuits/melbourne
 9,Interlagos,10,McLaren,https://tracinginsights.com/stats/circuits/interlagos
 11,Barcelona,9,Ferrari,https://tracinginsights.com/stats/circuits/catalunya
-12,Zandvoort,8,Ferrari,https://tracinginsights.com/stats/circuits/zandvoort
-12,Imola,8,"Ferrari, Williams",https://tracinginsights.com/stats/circuits/imola
-12,Magny-Cours,8,Ferrari,https://tracinginsights.com/stats/circuits/magny-cours
-12,Sirius,8,Mercedes,https://tracinginsights.com/stats/circuits/sirius
-12,Suzuka,8,Red Bull,https://tracinginsights.com/stats/circuits/suzuka
-12,Yas Marina,8,Red Bull,https://tracinginsights.com/stats/circuits/yas-marina
-12,Spielberg,8,Mercedes,https://tracinginsights.com/stats/circuits/spielberg
+11,Yas Marina,9,Red Bull,https://tracinginsights.com/stats/circuits/yas-marina
+13,Zandvoort,8,Ferrari,https://tracinginsights.com/stats/circuits/zandvoort
+13,Imola,8,"Ferrari, Williams",https://tracinginsights.com/stats/circuits/imola
+13,Magny-Cours,8,Ferrari,https://tracinginsights.com/stats/circuits/magny-cours
+13,Sirius,8,Mercedes,https://tracinginsights.com/stats/circuits/sirius
+13,Suzuka,8,Red Bull,https://tracinginsights.com/stats/circuits/suzuka
+13,Spielberg,8,Mercedes,https://tracinginsights.com/stats/circuits/spielberg
 19,Watkins Glen,7,Lotus,https://tracinginsights.com/stats/circuits/watkins-glen
 19,Kuala Lumpur,7,Ferrari,https://tracinginsights.com/stats/circuits/sepang
 19,Sakhir,7,Ferrari,https://tracinginsights.com/stats/circuits/bahrain

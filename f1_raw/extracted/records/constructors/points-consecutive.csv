@@ -10,12 +10,12 @@ rank,name,value,context,url
 9,Ferrari,46,,https://tracinginsights.com/stats/constructors/ferrari
 9,Ferrari,46,,https://tracinginsights.com/stats/constructors/ferrari
 11,Mercedes,44,,https://tracinginsights.com/stats/constructors/mercedes
-12,Lotus,38,,https://tracinginsights.com/stats/constructors/lotus
-12,Red Bull,38,,https://tracinginsights.com/stats/constructors/red-bull
-12,Red Bull,38,,https://tracinginsights.com/stats/constructors/red-bull
-12,Mercedes,38,,https://tracinginsights.com/stats/constructors/mercedes
+12,Mercedes,39,,https://tracinginsights.com/stats/constructors/mercedes
+13,Lotus,38,,https://tracinginsights.com/stats/constructors/lotus
+13,Red Bull,38,,https://tracinginsights.com/stats/constructors/red-bull
+13,Red Bull,38,,https://tracinginsights.com/stats/constructors/red-bull
 16,Ferrari,36,,https://tracinginsights.com/stats/constructors/ferrari
-17,Red Bull,35,,https://tracinginsights.com/stats/constructors/red-bull
+16,Red Bull,36,,https://tracinginsights.com/stats/constructors/red-bull
 18,BMW Sauber,34,,https://tracinginsights.com/stats/constructors/bmw-sauber
 19,Ferrari,33,,https://tracinginsights.com/stats/constructors/ferrari
 19,Red Bull,33,,https://tracinginsights.com/stats/constructors/red-bull
@@ -25,7 +25,7 @@ rank,name,value,context,url
 24,Ferrari,27,,https://tracinginsights.com/stats/constructors/ferrari
 25,McLaren,26,,https://tracinginsights.com/stats/constructors/mclaren
 25,Red Bull,26,,https://tracinginsights.com/stats/constructors/red-bull
-27,Ferrari,25,,https://tracinginsights.com/stats/constructors/ferrari
+25,Ferrari,26,,https://tracinginsights.com/stats/constructors/ferrari
 28,Williams,24,,https://tracinginsights.com/stats/constructors/williams
 29,Red Bull,22,,https://tracinginsights.com/stats/constructors/red-bull
 29,Ferrari,22,,https://tracinginsights.com/stats/constructors/ferrari
@@ -160,33 +160,33 @@ rank,name,value,context,url
 130,McLaren,8,,https://tracinginsights.com/stats/constructors/mclaren
 130,Alpine,8,,https://tracinginsights.com/stats/constructors/alpine
 130,Racing Bulls,8,,https://tracinginsights.com/stats/constructors/racing-bulls
-162,Vanwall,7,,https://tracinginsights.com/stats/constructors/vanwall
-162,Ferrari,7,,https://tracinginsights.com/stats/constructors/ferrari
-162,Lotus,7,,https://tracinginsights.com/stats/constructors/lotus
-162,Lotus,7,,https://tracinginsights.com/stats/constructors/lotus
-162,Ligier,7,,https://tracinginsights.com/stats/constructors/ligier
-162,Benetton,7,,https://tracinginsights.com/stats/constructors/benetton
-162,Williams,7,,https://tracinginsights.com/stats/constructors/williams
-162,Benetton,7,,https://tracinginsights.com/stats/constructors/benetton
-162,Benetton,7,,https://tracinginsights.com/stats/constructors/benetton
-162,Williams,7,,https://tracinginsights.com/stats/constructors/williams
-162,Jordan,7,,https://tracinginsights.com/stats/constructors/jordan
-162,McLaren,7,,https://tracinginsights.com/stats/constructors/mclaren
-162,Williams,7,,https://tracinginsights.com/stats/constructors/williams
-162,Toyota,7,,https://tracinginsights.com/stats/constructors/toyota
-162,Honda,7,,https://tracinginsights.com/stats/constructors/honda
-162,Toyota,7,,https://tracinginsights.com/stats/constructors/toyota
-162,Honda,7,,https://tracinginsights.com/stats/constructors/honda
-162,Red Bull,7,,https://tracinginsights.com/stats/constructors/red-bull
-162,Renault,7,,https://tracinginsights.com/stats/constructors/renault
-162,BMW Sauber,7,,https://tracinginsights.com/stats/constructors/bmw-sauber
-162,Mercedes,7,,https://tracinginsights.com/stats/constructors/mercedes
-162,Ferrari,7,,https://tracinginsights.com/stats/constructors/ferrari
-162,Alpine,7,,https://tracinginsights.com/stats/constructors/alpine
-162,Alpine,7,,https://tracinginsights.com/stats/constructors/alpine
-162,Alpine,7,,https://tracinginsights.com/stats/constructors/alpine
-162,Racing Bulls,7,,https://tracinginsights.com/stats/constructors/racing-bulls
-162,McLaren,7,,https://tracinginsights.com/stats/constructors/mclaren
+130,McLaren,8,,https://tracinginsights.com/stats/constructors/mclaren
+163,Vanwall,7,,https://tracinginsights.com/stats/constructors/vanwall
+163,Ferrari,7,,https://tracinginsights.com/stats/constructors/ferrari
+163,Lotus,7,,https://tracinginsights.com/stats/constructors/lotus
+163,Lotus,7,,https://tracinginsights.com/stats/constructors/lotus
+163,Ligier,7,,https://tracinginsights.com/stats/constructors/ligier
+163,Benetton,7,,https://tracinginsights.com/stats/constructors/benetton
+163,Williams,7,,https://tracinginsights.com/stats/constructors/williams
+163,Benetton,7,,https://tracinginsights.com/stats/constructors/benetton
+163,Benetton,7,,https://tracinginsights.com/stats/constructors/benetton
+163,Williams,7,,https://tracinginsights.com/stats/constructors/williams
+163,Jordan,7,,https://tracinginsights.com/stats/constructors/jordan
+163,McLaren,7,,https://tracinginsights.com/stats/constructors/mclaren
+163,Williams,7,,https://tracinginsights.com/stats/constructors/williams
+163,Toyota,7,,https://tracinginsights.com/stats/constructors/toyota
+163,Honda,7,,https://tracinginsights.com/stats/constructors/honda
+163,Toyota,7,,https://tracinginsights.com/stats/constructors/toyota
+163,Honda,7,,https://tracinginsights.com/stats/constructors/honda
+163,Red Bull,7,,https://tracinginsights.com/stats/constructors/red-bull
+163,Renault,7,,https://tracinginsights.com/stats/constructors/renault
+163,BMW Sauber,7,,https://tracinginsights.com/stats/constructors/bmw-sauber
+163,Mercedes,7,,https://tracinginsights.com/stats/constructors/mercedes
+163,Ferrari,7,,https://tracinginsights.com/stats/constructors/ferrari
+163,Alpine,7,,https://tracinginsights.com/stats/constructors/alpine
+163,Alpine,7,,https://tracinginsights.com/stats/constructors/alpine
+163,Alpine,7,,https://tracinginsights.com/stats/constructors/alpine
+163,Racing Bulls,7,,https://tracinginsights.com/stats/constructors/racing-bulls
 189,Ferrari,6,,https://tracinginsights.com/stats/constructors/ferrari
 189,Brabham,6,,https://tracinginsights.com/stats/constructors/brabham
 189,Lotus,6,,https://tracinginsights.com/stats/constructors/lotus

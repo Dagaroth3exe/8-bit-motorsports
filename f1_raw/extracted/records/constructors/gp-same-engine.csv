@@ -1,13 +1,13 @@
 rank,name,value,context,url
-1,Ferrari,1144,Ferrari,https://tracinginsights.com/stats/constructors/ferrari
-2,McLaren,486,Mercedes,https://tracinginsights.com/stats/constructors/mclaren
+1,Ferrari,1145,Ferrari,https://tracinginsights.com/stats/constructors/ferrari
+2,McLaren,487,Mercedes,https://tracinginsights.com/stats/constructors/mclaren
 3,Renault,400,Renault,https://tracinginsights.com/stats/constructors/renault
-4,Mercedes,363,Mercedes,https://tracinginsights.com/stats/constructors/mercedes
+4,Mercedes,364,Mercedes,https://tracinginsights.com/stats/constructors/mercedes
 5,Tyrrell,310,Ford Cosworth,https://tracinginsights.com/stats/constructors/tyrrell
-6,Williams,274,Mercedes,https://tracinginsights.com/stats/constructors/williams
+6,Williams,275,Mercedes,https://tracinginsights.com/stats/constructors/williams
 7,Lotus,257,Ford Cosworth,https://tracinginsights.com/stats/constructors/lotus
-8,McLaren,236,Ford Cosworth,https://tracinginsights.com/stats/constructors/mclaren
-8,Haas,236,Ferrari,https://tracinginsights.com/stats/constructors/haas
+8,Haas,237,Ferrari,https://tracinginsights.com/stats/constructors/haas
+9,McLaren,236,Ford Cosworth,https://tracinginsights.com/stats/constructors/mclaren
 10,Force India,194,Mercedes,https://tracinginsights.com/stats/constructors/force-india
 11,BRM,189,BRM,https://tracinginsights.com/stats/constructors/brm
 12,Williams,185,Renault,https://tracinginsights.com/stats/constructors/williams
@@ -118,16 +118,16 @@ rank,name,value,context,url
 116,RB,24,Honda RBPT,https://tracinginsights.com/stats/constructors/rb
 116,Racing Bulls,24,Honda RBPT,https://tracinginsights.com/stats/constructors/racing-bulls
 119,Forti,23,Ford Cosworth,https://tracinginsights.com/stats/constructors/forti
-120,Footwork,22,Ford Cosworth,https://tracinginsights.com/stats/constructors/footwork
-120,AlphaTauri,22,RBPT,https://tracinginsights.com/stats/constructors/alphatauri
-120,Red Bull,22,RBPT,https://tracinginsights.com/stats/constructors/red-bull
-120,AlphaTauri,22,Honda RBPT,https://tracinginsights.com/stats/constructors/alphatauri
-120,Alpine,22,Mercedes,https://tracinginsights.com/stats/constructors/alpine
-120,Aston Martin,22,Honda,https://tracinginsights.com/stats/constructors/aston-martin
-120,Audi,22,Audi,https://tracinginsights.com/stats/constructors/audi
-120,Cadillac,22,Ferrari,https://tracinginsights.com/stats/constructors/cadillac
-120,Racing Bulls,22,Red Bull Ford,https://tracinginsights.com/stats/constructors/racing-bulls
-120,Red Bull,22,Red Bull Ford,https://tracinginsights.com/stats/constructors/red-bull
+119,Alpine,23,Mercedes,https://tracinginsights.com/stats/constructors/alpine
+119,Aston Martin,23,Honda,https://tracinginsights.com/stats/constructors/aston-martin
+119,Audi,23,Audi,https://tracinginsights.com/stats/constructors/audi
+119,Cadillac,23,Ferrari,https://tracinginsights.com/stats/constructors/cadillac
+119,Racing Bulls,23,Red Bull Ford,https://tracinginsights.com/stats/constructors/racing-bulls
+119,Red Bull,23,Red Bull Ford,https://tracinginsights.com/stats/constructors/red-bull
+126,Footwork,22,Ford Cosworth,https://tracinginsights.com/stats/constructors/footwork
+126,AlphaTauri,22,RBPT,https://tracinginsights.com/stats/constructors/alphatauri
+126,Red Bull,22,RBPT,https://tracinginsights.com/stats/constructors/red-bull
+126,AlphaTauri,22,Honda RBPT,https://tracinginsights.com/stats/constructors/alphatauri
 130,Simtek,21,Ford Cosworth,https://tracinginsights.com/stats/constructors/simtek
 130,Manor,21,Mercedes,https://tracinginsights.com/stats/constructors/manor
 132,Rial,20,Ford Cosworth,https://tracinginsights.com/stats/constructors/rial

@@ -10,8 +10,8 @@ rank,name,value,context,url
 8,Red Bull,28,2022,https://tracinginsights.com/stats/seasons/2022
 10,Ferrari,27,2002,https://tracinginsights.com/stats/seasons/2002
 10,Red Bull,27,2011,https://tracinginsights.com/stats/seasons/2011
-12,Mercedes,26,2017,https://tracinginsights.com/stats/seasons/2017
-12,Mercedes,26,2026,https://tracinginsights.com/stats/seasons/2026
+10,Mercedes,27,2026,https://tracinginsights.com/stats/seasons/2026
+13,Mercedes,26,2017,https://tracinginsights.com/stats/seasons/2017
 14,McLaren,25,1988,https://tracinginsights.com/stats/seasons/1988
 14,Mercedes,25,2018,https://tracinginsights.com/stats/seasons/2018
 14,Mercedes,25,2020,https://tracinginsights.com/stats/seasons/2020
@@ -53,15 +53,15 @@ rank,name,value,context,url
 50,Williams,17,1995,https://tracinginsights.com/stats/seasons/1995
 50,Ferrari,17,1999,https://tracinginsights.com/stats/seasons/1999
 50,Mercedes,17,2022,https://tracinginsights.com/stats/seasons/2022
-55,Ferrari,16,1953,https://tracinginsights.com/stats/seasons/1953
-55,Ferrari,16,1977,https://tracinginsights.com/stats/seasons/1977
-55,McLaren,16,1999,https://tracinginsights.com/stats/seasons/1999
-55,Ferrari,16,2003,https://tracinginsights.com/stats/seasons/2003
-55,Red Bull,16,2009,https://tracinginsights.com/stats/seasons/2009
-55,McLaren,16,2010,https://tracinginsights.com/stats/seasons/2010
-55,Ferrari,16,2015,https://tracinginsights.com/stats/seasons/2015
-55,Red Bull,16,2016,https://tracinginsights.com/stats/seasons/2016
-55,Red Bull,16,2026,https://tracinginsights.com/stats/seasons/2026
+50,Red Bull,17,2026,https://tracinginsights.com/stats/seasons/2026
+56,Ferrari,16,1953,https://tracinginsights.com/stats/seasons/1953
+56,Ferrari,16,1977,https://tracinginsights.com/stats/seasons/1977
+56,McLaren,16,1999,https://tracinginsights.com/stats/seasons/1999
+56,Ferrari,16,2003,https://tracinginsights.com/stats/seasons/2003
+56,Red Bull,16,2009,https://tracinginsights.com/stats/seasons/2009
+56,McLaren,16,2010,https://tracinginsights.com/stats/seasons/2010
+56,Ferrari,16,2015,https://tracinginsights.com/stats/seasons/2015
+56,Red Bull,16,2016,https://tracinginsights.com/stats/seasons/2016
 64,Tyrrell,15,1973,https://tracinginsights.com/stats/seasons/1973
 64,Lotus,15,1973,https://tracinginsights.com/stats/seasons/1973
 64,Benetton,15,1995,https://tracinginsights.com/stats/seasons/1995
@@ -108,20 +108,20 @@ rank,name,value,context,url
 96,Williams,12,2003,https://tracinginsights.com/stats/seasons/2003
 96,Red Bull,12,2014,https://tracinginsights.com/stats/seasons/2014
 96,Mercedes,12,2025,https://tracinginsights.com/stats/seasons/2025
-110,BRM,11,1965,https://tracinginsights.com/stats/seasons/1965
-110,Tyrrell,11,1971,https://tracinginsights.com/stats/seasons/1971
-110,McLaren,11,1972,https://tracinginsights.com/stats/seasons/1972
-110,Ferrari,11,1975,https://tracinginsights.com/stats/seasons/1975
-110,Ferrari,11,1982,https://tracinginsights.com/stats/seasons/1982
-110,Renault,11,1983,https://tracinginsights.com/stats/seasons/1983
-110,Williams,11,1989,https://tracinginsights.com/stats/seasons/1989
-110,Benetton,11,1993,https://tracinginsights.com/stats/seasons/1993
-110,Ferrari,11,1994,https://tracinginsights.com/stats/seasons/1994
-110,Ferrari,11,1995,https://tracinginsights.com/stats/seasons/1995
-110,BAR,11,2004,https://tracinginsights.com/stats/seasons/2004
-110,BMW Sauber,11,2008,https://tracinginsights.com/stats/seasons/2008
-110,Ferrari,11,2016,https://tracinginsights.com/stats/seasons/2016
-110,McLaren,11,2026,https://tracinginsights.com/stats/seasons/2026
+96,McLaren,12,2026,https://tracinginsights.com/stats/seasons/2026
+111,BRM,11,1965,https://tracinginsights.com/stats/seasons/1965
+111,Tyrrell,11,1971,https://tracinginsights.com/stats/seasons/1971
+111,McLaren,11,1972,https://tracinginsights.com/stats/seasons/1972
+111,Ferrari,11,1975,https://tracinginsights.com/stats/seasons/1975
+111,Ferrari,11,1982,https://tracinginsights.com/stats/seasons/1982
+111,Renault,11,1983,https://tracinginsights.com/stats/seasons/1983
+111,Williams,11,1989,https://tracinginsights.com/stats/seasons/1989
+111,Benetton,11,1993,https://tracinginsights.com/stats/seasons/1993
+111,Ferrari,11,1994,https://tracinginsights.com/stats/seasons/1994
+111,Ferrari,11,1995,https://tracinginsights.com/stats/seasons/1995
+111,BAR,11,2004,https://tracinginsights.com/stats/seasons/2004
+111,BMW Sauber,11,2008,https://tracinginsights.com/stats/seasons/2008
+111,Ferrari,11,2016,https://tracinginsights.com/stats/seasons/2016
 124,Mercedes,10,1955,https://tracinginsights.com/stats/seasons/1955
 124,Ferrari,10,1956,https://tracinginsights.com/stats/seasons/1956
 124,Maserati,10,1956,https://tracinginsights.com/stats/seasons/1956

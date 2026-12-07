@@ -72,21 +72,21 @@ rank,name,value,context,url
 64,Lotus,5,Lotus 78,https://tracinginsights.com/stats/constructors/lotus
 64,McLaren,5,McLaren MP4/8,https://tracinginsights.com/stats/constructors/mclaren
 64,McLaren,5,McLaren MP4-25,https://tracinginsights.com/stats/constructors/mclaren
-74,Alfa Romeo,4,Alfa Romeo 159,https://tracinginsights.com/stats/constructors/alfa-romeo
-74,Ferrari,4,Ferrari 312B,https://tracinginsights.com/stats/constructors/ferrari
-74,Ferrari,4,Ferrari 312T2B,https://tracinginsights.com/stats/constructors/ferrari
-74,Ferrari,4,Ferrari F1-75,https://tracinginsights.com/stats/constructors/ferrari
-74,McLaren,4,McLaren M23B,https://tracinginsights.com/stats/constructors/mclaren
-74,McLaren,4,McLaren MP4/1B,https://tracinginsights.com/stats/constructors/mclaren
-74,McLaren,4,McLaren MP4/2C,https://tracinginsights.com/stats/constructors/mclaren
-74,McLaren,4,McLaren MP4-16,https://tracinginsights.com/stats/constructors/mclaren
-74,Mercedes,4,Mercedes F1 W15,https://tracinginsights.com/stats/constructors/mercedes
-74,Red Bull,4,Red Bull RB14,https://tracinginsights.com/stats/constructors/red-bull
-74,Red Bull,4,Red Bull RB22,https://tracinginsights.com/stats/constructors/red-bull
-74,Renault,4,Renault RE30B,https://tracinginsights.com/stats/constructors/renault
-74,Williams,4,Williams FW07C,https://tracinginsights.com/stats/constructors/williams
-74,Williams,4,Williams FW23,https://tracinginsights.com/stats/constructors/williams
-74,Williams,4,Williams FW25,https://tracinginsights.com/stats/constructors/williams
+64,Red Bull,5,Red Bull RB22,https://tracinginsights.com/stats/constructors/red-bull
+75,Alfa Romeo,4,Alfa Romeo 159,https://tracinginsights.com/stats/constructors/alfa-romeo
+75,Ferrari,4,Ferrari 312B,https://tracinginsights.com/stats/constructors/ferrari
+75,Ferrari,4,Ferrari 312T2B,https://tracinginsights.com/stats/constructors/ferrari
+75,Ferrari,4,Ferrari F1-75,https://tracinginsights.com/stats/constructors/ferrari
+75,McLaren,4,McLaren M23B,https://tracinginsights.com/stats/constructors/mclaren
+75,McLaren,4,McLaren MP4/1B,https://tracinginsights.com/stats/constructors/mclaren
+75,McLaren,4,McLaren MP4/2C,https://tracinginsights.com/stats/constructors/mclaren
+75,McLaren,4,McLaren MP4-16,https://tracinginsights.com/stats/constructors/mclaren
+75,Mercedes,4,Mercedes F1 W15,https://tracinginsights.com/stats/constructors/mercedes
+75,Red Bull,4,Red Bull RB14,https://tracinginsights.com/stats/constructors/red-bull
+75,Renault,4,Renault RE30B,https://tracinginsights.com/stats/constructors/renault
+75,Williams,4,Williams FW07C,https://tracinginsights.com/stats/constructors/williams
+75,Williams,4,Williams FW23,https://tracinginsights.com/stats/constructors/williams
+75,Williams,4,Williams FW25,https://tracinginsights.com/stats/constructors/williams
 89,Brabham,3,Brabham BT49,https://tracinginsights.com/stats/constructors/brabham
 89,Brabham,3,Brabham BT49C,https://tracinginsights.com/stats/constructors/brabham
 89,BRM,3,BRM P261,https://tracinginsights.com/stats/constructors/brm

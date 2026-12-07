@@ -1,9 +1,9 @@
 rank,name,value,context,url
 1,Mercedes,356,Lewis Hamilton,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 2,Ferrari,209,Kimi Räikkönen,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-3,Ferrari,193,Charles Leclerc,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+3,Ferrari,194,Charles Leclerc,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 4,Ferrari,180,Michael Schumacher,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-5,Mercedes,174,George Russell,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+5,Mercedes,175,George Russell,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 6,Renault,170,Fernando Alonso,https://tracinginsights.com/stats/engine-manufacturers/renault
 7,Mercedes,159,Valtteri Bottas,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 8,Mercedes,152,Lance Stroll,https://tracinginsights.com/stats/engine-manufacturers/mercedes
@@ -14,7 +14,7 @@ rank,name,value,context,url
 13,Honda,142,Jenson Button,https://tracinginsights.com/stats/engine-manufacturers/honda
 14,Ferrari,139,Felipe Massa,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 15,Mercedes,136,Nico Rosberg,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-16,Mercedes,135,Lando Norris,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+15,Mercedes,136,Lando Norris,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 17,Ford Cosworth,129,Jean-Pierre Jarier,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 17,Renault,129,Mark Webber,https://tracinginsights.com/stats/engine-manufacturers/renault
 19,Ford Cosworth,122,Ronnie Peterson,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
@@ -24,7 +24,7 @@ rank,name,value,context,url
 22,Mercedes,113,Jenson Button,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 22,Renault,113,Sebastian Vettel,https://tracinginsights.com/stats/engine-manufacturers/renault
 25,Ford Cosworth,111,Alan Jones,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-26,Mercedes,110,Alexander Albon,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+25,Mercedes,111,Alexander Albon,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 27,Ferrari,109,Carlos Sainz Jr.,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 28,Renault,106,Esteban Ocon,https://tracinginsights.com/stats/engine-manufacturers/renault
 29,Ford Cosworth,105,Jochen Mass,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
@@ -38,11 +38,11 @@ rank,name,value,context,url
 34,Ferrari,96,Romain Grosjean,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 38,Ford Cosworth,94,Graham Hill,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 39,Ford Cosworth,92,James Hunt,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-40,Honda,90,Takuma Sato,https://tracinginsights.com/stats/engine-manufacturers/honda
-40,Toyota,90,Jarno Trulli,https://tracinginsights.com/stats/engine-manufacturers/toyota
-40,Mercedes,90,Oscar Piastri,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-43,Ferrari,89,Michele Alboreto,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-43,Ferrari,89,Valtteri Bottas,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+40,Mercedes,91,Oscar Piastri,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+41,Honda,90,Takuma Sato,https://tracinginsights.com/stats/engine-manufacturers/honda
+41,Toyota,90,Jarno Trulli,https://tracinginsights.com/stats/engine-manufacturers/toyota
+41,Ferrari,90,Valtteri Bottas,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+44,Ferrari,89,Michele Alboreto,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 45,Ford Cosworth,87,Patrick Depailler,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 45,Ford Cosworth,87,Riccardo Patrese,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 45,Mercedes,87,Kimi Räikkönen,https://tracinginsights.com/stats/engine-manufacturers/mercedes
@@ -57,9 +57,9 @@ rank,name,value,context,url
 55,Mercedes,80,Nico Hülkenberg,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 57,Matra,79,Jacques Laffite,https://tracinginsights.com/stats/engine-manufacturers/matra
 57,Ferrari,79,Jean Alesi,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-59,BMW,78,Ralf Schumacher,https://tracinginsights.com/stats/engine-manufacturers/bmw
-59,Mercedes,78,Felipe Massa,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-59,Honda,78,Fernando Alonso,https://tracinginsights.com/stats/engine-manufacturers/honda
+57,Honda,79,Fernando Alonso,https://tracinginsights.com/stats/engine-manufacturers/honda
+60,BMW,78,Ralf Schumacher,https://tracinginsights.com/stats/engine-manufacturers/bmw
+60,Mercedes,78,Felipe Massa,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 62,Renault,76,Daniel Ricciardo,https://tracinginsights.com/stats/engine-manufacturers/renault
 63,Ford Cosworth,75,Andrea de Cesaris,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 64,Renault,74,René Arnoux,https://tracinginsights.com/stats/engine-manufacturers/renault
@@ -96,11 +96,11 @@ rank,name,value,context,url
 95,Ford Cosworth,60,Hans-Joachim Stuck,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 95,Renault,60,David Coulthard,https://tracinginsights.com/stats/engine-manufacturers/renault
 95,Honda,60,Max Verstappen,https://tracinginsights.com/stats/engine-manufacturers/honda
-98,BMW,59,Nelson Piquet,https://tracinginsights.com/stats/engine-manufacturers/bmw
-98,Renault,59,Nigel Mansell,https://tracinginsights.com/stats/engine-manufacturers/renault
-98,Ferrari,59,Esteban Gutiérrez,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-98,Mercedes,59,Paul di Resta,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-98,Ferrari,59,Sergio Pérez,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+95,Ferrari,60,Sergio Pérez,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+99,BMW,59,Nelson Piquet,https://tracinginsights.com/stats/engine-manufacturers/bmw
+99,Renault,59,Nigel Mansell,https://tracinginsights.com/stats/engine-manufacturers/renault
+99,Ferrari,59,Esteban Gutiérrez,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+99,Mercedes,59,Paul di Resta,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 103,BRM,58,Graham Hill,https://tracinginsights.com/stats/engine-manufacturers/brm
 103,Climax,58,Jim Clark,https://tracinginsights.com/stats/engine-manufacturers/climax
 103,Ford Cosworth,58,Elio de Angelis,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
@@ -132,35 +132,35 @@ rank,name,value,context,url
 131,Ford Cosworth,51,Rolf Stommelen,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 132,Petronas,50,Nick Heidfeld,https://tracinginsights.com/stats/engine-manufacturers/petronas
 132,Mercedes,50,Esteban Ocon,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-134,Alfa Romeo,49,Bruno Giacomelli,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
-134,Ford Cosworth,49,Derek Daly,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-134,Ford Cosworth,49,Rubens Barrichello,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-134,Playlife,49,Alexander Wurz,https://tracinginsights.com/stats/engine-manufacturers/playlife
-134,Playlife,49,Giancarlo Fisichella,https://tracinginsights.com/stats/engine-manufacturers/playlife
-134,Cosworth,49,Eddie Irvine,https://tracinginsights.com/stats/engine-manufacturers/cosworth
-134,Cosworth,49,Pedro de la Rosa,https://tracinginsights.com/stats/engine-manufacturers/cosworth
-134,Ferrari,49,Oliver Bearman,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+132,Ferrari,50,Oliver Bearman,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+135,Alfa Romeo,49,Bruno Giacomelli,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
+135,Ford Cosworth,49,Derek Daly,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+135,Ford Cosworth,49,Rubens Barrichello,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+135,Playlife,49,Alexander Wurz,https://tracinginsights.com/stats/engine-manufacturers/playlife
+135,Playlife,49,Giancarlo Fisichella,https://tracinginsights.com/stats/engine-manufacturers/playlife
+135,Cosworth,49,Eddie Irvine,https://tracinginsights.com/stats/engine-manufacturers/cosworth
+135,Cosworth,49,Pedro de la Rosa,https://tracinginsights.com/stats/engine-manufacturers/cosworth
 142,Honda,48,Gerhard Berger,https://tracinginsights.com/stats/engine-manufacturers/honda
 142,Renault,48,Thierry Boutsen,https://tracinginsights.com/stats/engine-manufacturers/renault
 144,Honda,47,Nelson Piquet,https://tracinginsights.com/stats/engine-manufacturers/honda
-145,Ford Cosworth,46,François Cevert,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-145,Ford Cosworth,46,Arturo Merzario,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-145,Renault,46,Elio de Angelis,https://tracinginsights.com/stats/engine-manufacturers/renault
-145,Ford Cosworth,46,Jonathan Palmer,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-145,Ford Cosworth,46,Alessandro Nannini,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-145,Honda,46,Satoru Nakajima,https://tracinginsights.com/stats/engine-manufacturers/honda
-145,Ford Cosworth,46,Philippe Alliot,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-145,Ferrari,46,Jaime Alguersuari,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-145,Honda RBPT,46,Sergio Pérez,https://tracinginsights.com/stats/engine-manufacturers/honda-rbpt
-145,Ferrari,46,Lewis Hamilton,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-145,Mercedes,46,Kimi Antonelli,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-156,Ford Cosworth,45,Clay Regazzoni,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-156,Renault,45,Jean-Pierre Jabouille,https://tracinginsights.com/stats/engine-manufacturers/renault
-156,Ford Cosworth,45,Didier Pironi,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-156,Honda,45,Nigel Mansell,https://tracinginsights.com/stats/engine-manufacturers/honda
-156,Ford Cosworth,45,Thierry Boutsen,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-156,Judd,45,Ivan Capelli,https://tracinginsights.com/stats/engine-manufacturers/judd
-156,Mercedes,45,Carlos Sainz Jr.,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+144,Ferrari,47,Lewis Hamilton,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+144,Mercedes,47,Kimi Antonelli,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+147,Ford Cosworth,46,François Cevert,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+147,Ford Cosworth,46,Arturo Merzario,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+147,Renault,46,Elio de Angelis,https://tracinginsights.com/stats/engine-manufacturers/renault
+147,Ford Cosworth,46,Jonathan Palmer,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+147,Ford Cosworth,46,Alessandro Nannini,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+147,Honda,46,Satoru Nakajima,https://tracinginsights.com/stats/engine-manufacturers/honda
+147,Ford Cosworth,46,Philippe Alliot,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+147,Ferrari,46,Jaime Alguersuari,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+147,Honda RBPT,46,Sergio Pérez,https://tracinginsights.com/stats/engine-manufacturers/honda-rbpt
+147,Mercedes,46,Carlos Sainz Jr.,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+157,Ford Cosworth,45,Clay Regazzoni,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+157,Renault,45,Jean-Pierre Jabouille,https://tracinginsights.com/stats/engine-manufacturers/renault
+157,Ford Cosworth,45,Didier Pironi,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+157,Honda,45,Nigel Mansell,https://tracinginsights.com/stats/engine-manufacturers/honda
+157,Ford Cosworth,45,Thierry Boutsen,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+157,Judd,45,Ivan Capelli,https://tracinginsights.com/stats/engine-manufacturers/judd
 163,BMW,44,Thierry Boutsen,https://tracinginsights.com/stats/engine-manufacturers/bmw
 163,Mercedes,44,Daniel Ricciardo,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 165,Alfa Romeo,43,Piercarlo Ghinzani,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
@@ -239,17 +239,17 @@ rank,name,value,context,url
 228,Petronas,32,Jean Alesi,https://tracinginsights.com/stats/engine-manufacturers/petronas
 228,Petronas,32,Pedro Diniz,https://tracinginsights.com/stats/engine-manufacturers/petronas
 228,Toyota,32,Timo Glock,https://tracinginsights.com/stats/engine-manufacturers/toyota
-241,Repco,31,Jack Brabham,https://tracinginsights.com/stats/engine-manufacturers/repco
-241,Ford Cosworth,31,Gunnar Nilsson,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-241,Alfa Romeo,31,Eddie Cheever,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
-241,Renault,31,Derek Warwick,https://tracinginsights.com/stats/engine-manufacturers/renault
-241,Ferrari,31,Stefan Johansson,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-241,Ford Cosworth,31,Philippe Streiff,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-241,Ferrari,31,Nigel Mansell,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-241,Judd,31,Stefano Modena,https://tracinginsights.com/stats/engine-manufacturers/judd
-241,Hart,31,Rubens Barrichello,https://tracinginsights.com/stats/engine-manufacturers/hart
-241,Peugeot,31,Jarno Trulli,https://tracinginsights.com/stats/engine-manufacturers/peugeot
-241,Mercedes,31,Franco Colapinto,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+228,Mercedes,32,Franco Colapinto,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+242,Repco,31,Jack Brabham,https://tracinginsights.com/stats/engine-manufacturers/repco
+242,Ford Cosworth,31,Gunnar Nilsson,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+242,Alfa Romeo,31,Eddie Cheever,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
+242,Renault,31,Derek Warwick,https://tracinginsights.com/stats/engine-manufacturers/renault
+242,Ferrari,31,Stefan Johansson,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+242,Ford Cosworth,31,Philippe Streiff,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+242,Ferrari,31,Nigel Mansell,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+242,Judd,31,Stefano Modena,https://tracinginsights.com/stats/engine-manufacturers/judd
+242,Hart,31,Rubens Barrichello,https://tracinginsights.com/stats/engine-manufacturers/hart
+242,Peugeot,31,Jarno Trulli,https://tracinginsights.com/stats/engine-manufacturers/peugeot
 252,Ferrari,30,Phil Hill,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 252,Ferrari,30,John Surtees,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 252,Matra,30,Jean-Pierre Beltoise,https://tracinginsights.com/stats/engine-manufacturers/matra
@@ -321,37 +321,37 @@ rank,name,value,context,url
 314,Ford Cosworth,23,Jean Alesi,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 314,Ford Cosworth,23,Yannick Dalmas,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 314,Ferrari,23,Giancarlo Fisichella,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-323,BRM,22,Innes Ireland,https://tracinginsights.com/stats/engine-manufacturers/brm
-323,Renault,22,Philippe Streiff,https://tracinginsights.com/stats/engine-manufacturers/renault
-323,Honda,22,Anthony Davidson,https://tracinginsights.com/stats/engine-manufacturers/honda
-323,Honda,22,Sergio Pérez,https://tracinginsights.com/stats/engine-manufacturers/honda
-323,RBPT,22,Sergio Pérez,https://tracinginsights.com/stats/engine-manufacturers/rbpt
-323,RBPT,22,Max Verstappen,https://tracinginsights.com/stats/engine-manufacturers/rbpt
-323,RBPT,22,Pierre Gasly,https://tracinginsights.com/stats/engine-manufacturers/rbpt
-323,Mercedes,22,Pierre Gasly,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-323,Honda,22,Lance Stroll,https://tracinginsights.com/stats/engine-manufacturers/honda
-323,Red Bull Ford,22,Max Verstappen,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
-323,Red Bull Ford,22,Liam Lawson,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
-334,Climax,21,John Surtees,https://tracinginsights.com/stats/engine-manufacturers/climax
-334,Climax,21,Tony Maggs,https://tracinginsights.com/stats/engine-manufacturers/climax
-334,Honda,21,John Surtees,https://tracinginsights.com/stats/engine-manufacturers/honda
-334,Ford Cosworth,21,Jack Brabham,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-334,Matra,21,Chris Amon,https://tracinginsights.com/stats/engine-manufacturers/matra
-334,Ford Cosworth,21,Jan Lammers,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-334,Ford Cosworth,21,Roberto Guerrero,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-334,Ferrari,21,Patrick Tambay,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-334,Mercedes,21,Pascal Wehrlein,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-334,Renault,21,Kevin Magnussen,https://tracinginsights.com/stats/engine-manufacturers/renault
-334,Mercedes,21,Sergey Sirotkin,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-334,Honda,21,Brendon Hartley,https://tracinginsights.com/stats/engine-manufacturers/honda
-334,Renault,21,Stoffel Vandoorne,https://tracinginsights.com/stats/engine-manufacturers/renault
-334,Mercedes,21,Robert Kubica,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-334,Ferrari,21,Nikita Mazepin,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-334,Honda,21,Yuki Tsunoda,https://tracinginsights.com/stats/engine-manufacturers/honda
-334,RBPT,21,Yuki Tsunoda,https://tracinginsights.com/stats/engine-manufacturers/rbpt
-334,Red Bull Ford,21,Arvid Lindblad,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
-334,Audi,21,Gabriel Bortoleto,https://tracinginsights.com/stats/engine-manufacturers/audi
-334,Audi,21,Nico Hülkenberg,https://tracinginsights.com/stats/engine-manufacturers/audi
+314,Mercedes,23,Pierre Gasly,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+314,Honda,23,Lance Stroll,https://tracinginsights.com/stats/engine-manufacturers/honda
+314,Red Bull Ford,23,Max Verstappen,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
+314,Red Bull Ford,23,Liam Lawson,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
+327,BRM,22,Innes Ireland,https://tracinginsights.com/stats/engine-manufacturers/brm
+327,Renault,22,Philippe Streiff,https://tracinginsights.com/stats/engine-manufacturers/renault
+327,Honda,22,Anthony Davidson,https://tracinginsights.com/stats/engine-manufacturers/honda
+327,Honda,22,Sergio Pérez,https://tracinginsights.com/stats/engine-manufacturers/honda
+327,RBPT,22,Sergio Pérez,https://tracinginsights.com/stats/engine-manufacturers/rbpt
+327,RBPT,22,Max Verstappen,https://tracinginsights.com/stats/engine-manufacturers/rbpt
+327,RBPT,22,Pierre Gasly,https://tracinginsights.com/stats/engine-manufacturers/rbpt
+327,Red Bull Ford,22,Arvid Lindblad,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
+327,Audi,22,Gabriel Bortoleto,https://tracinginsights.com/stats/engine-manufacturers/audi
+327,Audi,22,Nico Hülkenberg,https://tracinginsights.com/stats/engine-manufacturers/audi
+337,Climax,21,John Surtees,https://tracinginsights.com/stats/engine-manufacturers/climax
+337,Climax,21,Tony Maggs,https://tracinginsights.com/stats/engine-manufacturers/climax
+337,Honda,21,John Surtees,https://tracinginsights.com/stats/engine-manufacturers/honda
+337,Ford Cosworth,21,Jack Brabham,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+337,Matra,21,Chris Amon,https://tracinginsights.com/stats/engine-manufacturers/matra
+337,Ford Cosworth,21,Jan Lammers,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+337,Ford Cosworth,21,Roberto Guerrero,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+337,Ferrari,21,Patrick Tambay,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+337,Mercedes,21,Pascal Wehrlein,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+337,Renault,21,Kevin Magnussen,https://tracinginsights.com/stats/engine-manufacturers/renault
+337,Mercedes,21,Sergey Sirotkin,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+337,Honda,21,Brendon Hartley,https://tracinginsights.com/stats/engine-manufacturers/honda
+337,Renault,21,Stoffel Vandoorne,https://tracinginsights.com/stats/engine-manufacturers/renault
+337,Mercedes,21,Robert Kubica,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+337,Ferrari,21,Nikita Mazepin,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+337,Honda,21,Yuki Tsunoda,https://tracinginsights.com/stats/engine-manufacturers/honda
+337,RBPT,21,Yuki Tsunoda,https://tracinginsights.com/stats/engine-manufacturers/rbpt
 354,Ferrari,20,Luigi Villoresi,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 354,Gordini,20,Jean Behra,https://tracinginsights.com/stats/engine-manufacturers/gordini
 354,Ferrari,20,Nino Farina,https://tracinginsights.com/stats/engine-manufacturers/ferrari
@@ -364,32 +364,32 @@ rank,name,value,context,url
 354,Ford Cosworth,20,Andrea Montermini,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 354,Cosworth,20,Charles Pic,https://tracinginsights.com/stats/engine-manufacturers/cosworth
 354,Honda,20,Stoffel Vandoorne,https://tracinginsights.com/stats/engine-manufacturers/honda
-366,Gordini,19,Maurice Trintignant,https://tracinginsights.com/stats/engine-manufacturers/gordini
-366,Maserati,19,Juan Manuel Fangio,https://tracinginsights.com/stats/engine-manufacturers/maserati
-366,Maserati,19,Jochen Rindt,https://tracinginsights.com/stats/engine-manufacturers/maserati
-366,Ford Cosworth,19,Jochen Rindt,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-366,BRM,19,Howden Ganley,https://tracinginsights.com/stats/engine-manufacturers/brm
-366,Alfa Romeo,19,Carlos Pace,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
-366,Ford Cosworth,19,Harald Ertl,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-366,Ford Cosworth,19,Gianni Morbidelli,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-366,Honda,19,Ricardo Zonta,https://tracinginsights.com/stats/engine-manufacturers/honda
-366,Cosworth,19,Christijan Albers,https://tracinginsights.com/stats/engine-manufacturers/cosworth
-366,Toyota,19,Narain Karthikeyan,https://tracinginsights.com/stats/engine-manufacturers/toyota
-366,Renault,19,Robert Kubica,https://tracinginsights.com/stats/engine-manufacturers/renault
-366,Cosworth,19,Nico Hülkenberg,https://tracinginsights.com/stats/engine-manufacturers/cosworth
-366,Cosworth,19,Jérôme d'Ambrosio,https://tracinginsights.com/stats/engine-manufacturers/cosworth
-366,Cosworth,19,Pastor Maldonado,https://tracinginsights.com/stats/engine-manufacturers/cosworth
-366,Renault,19,Valtteri Bottas,https://tracinginsights.com/stats/engine-manufacturers/renault
-366,Renault,19,Charles Pic,https://tracinginsights.com/stats/engine-manufacturers/renault
-366,Renault,19,Giedo van der Garde,https://tracinginsights.com/stats/engine-manufacturers/renault
-366,Cosworth,19,Jules Bianchi,https://tracinginsights.com/stats/engine-manufacturers/cosworth
-366,Cosworth,19,Max Chilton,https://tracinginsights.com/stats/engine-manufacturers/cosworth
-366,Mercedes,19,Kevin Magnussen,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-366,Renault,19,Jean-Éric Vergne,https://tracinginsights.com/stats/engine-manufacturers/renault
-366,Mercedes,19,Romain Grosjean,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-366,Mercedes,19,Pastor Maldonado,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-366,Renault,19,Max Verstappen,https://tracinginsights.com/stats/engine-manufacturers/renault
-366,Red Bull Ford,19,Isack Hadjar,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
+354,Red Bull Ford,20,Isack Hadjar,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
+367,Gordini,19,Maurice Trintignant,https://tracinginsights.com/stats/engine-manufacturers/gordini
+367,Maserati,19,Juan Manuel Fangio,https://tracinginsights.com/stats/engine-manufacturers/maserati
+367,Maserati,19,Jochen Rindt,https://tracinginsights.com/stats/engine-manufacturers/maserati
+367,Ford Cosworth,19,Jochen Rindt,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+367,BRM,19,Howden Ganley,https://tracinginsights.com/stats/engine-manufacturers/brm
+367,Alfa Romeo,19,Carlos Pace,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
+367,Ford Cosworth,19,Harald Ertl,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+367,Ford Cosworth,19,Gianni Morbidelli,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+367,Honda,19,Ricardo Zonta,https://tracinginsights.com/stats/engine-manufacturers/honda
+367,Cosworth,19,Christijan Albers,https://tracinginsights.com/stats/engine-manufacturers/cosworth
+367,Toyota,19,Narain Karthikeyan,https://tracinginsights.com/stats/engine-manufacturers/toyota
+367,Renault,19,Robert Kubica,https://tracinginsights.com/stats/engine-manufacturers/renault
+367,Cosworth,19,Nico Hülkenberg,https://tracinginsights.com/stats/engine-manufacturers/cosworth
+367,Cosworth,19,Jérôme d'Ambrosio,https://tracinginsights.com/stats/engine-manufacturers/cosworth
+367,Cosworth,19,Pastor Maldonado,https://tracinginsights.com/stats/engine-manufacturers/cosworth
+367,Renault,19,Valtteri Bottas,https://tracinginsights.com/stats/engine-manufacturers/renault
+367,Renault,19,Charles Pic,https://tracinginsights.com/stats/engine-manufacturers/renault
+367,Renault,19,Giedo van der Garde,https://tracinginsights.com/stats/engine-manufacturers/renault
+367,Cosworth,19,Jules Bianchi,https://tracinginsights.com/stats/engine-manufacturers/cosworth
+367,Cosworth,19,Max Chilton,https://tracinginsights.com/stats/engine-manufacturers/cosworth
+367,Mercedes,19,Kevin Magnussen,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+367,Renault,19,Jean-Éric Vergne,https://tracinginsights.com/stats/engine-manufacturers/renault
+367,Mercedes,19,Romain Grosjean,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+367,Mercedes,19,Pastor Maldonado,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+367,Renault,19,Max Verstappen,https://tracinginsights.com/stats/engine-manufacturers/renault
 392,Maserati,18,Harry Schell,https://tracinginsights.com/stats/engine-manufacturers/maserati
 392,Repco,18,Denny Hulme,https://tracinginsights.com/stats/engine-manufacturers/repco
 392,Maserati,18,Jo Siffert,https://tracinginsights.com/stats/engine-manufacturers/maserati
@@ -738,48 +738,48 @@ rank,name,value,context,url
 715,Matra,8,Patrick Tambay,https://tracinginsights.com/stats/engine-manufacturers/matra
 715,Alfa Romeo,8,Jo Gartner,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
 715,Hart,8,Manfred Winkelhock,https://tracinginsights.com/stats/engine-manufacturers/hart
-715,Ford Cosworth,8,Oscar Larrauri,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 715,Zakspeed,8,Piercarlo Ghinzani,https://tracinginsights.com/stats/engine-manufacturers/zakspeed
 715,Judd,8,David Brabham,https://tracinginsights.com/stats/engine-manufacturers/judd
 715,Ford Cosworth,8,Fabrizio Barbazza,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 715,Cosworth,8,Robert Doornbos,https://tracinginsights.com/stats/engine-manufacturers/cosworth
-745,Alfa Romeo,7,Luigi Fagioli,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
-745,Ferrari,7,Peter Whitehead,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-745,Ferrari,7,Rudi Fischer,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-745,Gordini,7,Harry Schell,https://tracinginsights.com/stats/engine-manufacturers/gordini
-745,Maserati,7,Sergio Mantovani,https://tracinginsights.com/stats/engine-manufacturers/maserati
-745,Ferrari,7,Juan Manuel Fangio,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-745,Gordini,7,Hermano da Silva Ramos,https://tracinginsights.com/stats/engine-manufacturers/gordini
-745,Vanwall,7,Harry Schell,https://tracinginsights.com/stats/engine-manufacturers/vanwall
-745,Offenhauser,7,Fred Agabashian,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-745,Offenhauser,7,Andy Linden,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-745,Ferrari,7,Tony Brooks,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-745,Offenhauser,7,Troy Ruttman,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-745,Climax,7,Alan Stacey,https://tracinginsights.com/stats/engine-manufacturers/climax
-745,Maserati,7,Ian Burgess,https://tracinginsights.com/stats/engine-manufacturers/maserati
-745,BRM,7,Dan Gurney,https://tracinginsights.com/stats/engine-manufacturers/brm
-745,BRM,7,Trevor Taylor,https://tracinginsights.com/stats/engine-manufacturers/brm
-745,BRM,7,Frank Gardner,https://tracinginsights.com/stats/engine-manufacturers/brm
-745,Maserati,7,John Surtees,https://tracinginsights.com/stats/engine-manufacturers/maserati
-745,Maserati,7,Guy Ligier,https://tracinginsights.com/stats/engine-manufacturers/maserati
-745,Ford Cosworth,7,Michel Leclère,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-745,Ford Cosworth,7,Renzo Zorzi,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-745,Ford Cosworth,7,David Purley,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-745,Hart,7,Huub Rothengatter,https://tracinginsights.com/stats/engine-manufacturers/hart
-745,Alfa Romeo,7,Huub Rothengatter,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
-745,Hart,7,Piercarlo Ghinzani,https://tracinginsights.com/stats/engine-manufacturers/hart
-745,Renault,7,Philippe Alliot,https://tracinginsights.com/stats/engine-manufacturers/renault
-745,Judd,7,Johnny Herbert,https://tracinginsights.com/stats/engine-manufacturers/judd
-745,Ilmor,7,Paul Belmondo,https://tracinginsights.com/stats/engine-manufacturers/ilmor
-745,Ford Cosworth,7,Domenico Schiattarella,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-745,Hart,7,Max Papis,https://tracinginsights.com/stats/engine-manufacturers/hart
-745,Ford Cosworth,7,Giovanni Lavaggi,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-745,Petronas,7,Gianni Morbidelli,https://tracinginsights.com/stats/engine-manufacturers/petronas
-745,Honda,7,Franck Montagny,https://tracinginsights.com/stats/engine-manufacturers/honda
-745,Honda,7,Sakon Yamamoto,https://tracinginsights.com/stats/engine-manufacturers/honda
-745,Ferrari,7,Sakon Yamamoto,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-745,Cosworth,7,Sakon Yamamoto,https://tracinginsights.com/stats/engine-manufacturers/cosworth
-745,Renault,7,Jack Doohan,https://tracinginsights.com/stats/engine-manufacturers/renault
+744,Alfa Romeo,7,Luigi Fagioli,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
+744,Ferrari,7,Peter Whitehead,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+744,Ferrari,7,Rudi Fischer,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+744,Gordini,7,Harry Schell,https://tracinginsights.com/stats/engine-manufacturers/gordini
+744,Maserati,7,Sergio Mantovani,https://tracinginsights.com/stats/engine-manufacturers/maserati
+744,Ferrari,7,Juan Manuel Fangio,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+744,Gordini,7,Hermano da Silva Ramos,https://tracinginsights.com/stats/engine-manufacturers/gordini
+744,Vanwall,7,Harry Schell,https://tracinginsights.com/stats/engine-manufacturers/vanwall
+744,Offenhauser,7,Fred Agabashian,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+744,Offenhauser,7,Andy Linden,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+744,Ferrari,7,Tony Brooks,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+744,Offenhauser,7,Troy Ruttman,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+744,Climax,7,Alan Stacey,https://tracinginsights.com/stats/engine-manufacturers/climax
+744,Maserati,7,Ian Burgess,https://tracinginsights.com/stats/engine-manufacturers/maserati
+744,BRM,7,Dan Gurney,https://tracinginsights.com/stats/engine-manufacturers/brm
+744,BRM,7,Trevor Taylor,https://tracinginsights.com/stats/engine-manufacturers/brm
+744,BRM,7,Frank Gardner,https://tracinginsights.com/stats/engine-manufacturers/brm
+744,Maserati,7,John Surtees,https://tracinginsights.com/stats/engine-manufacturers/maserati
+744,Maserati,7,Guy Ligier,https://tracinginsights.com/stats/engine-manufacturers/maserati
+744,Ford Cosworth,7,Michel Leclère,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+744,Ford Cosworth,7,Renzo Zorzi,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+744,Ford Cosworth,7,David Purley,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+744,Hart,7,Huub Rothengatter,https://tracinginsights.com/stats/engine-manufacturers/hart
+744,Alfa Romeo,7,Huub Rothengatter,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
+744,Hart,7,Piercarlo Ghinzani,https://tracinginsights.com/stats/engine-manufacturers/hart
+744,Renault,7,Philippe Alliot,https://tracinginsights.com/stats/engine-manufacturers/renault
+744,Ford Cosworth,7,Oscar Larrauri,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+744,Judd,7,Johnny Herbert,https://tracinginsights.com/stats/engine-manufacturers/judd
+744,Ilmor,7,Paul Belmondo,https://tracinginsights.com/stats/engine-manufacturers/ilmor
+744,Ford Cosworth,7,Domenico Schiattarella,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+744,Hart,7,Max Papis,https://tracinginsights.com/stats/engine-manufacturers/hart
+744,Ford Cosworth,7,Giovanni Lavaggi,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+744,Petronas,7,Gianni Morbidelli,https://tracinginsights.com/stats/engine-manufacturers/petronas
+744,Honda,7,Franck Montagny,https://tracinginsights.com/stats/engine-manufacturers/honda
+744,Honda,7,Sakon Yamamoto,https://tracinginsights.com/stats/engine-manufacturers/honda
+744,Ferrari,7,Sakon Yamamoto,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+744,Cosworth,7,Sakon Yamamoto,https://tracinginsights.com/stats/engine-manufacturers/cosworth
+744,Renault,7,Jack Doohan,https://tracinginsights.com/stats/engine-manufacturers/renault
 782,Maserati,6,Louis Chiron,https://tracinginsights.com/stats/engine-manufacturers/maserati
 782,Talbot-Lago,6,Pierre Levegh,https://tracinginsights.com/stats/engine-manufacturers/talbot-lago
 782,Talbot-Lago,6,Louis Chiron,https://tracinginsights.com/stats/engine-manufacturers/talbot-lago
@@ -933,102 +933,102 @@ rank,name,value,context,url
 876,Honda,4,Yuji Ide,https://tracinginsights.com/stats/engine-manufacturers/honda
 876,Ferrari,4,Max Verstappen,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 876,Renault,4,Brendon Hartley,https://tracinginsights.com/stats/engine-manufacturers/renault
-935,Talbot-Lago,3,Raymond Sommer,https://tracinginsights.com/stats/engine-manufacturers/talbot-lago
-935,ERA,3,Cuth Harrison,https://tracinginsights.com/stats/engine-manufacturers/era
-935,Talbot-Lago,3,Eugène Chaboud,https://tracinginsights.com/stats/engine-manufacturers/talbot-lago
-935,Talbot-Lago,3,Guy Mairesse,https://tracinginsights.com/stats/engine-manufacturers/talbot-lago
-935,ERA,3,Bob Gerard,https://tracinginsights.com/stats/engine-manufacturers/era
-935,Maserati,3,David Murray,https://tracinginsights.com/stats/engine-manufacturers/maserati
-935,Maserati,3,Toni Branca,https://tracinginsights.com/stats/engine-manufacturers/maserati
-935,Alfa Romeo,3,Emmanuel de Graffenried,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
-935,Offenhauser,3,George Connor,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Offenhauser,3,Johnny McDowell,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Offenhauser,3,Henry Banks,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Offenhauser,3,Bill Schindler,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Gordini,3,Johnny Claes,https://tracinginsights.com/stats/engine-manufacturers/gordini
-935,Platé,3,Emmanuel de Graffenried,https://tracinginsights.com/stats/engine-manufacturers/plate
-935,Platé,3,Harry Schell,https://tracinginsights.com/stats/engine-manufacturers/plate
-935,Alta,3,Tony Gaze,https://tracinginsights.com/stats/engine-manufacturers/alta
-935,Bristol,3,Stirling Moss,https://tracinginsights.com/stats/engine-manufacturers/bristol
-935,Maserati,3,Eitel Cantoni,https://tracinginsights.com/stats/engine-manufacturers/maserati
-935,Novi,3,Duke Nalon,https://tracinginsights.com/stats/engine-manufacturers/novi
-935,Alta,3,Duncan Hamilton,https://tracinginsights.com/stats/engine-manufacturers/alta
-935,Lea Francis,3,Birabongse Bhanudej,https://tracinginsights.com/stats/engine-manufacturers/lea-francis
-935,Alta,3,Yves Giraud-Cabantous,https://tracinginsights.com/stats/engine-manufacturers/alta
-935,Ferrari,3,Piero Carini,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-935,Gordini,3,Roberto Mieres,https://tracinginsights.com/stats/engine-manufacturers/gordini
-935,OSCA,3,Élie Bayol,https://tracinginsights.com/stats/engine-manufacturers/osca
-935,Offenhauser,3,Mike Nazaruk,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Offenhauser,3,Bob Scott,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Alta,3,Peter Whitehead,https://tracinginsights.com/stats/engine-manufacturers/alta
-935,Gordini,3,Fred Wacker,https://tracinginsights.com/stats/engine-manufacturers/gordini
-935,Lancia,3,Alberto Ascari,https://tracinginsights.com/stats/engine-manufacturers/lancia
-935,Lancia,3,Luigi Villoresi,https://tracinginsights.com/stats/engine-manufacturers/lancia
-935,Offenhauser,3,Cal Niday,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Lancia,3,Eugenio Castellotti,https://tracinginsights.com/stats/engine-manufacturers/lancia
-935,Offenhauser,3,Cliff Griffith,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Ferrari,3,Paul Frère,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-935,Vanwall,3,Mike Hawthorn,https://tracinginsights.com/stats/engine-manufacturers/vanwall
-935,Maserati,3,Umberto Maglioli,https://tracinginsights.com/stats/engine-manufacturers/maserati
-935,Offenhauser,3,Marshall Teague,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Maserati,3,Ottorino Volonterio,https://tracinginsights.com/stats/engine-manufacturers/maserati
-935,Maserati,3,André Simon,https://tracinginsights.com/stats/engine-manufacturers/maserati
-935,Offenhauser,3,Johnnie Tolan,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Novi,3,Paul Russo,https://tracinginsights.com/stats/engine-manufacturers/novi
-935,Maserati,3,Maria Teresa de Filippis,https://tracinginsights.com/stats/engine-manufacturers/maserati
-935,Offenhauser,3,Ray Crawford,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Offenhauser,3,Mike Magill,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Ferrari,3,Jean Behra,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-935,Maserati,3,Fritz d'Orey,https://tracinginsights.com/stats/engine-manufacturers/maserati
-935,Offenhauser,3,Bill Homeier,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Offenhauser,3,Shorty Templeman,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Offenhauser,3,Anthony Joseph Foyt,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Offenhauser,3,Paul Goldsmith,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Offenhauser,3,Len Sutton,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
-935,Climax,3,Chris Bristow,https://tracinginsights.com/stats/engine-manufacturers/climax
-935,Castellotti,3,Gino Munaron,https://tracinginsights.com/stats/engine-manufacturers/castellotti
-935,Climax,3,Gerry Ashmore,https://tracinginsights.com/stats/engine-manufacturers/climax
-935,BRM,3,Lorenzo Bandini,https://tracinginsights.com/stats/engine-manufacturers/brm
-935,BRM,3,Ian Raby,https://tracinginsights.com/stats/engine-manufacturers/brm
-935,Climax,3,Moisés Solana,https://tracinginsights.com/stats/engine-manufacturers/climax
-935,Ford,3,Bruce McLaren,https://tracinginsights.com/stats/engine-manufacturers/ford
-935,Weslake,3,Bruce McLaren,https://tracinginsights.com/stats/engine-manufacturers/weslake
-935,Ford Cosworth,3,Moisés Solana,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Alfa Romeo,3,Nanni Galli,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
-935,BRM,3,Brian Redman,https://tracinginsights.com/stats/engine-manufacturers/brm
-935,Ford Cosworth,3,Richard Robarts,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,David Hobbs,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,Eddie Keizan,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,François Migault,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,Roelof Wunderink,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,Loris Kessel,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,Alessandro Pesenti-Rossi,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Alfa Romeo,3,Larry Perkins,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
-935,Ford Cosworth,3,Ingo Hoffmann,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,Boy Hayje,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,Ian Ashley,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,Beppe Gabbiani,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Matra,3,Jean-Pierre Jabouille,https://tracinginsights.com/stats/engine-manufacturers/matra
-935,BMW,3,Corrado Fabi,https://tracinginsights.com/stats/engine-manufacturers/bmw
-935,Hart,3,Stefan Johansson,https://tracinginsights.com/stats/engine-manufacturers/hart
-935,BMW,3,François Hesnault,https://tracinginsights.com/stats/engine-manufacturers/bmw
-935,Renault,3,Stefan Bellof,https://tracinginsights.com/stats/engine-manufacturers/renault
-935,Hart,3,Patrick Tambay,https://tracinginsights.com/stats/engine-manufacturers/hart
-935,Judd,3,Roberto Moreno,https://tracinginsights.com/stats/engine-manufacturers/judd
-935,Ford Cosworth,3,Andrea Chiesa,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,Eric van de Poele,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Mercedes,3,Karl Wendlinger,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-935,Ford Cosworth,3,Hideki Noda,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Ford Cosworth,3,Jean-Denis Délétraz,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-935,Renault,3,Alexander Wurz,https://tracinginsights.com/stats/engine-manufacturers/renault
-935,Supertec,3,Mika Salo,https://tracinginsights.com/stats/engine-manufacturers/supertec
-935,Acer,3,Tomáš Enge,https://tracinginsights.com/stats/engine-manufacturers/acer
-935,European,3,Alex Yoong,https://tracinginsights.com/stats/engine-manufacturers/european
-935,BMW,3,Marc Gené,https://tracinginsights.com/stats/engine-manufacturers/bmw
-935,Ferrari,3,Robert Doornbos,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-935,TAG Heuer,3,Daniil Kvyat,https://tracinginsights.com/stats/engine-manufacturers/tag-heuer
-935,Red Bull Ford,3,Yuki Tsunoda,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
-935,Ferrari,3,Rafael Câmara,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+876,Ferrari,4,Rafael Câmara,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+936,Talbot-Lago,3,Raymond Sommer,https://tracinginsights.com/stats/engine-manufacturers/talbot-lago
+936,ERA,3,Cuth Harrison,https://tracinginsights.com/stats/engine-manufacturers/era
+936,Talbot-Lago,3,Eugène Chaboud,https://tracinginsights.com/stats/engine-manufacturers/talbot-lago
+936,Talbot-Lago,3,Guy Mairesse,https://tracinginsights.com/stats/engine-manufacturers/talbot-lago
+936,ERA,3,Bob Gerard,https://tracinginsights.com/stats/engine-manufacturers/era
+936,Maserati,3,David Murray,https://tracinginsights.com/stats/engine-manufacturers/maserati
+936,Maserati,3,Toni Branca,https://tracinginsights.com/stats/engine-manufacturers/maserati
+936,Alfa Romeo,3,Emmanuel de Graffenried,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
+936,Offenhauser,3,George Connor,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Offenhauser,3,Johnny McDowell,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Offenhauser,3,Henry Banks,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Offenhauser,3,Bill Schindler,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Gordini,3,Johnny Claes,https://tracinginsights.com/stats/engine-manufacturers/gordini
+936,Platé,3,Emmanuel de Graffenried,https://tracinginsights.com/stats/engine-manufacturers/plate
+936,Platé,3,Harry Schell,https://tracinginsights.com/stats/engine-manufacturers/plate
+936,Alta,3,Tony Gaze,https://tracinginsights.com/stats/engine-manufacturers/alta
+936,Bristol,3,Stirling Moss,https://tracinginsights.com/stats/engine-manufacturers/bristol
+936,Maserati,3,Eitel Cantoni,https://tracinginsights.com/stats/engine-manufacturers/maserati
+936,Novi,3,Duke Nalon,https://tracinginsights.com/stats/engine-manufacturers/novi
+936,Alta,3,Duncan Hamilton,https://tracinginsights.com/stats/engine-manufacturers/alta
+936,Lea Francis,3,Birabongse Bhanudej,https://tracinginsights.com/stats/engine-manufacturers/lea-francis
+936,Alta,3,Yves Giraud-Cabantous,https://tracinginsights.com/stats/engine-manufacturers/alta
+936,Ferrari,3,Piero Carini,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+936,Gordini,3,Roberto Mieres,https://tracinginsights.com/stats/engine-manufacturers/gordini
+936,OSCA,3,Élie Bayol,https://tracinginsights.com/stats/engine-manufacturers/osca
+936,Offenhauser,3,Mike Nazaruk,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Offenhauser,3,Bob Scott,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Alta,3,Peter Whitehead,https://tracinginsights.com/stats/engine-manufacturers/alta
+936,Gordini,3,Fred Wacker,https://tracinginsights.com/stats/engine-manufacturers/gordini
+936,Lancia,3,Alberto Ascari,https://tracinginsights.com/stats/engine-manufacturers/lancia
+936,Lancia,3,Luigi Villoresi,https://tracinginsights.com/stats/engine-manufacturers/lancia
+936,Offenhauser,3,Cal Niday,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Lancia,3,Eugenio Castellotti,https://tracinginsights.com/stats/engine-manufacturers/lancia
+936,Offenhauser,3,Cliff Griffith,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Ferrari,3,Paul Frère,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+936,Vanwall,3,Mike Hawthorn,https://tracinginsights.com/stats/engine-manufacturers/vanwall
+936,Maserati,3,Umberto Maglioli,https://tracinginsights.com/stats/engine-manufacturers/maserati
+936,Offenhauser,3,Marshall Teague,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Maserati,3,Ottorino Volonterio,https://tracinginsights.com/stats/engine-manufacturers/maserati
+936,Maserati,3,André Simon,https://tracinginsights.com/stats/engine-manufacturers/maserati
+936,Offenhauser,3,Johnnie Tolan,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Novi,3,Paul Russo,https://tracinginsights.com/stats/engine-manufacturers/novi
+936,Maserati,3,Maria Teresa de Filippis,https://tracinginsights.com/stats/engine-manufacturers/maserati
+936,Offenhauser,3,Ray Crawford,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Offenhauser,3,Mike Magill,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Ferrari,3,Jean Behra,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+936,Maserati,3,Fritz d'Orey,https://tracinginsights.com/stats/engine-manufacturers/maserati
+936,Offenhauser,3,Bill Homeier,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Offenhauser,3,Shorty Templeman,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Offenhauser,3,Anthony Joseph Foyt,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Offenhauser,3,Paul Goldsmith,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Offenhauser,3,Len Sutton,https://tracinginsights.com/stats/engine-manufacturers/offenhauser
+936,Climax,3,Chris Bristow,https://tracinginsights.com/stats/engine-manufacturers/climax
+936,Castellotti,3,Gino Munaron,https://tracinginsights.com/stats/engine-manufacturers/castellotti
+936,Climax,3,Gerry Ashmore,https://tracinginsights.com/stats/engine-manufacturers/climax
+936,BRM,3,Lorenzo Bandini,https://tracinginsights.com/stats/engine-manufacturers/brm
+936,BRM,3,Ian Raby,https://tracinginsights.com/stats/engine-manufacturers/brm
+936,Climax,3,Moisés Solana,https://tracinginsights.com/stats/engine-manufacturers/climax
+936,Ford,3,Bruce McLaren,https://tracinginsights.com/stats/engine-manufacturers/ford
+936,Weslake,3,Bruce McLaren,https://tracinginsights.com/stats/engine-manufacturers/weslake
+936,Ford Cosworth,3,Moisés Solana,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Alfa Romeo,3,Nanni Galli,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
+936,BRM,3,Brian Redman,https://tracinginsights.com/stats/engine-manufacturers/brm
+936,Ford Cosworth,3,Richard Robarts,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,David Hobbs,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,Eddie Keizan,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,François Migault,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,Roelof Wunderink,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,Loris Kessel,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,Alessandro Pesenti-Rossi,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Alfa Romeo,3,Larry Perkins,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
+936,Ford Cosworth,3,Ingo Hoffmann,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,Boy Hayje,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,Ian Ashley,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,Beppe Gabbiani,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Matra,3,Jean-Pierre Jabouille,https://tracinginsights.com/stats/engine-manufacturers/matra
+936,BMW,3,Corrado Fabi,https://tracinginsights.com/stats/engine-manufacturers/bmw
+936,Hart,3,Stefan Johansson,https://tracinginsights.com/stats/engine-manufacturers/hart
+936,BMW,3,François Hesnault,https://tracinginsights.com/stats/engine-manufacturers/bmw
+936,Renault,3,Stefan Bellof,https://tracinginsights.com/stats/engine-manufacturers/renault
+936,Hart,3,Patrick Tambay,https://tracinginsights.com/stats/engine-manufacturers/hart
+936,Judd,3,Roberto Moreno,https://tracinginsights.com/stats/engine-manufacturers/judd
+936,Ford Cosworth,3,Andrea Chiesa,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,Eric van de Poele,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Mercedes,3,Karl Wendlinger,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+936,Ford Cosworth,3,Hideki Noda,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Ford Cosworth,3,Jean-Denis Délétraz,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+936,Renault,3,Alexander Wurz,https://tracinginsights.com/stats/engine-manufacturers/renault
+936,Supertec,3,Mika Salo,https://tracinginsights.com/stats/engine-manufacturers/supertec
+936,Acer,3,Tomáš Enge,https://tracinginsights.com/stats/engine-manufacturers/acer
+936,European,3,Alex Yoong,https://tracinginsights.com/stats/engine-manufacturers/european
+936,BMW,3,Marc Gené,https://tracinginsights.com/stats/engine-manufacturers/bmw
+936,Ferrari,3,Robert Doornbos,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+936,TAG Heuer,3,Daniil Kvyat,https://tracinginsights.com/stats/engine-manufacturers/tag-heuer
+936,Red Bull Ford,3,Yuki Tsunoda,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
 1031,Talbot-Lago,2,Eugène Martin,https://tracinginsights.com/stats/engine-manufacturers/talbot-lago
 1031,Ferrari,2,Raymond Sommer,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 1031,Alta,2,Geoffrey Crossley,https://tracinginsights.com/stats/engine-manufacturers/alta
@@ -1507,7 +1507,6 @@ rank,name,value,context,url
 1175,BMW,1,Stefano Modena,https://tracinginsights.com/stats/engine-manufacturers/bmw
 1175,Honda,1,Riccardo Patrese,https://tracinginsights.com/stats/engine-manufacturers/honda
 1175,Judd,1,Jean-Louis Schlesser,https://tracinginsights.com/stats/engine-manufacturers/judd
-1175,Lamborghini,1,Yannick Dalmas,https://tracinginsights.com/stats/engine-manufacturers/lamborghini
 1175,Ford Cosworth,1,Pierre-Henri Raphanel,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 1175,Ford Cosworth,1,Martin Donnelly,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 1175,Ford Cosworth,1,Bernd Schneider,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth

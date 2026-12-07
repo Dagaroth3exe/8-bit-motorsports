@@ -1,6 +1,6 @@
 # TracingInsights F1 stats — data dictionary
 
-F1DB v2026.22.0, data through 2026-11-29.
+F1DB v2026.23.0, data through 2026-12-06.
 Source pages and methodology: https://tracinginsights.com/stats/data and https://tracinginsights.com/stats/methodology.
 CSV files are UTF-8, comma-separated, with a header row; numbers are plain (no grouping), dates YYYY-MM-DD, ids match the page URLs.
 

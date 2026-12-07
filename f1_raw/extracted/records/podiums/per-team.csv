@@ -1,6 +1,6 @@
 rank,name,value,context,url
 1,Lewis Hamilton,153,Mercedes,https://tracinginsights.com/stats/drivers/lewis-hamilton
-2,Max Verstappen,140,Red Bull,https://tracinginsights.com/stats/drivers/max-verstappen
+2,Max Verstappen,141,Red Bull,https://tracinginsights.com/stats/drivers/max-verstappen
 3,Michael Schumacher,116,Ferrari,https://tracinginsights.com/stats/drivers/michael-schumacher
 4,Sebastian Vettel,65,Red Bull,https://tracinginsights.com/stats/drivers/sebastian-vettel
 5,Alain Prost,63,McLaren,https://tracinginsights.com/stats/drivers/alain-prost
@@ -27,7 +27,7 @@ rank,name,value,context,url
 25,Niki Lauda,32,Ferrari,https://tracinginsights.com/stats/drivers/niki-lauda
 25,George Russell,32,Mercedes,https://tracinginsights.com/stats/drivers/george-russell
 28,Jacques Laffite,31,Ligier,https://tracinginsights.com/stats/drivers/jacques-laffite
-29,Oscar Piastri,30,McLaren,https://tracinginsights.com/stats/drivers/oscar-piastri
+28,Oscar Piastri,31,McLaren,https://tracinginsights.com/stats/drivers/oscar-piastri
 30,Nelson Piquet,29,Brabham,https://tracinginsights.com/stats/drivers/nelson-piquet
 30,Daniel Ricciardo,29,Red Bull,https://tracinginsights.com/stats/drivers/daniel-ricciardo
 30,Sergio Pérez,29,Red Bull,https://tracinginsights.com/stats/drivers/sergio-perez
@@ -46,10 +46,10 @@ rank,name,value,context,url
 43,Nelson Piquet,21,Williams,https://tracinginsights.com/stats/drivers/nelson-piquet
 43,Jacques Villeneuve,21,Williams,https://tracinginsights.com/stats/drivers/jacques-villeneuve
 43,Ralf Schumacher,21,Williams,https://tracinginsights.com/stats/drivers/ralf-schumacher
-48,Bruce McLaren,20,Cooper,https://tracinginsights.com/stats/drivers/bruce-mclaren
-48,Jackie Stewart,20,Tyrrell,https://tracinginsights.com/stats/drivers/jackie-stewart
-48,Emerson Fittipaldi,20,Lotus,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-48,Kimi Antonelli,20,Mercedes,https://tracinginsights.com/stats/drivers/kimi-antonelli
+43,Kimi Antonelli,21,Mercedes,https://tracinginsights.com/stats/drivers/kimi-antonelli
+49,Bruce McLaren,20,Cooper,https://tracinginsights.com/stats/drivers/bruce-mclaren
+49,Jackie Stewart,20,Tyrrell,https://tracinginsights.com/stats/drivers/jackie-stewart
+49,Emerson Fittipaldi,20,Lotus,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
 52,Michele Alboreto,19,Ferrari,https://tracinginsights.com/stats/drivers/michele-alboreto
 53,Ronnie Peterson,18,Lotus,https://tracinginsights.com/stats/drivers/ronnie-peterson
 53,Gerhard Berger,18,McLaren,https://tracinginsights.com/stats/drivers/gerhard-berger

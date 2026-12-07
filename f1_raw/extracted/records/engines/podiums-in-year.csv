@@ -2,10 +2,10 @@ rank,name,value,context,url
 1,Mercedes,48,2025,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 2,Ford Cosworth,45,1973,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 3,Mercedes,43,2014,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-4,Ford Cosworth,38,1980,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-4,Renault,38,2013,https://tracinginsights.com/stats/engine-manufacturers/renault
-4,Mercedes,38,2015,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-7,Mercedes,37,2026,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+4,Mercedes,39,2026,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+5,Ford Cosworth,38,1980,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+5,Renault,38,2013,https://tracinginsights.com/stats/engine-manufacturers/renault
+5,Mercedes,38,2015,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 8,Mercedes,36,2016,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 9,Mercedes,35,2021,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 10,Ford Cosworth,32,1974,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
@@ -77,15 +77,15 @@ rank,name,value,context,url
 74,Renault,17,1991,https://tracinginsights.com/stats/engine-manufacturers/renault
 74,Ferrari,17,1999,https://tracinginsights.com/stats/engine-manufacturers/ferrari
 74,Renault,17,2009,https://tracinginsights.com/stats/engine-manufacturers/renault
-79,Ferrari,16,1953,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-79,Ferrari,16,1977,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-79,Mercedes,16,1999,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-79,Ferrari,16,2003,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-79,Mercedes,16,2012,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-79,Ferrari,16,2015,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-79,TAG Heuer,16,2016,https://tracinginsights.com/stats/engine-manufacturers/tag-heuer
-79,Honda RBPT,16,2025,https://tracinginsights.com/stats/engine-manufacturers/honda-rbpt
-79,Red Bull Ford,16,2026,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
+74,Red Bull Ford,17,2026,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
+80,Ferrari,16,1953,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+80,Ferrari,16,1977,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+80,Mercedes,16,1999,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+80,Ferrari,16,2003,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+80,Mercedes,16,2012,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+80,Ferrari,16,2015,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+80,TAG Heuer,16,2016,https://tracinginsights.com/stats/engine-manufacturers/tag-heuer
+80,Honda RBPT,16,2025,https://tracinginsights.com/stats/engine-manufacturers/honda-rbpt
 88,Renault,15,1985,https://tracinginsights.com/stats/engine-manufacturers/renault
 88,Renault,15,1994,https://tracinginsights.com/stats/engine-manufacturers/renault
 88,Ferrari,15,2010,https://tracinginsights.com/stats/engine-manufacturers/ferrari

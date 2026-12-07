@@ -1,6 +1,6 @@
 rank,name,value,context,url
 1,United Kingdom,939,2025,https://tracinginsights.com/stats/countries/united-kingdom
-2,United Kingdom,892,2026,https://tracinginsights.com/stats/countries/united-kingdom
+2,United Kingdom,923,2026,https://tracinginsights.com/stats/countries/united-kingdom
 3,United Kingdom,849,2024,https://tracinginsights.com/stats/countries/united-kingdom
 4,Germany,670,2016,https://tracinginsights.com/stats/countries/germany
 5,Germany,658,2015,https://tracinginsights.com/stats/countries/germany
@@ -21,8 +21,8 @@ rank,name,value,context,url
 20,Netherlands,456,2022,https://tracinginsights.com/stats/countries/netherlands
 21,United Kingdom,454,2010,https://tracinginsights.com/stats/countries/united-kingdom
 22,United Kingdom,447,2020,https://tracinginsights.com/stats/countries/united-kingdom
-23,Netherlands,437,2024,https://tracinginsights.com/stats/countries/netherlands
-24,Italy,427,2026,https://tracinginsights.com/stats/countries/italy
+23,Italy,442,2026,https://tracinginsights.com/stats/countries/italy
+24,Netherlands,437,2024,https://tracinginsights.com/stats/countries/netherlands
 25,United Kingdom,424,2012,https://tracinginsights.com/stats/countries/united-kingdom
 26,Netherlands,421,2025,https://tracinginsights.com/stats/countries/netherlands
 27,Australia,410,2025,https://tracinginsights.com/stats/countries/australia
@@ -37,8 +37,8 @@ rank,name,value,context,url
 36,Germany,365,2017,https://tracinginsights.com/stats/countries/germany
 37,Spain,360,2024,https://tracinginsights.com/stats/countries/spain
 38,Monaco,356,2024,https://tracinginsights.com/stats/countries/monaco
-39,Spain,327,2022,https://tracinginsights.com/stats/countries/spain
-40,Netherlands,316,2026,https://tracinginsights.com/stats/countries/netherlands
+39,Netherlands,341,2026,https://tracinginsights.com/stats/countries/netherlands
+40,Spain,327,2022,https://tracinginsights.com/stats/countries/spain
 41,United Kingdom,310,2013,https://tracinginsights.com/stats/countries/united-kingdom
 42,Monaco,308,2022,https://tracinginsights.com/stats/countries/monaco
 43,Mexico,305,2022,https://tracinginsights.com/stats/countries/mexico
@@ -52,9 +52,9 @@ rank,name,value,context,url
 51,Finland,271,2016,https://tracinginsights.com/stats/countries/finland
 52,Monaco,264,2019,https://tracinginsights.com/stats/countries/monaco
 53,Spain,263,2010,https://tracinginsights.com/stats/countries/spain
-54,Australia,258,2011,https://tracinginsights.com/stats/countries/australia
-55,Australia,256,2016,https://tracinginsights.com/stats/countries/australia
-55,Monaco,256,2026,https://tracinginsights.com/stats/countries/monaco
+54,Monaco,262,2026,https://tracinginsights.com/stats/countries/monaco
+55,Australia,258,2011,https://tracinginsights.com/stats/countries/australia
+56,Australia,256,2016,https://tracinginsights.com/stats/countries/australia
 57,Netherlands,249,2018,https://tracinginsights.com/stats/countries/netherlands
 58,Spain,245.5,2021,https://tracinginsights.com/stats/countries/spain
 59,Australia,242,2010,https://tracinginsights.com/stats/countries/australia
@@ -70,16 +70,16 @@ rank,name,value,context,url
 69,Monaco,206,2023,https://tracinginsights.com/stats/countries/monaco
 70,Netherlands,204,2016,https://tracinginsights.com/stats/countries/netherlands
 71,Australia,200,2017,https://tracinginsights.com/stats/countries/australia
-72,Germany,195,2002,https://tracinginsights.com/stats/countries/germany
-73,United Kingdom,193,1995,https://tracinginsights.com/stats/countries/united-kingdom
-74,Brazil,191,2010,https://tracinginsights.com/stats/countries/brazil
-75,Germany,190,2001,https://tracinginsights.com/stats/countries/germany
-75,Mexico,190,2021,https://tracinginsights.com/stats/countries/mexico
-77,Australia,189,2012,https://tracinginsights.com/stats/countries/australia
-78,Finland,187,2013,https://tracinginsights.com/stats/countries/finland
-79,France,185,2026,https://tracinginsights.com/stats/countries/france
-80,France,184,2021,https://tracinginsights.com/stats/countries/france
-81,Australia,182,2026,https://tracinginsights.com/stats/countries/australia
+71,Australia,200,2026,https://tracinginsights.com/stats/countries/australia
+73,Germany,195,2002,https://tracinginsights.com/stats/countries/germany
+74,United Kingdom,193,1995,https://tracinginsights.com/stats/countries/united-kingdom
+75,Brazil,191,2010,https://tracinginsights.com/stats/countries/brazil
+75,France,191,2026,https://tracinginsights.com/stats/countries/france
+77,Germany,190,2001,https://tracinginsights.com/stats/countries/germany
+77,Mexico,190,2021,https://tracinginsights.com/stats/countries/mexico
+79,Australia,189,2012,https://tracinginsights.com/stats/countries/australia
+80,Finland,187,2013,https://tracinginsights.com/stats/countries/finland
+81,France,184,2021,https://tracinginsights.com/stats/countries/france
 82,Germany,177,2004,https://tracinginsights.com/stats/countries/germany
 83,Germany,170,2003,https://tracinginsights.com/stats/countries/germany
 83,Australia,170,2018,https://tracinginsights.com/stats/countries/australia

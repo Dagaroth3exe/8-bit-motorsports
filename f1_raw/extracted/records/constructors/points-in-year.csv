@@ -4,7 +4,7 @@ rank,name,value,context,url
 3,Mercedes,765,2016,https://tracinginsights.com/stats/constructors/mercedes
 4,Red Bull,759,2022,https://tracinginsights.com/stats/constructors/red-bull
 5,Mercedes,739,2019,https://tracinginsights.com/stats/constructors/mercedes
-6,Mercedes,709,2026,https://tracinginsights.com/stats/constructors/mercedes
+6,Mercedes,736,2026,https://tracinginsights.com/stats/constructors/mercedes
 7,Mercedes,703,2015,https://tracinginsights.com/stats/constructors/mercedes
 8,Mercedes,701,2014,https://tracinginsights.com/stats/constructors/mercedes
 9,Mercedes,668,2017,https://tracinginsights.com/stats/constructors/mercedes
@@ -19,18 +19,18 @@ rank,name,value,context,url
 18,Mercedes,573,2020,https://tracinginsights.com/stats/constructors/mercedes
 19,Ferrari,571,2018,https://tracinginsights.com/stats/constructors/ferrari
 20,Ferrari,554,2022,https://tracinginsights.com/stats/constructors/ferrari
-21,Ferrari,531,2026,https://tracinginsights.com/stats/constructors/ferrari
+21,Ferrari,545,2026,https://tracinginsights.com/stats/constructors/ferrari
 22,Ferrari,522,2017,https://tracinginsights.com/stats/constructors/ferrari
 23,Mercedes,515,2022,https://tracinginsights.com/stats/constructors/mercedes
 24,Ferrari,504,2019,https://tracinginsights.com/stats/constructors/ferrari
 25,Red Bull,498,2010,https://tracinginsights.com/stats/constructors/red-bull
 26,McLaren,497,2011,https://tracinginsights.com/stats/constructors/mclaren
-27,Mercedes,469,2025,https://tracinginsights.com/stats/constructors/mercedes
-28,Mercedes,468,2024,https://tracinginsights.com/stats/constructors/mercedes
-28,Red Bull,468,2016,https://tracinginsights.com/stats/constructors/red-bull
-30,Red Bull,460,2012,https://tracinginsights.com/stats/constructors/red-bull
-31,McLaren,456,2026,https://tracinginsights.com/stats/constructors/mclaren
-31,Red Bull,456,2026,https://tracinginsights.com/stats/constructors/red-bull
+27,Red Bull,485,2026,https://tracinginsights.com/stats/constructors/red-bull
+28,McLaren,484,2026,https://tracinginsights.com/stats/constructors/mclaren
+29,Mercedes,469,2025,https://tracinginsights.com/stats/constructors/mercedes
+30,Mercedes,468,2024,https://tracinginsights.com/stats/constructors/mercedes
+30,Red Bull,468,2016,https://tracinginsights.com/stats/constructors/red-bull
+32,Red Bull,460,2012,https://tracinginsights.com/stats/constructors/red-bull
 33,McLaren,454,2010,https://tracinginsights.com/stats/constructors/mclaren
 34,Red Bull,451,2025,https://tracinginsights.com/stats/constructors/red-bull
 35,Ferrari,428,2015,https://tracinginsights.com/stats/constructors/ferrari
@@ -146,12 +146,12 @@ rank,name,value,context,url
 145,Benetton,91,1992,https://tracinginsights.com/stats/constructors/benetton
 145,Renault,91,2019,https://tracinginsights.com/stats/constructors/renault
 147,McLaren,90,1985,https://tracinginsights.com/stats/constructors/mclaren
+148,Alpine,89,2026,https://tracinginsights.com/stats/constructors/alpine
 148,Aston Martin,89,2025,https://tracinginsights.com/stats/constructors/aston-martin
 148,Ferrari,89,1983,https://tracinginsights.com/stats/constructors/ferrari
-150,Renault,88,2003,https://tracinginsights.com/stats/constructors/renault
-150,Toyota,88,2005,https://tracinginsights.com/stats/constructors/toyota
-150,Williams,88,2004,https://tracinginsights.com/stats/constructors/williams
-153,Alpine,87,2026,https://tracinginsights.com/stats/constructors/alpine
+151,Renault,88,2003,https://tracinginsights.com/stats/constructors/renault
+151,Toyota,88,2005,https://tracinginsights.com/stats/constructors/toyota
+151,Williams,88,2004,https://tracinginsights.com/stats/constructors/williams
 154,Honda,86,2006,https://tracinginsights.com/stats/constructors/honda
 154,Lotus,86,1978,https://tracinginsights.com/stats/constructors/lotus
 154,Tyrrell,86,1973,https://tracinginsights.com/stats/constructors/tyrrell
@@ -334,9 +334,9 @@ rank,name,value,context,url
 326,Williams,33,2007,https://tracinginsights.com/stats/constructors/williams
 334,Ferrari,32,1966,https://tracinginsights.com/stats/constructors/ferrari
 334,Ferrari,32,1968,https://tracinginsights.com/stats/constructors/ferrari
+334,Haas,32,2026,https://tracinginsights.com/stats/constructors/haas
 334,Lotus,32,1961,https://tracinginsights.com/stats/constructors/lotus
-337,Cooper,31,1958,https://tracinginsights.com/stats/constructors/cooper
-337,Haas,31,2026,https://tracinginsights.com/stats/constructors/haas
+338,Cooper,31,1958,https://tracinginsights.com/stats/constructors/cooper
 339,Brabham,30,1963,https://tracinginsights.com/stats/constructors/brabham
 339,Lotus,30,1982,https://tracinginsights.com/stats/constructors/lotus
 339,McLaren,30,1995,https://tracinginsights.com/stats/constructors/mclaren

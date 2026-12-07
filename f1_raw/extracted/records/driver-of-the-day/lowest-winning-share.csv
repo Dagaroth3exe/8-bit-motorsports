@@ -93,82 +93,83 @@ rank,name,value,context,url
 92,Nico Hülkenberg,26.39,Abu Dhabi 2019,https://tracinginsights.com/stats/drivers/nico-hulkenberg
 92,Lando Norris,26.39,China 2024,https://tracinginsights.com/stats/drivers/lando-norris
 94,Max Verstappen,26.6,Azerbaijan 2026,https://tracinginsights.com/stats/drivers/max-verstappen
-95,Max Verstappen,26.73,Saudi Arabia 2021,https://tracinginsights.com/stats/drivers/max-verstappen
-95,Max Verstappen,26.73,Las Vegas 2026,https://tracinginsights.com/stats/drivers/max-verstappen
-97,Charles Leclerc,26.76,Saudi Arabia 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
-98,Charles Leclerc,26.82,Great Britain 2026,https://tracinginsights.com/stats/drivers/charles-leclerc
-99,Max Verstappen,27.12,Miami 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-100,Carlos Sainz Jr.,27.17,Mexico City 2024,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-101,Kimi Antonelli,27.33,Canada 2025,https://tracinginsights.com/stats/drivers/kimi-antonelli
-102,Oscar Piastri,27.36,Japan 2026,https://tracinginsights.com/stats/drivers/oscar-piastri
-103,Charles Leclerc,27.37,United States 2024,https://tracinginsights.com/stats/drivers/charles-leclerc
-104,Sergio Pérez,27.6,Monaco 2022,https://tracinginsights.com/stats/drivers/sergio-perez
-105,Sergio Pérez,27.66,Netherlands 2021,https://tracinginsights.com/stats/drivers/sergio-perez
-106,Sergio Pérez,27.7,Bahrain 2021,https://tracinginsights.com/stats/drivers/sergio-perez
-107,Lewis Hamilton,27.73,Canada 2026,https://tracinginsights.com/stats/drivers/lewis-hamilton
-108,Oscar Piastri,27.88,Qatar 2023,https://tracinginsights.com/stats/drivers/oscar-piastri
-109,Pierre Gasly,28,Italy 2020,https://tracinginsights.com/stats/drivers/pierre-gasly
-110,Fernando Alonso,28.15,Hungary 2021,https://tracinginsights.com/stats/drivers/fernando-alonso
-111,Oscar Piastri,28.23,Japan 2023,https://tracinginsights.com/stats/drivers/oscar-piastri
-112,Lando Norris,28.26,Spain 2024,https://tracinginsights.com/stats/drivers/lando-norris
-113,Charles Leclerc,28.28,Bahrain 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
-114,Charles Leclerc,28.35,Styria 2021,https://tracinginsights.com/stats/drivers/charles-leclerc
-115,Valtteri Bottas,28.45,Australia 2019,https://tracinginsights.com/stats/drivers/valtteri-bottas
-116,Carlos Sainz Jr.,28.57,Azerbaijan 2025,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-117,Fernando Alonso,28.62,Qatar 2021,https://tracinginsights.com/stats/drivers/fernando-alonso
-118,Alexander Albon,28.7,Canada 2023,https://tracinginsights.com/stats/drivers/alexander-albon
-119,Sergio Pérez,29.11,Azerbaijan 2023,https://tracinginsights.com/stats/drivers/sergio-perez
-120,Max Verstappen,29.39,Italy 2025,https://tracinginsights.com/stats/drivers/max-verstappen
-121,Charles Leclerc,29.41,Abu Dhabi 2024,https://tracinginsights.com/stats/drivers/charles-leclerc
-122,Lando Norris,29.49,Mexico City 2023,https://tracinginsights.com/stats/drivers/lando-norris
-123,Lewis Hamilton,29.55,Bahrain 2025,https://tracinginsights.com/stats/drivers/lewis-hamilton
-124,Oscar Piastri,29.61,Azerbaijan 2024,https://tracinginsights.com/stats/drivers/oscar-piastri
-125,Guanyu Zhou,29.66,Qatar 2024,https://tracinginsights.com/stats/drivers/guanyu-zhou
-126,Sebastian Vettel,29.68,Spain 2020,https://tracinginsights.com/stats/drivers/sebastian-vettel
-127,Max Verstappen,30,Australia 2026,https://tracinginsights.com/stats/drivers/max-verstappen
-128,Gabriel Bortoleto,30.04,Austria 2025,https://tracinginsights.com/stats/drivers/gabriel-bortoleto
-129,Max Verstappen,30.65,Singapore 2026,https://tracinginsights.com/stats/drivers/max-verstappen
-130,Max Verstappen,31.24,Qatar 2025,https://tracinginsights.com/stats/drivers/max-verstappen
-131,Carlos Sainz Jr.,31.36,Bahrain 2024,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-132,Lando Norris,31.38,Emilia Romagna 2024,https://tracinginsights.com/stats/drivers/lando-norris
-133,Carlos Sainz Jr.,31.48,Italy 2023,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-134,Lando Norris,31.58,Austria 2021,https://tracinginsights.com/stats/drivers/lando-norris
-135,Max Verstappen,31.83,70th Anniversary 2020,https://tracinginsights.com/stats/drivers/max-verstappen
-136,Max Verstappen,31.85,Belgium 2022,https://tracinginsights.com/stats/drivers/max-verstappen
-137,Lando Norris,32.26,Emilia Romagna 2021,https://tracinginsights.com/stats/drivers/lando-norris
-138,Charles Leclerc,32.42,Monaco 2024,https://tracinginsights.com/stats/drivers/charles-leclerc
-139,Lewis Hamilton,32.72,Las Vegas 2024,https://tracinginsights.com/stats/drivers/lewis-hamilton
-140,Lando Norris,34.12,Russia 2021,https://tracinginsights.com/stats/drivers/lando-norris
-141,Max Verstappen,34.15,Hungary 2022,https://tracinginsights.com/stats/drivers/max-verstappen
-142,Charles Leclerc,34.5,Great Britain 2021,https://tracinginsights.com/stats/drivers/charles-leclerc
-143,Daniel Ricciardo,34.51,Italy 2021,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-144,Sergio Pérez,34.65,Styria 2020,https://tracinginsights.com/stats/drivers/sergio-perez
-145,Nico Hülkenberg,34.71,Eifel 2020,https://tracinginsights.com/stats/drivers/nico-hulkenberg
-146,Charles Leclerc,34.87,Italy 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
-147,Oscar Piastri,34.94,Hungary 2024,https://tracinginsights.com/stats/drivers/oscar-piastri
-148,Charles Leclerc,35.01,United States 2025,https://tracinginsights.com/stats/drivers/charles-leclerc
-149,Lewis Hamilton,36.12,Great Britain 2024,https://tracinginsights.com/stats/drivers/lewis-hamilton
-150,Lewis Hamilton,36.77,São Paulo 2021,https://tracinginsights.com/stats/drivers/lewis-hamilton
-151,Romain Grosjean,36.78,Bahrain 2020,https://tracinginsights.com/stats/drivers/romain-grosjean
-152,Sergio Pérez,36.86,Mexico City 2021,https://tracinginsights.com/stats/drivers/sergio-perez
-153,Carlos Sainz Jr.,38.43,Australia 2024,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-154,Isack Hadjar,38.57,Netherlands 2025,https://tracinginsights.com/stats/drivers/isack-hadjar
-155,Lewis Hamilton,38.8,Belgium 2025,https://tracinginsights.com/stats/drivers/lewis-hamilton
-156,Kimi Antonelli,38.87,Italy 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
-157,Max Verstappen,39.59,São Paulo 2024,https://tracinginsights.com/stats/drivers/max-verstappen
-158,Max Verstappen,39.61,Austria 2026,https://tracinginsights.com/stats/drivers/max-verstappen
-159,Carlos Sainz Jr.,40.35,France 2022,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-160,Lando Norris,41.12,Miami 2024,https://tracinginsights.com/stats/drivers/lando-norris
-161,Robert Kubica,41.2,Austria 2019,https://tracinginsights.com/stats/drivers/robert-kubica
-162,Oliver Bearman,41.34,Mexico City 2025,https://tracinginsights.com/stats/drivers/oliver-bearman
-163,Sebastian Vettel,41.94,Azerbaijan 2021,https://tracinginsights.com/stats/drivers/sebastian-vettel
-164,Kimi Räikkönen,42.82,Abu Dhabi 2021,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-165,Lando Norris,45.5,Great Britain 2023,https://tracinginsights.com/stats/drivers/lando-norris
-166,Oliver Bearman,48.28,Saudi Arabia 2024,https://tracinginsights.com/stats/drivers/oliver-bearman
-167,George Russell,48.81,Sakhir 2020,https://tracinginsights.com/stats/drivers/george-russell
-168,Nico Hülkenberg,49.04,Great Britain 2025,https://tracinginsights.com/stats/drivers/nico-hulkenberg
-169,Charles Leclerc,50.23,Bahrain 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
-170,Lewis Hamilton,51.86,Barcelona-Catalunya 2026,https://tracinginsights.com/stats/drivers/lewis-hamilton
-171,Fernando Alonso,53.28,Bahrain 2023,https://tracinginsights.com/stats/drivers/fernando-alonso
-172,Sebastian Vettel,56.64,Abu Dhabi 2022,https://tracinginsights.com/stats/drivers/sebastian-vettel
-173,Max Verstappen,56.69,São Paulo 2025,https://tracinginsights.com/stats/drivers/max-verstappen
+94,Max Verstappen,26.6,Abu Dhabi 2026,https://tracinginsights.com/stats/drivers/max-verstappen
+96,Max Verstappen,26.73,Saudi Arabia 2021,https://tracinginsights.com/stats/drivers/max-verstappen
+96,Max Verstappen,26.73,Las Vegas 2026,https://tracinginsights.com/stats/drivers/max-verstappen
+98,Charles Leclerc,26.76,Saudi Arabia 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
+99,Charles Leclerc,26.82,Great Britain 2026,https://tracinginsights.com/stats/drivers/charles-leclerc
+100,Max Verstappen,27.12,Miami 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+101,Carlos Sainz Jr.,27.17,Mexico City 2024,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+102,Kimi Antonelli,27.33,Canada 2025,https://tracinginsights.com/stats/drivers/kimi-antonelli
+103,Oscar Piastri,27.36,Japan 2026,https://tracinginsights.com/stats/drivers/oscar-piastri
+104,Charles Leclerc,27.37,United States 2024,https://tracinginsights.com/stats/drivers/charles-leclerc
+105,Sergio Pérez,27.6,Monaco 2022,https://tracinginsights.com/stats/drivers/sergio-perez
+106,Sergio Pérez,27.66,Netherlands 2021,https://tracinginsights.com/stats/drivers/sergio-perez
+107,Sergio Pérez,27.7,Bahrain 2021,https://tracinginsights.com/stats/drivers/sergio-perez
+108,Lewis Hamilton,27.73,Canada 2026,https://tracinginsights.com/stats/drivers/lewis-hamilton
+109,Oscar Piastri,27.88,Qatar 2023,https://tracinginsights.com/stats/drivers/oscar-piastri
+110,Pierre Gasly,28,Italy 2020,https://tracinginsights.com/stats/drivers/pierre-gasly
+111,Fernando Alonso,28.15,Hungary 2021,https://tracinginsights.com/stats/drivers/fernando-alonso
+112,Oscar Piastri,28.23,Japan 2023,https://tracinginsights.com/stats/drivers/oscar-piastri
+113,Lando Norris,28.26,Spain 2024,https://tracinginsights.com/stats/drivers/lando-norris
+114,Charles Leclerc,28.28,Bahrain 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
+115,Charles Leclerc,28.35,Styria 2021,https://tracinginsights.com/stats/drivers/charles-leclerc
+116,Valtteri Bottas,28.45,Australia 2019,https://tracinginsights.com/stats/drivers/valtteri-bottas
+117,Carlos Sainz Jr.,28.57,Azerbaijan 2025,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+118,Fernando Alonso,28.62,Qatar 2021,https://tracinginsights.com/stats/drivers/fernando-alonso
+119,Alexander Albon,28.7,Canada 2023,https://tracinginsights.com/stats/drivers/alexander-albon
+120,Sergio Pérez,29.11,Azerbaijan 2023,https://tracinginsights.com/stats/drivers/sergio-perez
+121,Max Verstappen,29.39,Italy 2025,https://tracinginsights.com/stats/drivers/max-verstappen
+122,Charles Leclerc,29.41,Abu Dhabi 2024,https://tracinginsights.com/stats/drivers/charles-leclerc
+123,Lando Norris,29.49,Mexico City 2023,https://tracinginsights.com/stats/drivers/lando-norris
+124,Lewis Hamilton,29.55,Bahrain 2025,https://tracinginsights.com/stats/drivers/lewis-hamilton
+125,Oscar Piastri,29.61,Azerbaijan 2024,https://tracinginsights.com/stats/drivers/oscar-piastri
+126,Guanyu Zhou,29.66,Qatar 2024,https://tracinginsights.com/stats/drivers/guanyu-zhou
+127,Sebastian Vettel,29.68,Spain 2020,https://tracinginsights.com/stats/drivers/sebastian-vettel
+128,Max Verstappen,30,Australia 2026,https://tracinginsights.com/stats/drivers/max-verstappen
+129,Gabriel Bortoleto,30.04,Austria 2025,https://tracinginsights.com/stats/drivers/gabriel-bortoleto
+130,Max Verstappen,30.65,Singapore 2026,https://tracinginsights.com/stats/drivers/max-verstappen
+131,Max Verstappen,31.24,Qatar 2025,https://tracinginsights.com/stats/drivers/max-verstappen
+132,Carlos Sainz Jr.,31.36,Bahrain 2024,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+133,Lando Norris,31.38,Emilia Romagna 2024,https://tracinginsights.com/stats/drivers/lando-norris
+134,Carlos Sainz Jr.,31.48,Italy 2023,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+135,Lando Norris,31.58,Austria 2021,https://tracinginsights.com/stats/drivers/lando-norris
+136,Max Verstappen,31.83,70th Anniversary 2020,https://tracinginsights.com/stats/drivers/max-verstappen
+137,Max Verstappen,31.85,Belgium 2022,https://tracinginsights.com/stats/drivers/max-verstappen
+138,Lando Norris,32.26,Emilia Romagna 2021,https://tracinginsights.com/stats/drivers/lando-norris
+139,Charles Leclerc,32.42,Monaco 2024,https://tracinginsights.com/stats/drivers/charles-leclerc
+140,Lewis Hamilton,32.72,Las Vegas 2024,https://tracinginsights.com/stats/drivers/lewis-hamilton
+141,Lando Norris,34.12,Russia 2021,https://tracinginsights.com/stats/drivers/lando-norris
+142,Max Verstappen,34.15,Hungary 2022,https://tracinginsights.com/stats/drivers/max-verstappen
+143,Charles Leclerc,34.5,Great Britain 2021,https://tracinginsights.com/stats/drivers/charles-leclerc
+144,Daniel Ricciardo,34.51,Italy 2021,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+145,Sergio Pérez,34.65,Styria 2020,https://tracinginsights.com/stats/drivers/sergio-perez
+146,Nico Hülkenberg,34.71,Eifel 2020,https://tracinginsights.com/stats/drivers/nico-hulkenberg
+147,Charles Leclerc,34.87,Italy 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
+148,Oscar Piastri,34.94,Hungary 2024,https://tracinginsights.com/stats/drivers/oscar-piastri
+149,Charles Leclerc,35.01,United States 2025,https://tracinginsights.com/stats/drivers/charles-leclerc
+150,Lewis Hamilton,36.12,Great Britain 2024,https://tracinginsights.com/stats/drivers/lewis-hamilton
+151,Lewis Hamilton,36.77,São Paulo 2021,https://tracinginsights.com/stats/drivers/lewis-hamilton
+152,Romain Grosjean,36.78,Bahrain 2020,https://tracinginsights.com/stats/drivers/romain-grosjean
+153,Sergio Pérez,36.86,Mexico City 2021,https://tracinginsights.com/stats/drivers/sergio-perez
+154,Carlos Sainz Jr.,38.43,Australia 2024,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+155,Isack Hadjar,38.57,Netherlands 2025,https://tracinginsights.com/stats/drivers/isack-hadjar
+156,Lewis Hamilton,38.8,Belgium 2025,https://tracinginsights.com/stats/drivers/lewis-hamilton
+157,Kimi Antonelli,38.87,Italy 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
+158,Max Verstappen,39.59,São Paulo 2024,https://tracinginsights.com/stats/drivers/max-verstappen
+159,Max Verstappen,39.61,Austria 2026,https://tracinginsights.com/stats/drivers/max-verstappen
+160,Carlos Sainz Jr.,40.35,France 2022,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+161,Lando Norris,41.12,Miami 2024,https://tracinginsights.com/stats/drivers/lando-norris
+162,Robert Kubica,41.2,Austria 2019,https://tracinginsights.com/stats/drivers/robert-kubica
+163,Oliver Bearman,41.34,Mexico City 2025,https://tracinginsights.com/stats/drivers/oliver-bearman
+164,Sebastian Vettel,41.94,Azerbaijan 2021,https://tracinginsights.com/stats/drivers/sebastian-vettel
+165,Kimi Räikkönen,42.82,Abu Dhabi 2021,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+166,Lando Norris,45.5,Great Britain 2023,https://tracinginsights.com/stats/drivers/lando-norris
+167,Oliver Bearman,48.28,Saudi Arabia 2024,https://tracinginsights.com/stats/drivers/oliver-bearman
+168,George Russell,48.81,Sakhir 2020,https://tracinginsights.com/stats/drivers/george-russell
+169,Nico Hülkenberg,49.04,Great Britain 2025,https://tracinginsights.com/stats/drivers/nico-hulkenberg
+170,Charles Leclerc,50.23,Bahrain 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
+171,Lewis Hamilton,51.86,Barcelona-Catalunya 2026,https://tracinginsights.com/stats/drivers/lewis-hamilton
+172,Fernando Alonso,53.28,Bahrain 2023,https://tracinginsights.com/stats/drivers/fernando-alonso
+173,Sebastian Vettel,56.64,Abu Dhabi 2022,https://tracinginsights.com/stats/drivers/sebastian-vettel
+174,Max Verstappen,56.69,São Paulo 2025,https://tracinginsights.com/stats/drivers/max-verstappen

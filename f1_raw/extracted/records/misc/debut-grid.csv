@@ -369,6 +369,7 @@ rank,name,value,context,url
 351,Chico Serra,18,United States West 1981,https://tracinginsights.com/stats/drivers/chico-serra
 351,Thierry Boutsen,18,Belgium 1983,https://tracinginsights.com/stats/drivers/thierry-boutsen
 351,François Hesnault,18,Brazil 1984,https://tracinginsights.com/stats/drivers/francois-hesnault
+351,Oscar Larrauri,18,Monaco 1988,https://tracinginsights.com/stats/drivers/oscar-larrauri
 351,Pierre-Henri Raphanel,18,Monaco 1989,https://tracinginsights.com/stats/drivers/pierre-henri-raphanel
 351,Ukyo Katayama,18,South Africa 1992,https://tracinginsights.com/stats/drivers/ukyo-katayama
 351,Ricardo Rosset,18,Australia 1996,https://tracinginsights.com/stats/drivers/ricardo-rosset
@@ -382,201 +383,200 @@ rank,name,value,context,url
 351,Oscar Piastri,18,Bahrain 2023,https://tracinginsights.com/stats/drivers/oscar-piastri
 351,Franco Colapinto,18,Italy 2024,https://tracinginsights.com/stats/drivers/franco-colapinto
 351,Ryō Hirakawa,18,Mexico City 2026,https://tracinginsights.com/stats/drivers/ryo-hirakawa
-384,Joe Kelly,19,Great Britain 1950,https://tracinginsights.com/stats/drivers/joe-kelly
-384,Paul Russo,19,Indianapolis 1950,https://tracinginsights.com/stats/drivers/paul-russo
-384,Peter Whitehead,19,France 1950,https://tracinginsights.com/stats/drivers/peter-whitehead
-384,Chuck Stevenson,19,Indianapolis 1951,https://tracinginsights.com/stats/drivers/chuck-stevenson
-384,Piero Carini,19,France 1952,https://tracinginsights.com/stats/drivers/piero-carini
-384,Roy Salvadori,19,Great Britain 1952,https://tracinginsights.com/stats/drivers/roy-salvadori
-384,Adolf Brudes,19,Germany 1952,https://tracinginsights.com/stats/drivers/adolf-brudes
-384,Roberto Mieres,19,Netherlands 1953,https://tracinginsights.com/stats/drivers/roberto-mieres
-384,Bill Whitehouse,19,Great Britain 1954,https://tracinginsights.com/stats/drivers/bill-whitehouse
-384,Les Leston,19,Italy 1956,https://tracinginsights.com/stats/drivers/les-leston
-384,Jud Larson,19,Indianapolis 1958,https://tracinginsights.com/stats/drivers/jud-larson
-384,Maria Teresa de Filippis,19,Belgium 1958,https://tracinginsights.com/stats/drivers/maria-teresa-de-filippis
-384,Gino Munaron,19,Argentina 1960,https://tracinginsights.com/stats/drivers/gino-munaron
-384,John Campbell-Jones,19,Belgium 1962,https://tracinginsights.com/stats/drivers/john-campbell-jones
-384,Tony Settember,19,Great Britain 1962,https://tracinginsights.com/stats/drivers/tony-settember
-384,Ian Raby,19,Great Britain 1963,https://tracinginsights.com/stats/drivers/ian-raby
-384,Trevor Blokdyk,19,South Africa 1963,https://tracinginsights.com/stats/drivers/trevor-blokdyk
-384,Frank Gardner,19,Great Britain 1964,https://tracinginsights.com/stats/drivers/frank-gardner
-384,Chris Lawrence,19,Great Britain 1966,https://tracinginsights.com/stats/drivers/chris-lawrence
-384,Henri Pescarolo,19,Canada 1968,https://tracinginsights.com/stats/drivers/henri-pescarolo
-384,Bobby Unser,19,United States 1968,https://tracinginsights.com/stats/drivers/bobby-unser
-384,John Cordts,19,Canada 1969,https://tracinginsights.com/stats/drivers/john-cordts
-384,Tim Schenken,19,Austria 1970,https://tracinginsights.com/stats/drivers/tim-schenken
-384,Vittorio Brambilla,19,South Africa 1974,https://tracinginsights.com/stats/drivers/vittorio-brambilla
-384,Roelof Wunderink,19,Spain 1975,https://tracinginsights.com/stats/drivers/roelof-wunderink
-384,Patrick Nève,19,Belgium 1976,https://tracinginsights.com/stats/drivers/patrick-neve
-384,Hans Binder,19,Austria 1976,https://tracinginsights.com/stats/drivers/hans-binder
-384,René Arnoux,19,Belgium 1978,https://tracinginsights.com/stats/drivers/rene-arnoux
-384,Ricardo Zunino,19,Canada 1979,https://tracinginsights.com/stats/drivers/ricardo-zunino
-384,Mauro Baldi,19,Brazil 1982,https://tracinginsights.com/stats/drivers/mauro-baldi
-384,Roberto Guerrero,19,United States West 1982,https://tracinginsights.com/stats/drivers/roberto-guerrero
-384,Johnny Cecotto,19,Brazil 1983,https://tracinginsights.com/stats/drivers/johnny-cecotto
-384,Paolo Barilla,19,Japan 1989,https://tracinginsights.com/stats/drivers/paolo-barilla
-384,Olivier Panis,19,Brazil 1994,https://tracinginsights.com/stats/drivers/olivier-panis
-384,Jean-Christophe Boullion,19,Monaco 1995,https://tracinginsights.com/stats/drivers/jean-christophe-boullion
-384,Ricardo Zonta,19,Australia 1999,https://tracinginsights.com/stats/drivers/ricardo-zonta
-384,Fernando Alonso,19,Australia 2001,https://tracinginsights.com/stats/drivers/fernando-alonso
-384,Zsolt Baumgartner,19,Hungary 2003,https://tracinginsights.com/stats/drivers/zsolt-baumgartner
-384,Christian Klien,19,Australia 2004,https://tracinginsights.com/stats/drivers/christian-klien
-384,Kazuki Nakajima,19,Brazil 2007,https://tracinginsights.com/stats/drivers/kazuki-nakajima
-384,Jaime Alguersuari,19,Hungary 2009,https://tracinginsights.com/stats/drivers/jaime-alguersuari
-384,Jules Bianchi,19,Australia 2013,https://tracinginsights.com/stats/drivers/jules-bianchi
-384,Marcus Ericsson,19,Australia 2014,https://tracinginsights.com/stats/drivers/marcus-ericsson
-384,Roberto Merhi,19,Malaysia 2015,https://tracinginsights.com/stats/drivers/roberto-merhi
-384,Brendon Hartley,19,United States 2017,https://tracinginsights.com/stats/drivers/brendon-hartley
-384,Sergey Sirotkin,19,Australia 2018,https://tracinginsights.com/stats/drivers/sergey-sirotkin
-384,George Russell,19,Australia 2019,https://tracinginsights.com/stats/drivers/george-russell
-384,Nikita Mazepin,19,Bahrain 2021,https://tracinginsights.com/stats/drivers/nikita-mazepin
-384,Liam Lawson,19,Netherlands 2023,https://tracinginsights.com/stats/drivers/liam-lawson
-433,Joe Fry,20,Great Britain 1950,https://tracinginsights.com/stats/drivers/joe-fry
-433,Harry Schell,20,Monaco 1950,https://tracinginsights.com/stats/drivers/harry-schell
-433,Walt Brown,20,Indianapolis 1950,https://tracinginsights.com/stats/drivers/walt-brown
-433,George Abecassis,20,Switzerland 1951,https://tracinginsights.com/stats/drivers/george-abecassis
-433,Bill Vukovich,20,Indianapolis 1951,https://tracinginsights.com/stats/drivers/bill-vukovich
-433,Art Cross,20,Indianapolis 1952,https://tracinginsights.com/stats/drivers/art-cross
-433,Roger Laurent,20,Belgium 1952,https://tracinginsights.com/stats/drivers/roger-laurent
-433,Josef Peters,20,Germany 1952,https://tracinginsights.com/stats/drivers/josef-peters
-433,Ernie McCoy,20,Indianapolis 1953,https://tracinginsights.com/stats/drivers/ernie-mccoy
-433,Georges Berger,20,Belgium 1953,https://tracinginsights.com/stats/drivers/georges-berger
-433,Ian Stewart,20,Great Britain 1953,https://tracinginsights.com/stats/drivers/ian-stewart
-433,Rodney Nuckey,20,Germany 1953,https://tracinginsights.com/stats/drivers/rodney-nuckey
-433,Horace Gould,20,Great Britain 1954,https://tracinginsights.com/stats/drivers/horace-gould
-433,Bruce Halford,20,Great Britain 1956,https://tracinginsights.com/stats/drivers/bruce-halford
-433,Alan Stacey,20,Great Britain 1958,https://tracinginsights.com/stats/drivers/alan-stacey
-433,Giulio Cabianca,20,Italy 1958,https://tracinginsights.com/stats/drivers/giulio-cabianca
-433,Nasif Estéfano,20,Argentina 1960,https://tracinginsights.com/stats/drivers/nasif-estefano
-433,Pete Lovely,20,United States 1960,https://tracinginsights.com/stats/drivers/pete-lovely
-433,Nino Vaccarella,20,Italy 1961,https://tracinginsights.com/stats/drivers/nino-vaccarella
-433,Jay Chamberlain,20,Great Britain 1962,https://tracinginsights.com/stats/drivers/jay-chamberlain
-433,Heinz Schiller,20,Germany 1962,https://tracinginsights.com/stats/drivers/heinz-schiller
-433,John Taylor,20,Great Britain 1964,https://tracinginsights.com/stats/drivers/john-taylor
-433,Giacomo Russo,20,Italy 1965,https://tracinginsights.com/stats/drivers/giacomo-russo
-433,Silvio Moser,20,Great Britain 1967,https://tracinginsights.com/stats/drivers/silvio-moser
-433,Basil van Rooyen,20,South Africa 1968,https://tracinginsights.com/stats/drivers/basil-van-rooyen
-433,Bill Brack,20,Canada 1968,https://tracinginsights.com/stats/drivers/bill-brack
-433,Nanni Galli,20,Netherlands 1971,https://tracinginsights.com/stats/drivers/nanni-galli
-433,Mike Beuttler,20,Great Britain 1971,https://tracinginsights.com/stats/drivers/mike-beuttler
-433,Luiz Bueno,20,Brazil 1973,https://tracinginsights.com/stats/drivers/luiz-bueno
-433,Tom Pryce,20,Belgium 1974,https://tracinginsights.com/stats/drivers/tom-pryce
-433,Alan Jones,20,Spain 1975,https://tracinginsights.com/stats/drivers/alan-jones
-433,Michel Leclère,20,United States 1975,https://tracinginsights.com/stats/drivers/michel-leclere
-433,Ingo Hoffmann,20,Brazil 1976,https://tracinginsights.com/stats/drivers/ingo-hoffmann
-433,Bobby Rahal,20,United States 1978,https://tracinginsights.com/stats/drivers/bobby-rahal
-433,Manfred Winkelhock,20,South Africa 1982,https://tracinginsights.com/stats/drivers/manfred-winkelhock
-433,Gerhard Berger,20,Austria 1984,https://tracinginsights.com/stats/drivers/gerhard-berger
-433,Luis Pérez-Sala,20,Brazil 1988,https://tracinginsights.com/stats/drivers/luis-perez-sala
-433,Aguri Suzuki,20,Japan 1988,https://tracinginsights.com/stats/drivers/aguri-suzuki
-433,Alex Zanardi,20,Spain 1991,https://tracinginsights.com/stats/drivers/alex-zanardi
-433,Christian Fittipaldi,20,South Africa 1992,https://tracinginsights.com/stats/drivers/christian-fittipaldi
-433,Franck Lagorce,20,Japan 1994,https://tracinginsights.com/stats/drivers/franck-lagorce
-433,Norberto Fontana,20,France 1997,https://tracinginsights.com/stats/drivers/norberto-fontana
-433,Tomáš Enge,20,Italy 2001,https://tracinginsights.com/stats/drivers/tomas-enge
-433,Anthony Davidson,20,Hungary 2002,https://tracinginsights.com/stats/drivers/anthony-davidson
-433,Justin Wilson,20,Australia 2003,https://tracinginsights.com/stats/drivers/justin-wilson
-433,Nicolas Kiesa,20,Germany 2003,https://tracinginsights.com/stats/drivers/nicolas-kiesa
-433,Gianmaria Bruni,20,Australia 2004,https://tracinginsights.com/stats/drivers/gianmaria-bruni
-433,Adrian Sutil,20,Australia 2007,https://tracinginsights.com/stats/drivers/adrian-sutil
-433,Nelson Piquet Jr.,20,Australia 2008,https://tracinginsights.com/stats/drivers/nelson-piquet-jr
-433,Max Chilton,20,Australia 2013,https://tracinginsights.com/stats/drivers/max-chilton
-433,Alexander Rossi,20,Singapore 2015,https://tracinginsights.com/stats/drivers/alexander-rossi
-433,Lance Stroll,20,Australia 2017,https://tracinginsights.com/stats/drivers/lance-stroll
-433,Nicholas Latifi,20,Austria 2020,https://tracinginsights.com/stats/drivers/nicholas-latifi
-433,Pietro Fittipaldi,20,Sakhir 2020,https://tracinginsights.com/stats/drivers/pietro-fittipaldi
-487,Johnny Claes,21,Great Britain 1950,https://tracinginsights.com/stats/drivers/johnny-claes
-487,Henry Banks,21,Indianapolis 1950,https://tracinginsights.com/stats/drivers/henry-banks
-487,André Simon,21,France 1951,https://tracinginsights.com/stats/drivers/andre-simon
-487,Max de Terra,21,Switzerland 1952,https://tracinginsights.com/stats/drivers/max-de-terra
-487,Jimmy Bryan,21,Indianapolis 1952,https://tracinginsights.com/stats/drivers/jimmy-bryan
-487,Arthur Legat,21,Belgium 1952,https://tracinginsights.com/stats/drivers/arthur-legat
-487,Bill Aston,21,Germany 1952,https://tracinginsights.com/stats/drivers/bill-aston
-487,Jimmy Daywalt,21,Indianapolis 1953,https://tracinginsights.com/stats/drivers/jimmy-daywalt
-487,Theo Fitzau,21,Germany 1953,https://tracinginsights.com/stats/drivers/theo-fitzau
-487,John Riseley-Prichard,21,Great Britain 1954,https://tracinginsights.com/stats/drivers/john-riseley-prichard
-487,Alberto Uria,21,Argentina 1955,https://tracinginsights.com/stats/drivers/alberto-uria
-487,André Milhoux,21,Germany 1956,https://tracinginsights.com/stats/drivers/andre-milhoux
-487,Chuck Arnold,21,Indianapolis 1959,https://tracinginsights.com/stats/drivers/chuck-arnold
-487,Henry Taylor,21,Great Britain 1959,https://tracinginsights.com/stats/drivers/henry-taylor
-487,Ettore Chimeri,21,Argentina 1960,https://tracinginsights.com/stats/drivers/ettore-chimeri
-487,Bernard Collomb,21,France 1961,https://tracinginsights.com/stats/drivers/bernard-collomb
-487,Peter Broeker,21,United States 1963,https://tracinginsights.com/stats/drivers/peter-broeker
-487,John Rhodes,21,Great Britain 1965,https://tracinginsights.com/stats/drivers/john-rhodes
-487,Brian Redman,21,South Africa 1968,https://tracinginsights.com/stats/drivers/brian-redman
-487,Emerson Fittipaldi,21,Great Britain 1970,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-487,Gijs van Lennep,21,Netherlands 1971,https://tracinginsights.com/stats/drivers/gijs-van-lennep
-487,Niki Lauda,21,Austria 1971,https://tracinginsights.com/stats/drivers/niki-lauda
-487,George Follmer,21,South Africa 1973,https://tracinginsights.com/stats/drivers/george-follmer
-487,Jacques Laffite,21,Germany 1974,https://tracinginsights.com/stats/drivers/jacques-laffite
-487,Torsten Palm,21,Sweden 1975,https://tracinginsights.com/stats/drivers/torsten-palm
-487,Jean-Pierre Jabouille,21,France 1975,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-487,Brian Henton,21,Great Britain 1975,https://tracinginsights.com/stats/drivers/brian-henton
-487,Boy Hayje,21,Netherlands 1976,https://tracinginsights.com/stats/drivers/boy-hayje
-487,Kazuyoshi Hoshino,21,Japan 1976,https://tracinginsights.com/stats/drivers/kazuyoshi-hoshino
-487,Nelson Piquet,21,Germany 1978,https://tracinginsights.com/stats/drivers/nelson-piquet
-487,Jan Lammers,21,Argentina 1979,https://tracinginsights.com/stats/drivers/jan-lammers
-487,Marc Surer,21,United States 1979,https://tracinginsights.com/stats/drivers/marc-surer
-487,Siegfried Stohr,21,Brazil 1981,https://tracinginsights.com/stats/drivers/siegfried-stohr
-487,Raul Boesel,21,South Africa 1982,https://tracinginsights.com/stats/drivers/raul-boesel
-487,Danny Sullivan,21,Brazil 1983,https://tracinginsights.com/stats/drivers/danny-sullivan
-487,Julian Bailey,21,San Marino 1988,https://tracinginsights.com/stats/drivers/julian-bailey
-487,Eric van de Poele,21,San Marino 1991,https://tracinginsights.com/stats/drivers/eric-van-de-poele
-487,Emanuele Naspetti,21,Belgium 1992,https://tracinginsights.com/stats/drivers/emanuele-naspetti
-487,Tarso Marques,21,Brazil 1996,https://tracinginsights.com/stats/drivers/tarso-marques
-487,Jenson Button,21,Australia 2000,https://tracinginsights.com/stats/drivers/jenson-button
-487,Yuji Ide,21,Bahrain 2006,https://tracinginsights.com/stats/drivers/yuji-ide
-487,Franck Montagny,21,Europe 2006,https://tracinginsights.com/stats/drivers/franck-montagny
-487,Charles Pic,21,Australia 2012,https://tracinginsights.com/stats/drivers/charles-pic
-487,Giedo van der Garde,21,Australia 2013,https://tracinginsights.com/stats/drivers/giedo-van-der-garde
-487,André Lotterer,21,Belgium 2014,https://tracinginsights.com/stats/drivers/andre-lotterer
-487,Pascal Wehrlein,21,Australia 2016,https://tracinginsights.com/stats/drivers/pascal-wehrlein
-533,Bill Schindler,22,Indianapolis 1950,https://tracinginsights.com/stats/drivers/bill-schindler
-533,Gene Force,22,Indianapolis 1951,https://tracinginsights.com/stats/drivers/gene-force
-533,Jacques Swaters,22,Germany 1951,https://tracinginsights.com/stats/drivers/jacques-swaters
-533,Robert O'Brien,22,Belgium 1952,https://tracinginsights.com/stats/drivers/robert-obrien
-533,Helmut Niedermayr,22,Germany 1952,https://tracinginsights.com/stats/drivers/helmut-niedermayr
-533,Marshall Teague,22,Indianapolis 1953,https://tracinginsights.com/stats/drivers/marshall-teague
-533,Leslie Marr,22,Great Britain 1954,https://tracinginsights.com/stats/drivers/leslie-marr
-533,Al Keller,22,Indianapolis 1955,https://tracinginsights.com/stats/drivers/al-keller
-533,Jean Lucas,22,Italy 1955,https://tracinginsights.com/stats/drivers/jean-lucas
-533,David Piper,22,Great Britain 1959,https://tracinginsights.com/stats/drivers/david-piper
-533,Antonio Creus,22,Argentina 1960,https://tracinginsights.com/stats/drivers/antonio-creus
-533,Keith Greene,22,Great Britain 1960,https://tracinginsights.com/stats/drivers/keith-greene
-533,Bob Drake,22,United States 1960,https://tracinginsights.com/stats/drivers/bob-drake
-533,Ronnie Bucknum,22,Germany 1964,https://tracinginsights.com/stats/drivers/ronnie-bucknum
-533,Giorgio Bassi,22,Italy 1965,https://tracinginsights.com/stats/drivers/giorgio-bassi
-533,Gus Hutchison,22,United States 1970,https://tracinginsights.com/stats/drivers/gus-hutchison
-533,David Walker,22,Netherlands 1971,https://tracinginsights.com/stats/drivers/david-walker
-533,Max Jean,22,France 1971,https://tracinginsights.com/stats/drivers/max-jean
-533,Eddie Keizan,22,South Africa 1973,https://tracinginsights.com/stats/drivers/eddie-keizan
-533,Roger Williamson,22,Great Britain 1973,https://tracinginsights.com/stats/drivers/roger-williamson
-533,Richard Robarts,22,Argentina 1974,https://tracinginsights.com/stats/drivers/richard-robarts
-533,Ian Scheckter,22,South Africa 1974,https://tracinginsights.com/stats/drivers/ian-scheckter
-533,Helmuth Koinigg,22,Canada 1974,https://tracinginsights.com/stats/drivers/helmuth-koinigg
-533,Mike Wilds,22,United States 1974,https://tracinginsights.com/stats/drivers/mike-wilds
-533,Damien Magee,22,Sweden 1975,https://tracinginsights.com/stats/drivers/damien-magee
-533,Renzo Zorzi,22,Italy 1975,https://tracinginsights.com/stats/drivers/renzo-zorzi
-533,Alex Ribeiro,22,United States 1976,https://tracinginsights.com/stats/drivers/alex-ribeiro
-533,Kunimitsu Takahashi,22,Japan 1977,https://tracinginsights.com/stats/drivers/kunimitsu-takahashi
-533,Lamberto Leoni,22,Argentina 1978,https://tracinginsights.com/stats/drivers/lamberto-leoni
-533,Miguel Ángel Guerra,22,San Marino 1981,https://tracinginsights.com/stats/drivers/miguel-angel-guerra
-533,Derek Warwick,22,Caesars Palace 1981,https://tracinginsights.com/stats/drivers/derek-warwick
-533,Huub Rothengatter,22,Canada 1984,https://tracinginsights.com/stats/drivers/huub-rothengatter
-533,Christian Danner,22,Belgium 1985,https://tracinginsights.com/stats/drivers/christian-danner
-533,Pascal Fabre,22,Brazil 1987,https://tracinginsights.com/stats/drivers/pascal-fabre
-533,Jean-Louis Schlesser,22,Italy 1988,https://tracinginsights.com/stats/drivers/jean-louis-schlesser
-533,Olivier Grouillard,22,Brazil 1989,https://tracinginsights.com/stats/drivers/olivier-grouillard
-533,Karl Wendlinger,22,Japan 1991,https://tracinginsights.com/stats/drivers/karl-wendlinger
-533,Andrea Montermini,22,Brazil 1995,https://tracinginsights.com/stats/drivers/andrea-montermini
-533,Marc Gené,22,Australia 1999,https://tracinginsights.com/stats/drivers/marc-gene
-533,Gastón Mazzacane,22,Australia 2000,https://tracinginsights.com/stats/drivers/gaston-mazzacane
-533,Alex Yoong,22,Italy 2001,https://tracinginsights.com/stats/drivers/alex-yoong
-533,Takuma Sato,22,Australia 2002,https://tracinginsights.com/stats/drivers/takuma-sato
-533,Markus Winkelhock,22,Europe 2007,https://tracinginsights.com/stats/drivers/markus-winkelhock
-533,Lucas di Grassi,22,Bahrain 2010,https://tracinginsights.com/stats/drivers/lucas-di-grassi
-533,Jérôme d'Ambrosio,22,Australia 2011,https://tracinginsights.com/stats/drivers/jerome-dambrosio
-533,Rio Haryanto,22,Australia 2016,https://tracinginsights.com/stats/drivers/rio-haryanto
+385,Joe Kelly,19,Great Britain 1950,https://tracinginsights.com/stats/drivers/joe-kelly
+385,Paul Russo,19,Indianapolis 1950,https://tracinginsights.com/stats/drivers/paul-russo
+385,Peter Whitehead,19,France 1950,https://tracinginsights.com/stats/drivers/peter-whitehead
+385,Chuck Stevenson,19,Indianapolis 1951,https://tracinginsights.com/stats/drivers/chuck-stevenson
+385,Piero Carini,19,France 1952,https://tracinginsights.com/stats/drivers/piero-carini
+385,Roy Salvadori,19,Great Britain 1952,https://tracinginsights.com/stats/drivers/roy-salvadori
+385,Adolf Brudes,19,Germany 1952,https://tracinginsights.com/stats/drivers/adolf-brudes
+385,Roberto Mieres,19,Netherlands 1953,https://tracinginsights.com/stats/drivers/roberto-mieres
+385,Bill Whitehouse,19,Great Britain 1954,https://tracinginsights.com/stats/drivers/bill-whitehouse
+385,Les Leston,19,Italy 1956,https://tracinginsights.com/stats/drivers/les-leston
+385,Jud Larson,19,Indianapolis 1958,https://tracinginsights.com/stats/drivers/jud-larson
+385,Maria Teresa de Filippis,19,Belgium 1958,https://tracinginsights.com/stats/drivers/maria-teresa-de-filippis
+385,Gino Munaron,19,Argentina 1960,https://tracinginsights.com/stats/drivers/gino-munaron
+385,John Campbell-Jones,19,Belgium 1962,https://tracinginsights.com/stats/drivers/john-campbell-jones
+385,Tony Settember,19,Great Britain 1962,https://tracinginsights.com/stats/drivers/tony-settember
+385,Ian Raby,19,Great Britain 1963,https://tracinginsights.com/stats/drivers/ian-raby
+385,Trevor Blokdyk,19,South Africa 1963,https://tracinginsights.com/stats/drivers/trevor-blokdyk
+385,Frank Gardner,19,Great Britain 1964,https://tracinginsights.com/stats/drivers/frank-gardner
+385,Chris Lawrence,19,Great Britain 1966,https://tracinginsights.com/stats/drivers/chris-lawrence
+385,Henri Pescarolo,19,Canada 1968,https://tracinginsights.com/stats/drivers/henri-pescarolo
+385,Bobby Unser,19,United States 1968,https://tracinginsights.com/stats/drivers/bobby-unser
+385,John Cordts,19,Canada 1969,https://tracinginsights.com/stats/drivers/john-cordts
+385,Tim Schenken,19,Austria 1970,https://tracinginsights.com/stats/drivers/tim-schenken
+385,Vittorio Brambilla,19,South Africa 1974,https://tracinginsights.com/stats/drivers/vittorio-brambilla
+385,Roelof Wunderink,19,Spain 1975,https://tracinginsights.com/stats/drivers/roelof-wunderink
+385,Patrick Nève,19,Belgium 1976,https://tracinginsights.com/stats/drivers/patrick-neve
+385,Hans Binder,19,Austria 1976,https://tracinginsights.com/stats/drivers/hans-binder
+385,René Arnoux,19,Belgium 1978,https://tracinginsights.com/stats/drivers/rene-arnoux
+385,Ricardo Zunino,19,Canada 1979,https://tracinginsights.com/stats/drivers/ricardo-zunino
+385,Mauro Baldi,19,Brazil 1982,https://tracinginsights.com/stats/drivers/mauro-baldi
+385,Roberto Guerrero,19,United States West 1982,https://tracinginsights.com/stats/drivers/roberto-guerrero
+385,Johnny Cecotto,19,Brazil 1983,https://tracinginsights.com/stats/drivers/johnny-cecotto
+385,Paolo Barilla,19,Japan 1989,https://tracinginsights.com/stats/drivers/paolo-barilla
+385,Olivier Panis,19,Brazil 1994,https://tracinginsights.com/stats/drivers/olivier-panis
+385,Jean-Christophe Boullion,19,Monaco 1995,https://tracinginsights.com/stats/drivers/jean-christophe-boullion
+385,Ricardo Zonta,19,Australia 1999,https://tracinginsights.com/stats/drivers/ricardo-zonta
+385,Fernando Alonso,19,Australia 2001,https://tracinginsights.com/stats/drivers/fernando-alonso
+385,Zsolt Baumgartner,19,Hungary 2003,https://tracinginsights.com/stats/drivers/zsolt-baumgartner
+385,Christian Klien,19,Australia 2004,https://tracinginsights.com/stats/drivers/christian-klien
+385,Kazuki Nakajima,19,Brazil 2007,https://tracinginsights.com/stats/drivers/kazuki-nakajima
+385,Jaime Alguersuari,19,Hungary 2009,https://tracinginsights.com/stats/drivers/jaime-alguersuari
+385,Jules Bianchi,19,Australia 2013,https://tracinginsights.com/stats/drivers/jules-bianchi
+385,Marcus Ericsson,19,Australia 2014,https://tracinginsights.com/stats/drivers/marcus-ericsson
+385,Roberto Merhi,19,Malaysia 2015,https://tracinginsights.com/stats/drivers/roberto-merhi
+385,Brendon Hartley,19,United States 2017,https://tracinginsights.com/stats/drivers/brendon-hartley
+385,Sergey Sirotkin,19,Australia 2018,https://tracinginsights.com/stats/drivers/sergey-sirotkin
+385,George Russell,19,Australia 2019,https://tracinginsights.com/stats/drivers/george-russell
+385,Nikita Mazepin,19,Bahrain 2021,https://tracinginsights.com/stats/drivers/nikita-mazepin
+385,Liam Lawson,19,Netherlands 2023,https://tracinginsights.com/stats/drivers/liam-lawson
+434,Joe Fry,20,Great Britain 1950,https://tracinginsights.com/stats/drivers/joe-fry
+434,Harry Schell,20,Monaco 1950,https://tracinginsights.com/stats/drivers/harry-schell
+434,Walt Brown,20,Indianapolis 1950,https://tracinginsights.com/stats/drivers/walt-brown
+434,George Abecassis,20,Switzerland 1951,https://tracinginsights.com/stats/drivers/george-abecassis
+434,Bill Vukovich,20,Indianapolis 1951,https://tracinginsights.com/stats/drivers/bill-vukovich
+434,Art Cross,20,Indianapolis 1952,https://tracinginsights.com/stats/drivers/art-cross
+434,Roger Laurent,20,Belgium 1952,https://tracinginsights.com/stats/drivers/roger-laurent
+434,Josef Peters,20,Germany 1952,https://tracinginsights.com/stats/drivers/josef-peters
+434,Ernie McCoy,20,Indianapolis 1953,https://tracinginsights.com/stats/drivers/ernie-mccoy
+434,Georges Berger,20,Belgium 1953,https://tracinginsights.com/stats/drivers/georges-berger
+434,Ian Stewart,20,Great Britain 1953,https://tracinginsights.com/stats/drivers/ian-stewart
+434,Rodney Nuckey,20,Germany 1953,https://tracinginsights.com/stats/drivers/rodney-nuckey
+434,Horace Gould,20,Great Britain 1954,https://tracinginsights.com/stats/drivers/horace-gould
+434,Bruce Halford,20,Great Britain 1956,https://tracinginsights.com/stats/drivers/bruce-halford
+434,Alan Stacey,20,Great Britain 1958,https://tracinginsights.com/stats/drivers/alan-stacey
+434,Giulio Cabianca,20,Italy 1958,https://tracinginsights.com/stats/drivers/giulio-cabianca
+434,Nasif Estéfano,20,Argentina 1960,https://tracinginsights.com/stats/drivers/nasif-estefano
+434,Pete Lovely,20,United States 1960,https://tracinginsights.com/stats/drivers/pete-lovely
+434,Nino Vaccarella,20,Italy 1961,https://tracinginsights.com/stats/drivers/nino-vaccarella
+434,Jay Chamberlain,20,Great Britain 1962,https://tracinginsights.com/stats/drivers/jay-chamberlain
+434,Heinz Schiller,20,Germany 1962,https://tracinginsights.com/stats/drivers/heinz-schiller
+434,John Taylor,20,Great Britain 1964,https://tracinginsights.com/stats/drivers/john-taylor
+434,Giacomo Russo,20,Italy 1965,https://tracinginsights.com/stats/drivers/giacomo-russo
+434,Silvio Moser,20,Great Britain 1967,https://tracinginsights.com/stats/drivers/silvio-moser
+434,Basil van Rooyen,20,South Africa 1968,https://tracinginsights.com/stats/drivers/basil-van-rooyen
+434,Bill Brack,20,Canada 1968,https://tracinginsights.com/stats/drivers/bill-brack
+434,Nanni Galli,20,Netherlands 1971,https://tracinginsights.com/stats/drivers/nanni-galli
+434,Mike Beuttler,20,Great Britain 1971,https://tracinginsights.com/stats/drivers/mike-beuttler
+434,Luiz Bueno,20,Brazil 1973,https://tracinginsights.com/stats/drivers/luiz-bueno
+434,Tom Pryce,20,Belgium 1974,https://tracinginsights.com/stats/drivers/tom-pryce
+434,Alan Jones,20,Spain 1975,https://tracinginsights.com/stats/drivers/alan-jones
+434,Michel Leclère,20,United States 1975,https://tracinginsights.com/stats/drivers/michel-leclere
+434,Ingo Hoffmann,20,Brazil 1976,https://tracinginsights.com/stats/drivers/ingo-hoffmann
+434,Bobby Rahal,20,United States 1978,https://tracinginsights.com/stats/drivers/bobby-rahal
+434,Manfred Winkelhock,20,South Africa 1982,https://tracinginsights.com/stats/drivers/manfred-winkelhock
+434,Gerhard Berger,20,Austria 1984,https://tracinginsights.com/stats/drivers/gerhard-berger
+434,Luis Pérez-Sala,20,Brazil 1988,https://tracinginsights.com/stats/drivers/luis-perez-sala
+434,Aguri Suzuki,20,Japan 1988,https://tracinginsights.com/stats/drivers/aguri-suzuki
+434,Alex Zanardi,20,Spain 1991,https://tracinginsights.com/stats/drivers/alex-zanardi
+434,Christian Fittipaldi,20,South Africa 1992,https://tracinginsights.com/stats/drivers/christian-fittipaldi
+434,Franck Lagorce,20,Japan 1994,https://tracinginsights.com/stats/drivers/franck-lagorce
+434,Norberto Fontana,20,France 1997,https://tracinginsights.com/stats/drivers/norberto-fontana
+434,Tomáš Enge,20,Italy 2001,https://tracinginsights.com/stats/drivers/tomas-enge
+434,Anthony Davidson,20,Hungary 2002,https://tracinginsights.com/stats/drivers/anthony-davidson
+434,Justin Wilson,20,Australia 2003,https://tracinginsights.com/stats/drivers/justin-wilson
+434,Nicolas Kiesa,20,Germany 2003,https://tracinginsights.com/stats/drivers/nicolas-kiesa
+434,Gianmaria Bruni,20,Australia 2004,https://tracinginsights.com/stats/drivers/gianmaria-bruni
+434,Adrian Sutil,20,Australia 2007,https://tracinginsights.com/stats/drivers/adrian-sutil
+434,Nelson Piquet Jr.,20,Australia 2008,https://tracinginsights.com/stats/drivers/nelson-piquet-jr
+434,Max Chilton,20,Australia 2013,https://tracinginsights.com/stats/drivers/max-chilton
+434,Alexander Rossi,20,Singapore 2015,https://tracinginsights.com/stats/drivers/alexander-rossi
+434,Lance Stroll,20,Australia 2017,https://tracinginsights.com/stats/drivers/lance-stroll
+434,Nicholas Latifi,20,Austria 2020,https://tracinginsights.com/stats/drivers/nicholas-latifi
+434,Pietro Fittipaldi,20,Sakhir 2020,https://tracinginsights.com/stats/drivers/pietro-fittipaldi
+488,Johnny Claes,21,Great Britain 1950,https://tracinginsights.com/stats/drivers/johnny-claes
+488,Henry Banks,21,Indianapolis 1950,https://tracinginsights.com/stats/drivers/henry-banks
+488,André Simon,21,France 1951,https://tracinginsights.com/stats/drivers/andre-simon
+488,Max de Terra,21,Switzerland 1952,https://tracinginsights.com/stats/drivers/max-de-terra
+488,Jimmy Bryan,21,Indianapolis 1952,https://tracinginsights.com/stats/drivers/jimmy-bryan
+488,Arthur Legat,21,Belgium 1952,https://tracinginsights.com/stats/drivers/arthur-legat
+488,Bill Aston,21,Germany 1952,https://tracinginsights.com/stats/drivers/bill-aston
+488,Jimmy Daywalt,21,Indianapolis 1953,https://tracinginsights.com/stats/drivers/jimmy-daywalt
+488,Theo Fitzau,21,Germany 1953,https://tracinginsights.com/stats/drivers/theo-fitzau
+488,John Riseley-Prichard,21,Great Britain 1954,https://tracinginsights.com/stats/drivers/john-riseley-prichard
+488,Alberto Uria,21,Argentina 1955,https://tracinginsights.com/stats/drivers/alberto-uria
+488,André Milhoux,21,Germany 1956,https://tracinginsights.com/stats/drivers/andre-milhoux
+488,Chuck Arnold,21,Indianapolis 1959,https://tracinginsights.com/stats/drivers/chuck-arnold
+488,Henry Taylor,21,Great Britain 1959,https://tracinginsights.com/stats/drivers/henry-taylor
+488,Ettore Chimeri,21,Argentina 1960,https://tracinginsights.com/stats/drivers/ettore-chimeri
+488,Bernard Collomb,21,France 1961,https://tracinginsights.com/stats/drivers/bernard-collomb
+488,Peter Broeker,21,United States 1963,https://tracinginsights.com/stats/drivers/peter-broeker
+488,John Rhodes,21,Great Britain 1965,https://tracinginsights.com/stats/drivers/john-rhodes
+488,Brian Redman,21,South Africa 1968,https://tracinginsights.com/stats/drivers/brian-redman
+488,Emerson Fittipaldi,21,Great Britain 1970,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+488,Gijs van Lennep,21,Netherlands 1971,https://tracinginsights.com/stats/drivers/gijs-van-lennep
+488,Niki Lauda,21,Austria 1971,https://tracinginsights.com/stats/drivers/niki-lauda
+488,George Follmer,21,South Africa 1973,https://tracinginsights.com/stats/drivers/george-follmer
+488,Jacques Laffite,21,Germany 1974,https://tracinginsights.com/stats/drivers/jacques-laffite
+488,Torsten Palm,21,Sweden 1975,https://tracinginsights.com/stats/drivers/torsten-palm
+488,Jean-Pierre Jabouille,21,France 1975,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+488,Brian Henton,21,Great Britain 1975,https://tracinginsights.com/stats/drivers/brian-henton
+488,Boy Hayje,21,Netherlands 1976,https://tracinginsights.com/stats/drivers/boy-hayje
+488,Kazuyoshi Hoshino,21,Japan 1976,https://tracinginsights.com/stats/drivers/kazuyoshi-hoshino
+488,Nelson Piquet,21,Germany 1978,https://tracinginsights.com/stats/drivers/nelson-piquet
+488,Jan Lammers,21,Argentina 1979,https://tracinginsights.com/stats/drivers/jan-lammers
+488,Marc Surer,21,United States 1979,https://tracinginsights.com/stats/drivers/marc-surer
+488,Siegfried Stohr,21,Brazil 1981,https://tracinginsights.com/stats/drivers/siegfried-stohr
+488,Raul Boesel,21,South Africa 1982,https://tracinginsights.com/stats/drivers/raul-boesel
+488,Danny Sullivan,21,Brazil 1983,https://tracinginsights.com/stats/drivers/danny-sullivan
+488,Julian Bailey,21,San Marino 1988,https://tracinginsights.com/stats/drivers/julian-bailey
+488,Eric van de Poele,21,San Marino 1991,https://tracinginsights.com/stats/drivers/eric-van-de-poele
+488,Emanuele Naspetti,21,Belgium 1992,https://tracinginsights.com/stats/drivers/emanuele-naspetti
+488,Tarso Marques,21,Brazil 1996,https://tracinginsights.com/stats/drivers/tarso-marques
+488,Jenson Button,21,Australia 2000,https://tracinginsights.com/stats/drivers/jenson-button
+488,Yuji Ide,21,Bahrain 2006,https://tracinginsights.com/stats/drivers/yuji-ide
+488,Franck Montagny,21,Europe 2006,https://tracinginsights.com/stats/drivers/franck-montagny
+488,Charles Pic,21,Australia 2012,https://tracinginsights.com/stats/drivers/charles-pic
+488,Giedo van der Garde,21,Australia 2013,https://tracinginsights.com/stats/drivers/giedo-van-der-garde
+488,André Lotterer,21,Belgium 2014,https://tracinginsights.com/stats/drivers/andre-lotterer
+488,Pascal Wehrlein,21,Australia 2016,https://tracinginsights.com/stats/drivers/pascal-wehrlein
+534,Bill Schindler,22,Indianapolis 1950,https://tracinginsights.com/stats/drivers/bill-schindler
+534,Gene Force,22,Indianapolis 1951,https://tracinginsights.com/stats/drivers/gene-force
+534,Jacques Swaters,22,Germany 1951,https://tracinginsights.com/stats/drivers/jacques-swaters
+534,Robert O'Brien,22,Belgium 1952,https://tracinginsights.com/stats/drivers/robert-obrien
+534,Helmut Niedermayr,22,Germany 1952,https://tracinginsights.com/stats/drivers/helmut-niedermayr
+534,Marshall Teague,22,Indianapolis 1953,https://tracinginsights.com/stats/drivers/marshall-teague
+534,Leslie Marr,22,Great Britain 1954,https://tracinginsights.com/stats/drivers/leslie-marr
+534,Al Keller,22,Indianapolis 1955,https://tracinginsights.com/stats/drivers/al-keller
+534,Jean Lucas,22,Italy 1955,https://tracinginsights.com/stats/drivers/jean-lucas
+534,David Piper,22,Great Britain 1959,https://tracinginsights.com/stats/drivers/david-piper
+534,Antonio Creus,22,Argentina 1960,https://tracinginsights.com/stats/drivers/antonio-creus
+534,Keith Greene,22,Great Britain 1960,https://tracinginsights.com/stats/drivers/keith-greene
+534,Bob Drake,22,United States 1960,https://tracinginsights.com/stats/drivers/bob-drake
+534,Ronnie Bucknum,22,Germany 1964,https://tracinginsights.com/stats/drivers/ronnie-bucknum
+534,Giorgio Bassi,22,Italy 1965,https://tracinginsights.com/stats/drivers/giorgio-bassi
+534,Gus Hutchison,22,United States 1970,https://tracinginsights.com/stats/drivers/gus-hutchison
+534,David Walker,22,Netherlands 1971,https://tracinginsights.com/stats/drivers/david-walker
+534,Max Jean,22,France 1971,https://tracinginsights.com/stats/drivers/max-jean
+534,Eddie Keizan,22,South Africa 1973,https://tracinginsights.com/stats/drivers/eddie-keizan
+534,Roger Williamson,22,Great Britain 1973,https://tracinginsights.com/stats/drivers/roger-williamson
+534,Richard Robarts,22,Argentina 1974,https://tracinginsights.com/stats/drivers/richard-robarts
+534,Ian Scheckter,22,South Africa 1974,https://tracinginsights.com/stats/drivers/ian-scheckter
+534,Helmuth Koinigg,22,Canada 1974,https://tracinginsights.com/stats/drivers/helmuth-koinigg
+534,Mike Wilds,22,United States 1974,https://tracinginsights.com/stats/drivers/mike-wilds
+534,Damien Magee,22,Sweden 1975,https://tracinginsights.com/stats/drivers/damien-magee
+534,Renzo Zorzi,22,Italy 1975,https://tracinginsights.com/stats/drivers/renzo-zorzi
+534,Alex Ribeiro,22,United States 1976,https://tracinginsights.com/stats/drivers/alex-ribeiro
+534,Kunimitsu Takahashi,22,Japan 1977,https://tracinginsights.com/stats/drivers/kunimitsu-takahashi
+534,Lamberto Leoni,22,Argentina 1978,https://tracinginsights.com/stats/drivers/lamberto-leoni
+534,Miguel Ángel Guerra,22,San Marino 1981,https://tracinginsights.com/stats/drivers/miguel-angel-guerra
+534,Derek Warwick,22,Caesars Palace 1981,https://tracinginsights.com/stats/drivers/derek-warwick
+534,Huub Rothengatter,22,Canada 1984,https://tracinginsights.com/stats/drivers/huub-rothengatter
+534,Christian Danner,22,Belgium 1985,https://tracinginsights.com/stats/drivers/christian-danner
+534,Pascal Fabre,22,Brazil 1987,https://tracinginsights.com/stats/drivers/pascal-fabre
+534,Jean-Louis Schlesser,22,Italy 1988,https://tracinginsights.com/stats/drivers/jean-louis-schlesser
+534,Olivier Grouillard,22,Brazil 1989,https://tracinginsights.com/stats/drivers/olivier-grouillard
+534,Karl Wendlinger,22,Japan 1991,https://tracinginsights.com/stats/drivers/karl-wendlinger
+534,Andrea Montermini,22,Brazil 1995,https://tracinginsights.com/stats/drivers/andrea-montermini
+534,Marc Gené,22,Australia 1999,https://tracinginsights.com/stats/drivers/marc-gene
+534,Gastón Mazzacane,22,Australia 2000,https://tracinginsights.com/stats/drivers/gaston-mazzacane
+534,Alex Yoong,22,Italy 2001,https://tracinginsights.com/stats/drivers/alex-yoong
+534,Takuma Sato,22,Australia 2002,https://tracinginsights.com/stats/drivers/takuma-sato
+534,Lucas di Grassi,22,Bahrain 2010,https://tracinginsights.com/stats/drivers/lucas-di-grassi
+534,Jérôme d'Ambrosio,22,Australia 2011,https://tracinginsights.com/stats/drivers/jerome-dambrosio
+534,Rio Haryanto,22,Australia 2016,https://tracinginsights.com/stats/drivers/rio-haryanto
 579,Lee Wallard,23,Indianapolis 1950,https://tracinginsights.com/stats/drivers/lee-wallard
 579,Jimmy Reece,23,Indianapolis 1952,https://tracinginsights.com/stats/drivers/jimmy-reece
 579,Rudolf Krause,23,Germany 1952,https://tracinginsights.com/stats/drivers/rudolf-krause
@@ -699,7 +699,6 @@ rank,name,value,context,url
 680,Franco Forini,26,Italy 1987,https://tracinginsights.com/stats/drivers/franco-forini
 680,Nicola Larini,26,Spain 1987,https://tracinginsights.com/stats/drivers/nicola-larini
 680,Roberto Moreno,26,Japan 1987,https://tracinginsights.com/stats/drivers/roberto-moreno
-680,Oscar Larrauri,26,Brazil 1988,https://tracinginsights.com/stats/drivers/oscar-larrauri
 680,Damon Hill,26,Great Britain 1992,https://tracinginsights.com/stats/drivers/damon-hill
 680,Luca Badoer,26,South Africa 1993,https://tracinginsights.com/stats/drivers/luca-badoer
 680,Pedro Lamy,26,Italy 1993,https://tracinginsights.com/stats/drivers/pedro-lamy
@@ -707,53 +706,53 @@ rank,name,value,context,url
 680,Philippe Adams,26,Belgium 1994,https://tracinginsights.com/stats/drivers/philippe-adams
 680,Domenico Schiattarella,26,Europe 1994,https://tracinginsights.com/stats/drivers/domenico-schiattarella
 680,Taki Inoue,26,Japan 1994,https://tracinginsights.com/stats/drivers/taki-inoue
-709,Jimmy Davies,27,Indianapolis 1950,https://tracinginsights.com/stats/drivers/jimmy-davies
-709,Paul Pietsch,27,Italy 1950,https://tracinginsights.com/stats/drivers/paul-pietsch
-709,Eitel Cantoni,27,Great Britain 1952,https://tracinginsights.com/stats/drivers/eitel-cantoni
-709,Jack Fairman,27,Great Britain 1953,https://tracinginsights.com/stats/drivers/jack-fairman
-709,Kurt Adolff,27,Germany 1953,https://tracinginsights.com/stats/drivers/kurt-adolff
-709,Don Edmunds,27,Indianapolis 1957,https://tracinginsights.com/stats/drivers/don-edmunds
-709,Len Sutton,27,Indianapolis 1958,https://tracinginsights.com/stats/drivers/len-sutton
-709,Tony Marsh,27,Great Britain 1961,https://tracinginsights.com/stats/drivers/tony-marsh
-709,Chris Craft,27,United States 1971,https://tracinginsights.com/stats/drivers/chris-craft
-709,Tom Belsø,27,South Africa 1974,https://tracinginsights.com/stats/drivers/tom-belso
-709,Teddy Pilette,27,Belgium 1974,https://tracinginsights.com/stats/drivers/teddy-pilette
-709,Alex Caffi,27,Italy 1986,https://tracinginsights.com/stats/drivers/alex-caffi
-721,Jim Rathmann,28,Indianapolis 1950,https://tracinginsights.com/stats/drivers/jim-rathmann
-721,Chet Miller,28,Indianapolis 1951,https://tracinginsights.com/stats/drivers/chet-miller
-721,Gino Bianco,28,Great Britain 1952,https://tracinginsights.com/stats/drivers/gino-bianco
-721,Keith Andrews,28,Indianapolis 1955,https://tracinginsights.com/stats/drivers/keith-andrews
-721,Art Bisch,28,Indianapolis 1958,https://tracinginsights.com/stats/drivers/art-bisch
-721,Bud Tingelstad,28,Indianapolis 1960,https://tracinginsights.com/stats/drivers/bud-tingelstad
-721,Massimo Natili,28,Great Britain 1961,https://tracinginsights.com/stats/drivers/massimo-natili
-721,Graham McRae,28,Great Britain 1973,https://tracinginsights.com/stats/drivers/graham-mcrae
-721,Gérard Larrousse,28,Belgium 1974,https://tracinginsights.com/stats/drivers/gerard-larrousse
-721,Jo Vonlanthen,28,Austria 1975,https://tracinginsights.com/stats/drivers/jo-vonlanthen
-731,Walt Ader,29,Indianapolis 1950,https://tracinginsights.com/stats/drivers/walt-ader
-731,Bobby Ball,29,Indianapolis 1951,https://tracinginsights.com/stats/drivers/bobby-ball
-731,Ernst Klodwig,29,Germany 1952,https://tracinginsights.com/stats/drivers/ernst-klodwig
-731,Wolfgang Seidel,29,Germany 1953,https://tracinginsights.com/stats/drivers/wolfgang-seidel
-731,Billy Garrett,29,Indianapolis 1956,https://tracinginsights.com/stats/drivers/billy-garrett
-731,Tim Parnell,29,Great Britain 1961,https://tracinginsights.com/stats/drivers/tim-parnell
-731,Renato Pirocchi,29,Italy 1961,https://tracinginsights.com/stats/drivers/renato-pirocchi
-738,Jackie Holmes,30,Indianapolis 1950,https://tracinginsights.com/stats/drivers/jackie-holmes
-738,Joe James,30,Indianapolis 1951,https://tracinginsights.com/stats/drivers/joe-james
-738,Karl-Günther Bechem,30,Germany 1952,https://tracinginsights.com/stats/drivers/karl-gunther-bechem
-738,Cal Niday,30,Indianapolis 1953,https://tracinginsights.com/stats/drivers/cal-niday
-738,Gaetano Starrabba,30,Italy 1961,https://tracinginsights.com/stats/drivers/gaetano-starrabba
-743,Gene Hartley,31,Indianapolis 1950,https://tracinginsights.com/stats/drivers/gene-hartley
-743,Andy Linden,31,Indianapolis 1951,https://tracinginsights.com/stats/drivers/andy-linden
-743,Ernst Loof,31,Germany 1953,https://tracinginsights.com/stats/drivers/ernst-loof
-743,Ed Elisian,31,Indianapolis 1954,https://tracinginsights.com/stats/drivers/ed-elisian
-743,Shorty Templeman,31,Indianapolis 1955,https://tracinginsights.com/stats/drivers/shorty-templeman
-743,Johnnie Tolan,31,Indianapolis 1956,https://tracinginsights.com/stats/drivers/johnnie-tolan
-749,Jimmy Jackson,32,Indianapolis 1950,https://tracinginsights.com/stats/drivers/jimmy-jackson
-749,Bob Sweikert,32,Indianapolis 1952,https://tracinginsights.com/stats/drivers/bob-sweikert
-749,Dempsey Wilson,32,Indianapolis 1958,https://tracinginsights.com/stats/drivers/dempsey-wilson
-749,Roberto Lippi,32,Italy 1961,https://tracinginsights.com/stats/drivers/roberto-lippi
-753,Johnny McDowell,33,Indianapolis 1950,https://tracinginsights.com/stats/drivers/johnny-mcdowell
-753,Bill Mackey,33,Indianapolis 1951,https://tracinginsights.com/stats/drivers/bill-mackey
-753,Erwin Bauer,33,Germany 1953,https://tracinginsights.com/stats/drivers/erwin-bauer
-753,Frank Armi,33,Indianapolis 1954,https://tracinginsights.com/stats/drivers/frank-armi
-753,Jim McWithey,33,Indianapolis 1959,https://tracinginsights.com/stats/drivers/jim-mcwithey
-758,Oswald Karch,34,Germany 1953,https://tracinginsights.com/stats/drivers/oswald-karch
+708,Jimmy Davies,27,Indianapolis 1950,https://tracinginsights.com/stats/drivers/jimmy-davies
+708,Paul Pietsch,27,Italy 1950,https://tracinginsights.com/stats/drivers/paul-pietsch
+708,Eitel Cantoni,27,Great Britain 1952,https://tracinginsights.com/stats/drivers/eitel-cantoni
+708,Jack Fairman,27,Great Britain 1953,https://tracinginsights.com/stats/drivers/jack-fairman
+708,Kurt Adolff,27,Germany 1953,https://tracinginsights.com/stats/drivers/kurt-adolff
+708,Don Edmunds,27,Indianapolis 1957,https://tracinginsights.com/stats/drivers/don-edmunds
+708,Len Sutton,27,Indianapolis 1958,https://tracinginsights.com/stats/drivers/len-sutton
+708,Tony Marsh,27,Great Britain 1961,https://tracinginsights.com/stats/drivers/tony-marsh
+708,Chris Craft,27,United States 1971,https://tracinginsights.com/stats/drivers/chris-craft
+708,Tom Belsø,27,South Africa 1974,https://tracinginsights.com/stats/drivers/tom-belso
+708,Teddy Pilette,27,Belgium 1974,https://tracinginsights.com/stats/drivers/teddy-pilette
+708,Alex Caffi,27,Italy 1986,https://tracinginsights.com/stats/drivers/alex-caffi
+720,Jim Rathmann,28,Indianapolis 1950,https://tracinginsights.com/stats/drivers/jim-rathmann
+720,Chet Miller,28,Indianapolis 1951,https://tracinginsights.com/stats/drivers/chet-miller
+720,Gino Bianco,28,Great Britain 1952,https://tracinginsights.com/stats/drivers/gino-bianco
+720,Keith Andrews,28,Indianapolis 1955,https://tracinginsights.com/stats/drivers/keith-andrews
+720,Art Bisch,28,Indianapolis 1958,https://tracinginsights.com/stats/drivers/art-bisch
+720,Bud Tingelstad,28,Indianapolis 1960,https://tracinginsights.com/stats/drivers/bud-tingelstad
+720,Massimo Natili,28,Great Britain 1961,https://tracinginsights.com/stats/drivers/massimo-natili
+720,Graham McRae,28,Great Britain 1973,https://tracinginsights.com/stats/drivers/graham-mcrae
+720,Gérard Larrousse,28,Belgium 1974,https://tracinginsights.com/stats/drivers/gerard-larrousse
+720,Jo Vonlanthen,28,Austria 1975,https://tracinginsights.com/stats/drivers/jo-vonlanthen
+730,Walt Ader,29,Indianapolis 1950,https://tracinginsights.com/stats/drivers/walt-ader
+730,Bobby Ball,29,Indianapolis 1951,https://tracinginsights.com/stats/drivers/bobby-ball
+730,Ernst Klodwig,29,Germany 1952,https://tracinginsights.com/stats/drivers/ernst-klodwig
+730,Wolfgang Seidel,29,Germany 1953,https://tracinginsights.com/stats/drivers/wolfgang-seidel
+730,Billy Garrett,29,Indianapolis 1956,https://tracinginsights.com/stats/drivers/billy-garrett
+730,Tim Parnell,29,Great Britain 1961,https://tracinginsights.com/stats/drivers/tim-parnell
+730,Renato Pirocchi,29,Italy 1961,https://tracinginsights.com/stats/drivers/renato-pirocchi
+737,Jackie Holmes,30,Indianapolis 1950,https://tracinginsights.com/stats/drivers/jackie-holmes
+737,Joe James,30,Indianapolis 1951,https://tracinginsights.com/stats/drivers/joe-james
+737,Karl-Günther Bechem,30,Germany 1952,https://tracinginsights.com/stats/drivers/karl-gunther-bechem
+737,Cal Niday,30,Indianapolis 1953,https://tracinginsights.com/stats/drivers/cal-niday
+737,Gaetano Starrabba,30,Italy 1961,https://tracinginsights.com/stats/drivers/gaetano-starrabba
+742,Gene Hartley,31,Indianapolis 1950,https://tracinginsights.com/stats/drivers/gene-hartley
+742,Andy Linden,31,Indianapolis 1951,https://tracinginsights.com/stats/drivers/andy-linden
+742,Ernst Loof,31,Germany 1953,https://tracinginsights.com/stats/drivers/ernst-loof
+742,Ed Elisian,31,Indianapolis 1954,https://tracinginsights.com/stats/drivers/ed-elisian
+742,Shorty Templeman,31,Indianapolis 1955,https://tracinginsights.com/stats/drivers/shorty-templeman
+742,Johnnie Tolan,31,Indianapolis 1956,https://tracinginsights.com/stats/drivers/johnnie-tolan
+748,Jimmy Jackson,32,Indianapolis 1950,https://tracinginsights.com/stats/drivers/jimmy-jackson
+748,Bob Sweikert,32,Indianapolis 1952,https://tracinginsights.com/stats/drivers/bob-sweikert
+748,Dempsey Wilson,32,Indianapolis 1958,https://tracinginsights.com/stats/drivers/dempsey-wilson
+748,Roberto Lippi,32,Italy 1961,https://tracinginsights.com/stats/drivers/roberto-lippi
+752,Johnny McDowell,33,Indianapolis 1950,https://tracinginsights.com/stats/drivers/johnny-mcdowell
+752,Bill Mackey,33,Indianapolis 1951,https://tracinginsights.com/stats/drivers/bill-mackey
+752,Erwin Bauer,33,Germany 1953,https://tracinginsights.com/stats/drivers/erwin-bauer
+752,Frank Armi,33,Indianapolis 1954,https://tracinginsights.com/stats/drivers/frank-armi
+752,Jim McWithey,33,Indianapolis 1959,https://tracinginsights.com/stats/drivers/jim-mcwithey
+757,Oswald Karch,34,Germany 1953,https://tracinginsights.com/stats/drivers/oswald-karch

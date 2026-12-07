@@ -9,7 +9,7 @@ rank,name,value,context,url
 8,Jacky Ickx,13,Best finish 2nd,https://tracinginsights.com/stats/drivers/jacky-ickx
 8,Juan Pablo Montoya,13,Best finish 3rd,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
 8,Mark Webber,13,Best finish 3rd,https://tracinginsights.com/stats/drivers/mark-webber
-8,George Russell,13,Best finish 4th,https://tracinginsights.com/stats/drivers/george-russell
+8,George Russell,13,Best finish 3rd,https://tracinginsights.com/stats/drivers/george-russell
 12,Gerhard Berger,12,Best finish 3rd,https://tracinginsights.com/stats/drivers/gerhard-berger
 12,David Coulthard,12,Best finish 2nd,https://tracinginsights.com/stats/drivers/david-coulthard
 14,Riccardo Patrese,8,Best finish 2nd,https://tracinginsights.com/stats/drivers/riccardo-patrese
@@ -72,3 +72,4 @@ rank,name,value,context,url
 42,Lance Stroll,1,Best finish 10th,https://tracinginsights.com/stats/drivers/lance-stroll
 42,Kevin Magnussen,1,Best finish 9th,https://tracinginsights.com/stats/drivers/kevin-magnussen
 42,Pierre Gasly,1,Best finish 7th,https://tracinginsights.com/stats/drivers/pierre-gasly
+42,Isack Hadjar,1,Best finish 8th,https://tracinginsights.com/stats/drivers/isack-hadjar

@@ -49,10 +49,10 @@ rank,name,value,context,url
 46,Denny Hulme,15,,https://tracinginsights.com/stats/drivers/denny-hulme
 46,Jarno Trulli,15,,https://tracinginsights.com/stats/drivers/jarno-trulli
 46,Carlos Sainz Jr.,15,,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-51,Emerson Fittipaldi,13,,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-51,Alan Jones,13,,https://tracinginsights.com/stats/drivers/alan-jones
-51,Sergio Pérez,13,,https://tracinginsights.com/stats/drivers/sergio-perez
-51,Kimi Antonelli,13,,https://tracinginsights.com/stats/drivers/kimi-antonelli
+51,Kimi Antonelli,14,,https://tracinginsights.com/stats/drivers/kimi-antonelli
+52,Emerson Fittipaldi,13,,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+52,Alan Jones,13,,https://tracinginsights.com/stats/drivers/alan-jones
+52,Sergio Pérez,13,,https://tracinginsights.com/stats/drivers/sergio-perez
 55,Dan Gurney,12,,https://tracinginsights.com/stats/drivers/dan-gurney
 55,Jody Scheckter,12,,https://tracinginsights.com/stats/drivers/jody-scheckter
 55,Heinz-Harald Frentzen,12,,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
@@ -144,3 +144,4 @@ rank,name,value,context,url
 104,Adrian Sutil,1,,https://tracinginsights.com/stats/drivers/adrian-sutil
 104,Romain Grosjean,1,,https://tracinginsights.com/stats/drivers/romain-grosjean
 104,Kamui Kobayashi,1,,https://tracinginsights.com/stats/drivers/kamui-kobayashi
+104,Isack Hadjar,1,,https://tracinginsights.com/stats/drivers/isack-hadjar

@@ -6,29 +6,29 @@ rank,name,value,context,url
 1,Serenissima,0,0 of 1,https://tracinginsights.com/stats/engine-manufacturers/serenissima
 1,Pratt & Whitney,0,0 of 3,https://tracinginsights.com/stats/engine-manufacturers/pratt-whitney
 1,Honda RBPT,0,0 of 279,https://tracinginsights.com/stats/engine-manufacturers/honda-rbpt
-1,Audi,0,0 of 42,https://tracinginsights.com/stats/engine-manufacturers/audi
+1,Audi,0,0 of 44,https://tracinginsights.com/stats/engine-manufacturers/audi
 9,RBPT,1.15,1 of 87,https://tracinginsights.com/stats/engine-manufacturers/rbpt
 10,Toyota,1.32,6 of 454,https://tracinginsights.com/stats/engine-manufacturers/toyota
-11,Red Bull Ford,2.3,2 of 87,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
+11,Red Bull Ford,2.2,2 of 91,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
 12,BWT Mercedes,2.67,2 of 75,https://tracinginsights.com/stats/engine-manufacturers/bwt-mercedes
-13,Mercedes,2.95,90 of 3052,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+13,Mercedes,2.94,90 of 3060,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 14,Mecachrome,3.13,1 of 32,https://tracinginsights.com/stats/engine-manufacturers/mecachrome
 14,European,3.13,1 of 32,https://tracinginsights.com/stats/engine-manufacturers/european
 16,Petronas,4.01,12 of 299,https://tracinginsights.com/stats/engine-manufacturers/petronas
 17,Playlife,4.08,4 of 98,https://tracinginsights.com/stats/engine-manufacturers/playlife
 18,Cosworth,4.11,32 of 778,https://tracinginsights.com/stats/engine-manufacturers/cosworth
 19,Supertec,4.12,4 of 97,https://tracinginsights.com/stats/engine-manufacturers/supertec
-20,TAG Heuer,4.88,6 of 123,https://tracinginsights.com/stats/engine-manufacturers/tag-heuer
-21,Ferrari,5.22,220 of 4218,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+20,Ferrari,5.21,220 of 4224,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+21,TAG Heuer,5.69,7 of 123,https://tracinginsights.com/stats/engine-manufacturers/tag-heuer
 22,Acer,6.06,2 of 33,https://tracinginsights.com/stats/engine-manufacturers/acer
-23,Renault,6.59,177 of 2687,https://tracinginsights.com/stats/engine-manufacturers/renault
+23,Renault,6.55,176 of 2687,https://tracinginsights.com/stats/engine-manufacturers/renault
 24,Mugen-Honda,7.9,23 of 291,https://tracinginsights.com/stats/engine-manufacturers/mugen-honda
 25,Matra,8,14 of 175,https://tracinginsights.com/stats/engine-manufacturers/matra
-26,Honda,8.98,119 of 1325,https://tracinginsights.com/stats/engine-manufacturers/honda
+26,Honda,8.97,119 of 1327,https://tracinginsights.com/stats/engine-manufacturers/honda
 27,Porsche,9.59,7 of 73,https://tracinginsights.com/stats/engine-manufacturers/porsche
 28,ERA,10,1 of 10,https://tracinginsights.com/stats/engine-manufacturers/era
 28,Ford,10,1 of 10,https://tracinginsights.com/stats/engine-manufacturers/ford
-30,Ford Cosworth,10.77,592 of 5498,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+30,Ford Cosworth,10.77,592 of 5497,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 31,Talbot-Lago,10.98,9 of 82,https://tracinginsights.com/stats/engine-manufacturers/talbot-lago
 32,TAG,11.19,15 of 134,https://tracinginsights.com/stats/engine-manufacturers/tag
 33,Climax,11.58,82 of 708,https://tracinginsights.com/stats/engine-manufacturers/climax
@@ -37,21 +37,21 @@ rank,name,value,context,url
 35,Asiatech,14.29,9 of 63,https://tracinginsights.com/stats/engine-manufacturers/asiatech
 37,Maserati,15.55,81 of 521,https://tracinginsights.com/stats/engine-manufacturers/maserati
 38,BRM,16.15,114 of 706,https://tracinginsights.com/stats/engine-manufacturers/brm
-39,Lamborghini,16.75,35 of 209,https://tracinginsights.com/stats/engine-manufacturers/lamborghini
+39,Lamborghini,16.83,35 of 208,https://tracinginsights.com/stats/engine-manufacturers/lamborghini
 40,BMW,17.01,116 of 682,https://tracinginsights.com/stats/engine-manufacturers/bmw
 41,Arrows,17.19,11 of 64,https://tracinginsights.com/stats/engine-manufacturers/arrows
 42,Fondmetal,17.65,6 of 34,https://tracinginsights.com/stats/engine-manufacturers/fondmetal
 43,Yamaha,18.1,40 of 221,https://tracinginsights.com/stats/engine-manufacturers/yamaha
 44,Bristol,19.57,9 of 46,https://tracinginsights.com/stats/engine-manufacturers/bristol
-45,Lea Francis,20.59,7 of 34,https://tracinginsights.com/stats/engine-manufacturers/lea-francis
-46,Ilmor,20.62,20 of 97,https://tracinginsights.com/stats/engine-manufacturers/ilmor
-47,Judd,20.77,59 of 284,https://tracinginsights.com/stats/engine-manufacturers/judd
-48,Hart,20.97,69 of 329,https://tracinginsights.com/stats/engine-manufacturers/hart
-49,Alta,21.13,15 of 71,https://tracinginsights.com/stats/engine-manufacturers/alta
-50,Alfa Romeo,21.37,103 of 482,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
-51,Gordini,21.71,28 of 129,https://tracinginsights.com/stats/engine-manufacturers/gordini
-52,Megatron,21.74,20 of 92,https://tracinginsights.com/stats/engine-manufacturers/megatron
-53,Sauber,21.88,7 of 32,https://tracinginsights.com/stats/engine-manufacturers/sauber
+45,Ilmor,20.62,20 of 97,https://tracinginsights.com/stats/engine-manufacturers/ilmor
+46,Judd,20.77,59 of 284,https://tracinginsights.com/stats/engine-manufacturers/judd
+47,Hart,20.97,69 of 329,https://tracinginsights.com/stats/engine-manufacturers/hart
+48,Alta,21.13,15 of 71,https://tracinginsights.com/stats/engine-manufacturers/alta
+49,Alfa Romeo,21.37,103 of 482,https://tracinginsights.com/stats/engine-manufacturers/alfa-romeo
+50,Gordini,21.71,28 of 129,https://tracinginsights.com/stats/engine-manufacturers/gordini
+51,Megatron,21.74,20 of 92,https://tracinginsights.com/stats/engine-manufacturers/megatron
+52,Sauber,21.88,7 of 32,https://tracinginsights.com/stats/engine-manufacturers/sauber
+53,Lea Francis,23.53,8 of 34,https://tracinginsights.com/stats/engine-manufacturers/lea-francis
 54,ATS,25,3 of 12,https://tracinginsights.com/stats/engine-manufacturers/ats
 55,Repco,25.33,19 of 75,https://tracinginsights.com/stats/engine-manufacturers/repco
 56,Vanwall,27.54,19 of 69,https://tracinginsights.com/stats/engine-manufacturers/vanwall

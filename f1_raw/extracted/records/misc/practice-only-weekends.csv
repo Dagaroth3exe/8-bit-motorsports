@@ -16,27 +16,27 @@ rank,name,value,context,url
 14,Jolyon Palmer,13,2015,https://tracinginsights.com/stats/drivers/jolyon-palmer
 16,Pedro de la Rosa,12,2005,https://tracinginsights.com/stats/drivers/pedro-de-la-rosa
 17,Nicholas Latifi,11,2018–2019,https://tracinginsights.com/stats/drivers/nicholas-latifi
-18,Giorgio Mondini,9,2006,https://tracinginsights.com/stats/drivers/giorgio-mondini
-18,Karun Chandhok,9,2011,https://tracinginsights.com/stats/drivers/karun-chandhok
-18,Jules Bianchi,9,2012,https://tracinginsights.com/stats/drivers/jules-bianchi
-18,Rodolfo González,9,2013,https://tracinginsights.com/stats/drivers/rodolfo-gonzalez
-18,Alfonso Celis Jr.,9,2016–2017,https://tracinginsights.com/stats/drivers/alfonso-celis-jr
-18,Daniel Ricciardo,9,2011–2023,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-18,Paul Aron,9,2025–2026,https://tracinginsights.com/stats/drivers/paul-aron
-18,Ayumu Iwasa,9,2024–2026,https://tracinginsights.com/stats/drivers/ayumu-iwasa
+18,Ayumu Iwasa,10,2024–2026,https://tracinginsights.com/stats/drivers/ayumu-iwasa
+19,Giorgio Mondini,9,2006,https://tracinginsights.com/stats/drivers/giorgio-mondini
+19,Karun Chandhok,9,2011,https://tracinginsights.com/stats/drivers/karun-chandhok
+19,Jules Bianchi,9,2012,https://tracinginsights.com/stats/drivers/jules-bianchi
+19,Rodolfo González,9,2013,https://tracinginsights.com/stats/drivers/rodolfo-gonzalez
+19,Alfonso Celis Jr.,9,2016–2017,https://tracinginsights.com/stats/drivers/alfonso-celis-jr
+19,Daniel Ricciardo,9,2011–2023,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+19,Paul Aron,9,2025–2026,https://tracinginsights.com/stats/drivers/paul-aron
 26,Paul di Resta,8,2010,https://tracinginsights.com/stats/drivers/paul-di-resta
 26,Charles Leclerc,8,2016–2017,https://tracinginsights.com/stats/drivers/charles-leclerc
 26,Ryō Hirakawa,8,2024–2026,https://tracinginsights.com/stats/drivers/ryo-hirakawa
 26,Luke Browning,8,2024–2026,https://tracinginsights.com/stats/drivers/luke-browning
-30,Nicolas Kiesa,7,2005,https://tracinginsights.com/stats/drivers/nicolas-kiesa
-30,Sebastian Vettel,7,2006–2007,https://tracinginsights.com/stats/drivers/sebastian-vettel
-30,Christian Klien,7,2005–2010,https://tracinginsights.com/stats/drivers/christian-klien
-30,Sergey Sirotkin,7,2014–2017,https://tracinginsights.com/stats/drivers/sergey-sirotkin
-30,Lando Norris,7,2018,https://tracinginsights.com/stats/drivers/lando-norris
-30,Oliver Bearman,7,2023–2024,https://tracinginsights.com/stats/drivers/oliver-bearman
-30,Felipe Drugovich,7,2022–2025,https://tracinginsights.com/stats/drivers/felipe-drugovich
-30,Frederik Vesti,7,2023–2026,https://tracinginsights.com/stats/drivers/frederik-vesti
-30,Jak Crawford,7,2025–2026,https://tracinginsights.com/stats/drivers/jak-crawford
+26,Frederik Vesti,8,2023–2026,https://tracinginsights.com/stats/drivers/frederik-vesti
+26,Jak Crawford,8,2025–2026,https://tracinginsights.com/stats/drivers/jak-crawford
+32,Nicolas Kiesa,7,2005,https://tracinginsights.com/stats/drivers/nicolas-kiesa
+32,Sebastian Vettel,7,2006–2007,https://tracinginsights.com/stats/drivers/sebastian-vettel
+32,Christian Klien,7,2005–2010,https://tracinginsights.com/stats/drivers/christian-klien
+32,Sergey Sirotkin,7,2014–2017,https://tracinginsights.com/stats/drivers/sergey-sirotkin
+32,Lando Norris,7,2018,https://tracinginsights.com/stats/drivers/lando-norris
+32,Oliver Bearman,7,2023–2024,https://tracinginsights.com/stats/drivers/oliver-bearman
+32,Felipe Drugovich,7,2022–2025,https://tracinginsights.com/stats/drivers/felipe-drugovich
 39,Franck Montagny,6,2005–2006,https://tracinginsights.com/stats/drivers/franck-montagny
 39,Sakon Yamamoto,6,2005–2010,https://tracinginsights.com/stats/drivers/sakon-yamamoto
 39,Dani Clos,6,2012,https://tracinginsights.com/stats/drivers/dani-clos
@@ -129,3 +129,4 @@ rank,name,value,context,url
 93,Antonio Fuoco,1,2025,https://tracinginsights.com/stats/drivers/antonio-fuoco
 93,Cian Shields,1,2025,https://tracinginsights.com/stats/drivers/cian-shields
 93,Nikola Tsolov,1,2026,https://tracinginsights.com/stats/drivers/nikola-tsolov
+93,Stoffel Vandoorne,1,2026,https://tracinginsights.com/stats/drivers/stoffel-vandoorne

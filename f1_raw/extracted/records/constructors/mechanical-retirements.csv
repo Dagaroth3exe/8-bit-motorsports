@@ -11,13 +11,13 @@ rank,name,value,context,url
 10,Arrows,188,,https://tracinginsights.com/stats/constructors/arrows
 11,Ligier,175,,https://tracinginsights.com/stats/constructors/ligier
 12,Cooper,163,,https://tracinginsights.com/stats/constructors/cooper
-13,Renault,160,,https://tracinginsights.com/stats/constructors/renault
+13,Renault,159,,https://tracinginsights.com/stats/constructors/renault
 14,Maserati,158,,https://tracinginsights.com/stats/constructors/maserati
 15,Jordan,129,,https://tracinginsights.com/stats/constructors/jordan
 16,Sauber,116,,https://tracinginsights.com/stats/constructors/sauber
 17,Alfa Romeo,112,,https://tracinginsights.com/stats/constructors/alfa-romeo
-18,Lola,107,,https://tracinginsights.com/stats/constructors/lola
-19,Benetton,101,,https://tracinginsights.com/stats/constructors/benetton
+18,Lola,106,,https://tracinginsights.com/stats/constructors/lola
+19,Benetton,102,,https://tracinginsights.com/stats/constructors/benetton
 20,Osella,98,,https://tracinginsights.com/stats/constructors/osella
 21,Red Bull,72,,https://tracinginsights.com/stats/constructors/red-bull
 22,Toro Rosso,71,,https://tracinginsights.com/stats/constructors/toro-rosso
@@ -28,8 +28,8 @@ rank,name,value,context,url
 27,Footwork,53,,https://tracinginsights.com/stats/constructors/footwork
 27,Prost,53,,https://tracinginsights.com/stats/constructors/prost
 29,Toleman,52,,https://tracinginsights.com/stats/constructors/toleman
-30,Dallara,50,,https://tracinginsights.com/stats/constructors/dallara
-30,Jaguar,50,,https://tracinginsights.com/stats/constructors/jaguar
+30,Jaguar,51,,https://tracinginsights.com/stats/constructors/jaguar
+31,Dallara,50,,https://tracinginsights.com/stats/constructors/dallara
 32,Zakspeed,48,,https://tracinginsights.com/stats/constructors/zakspeed
 33,Stewart,45,,https://tracinginsights.com/stats/constructors/stewart
 34,Toyota,44,,https://tracinginsights.com/stats/constructors/toyota
@@ -46,7 +46,7 @@ rank,name,value,context,url
 45,Leyton House,28,,https://tracinginsights.com/stats/constructors/leyton-house
 46,Connaught,26,,https://tracinginsights.com/stats/constructors/connaught
 46,Matra,26,,https://tracinginsights.com/stats/constructors/matra
-48,Larrousse,25,,https://tracinginsights.com/stats/constructors/larrousse
+46,Larrousse,26,,https://tracinginsights.com/stats/constructors/larrousse
 49,HRT,24,,https://tracinginsights.com/stats/constructors/hrt
 50,Copersucar,23,,https://tracinginsights.com/stats/constructors/copersucar
 51,Eagle,22,,https://tracinginsights.com/stats/constructors/eagle
@@ -66,8 +66,8 @@ rank,name,value,context,url
 61,Virgin,17,,https://tracinginsights.com/stats/constructors/virgin
 66,Hesketh,16,,https://tracinginsights.com/stats/constructors/hesketh
 67,Fondmetal,14,,https://tracinginsights.com/stats/constructors/fondmetal
-68,Onyx,13,,https://tracinginsights.com/stats/constructors/onyx
-68,Cadillac,13,,https://tracinginsights.com/stats/constructors/cadillac
+67,Cadillac,14,,https://tracinginsights.com/stats/constructors/cadillac
+69,Onyx,13,,https://tracinginsights.com/stats/constructors/onyx
 70,Theodore,12,,https://tracinginsights.com/stats/constructors/theodore
 70,Venturi,12,,https://tracinginsights.com/stats/constructors/venturi
 72,Veritas,11,,https://tracinginsights.com/stats/constructors/veritas
@@ -76,9 +76,9 @@ rank,name,value,context,url
 72,AlphaTauri,11,,https://tracinginsights.com/stats/constructors/alphatauri
 76,Spirit,10,,https://tracinginsights.com/stats/constructors/spirit
 76,Rial,10,,https://tracinginsights.com/stats/constructors/rial
-76,EuroBrun,10,,https://tracinginsights.com/stats/constructors/eurobrun
-79,A-T-S,9,,https://tracinginsights.com/stats/constructors/ats
-79,Coloni,9,,https://tracinginsights.com/stats/constructors/coloni
+78,A-T-S,9,,https://tracinginsights.com/stats/constructors/ats
+78,Coloni,9,,https://tracinginsights.com/stats/constructors/coloni
+78,EuroBrun,9,,https://tracinginsights.com/stats/constructors/eurobrun
 81,Porsche,8,,https://tracinginsights.com/stats/constructors/porsche
 81,De Tomaso,8,,https://tracinginsights.com/stats/constructors/de-tomaso
 81,Merzario,8,,https://tracinginsights.com/stats/constructors/merzario
@@ -91,10 +91,10 @@ rank,name,value,context,url
 87,Midland,5,,https://tracinginsights.com/stats/constructors/midland
 87,Spyker,5,,https://tracinginsights.com/stats/constructors/spyker
 87,Kick Sauber,5,,https://tracinginsights.com/stats/constructors/kick-sauber
-93,Lancia,4,,https://tracinginsights.com/stats/constructors/lancia
-93,JBW,4,,https://tracinginsights.com/stats/constructors/jbw
-93,Racing Point,4,,https://tracinginsights.com/stats/constructors/racing-point
-93,Audi,4,,https://tracinginsights.com/stats/constructors/audi
+87,Audi,5,,https://tracinginsights.com/stats/constructors/audi
+94,Lancia,4,,https://tracinginsights.com/stats/constructors/lancia
+94,JBW,4,,https://tracinginsights.com/stats/constructors/jbw
+94,Racing Point,4,,https://tracinginsights.com/stats/constructors/racing-point
 97,O.S.C.A.,3,,https://tracinginsights.com/stats/constructors/osca
 97,LDS,3,,https://tracinginsights.com/stats/constructors/lds
 97,Hill,3,,https://tracinginsights.com/stats/constructors/hill

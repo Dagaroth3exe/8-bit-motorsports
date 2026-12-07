@@ -1,9 +1,9 @@
 rank,name,value,context,url
 1,John Rhodes,99,18 August 1927,https://tracinginsights.com/stats/drivers/john-rhodes
 2,André Milhoux,97,9 December 1928,https://tracinginsights.com/stats/drivers/andre-milhoux
-3,David Piper,95,2 December 1930,https://tracinginsights.com/stats/drivers/david-piper
+3,David Piper,96,2 December 1930,https://tracinginsights.com/stats/drivers/david-piper
 4,Alex Soler-Roig,94,29 October 1932,https://tracinginsights.com/stats/drivers/alex-soler-roig
-5,Gaetano Starrabba,93,3 December 1932,https://tracinginsights.com/stats/drivers/gaetano-starrabba
+5,Gaetano Starrabba,94,3 December 1932,https://tracinginsights.com/stats/drivers/gaetano-starrabba
 6,Giorgio Bassi,92,20 January 1934,https://tracinginsights.com/stats/drivers/giorgio-bassi
 7,George Follmer,92,27 January 1934,https://tracinginsights.com/stats/drivers/george-follmer
 8,Paddy Driver,92,13 May 1934,https://tracinginsights.com/stats/drivers/paddy-driver
@@ -68,7 +68,7 @@ rank,name,value,context,url
 67,René Arnoux,78,4 July 1948,https://tracinginsights.com/stats/drivers/rene-arnoux
 68,Jean-Louis Schlesser,78,12 September 1948,https://tracinginsights.com/stats/drivers/jean-louis-schlesser
 69,Alex Ribeiro,78,7 November 1948,https://tracinginsights.com/stats/drivers/alex-ribeiro
-70,Keke Rosberg,77,6 December 1948,https://tracinginsights.com/stats/drivers/keke-rosberg
+70,Keke Rosberg,78,6 December 1948,https://tracinginsights.com/stats/drivers/keke-rosberg
 71,Roelof Wunderink,77,12 December 1948,https://tracinginsights.com/stats/drivers/roelof-wunderink
 72,Ricardo Zunino,77,13 April 1949,https://tracinginsights.com/stats/drivers/ricardo-zunino
 73,Boy Hayje,77,3 May 1949,https://tracinginsights.com/stats/drivers/boy-hayje
@@ -114,7 +114,7 @@ rank,name,value,context,url
 113,Chico Serra,69,3 February 1957,https://tracinginsights.com/stats/drivers/chico-serra
 114,Thierry Boutsen,69,13 July 1957,https://tracinginsights.com/stats/drivers/thierry-boutsen
 115,Kenny Acheson,69,27 November 1957,https://tracinginsights.com/stats/drivers/kenny-acheson
-116,Raul Boesel,68,4 December 1957,https://tracinginsights.com/stats/drivers/raul-boesel
+116,Raul Boesel,69,4 December 1957,https://tracinginsights.com/stats/drivers/raul-boesel
 117,Eddie Cheever,68,10 January 1958,https://tracinginsights.com/stats/drivers/eddie-cheever
 118,Giovanni Lavaggi,68,18 February 1958,https://tracinginsights.com/stats/drivers/giovanni-lavaggi
 119,Christian Danner,68,4 April 1958,https://tracinginsights.com/stats/drivers/christian-danner
@@ -169,7 +169,7 @@ rank,name,value,context,url
 168,JJ Lehto,60,31 January 1966,https://tracinginsights.com/stats/drivers/jj-lehto
 169,Mark Blundell,60,8 April 1966,https://tracinginsights.com/stats/drivers/mark-blundell
 170,Olivier Panis,60,2 September 1966,https://tracinginsights.com/stats/drivers/olivier-panis
-171,Mika Salo,59,30 November 1966,https://tracinginsights.com/stats/drivers/mika-salo
+171,Mika Salo,60,30 November 1966,https://tracinginsights.com/stats/drivers/mika-salo
 172,Heinz-Harald Frentzen,59,18 May 1967,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
 173,Domenico Schiattarella,59,17 November 1967,https://tracinginsights.com/stats/drivers/domenico-schiattarella
 174,Gianni Morbidelli,58,13 January 1968,https://tracinginsights.com/stats/drivers/gianni-morbidelli

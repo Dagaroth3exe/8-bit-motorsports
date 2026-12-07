@@ -1,13 +1,13 @@
 rank,name,value,context,url
-1,Ferrari,1144,Ferrari,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-2,Mercedes,486,McLaren,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+1,Ferrari,1145,Ferrari,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+2,Mercedes,487,McLaren,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 3,Renault,400,Renault,https://tracinginsights.com/stats/engine-manufacturers/renault
-4,Mercedes,363,Mercedes,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+4,Mercedes,364,Mercedes,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 5,Ford Cosworth,310,Tyrrell,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-6,Mercedes,274,Williams,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+6,Mercedes,275,Williams,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 7,Ford Cosworth,257,Lotus,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-8,Ford Cosworth,236,McLaren,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-8,Ferrari,236,Haas,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+8,Ferrari,237,Haas,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+9,Ford Cosworth,236,McLaren,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 10,Mercedes,194,Force India,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 11,BRM,189,BRM,https://tracinginsights.com/stats/engine-manufacturers/brm
 12,Renault,185,Williams,https://tracinginsights.com/stats/engine-manufacturers/renault
@@ -118,16 +118,16 @@ rank,name,value,context,url
 116,Honda RBPT,24,RB,https://tracinginsights.com/stats/engine-manufacturers/honda-rbpt
 116,Honda RBPT,24,Racing Bulls,https://tracinginsights.com/stats/engine-manufacturers/honda-rbpt
 119,Ford Cosworth,23,Forti,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-120,Ford Cosworth,22,Footwork,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
-120,RBPT,22,AlphaTauri,https://tracinginsights.com/stats/engine-manufacturers/rbpt
-120,RBPT,22,Red Bull,https://tracinginsights.com/stats/engine-manufacturers/rbpt
-120,Honda RBPT,22,AlphaTauri,https://tracinginsights.com/stats/engine-manufacturers/honda-rbpt
-120,Ferrari,22,Cadillac,https://tracinginsights.com/stats/engine-manufacturers/ferrari
-120,Mercedes,22,Alpine,https://tracinginsights.com/stats/engine-manufacturers/mercedes
-120,Honda,22,Aston Martin,https://tracinginsights.com/stats/engine-manufacturers/honda
-120,Red Bull Ford,22,Red Bull,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
-120,Red Bull Ford,22,Racing Bulls,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
-120,Audi,22,Audi,https://tracinginsights.com/stats/engine-manufacturers/audi
+119,Ferrari,23,Cadillac,https://tracinginsights.com/stats/engine-manufacturers/ferrari
+119,Mercedes,23,Alpine,https://tracinginsights.com/stats/engine-manufacturers/mercedes
+119,Honda,23,Aston Martin,https://tracinginsights.com/stats/engine-manufacturers/honda
+119,Red Bull Ford,23,Red Bull,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
+119,Red Bull Ford,23,Racing Bulls,https://tracinginsights.com/stats/engine-manufacturers/red-bull-ford
+119,Audi,23,Audi,https://tracinginsights.com/stats/engine-manufacturers/audi
+126,Ford Cosworth,22,Footwork,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
+126,RBPT,22,AlphaTauri,https://tracinginsights.com/stats/engine-manufacturers/rbpt
+126,RBPT,22,Red Bull,https://tracinginsights.com/stats/engine-manufacturers/rbpt
+126,Honda RBPT,22,AlphaTauri,https://tracinginsights.com/stats/engine-manufacturers/honda-rbpt
 130,Ford Cosworth,21,Simtek,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth
 130,Mercedes,21,Manor,https://tracinginsights.com/stats/engine-manufacturers/mercedes
 132,Ford Cosworth,20,Rial,https://tracinginsights.com/stats/engine-manufacturers/ford-cosworth

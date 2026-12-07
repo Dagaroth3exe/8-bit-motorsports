@@ -97,28 +97,28 @@ rank,name,value,context,url
 86,Mercedes FO 108X 2.4 L V8,5,2010,https://tracinginsights.com/stats/seasons/2010
 86,Ferrari 062 1.6 L V6 turbo hybrid,5,2017,https://tracinginsights.com/stats/seasons/2017
 86,Ferrari 066/12 1.6 L V6 turbo hybrid,5,2024,https://tracinginsights.com/stats/seasons/2024
-99,Alfa Romeo 158 1.5 L inline-8 supercharged,4,1951,https://tracinginsights.com/stats/seasons/1951
-99,Maserati 250F1 2.5 L inline-6,4,1957,https://tracinginsights.com/stats/seasons/1957
-99,Mercedes M196 2.5 L inline-8,4,1954,https://tracinginsights.com/stats/seasons/1954
-99,BRM P56 1.5 L V8,4,1962,https://tracinginsights.com/stats/seasons/1962
-99,Climax FWMV 1.5 L V8,4,1962,https://tracinginsights.com/stats/seasons/1962
-99,Repco 620 3.0 L V8,4,1966,https://tracinginsights.com/stats/seasons/1966
-99,Repco 620 3.0 L V8,4,1967,https://tracinginsights.com/stats/seasons/1967
-99,Ford Cosworth DFV 3.0 L V8,4,1967,https://tracinginsights.com/stats/seasons/1967
-99,Ferrari 001 3.0 L flat-12,4,1970,https://tracinginsights.com/stats/seasons/1970
-99,Ferrari 015 3.0 L flat-12,4,1977,https://tracinginsights.com/stats/seasons/1977
-99,Renault-Gordini EF1 1.5 L V6 turbo,4,1982,https://tracinginsights.com/stats/seasons/1982
-99,Renault-Gordini EF1 1.5 L V6 turbo,4,1983,https://tracinginsights.com/stats/seasons/1983
-99,Ferrari 021 1.5 L V6 turbo,4,1983,https://tracinginsights.com/stats/seasons/1983
-99,BMW M12/13 1.5 L inline-4 turbo,4,1983,https://tracinginsights.com/stats/seasons/1983
-99,TAG TTE PO1 1.5 L V6 turbo,4,1986,https://tracinginsights.com/stats/seasons/1986
-99,Honda RA164E 1.5 L V6 turbo,4,1985,https://tracinginsights.com/stats/seasons/1985
-99,Mercedes FO 110K 3.0 L V10,4,2001,https://tracinginsights.com/stats/seasons/2001
-99,BMW P80 3.0 L V10,4,2001,https://tracinginsights.com/stats/seasons/2001
-99,BMW P83 3.0 L V10,4,2003,https://tracinginsights.com/stats/seasons/2003
-99,TAG Heuer F1-2018 1.6 L V6 turbo hybrid,4,2018,https://tracinginsights.com/stats/seasons/2018
-99,Ferrari 066/7 1.6 L V6 turbo hybrid,4,2022,https://tracinginsights.com/stats/seasons/2022
-99,Red Bull Ford DM01 1.6 L V6 turbo hybrid,4,2026,https://tracinginsights.com/stats/seasons/2026
+86,Red Bull Ford DM01 1.6 L V6 turbo hybrid,5,2026,https://tracinginsights.com/stats/seasons/2026
+100,Alfa Romeo 158 1.5 L inline-8 supercharged,4,1951,https://tracinginsights.com/stats/seasons/1951
+100,Maserati 250F1 2.5 L inline-6,4,1957,https://tracinginsights.com/stats/seasons/1957
+100,Mercedes M196 2.5 L inline-8,4,1954,https://tracinginsights.com/stats/seasons/1954
+100,BRM P56 1.5 L V8,4,1962,https://tracinginsights.com/stats/seasons/1962
+100,Climax FWMV 1.5 L V8,4,1962,https://tracinginsights.com/stats/seasons/1962
+100,Repco 620 3.0 L V8,4,1966,https://tracinginsights.com/stats/seasons/1966
+100,Repco 620 3.0 L V8,4,1967,https://tracinginsights.com/stats/seasons/1967
+100,Ford Cosworth DFV 3.0 L V8,4,1967,https://tracinginsights.com/stats/seasons/1967
+100,Ferrari 001 3.0 L flat-12,4,1970,https://tracinginsights.com/stats/seasons/1970
+100,Ferrari 015 3.0 L flat-12,4,1977,https://tracinginsights.com/stats/seasons/1977
+100,Renault-Gordini EF1 1.5 L V6 turbo,4,1982,https://tracinginsights.com/stats/seasons/1982
+100,Renault-Gordini EF1 1.5 L V6 turbo,4,1983,https://tracinginsights.com/stats/seasons/1983
+100,Ferrari 021 1.5 L V6 turbo,4,1983,https://tracinginsights.com/stats/seasons/1983
+100,BMW M12/13 1.5 L inline-4 turbo,4,1983,https://tracinginsights.com/stats/seasons/1983
+100,TAG TTE PO1 1.5 L V6 turbo,4,1986,https://tracinginsights.com/stats/seasons/1986
+100,Honda RA164E 1.5 L V6 turbo,4,1985,https://tracinginsights.com/stats/seasons/1985
+100,Mercedes FO 110K 3.0 L V10,4,2001,https://tracinginsights.com/stats/seasons/2001
+100,BMW P80 3.0 L V10,4,2001,https://tracinginsights.com/stats/seasons/2001
+100,BMW P83 3.0 L V10,4,2003,https://tracinginsights.com/stats/seasons/2003
+100,TAG Heuer F1-2018 1.6 L V6 turbo hybrid,4,2018,https://tracinginsights.com/stats/seasons/2018
+100,Ferrari 066/7 1.6 L V6 turbo hybrid,4,2022,https://tracinginsights.com/stats/seasons/2022
 121,Ferrari 375 4.5 L V12,3,1951,https://tracinginsights.com/stats/seasons/1951
 121,Vanwall 254 2.5 L inline-4,3,1957,https://tracinginsights.com/stats/seasons/1957
 121,Climax FPF 1.5 L inline-4,3,1961,https://tracinginsights.com/stats/seasons/1961

@@ -1,8 +1,8 @@
 rank,name,value,context,url
 1,Max Verstappen,575,2023,https://tracinginsights.com/stats/drivers/max-verstappen
 2,Max Verstappen,454,2022,https://tracinginsights.com/stats/drivers/max-verstappen
-3,Max Verstappen,437,2024,https://tracinginsights.com/stats/drivers/max-verstappen
-4,Kimi Antonelli,427,2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
+3,Kimi Antonelli,442,2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
+4,Max Verstappen,437,2024,https://tracinginsights.com/stats/drivers/max-verstappen
 5,Lando Norris,423,2025,https://tracinginsights.com/stats/drivers/lando-norris
 6,Max Verstappen,421,2025,https://tracinginsights.com/stats/drivers/max-verstappen
 7,Lewis Hamilton,413,2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
@@ -20,34 +20,34 @@ rank,name,value,context,url
 19,Lewis Hamilton,363,2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
 20,Charles Leclerc,356,2024,https://tracinginsights.com/stats/drivers/charles-leclerc
 21,Lewis Hamilton,347,2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
-22,Valtteri Bottas,326,2019,https://tracinginsights.com/stats/drivers/valtteri-bottas
-23,Nico Rosberg,322,2015,https://tracinginsights.com/stats/drivers/nico-rosberg
-24,Sebastian Vettel,320,2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
-25,George Russell,319,2025,https://tracinginsights.com/stats/drivers/george-russell
-26,Nico Rosberg,317,2014,https://tracinginsights.com/stats/drivers/nico-rosberg
-26,Sebastian Vettel,317,2017,https://tracinginsights.com/stats/drivers/sebastian-vettel
-28,Max Verstappen,316,2026,https://tracinginsights.com/stats/drivers/max-verstappen
+22,Max Verstappen,341,2026,https://tracinginsights.com/stats/drivers/max-verstappen
+23,Valtteri Bottas,326,2019,https://tracinginsights.com/stats/drivers/valtteri-bottas
+24,Nico Rosberg,322,2015,https://tracinginsights.com/stats/drivers/nico-rosberg
+25,Sebastian Vettel,320,2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
+26,George Russell,319,2025,https://tracinginsights.com/stats/drivers/george-russell
+27,Nico Rosberg,317,2014,https://tracinginsights.com/stats/drivers/nico-rosberg
+27,Sebastian Vettel,317,2017,https://tracinginsights.com/stats/drivers/sebastian-vettel
 29,Charles Leclerc,308,2022,https://tracinginsights.com/stats/drivers/charles-leclerc
 30,Valtteri Bottas,305,2017,https://tracinginsights.com/stats/drivers/valtteri-bottas
 30,Sergio Pérez,305,2022,https://tracinginsights.com/stats/drivers/sergio-perez
-32,Oscar Piastri,292,2024,https://tracinginsights.com/stats/drivers/oscar-piastri
-33,Carlos Sainz Jr.,290,2024,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-34,Sergio Pérez,285,2023,https://tracinginsights.com/stats/drivers/sergio-perez
-35,George Russell,282,2026,https://tracinginsights.com/stats/drivers/george-russell
-36,Sebastian Vettel,281,2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
-37,Fernando Alonso,278,2012,https://tracinginsights.com/stats/drivers/fernando-alonso
-37,Sebastian Vettel,278,2015,https://tracinginsights.com/stats/drivers/sebastian-vettel
-37,Max Verstappen,278,2019,https://tracinginsights.com/stats/drivers/max-verstappen
-40,George Russell,275,2022,https://tracinginsights.com/stats/drivers/george-russell
-40,Lewis Hamilton,275,2026,https://tracinginsights.com/stats/drivers/lewis-hamilton
-42,Lando Norris,274,2026,https://tracinginsights.com/stats/drivers/lando-norris
+32,George Russell,294,2026,https://tracinginsights.com/stats/drivers/george-russell
+33,Oscar Piastri,292,2024,https://tracinginsights.com/stats/drivers/oscar-piastri
+34,Carlos Sainz Jr.,290,2024,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+35,Sergio Pérez,285,2023,https://tracinginsights.com/stats/drivers/sergio-perez
+36,Lando Norris,284,2026,https://tracinginsights.com/stats/drivers/lando-norris
+37,Lewis Hamilton,283,2026,https://tracinginsights.com/stats/drivers/lewis-hamilton
+38,Sebastian Vettel,281,2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
+39,Fernando Alonso,278,2012,https://tracinginsights.com/stats/drivers/fernando-alonso
+39,Sebastian Vettel,278,2015,https://tracinginsights.com/stats/drivers/sebastian-vettel
+39,Max Verstappen,278,2019,https://tracinginsights.com/stats/drivers/max-verstappen
+42,George Russell,275,2022,https://tracinginsights.com/stats/drivers/george-russell
 43,Jenson Button,270,2011,https://tracinginsights.com/stats/drivers/jenson-button
 44,Charles Leclerc,264,2019,https://tracinginsights.com/stats/drivers/charles-leclerc
-45,Mark Webber,258,2011,https://tracinginsights.com/stats/drivers/mark-webber
-46,Fernando Alonso,257,2011,https://tracinginsights.com/stats/drivers/fernando-alonso
-47,Sebastian Vettel,256,2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
-47,Daniel Ricciardo,256,2016,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-47,Charles Leclerc,256,2026,https://tracinginsights.com/stats/drivers/charles-leclerc
+45,Charles Leclerc,262,2026,https://tracinginsights.com/stats/drivers/charles-leclerc
+46,Mark Webber,258,2011,https://tracinginsights.com/stats/drivers/mark-webber
+47,Fernando Alonso,257,2011,https://tracinginsights.com/stats/drivers/fernando-alonso
+48,Sebastian Vettel,256,2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
+48,Daniel Ricciardo,256,2016,https://tracinginsights.com/stats/drivers/daniel-ricciardo
 50,Fernando Alonso,252,2010,https://tracinginsights.com/stats/drivers/fernando-alonso
 51,Kimi Räikkönen,251,2018,https://tracinginsights.com/stats/drivers/kimi-raikkonen
 52,Max Verstappen,249,2018,https://tracinginsights.com/stats/drivers/max-verstappen
@@ -77,15 +77,15 @@ rank,name,value,context,url
 76,Max Verstappen,204,2016,https://tracinginsights.com/stats/drivers/max-verstappen
 77,Daniel Ricciardo,200,2017,https://tracinginsights.com/stats/drivers/daniel-ricciardo
 77,Carlos Sainz Jr.,200,2023,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-79,Mark Webber,199,2013,https://tracinginsights.com/stats/drivers/mark-webber
-80,Lewis Hamilton,190,2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
-80,Sergio Pérez,190,2021,https://tracinginsights.com/stats/drivers/sergio-perez
-82,Lewis Hamilton,189,2013,https://tracinginsights.com/stats/drivers/lewis-hamilton
-83,Jenson Button,188,2012,https://tracinginsights.com/stats/drivers/jenson-button
-84,Valtteri Bottas,186,2014,https://tracinginsights.com/stats/drivers/valtteri-bottas
-84,Kimi Räikkönen,186,2016,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-86,Kimi Räikkönen,183,2013,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-87,Oscar Piastri,182,2026,https://tracinginsights.com/stats/drivers/oscar-piastri
+77,Oscar Piastri,200,2026,https://tracinginsights.com/stats/drivers/oscar-piastri
+80,Mark Webber,199,2013,https://tracinginsights.com/stats/drivers/mark-webber
+81,Lewis Hamilton,190,2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
+81,Sergio Pérez,190,2021,https://tracinginsights.com/stats/drivers/sergio-perez
+83,Lewis Hamilton,189,2013,https://tracinginsights.com/stats/drivers/lewis-hamilton
+84,Jenson Button,188,2012,https://tracinginsights.com/stats/drivers/jenson-button
+85,Valtteri Bottas,186,2014,https://tracinginsights.com/stats/drivers/valtteri-bottas
+85,Kimi Räikkönen,186,2016,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+87,Kimi Räikkönen,183,2013,https://tracinginsights.com/stats/drivers/kimi-raikkonen
 88,Mark Webber,179,2012,https://tracinginsights.com/stats/drivers/mark-webber
 89,George Russell,175,2023,https://tracinginsights.com/stats/drivers/george-russell
 90,Nico Rosberg,171,2013,https://tracinginsights.com/stats/drivers/nico-rosberg
@@ -110,8 +110,8 @@ rank,name,value,context,url
 108,Felipe Massa,134,2014,https://tracinginsights.com/stats/drivers/felipe-massa
 110,Fernando Alonso,133,2005,https://tracinginsights.com/stats/drivers/fernando-alonso
 111,Romain Grosjean,132,2013,https://tracinginsights.com/stats/drivers/romain-grosjean
-112,Jenson Button,126,2014,https://tracinginsights.com/stats/drivers/jenson-button
-112,Isack Hadjar,126,2026,https://tracinginsights.com/stats/drivers/isack-hadjar
+112,Isack Hadjar,130,2026,https://tracinginsights.com/stats/drivers/isack-hadjar
+113,Jenson Button,126,2014,https://tracinginsights.com/stats/drivers/jenson-button
 114,Sergio Pérez,125,2020,https://tracinginsights.com/stats/drivers/sergio-perez
 115,Michael Schumacher,123,2001,https://tracinginsights.com/stats/drivers/michael-schumacher
 116,Felipe Massa,122,2012,https://tracinginsights.com/stats/drivers/felipe-massa
@@ -272,20 +272,20 @@ rank,name,value,context,url
 268,Fernando Alonso,54,2016,https://tracinginsights.com/stats/drivers/fernando-alonso
 268,Carlos Sainz Jr.,54,2017,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
 268,Daniel Ricciardo,54,2019,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-274,Alberto Ascari,53.5,1952 (36 counted),https://tracinginsights.com/stats/drivers/alberto-ascari
-275,Gilles Villeneuve,53,1979 (47 counted),https://tracinginsights.com/stats/drivers/gilles-villeneuve
-275,Michele Alboreto,53,1985,https://tracinginsights.com/stats/drivers/michele-alboreto
-275,Riccardo Patrese,53,1991,https://tracinginsights.com/stats/drivers/riccardo-patrese
-275,Michael Schumacher,53,1992,https://tracinginsights.com/stats/drivers/michael-schumacher
-275,Heikki Kovalainen,53,2008,https://tracinginsights.com/stats/drivers/heikki-kovalainen
-275,Felipe Massa,53,2016,https://tracinginsights.com/stats/drivers/felipe-massa
-275,Carlos Sainz Jr.,53,2018,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-282,Graham Hill,52,1962 (42 counted),https://tracinginsights.com/stats/drivers/graham-hill
-282,Ronnie Peterson,52,1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
-282,Clay Regazzoni,52,1974,https://tracinginsights.com/stats/drivers/clay-regazzoni
-282,Michael Schumacher,52,1993,https://tracinginsights.com/stats/drivers/michael-schumacher
-282,Sergio Pérez,52,2019,https://tracinginsights.com/stats/drivers/sergio-perez
-282,Pierre Gasly,52,2026,https://tracinginsights.com/stats/drivers/pierre-gasly
+268,Pierre Gasly,54,2026,https://tracinginsights.com/stats/drivers/pierre-gasly
+275,Alberto Ascari,53.5,1952 (36 counted),https://tracinginsights.com/stats/drivers/alberto-ascari
+276,Gilles Villeneuve,53,1979 (47 counted),https://tracinginsights.com/stats/drivers/gilles-villeneuve
+276,Michele Alboreto,53,1985,https://tracinginsights.com/stats/drivers/michele-alboreto
+276,Riccardo Patrese,53,1991,https://tracinginsights.com/stats/drivers/riccardo-patrese
+276,Michael Schumacher,53,1992,https://tracinginsights.com/stats/drivers/michael-schumacher
+276,Heikki Kovalainen,53,2008,https://tracinginsights.com/stats/drivers/heikki-kovalainen
+276,Felipe Massa,53,2016,https://tracinginsights.com/stats/drivers/felipe-massa
+276,Carlos Sainz Jr.,53,2018,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+283,Graham Hill,52,1962 (42 counted),https://tracinginsights.com/stats/drivers/graham-hill
+283,Ronnie Peterson,52,1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
+283,Clay Regazzoni,52,1974,https://tracinginsights.com/stats/drivers/clay-regazzoni
+283,Michael Schumacher,52,1993,https://tracinginsights.com/stats/drivers/michael-schumacher
+283,Sergio Pérez,52,2019,https://tracinginsights.com/stats/drivers/sergio-perez
 288,Denny Hulme,51,1967,https://tracinginsights.com/stats/drivers/denny-hulme
 288,Ronnie Peterson,51,1978,https://tracinginsights.com/stats/drivers/ronnie-peterson
 288,David Coulthard,51,2003,https://tracinginsights.com/stats/drivers/david-coulthard
@@ -543,20 +543,20 @@ rank,name,value,context,url
 531,David Coulthard,24,2005,https://tracinginsights.com/stats/drivers/david-coulthard
 531,Timo Glock,24,2009,https://tracinginsights.com/stats/drivers/timo-glock
 531,Lance Stroll,24,2024,https://tracinginsights.com/stats/drivers/lance-stroll
-545,Stirling Moss,23,1955,https://tracinginsights.com/stats/drivers/stirling-moss
-545,Richie Ginther,23,1964,https://tracinginsights.com/stats/drivers/richie-ginther
-545,Lorenzo Bandini,23,1964,https://tracinginsights.com/stats/drivers/lorenzo-bandini
-545,Pedro Rodríguez,23,1970,https://tracinginsights.com/stats/drivers/pedro-rodriguez
-545,Chris Amon,23,1970,https://tracinginsights.com/stats/drivers/chris-amon
-545,Peter Revson,23,1972,https://tracinginsights.com/stats/drivers/peter-revson
-545,Elio de Angelis,23,1982,https://tracinginsights.com/stats/drivers/elio-de-angelis
-545,Derek Warwick,23,1984,https://tracinginsights.com/stats/drivers/derek-warwick
-545,Stefan Johansson,23,1986,https://tracinginsights.com/stats/drivers/stefan-johansson
-545,Riccardo Patrese,23,1990,https://tracinginsights.com/stats/drivers/riccardo-patrese
-545,Nick Heidfeld,23,2006,https://tracinginsights.com/stats/drivers/nick-heidfeld
-545,Pierre Gasly,23,2022,https://tracinginsights.com/stats/drivers/pierre-gasly
-545,Esteban Ocon,23,2024,https://tracinginsights.com/stats/drivers/esteban-ocon
-545,Oliver Bearman,23,2026,https://tracinginsights.com/stats/drivers/oliver-bearman
+531,Oliver Bearman,24,2026,https://tracinginsights.com/stats/drivers/oliver-bearman
+546,Stirling Moss,23,1955,https://tracinginsights.com/stats/drivers/stirling-moss
+546,Richie Ginther,23,1964,https://tracinginsights.com/stats/drivers/richie-ginther
+546,Lorenzo Bandini,23,1964,https://tracinginsights.com/stats/drivers/lorenzo-bandini
+546,Pedro Rodríguez,23,1970,https://tracinginsights.com/stats/drivers/pedro-rodriguez
+546,Chris Amon,23,1970,https://tracinginsights.com/stats/drivers/chris-amon
+546,Peter Revson,23,1972,https://tracinginsights.com/stats/drivers/peter-revson
+546,Elio de Angelis,23,1982,https://tracinginsights.com/stats/drivers/elio-de-angelis
+546,Derek Warwick,23,1984,https://tracinginsights.com/stats/drivers/derek-warwick
+546,Stefan Johansson,23,1986,https://tracinginsights.com/stats/drivers/stefan-johansson
+546,Riccardo Patrese,23,1990,https://tracinginsights.com/stats/drivers/riccardo-patrese
+546,Nick Heidfeld,23,2006,https://tracinginsights.com/stats/drivers/nick-heidfeld
+546,Pierre Gasly,23,2022,https://tracinginsights.com/stats/drivers/pierre-gasly
+546,Esteban Ocon,23,2024,https://tracinginsights.com/stats/drivers/esteban-ocon
 559,Nino Farina,22,1951 (19 counted),https://tracinginsights.com/stats/drivers/nino-farina
 559,Piero Taruffi,22,1952,https://tracinginsights.com/stats/drivers/piero-taruffi
 559,Jean Behra,22,1956,https://tracinginsights.com/stats/drivers/jean-behra

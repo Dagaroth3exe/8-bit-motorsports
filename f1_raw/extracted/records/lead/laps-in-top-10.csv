@@ -1,27 +1,27 @@
 rank,name,value,context,url
-1,Lewis Hamilton,21150,,https://tracinginsights.com/stats/drivers/lewis-hamilton
+1,Lewis Hamilton,21208,,https://tracinginsights.com/stats/drivers/lewis-hamilton
 2,Fernando Alonso,17368,,https://tracinginsights.com/stats/drivers/fernando-alonso
 3,Michael Schumacher,15208,,https://tracinginsights.com/stats/drivers/michael-schumacher
 4,Kimi Räikkönen,14790,,https://tracinginsights.com/stats/drivers/kimi-raikkonen
 5,Sebastian Vettel,13347,,https://tracinginsights.com/stats/drivers/sebastian-vettel
-6,Max Verstappen,12884,,https://tracinginsights.com/stats/drivers/max-verstappen
+6,Max Verstappen,12942,,https://tracinginsights.com/stats/drivers/max-verstappen
 7,Rubens Barrichello,11688,,https://tracinginsights.com/stats/drivers/rubens-barrichello
 8,Jenson Button,10900,,https://tracinginsights.com/stats/drivers/jenson-button
 9,Felipe Massa,10814,,https://tracinginsights.com/stats/drivers/felipe-massa
 10,Sergio Pérez,10712,,https://tracinginsights.com/stats/drivers/sergio-perez
 11,David Coulthard,9943,,https://tracinginsights.com/stats/drivers/david-coulthard
-12,Carlos Sainz Jr.,9123,,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-12,Charles Leclerc,9123,,https://tracinginsights.com/stats/drivers/charles-leclerc
+12,Charles Leclerc,9181,,https://tracinginsights.com/stats/drivers/charles-leclerc
+13,Carlos Sainz Jr.,9123,,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
 14,Valtteri Bottas,9089,,https://tracinginsights.com/stats/drivers/valtteri-bottas
 15,Alain Prost,9070,,https://tracinginsights.com/stats/drivers/alain-prost
 16,Nico Rosberg,8776,,https://tracinginsights.com/stats/drivers/nico-rosberg
 17,Daniel Ricciardo,8326,,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-18,Gerhard Berger,8316,,https://tracinginsights.com/stats/drivers/gerhard-berger
-19,Lando Norris,8261,,https://tracinginsights.com/stats/drivers/lando-norris
+18,Lando Norris,8319,,https://tracinginsights.com/stats/drivers/lando-norris
+19,Gerhard Berger,8316,,https://tracinginsights.com/stats/drivers/gerhard-berger
 20,Mark Webber,8208,,https://tracinginsights.com/stats/drivers/mark-webber
 21,Jean Alesi,7919,,https://tracinginsights.com/stats/drivers/jean-alesi
 22,Ayrton Senna,7828,,https://tracinginsights.com/stats/drivers/ayrton-senna
-23,Nico Hülkenberg,7485,,https://tracinginsights.com/stats/drivers/nico-hulkenberg
+23,Nico Hülkenberg,7488,,https://tracinginsights.com/stats/drivers/nico-hulkenberg
 24,Jarno Trulli,7438,,https://tracinginsights.com/stats/drivers/jarno-trulli
 25,Nigel Mansell,7185,,https://tracinginsights.com/stats/drivers/nigel-mansell
 26,Giancarlo Fisichella,7042,,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
@@ -29,19 +29,19 @@ rank,name,value,context,url
 28,Ralf Schumacher,6812,,https://tracinginsights.com/stats/drivers/ralf-schumacher
 29,Mika Häkkinen,6662,,https://tracinginsights.com/stats/drivers/mika-hakkinen
 30,Nelson Piquet,6593,,https://tracinginsights.com/stats/drivers/nelson-piquet
-31,George Russell,6516,,https://tracinginsights.com/stats/drivers/george-russell
+31,George Russell,6574,,https://tracinginsights.com/stats/drivers/george-russell
 32,Jacques Villeneuve,5818,,https://tracinginsights.com/stats/drivers/jacques-villeneuve
 33,Nick Heidfeld,5741,,https://tracinginsights.com/stats/drivers/nick-heidfeld
 34,Heinz-Harald Frentzen,5691,,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
-35,Esteban Ocon,5338,,https://tracinginsights.com/stats/drivers/esteban-ocon
-36,Pierre Gasly,5306,,https://tracinginsights.com/stats/drivers/pierre-gasly
+35,Pierre Gasly,5359,,https://tracinginsights.com/stats/drivers/pierre-gasly
+36,Esteban Ocon,5338,,https://tracinginsights.com/stats/drivers/esteban-ocon
 37,Eddie Irvine,5302,,https://tracinginsights.com/stats/drivers/eddie-irvine
 38,Michele Alboreto,5151,,https://tracinginsights.com/stats/drivers/michele-alboreto
 39,Damon Hill,5003,,https://tracinginsights.com/stats/drivers/damon-hill
 40,Thierry Boutsen,4666,,https://tracinginsights.com/stats/drivers/thierry-boutsen
 41,Martin Brundle,4623,,https://tracinginsights.com/stats/drivers/martin-brundle
 42,Juan Pablo Montoya,4612,,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-43,Oscar Piastri,4323,,https://tracinginsights.com/stats/drivers/oscar-piastri
+43,Oscar Piastri,4381,,https://tracinginsights.com/stats/drivers/oscar-piastri
 44,Johnny Herbert,4228,,https://tracinginsights.com/stats/drivers/johnny-herbert
 45,Derek Warwick,4057,,https://tracinginsights.com/stats/drivers/derek-warwick
 46,Lance Stroll,3713,,https://tracinginsights.com/stats/drivers/lance-stroll
@@ -59,7 +59,7 @@ rank,name,value,context,url
 58,Daniil Kvyat,2387,,https://tracinginsights.com/stats/drivers/daniil-kvyat
 59,Elio de Angelis,2281,,https://tracinginsights.com/stats/drivers/elio-de-angelis
 60,Yuki Tsunoda,2247,,https://tracinginsights.com/stats/drivers/yuki-tsunoda
-61,Kimi Antonelli,2182,,https://tracinginsights.com/stats/drivers/kimi-antonelli
+61,Kimi Antonelli,2240,,https://tracinginsights.com/stats/drivers/kimi-antonelli
 62,Mika Salo,2163,,https://tracinginsights.com/stats/drivers/mika-salo
 63,Heikki Kovalainen,2083,,https://tracinginsights.com/stats/drivers/heikki-kovalainen
 64,Stefan Johansson,2055,,https://tracinginsights.com/stats/drivers/stefan-johansson
@@ -69,10 +69,10 @@ rank,name,value,context,url
 68,Adrian Sutil,1847,,https://tracinginsights.com/stats/drivers/adrian-sutil
 69,Jacques Laffite,1749,,https://tracinginsights.com/stats/drivers/jacques-laffite
 70,Jos Verstappen,1580,,https://tracinginsights.com/stats/drivers/jos-verstappen
-71,Liam Lawson,1534,,https://tracinginsights.com/stats/drivers/liam-lawson
-72,Takuma Sato,1494,,https://tracinginsights.com/stats/drivers/takuma-sato
-73,Pierluigi Martini,1492,,https://tracinginsights.com/stats/drivers/pierluigi-martini
-74,Isack Hadjar,1490,,https://tracinginsights.com/stats/drivers/isack-hadjar
+71,Liam Lawson,1568,,https://tracinginsights.com/stats/drivers/liam-lawson
+72,Isack Hadjar,1548,,https://tracinginsights.com/stats/drivers/isack-hadjar
+73,Takuma Sato,1494,,https://tracinginsights.com/stats/drivers/takuma-sato
+74,Pierluigi Martini,1492,,https://tracinginsights.com/stats/drivers/pierluigi-martini
 75,Paul di Resta,1478,,https://tracinginsights.com/stats/drivers/paul-di-resta
 75,Kamui Kobayashi,1478,,https://tracinginsights.com/stats/drivers/kamui-kobayashi
 77,Mark Blundell,1424,,https://tracinginsights.com/stats/drivers/mark-blundell
@@ -95,8 +95,8 @@ rank,name,value,context,url
 94,Jonathan Palmer,877,,https://tracinginsights.com/stats/drivers/jonathan-palmer
 95,Jean-Éric Vergne,857,,https://tracinginsights.com/stats/drivers/jean-eric-vergne
 96,Karl Wendlinger,839,,https://tracinginsights.com/stats/drivers/karl-wendlinger
-97,Ukyo Katayama,818,,https://tracinginsights.com/stats/drivers/ukyo-katayama
-98,Oliver Bearman,810,,https://tracinginsights.com/stats/drivers/oliver-bearman
+97,Oliver Bearman,831,,https://tracinginsights.com/stats/drivers/oliver-bearman
+98,Ukyo Katayama,818,,https://tracinginsights.com/stats/drivers/ukyo-katayama
 99,Alex Caffi,807,,https://tracinginsights.com/stats/drivers/alex-caffi
 100,Christian Klien,778,,https://tracinginsights.com/stats/drivers/christian-klien
 101,Philippe Streiff,723,,https://tracinginsights.com/stats/drivers/philippe-streiff
@@ -114,7 +114,7 @@ rank,name,value,context,url
 113,Antonio Giovinazzi,569,,https://tracinginsights.com/stats/drivers/antonio-giovinazzi
 114,Manfred Winkelhock,558,,https://tracinginsights.com/stats/drivers/manfred-winkelhock
 115,Didier Pironi,555,,https://tracinginsights.com/stats/drivers/didier-pironi
-116,Gabriel Bortoleto,525,,https://tracinginsights.com/stats/drivers/gabriel-bortoleto
+116,Gabriel Bortoleto,530,,https://tracinginsights.com/stats/drivers/gabriel-bortoleto
 117,Bruno Giacomelli,513,,https://tracinginsights.com/stats/drivers/bruno-giacomelli
 118,Nelson Piquet Jr.,509,,https://tracinginsights.com/stats/drivers/nelson-piquet-jr
 119,Marcus Ericsson,506,,https://tracinginsights.com/stats/drivers/marcus-ericsson

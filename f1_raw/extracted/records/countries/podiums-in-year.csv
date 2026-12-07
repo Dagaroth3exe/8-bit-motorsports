@@ -24,18 +24,18 @@ rank,name,value,context,url
 19,Germany,18,2011,https://tracinginsights.com/stats/countries/germany
 19,Netherlands,18,2021,https://tracinginsights.com/stats/countries/netherlands
 19,United Kingdom,18,2022,https://tracinginsights.com/stats/countries/united-kingdom
-26,United Kingdom,17,1963,https://tracinginsights.com/stats/countries/united-kingdom
-26,United Kingdom,17,1964,https://tracinginsights.com/stats/countries/united-kingdom
-26,France,17,1985,https://tracinginsights.com/stats/countries/france
-26,United Kingdom,17,1992,https://tracinginsights.com/stats/countries/united-kingdom
-26,Germany,17,2000,https://tracinginsights.com/stats/countries/germany
-26,United Kingdom,17,2014,https://tracinginsights.com/stats/countries/united-kingdom
-26,United Kingdom,17,2015,https://tracinginsights.com/stats/countries/united-kingdom
-26,United Kingdom,17,2016,https://tracinginsights.com/stats/countries/united-kingdom
-26,United Kingdom,17,2018,https://tracinginsights.com/stats/countries/united-kingdom
-26,United Kingdom,17,2019,https://tracinginsights.com/stats/countries/united-kingdom
-26,Netherlands,17,2022,https://tracinginsights.com/stats/countries/netherlands
-26,Italy,17,2026,https://tracinginsights.com/stats/countries/italy
+19,Italy,18,2026,https://tracinginsights.com/stats/countries/italy
+27,United Kingdom,17,1963,https://tracinginsights.com/stats/countries/united-kingdom
+27,United Kingdom,17,1964,https://tracinginsights.com/stats/countries/united-kingdom
+27,France,17,1985,https://tracinginsights.com/stats/countries/france
+27,United Kingdom,17,1992,https://tracinginsights.com/stats/countries/united-kingdom
+27,Germany,17,2000,https://tracinginsights.com/stats/countries/germany
+27,United Kingdom,17,2014,https://tracinginsights.com/stats/countries/united-kingdom
+27,United Kingdom,17,2015,https://tracinginsights.com/stats/countries/united-kingdom
+27,United Kingdom,17,2016,https://tracinginsights.com/stats/countries/united-kingdom
+27,United Kingdom,17,2018,https://tracinginsights.com/stats/countries/united-kingdom
+27,United Kingdom,17,2019,https://tracinginsights.com/stats/countries/united-kingdom
+27,Netherlands,17,2022,https://tracinginsights.com/stats/countries/netherlands
 38,United Kingdom,16,1968,https://tracinginsights.com/stats/countries/united-kingdom
 38,France,16,1979,https://tracinginsights.com/stats/countries/france
 38,Brazil,16,1990,https://tracinginsights.com/stats/countries/brazil
@@ -68,19 +68,19 @@ rank,name,value,context,url
 56,Germany,14,2006,https://tracinginsights.com/stats/countries/germany
 56,United Kingdom,14,2009,https://tracinginsights.com/stats/countries/united-kingdom
 56,Netherlands,14,2024,https://tracinginsights.com/stats/countries/netherlands
-70,Argentina,13,1954,https://tracinginsights.com/stats/countries/argentina
-70,France,13,1986,https://tracinginsights.com/stats/countries/france
-70,Italy,13,1989,https://tracinginsights.com/stats/countries/italy
-70,United Kingdom,13,1993,https://tracinginsights.com/stats/countries/united-kingdom
-70,Finland,13,2007,https://tracinginsights.com/stats/countries/finland
-70,Germany,13,2010,https://tracinginsights.com/stats/countries/germany
-70,Germany,13,2012,https://tracinginsights.com/stats/countries/germany
-70,United Kingdom,13,2012,https://tracinginsights.com/stats/countries/united-kingdom
-70,Spain,13,2012,https://tracinginsights.com/stats/countries/spain
-70,United Kingdom,13,2017,https://tracinginsights.com/stats/countries/united-kingdom
-70,Germany,13,2017,https://tracinginsights.com/stats/countries/germany
-70,Monaco,13,2024,https://tracinginsights.com/stats/countries/monaco
-70,Netherlands,13,2026,https://tracinginsights.com/stats/countries/netherlands
+56,Netherlands,14,2026,https://tracinginsights.com/stats/countries/netherlands
+71,Argentina,13,1954,https://tracinginsights.com/stats/countries/argentina
+71,France,13,1986,https://tracinginsights.com/stats/countries/france
+71,Italy,13,1989,https://tracinginsights.com/stats/countries/italy
+71,United Kingdom,13,1993,https://tracinginsights.com/stats/countries/united-kingdom
+71,Finland,13,2007,https://tracinginsights.com/stats/countries/finland
+71,Germany,13,2010,https://tracinginsights.com/stats/countries/germany
+71,Germany,13,2012,https://tracinginsights.com/stats/countries/germany
+71,United Kingdom,13,2012,https://tracinginsights.com/stats/countries/united-kingdom
+71,Spain,13,2012,https://tracinginsights.com/stats/countries/spain
+71,United Kingdom,13,2017,https://tracinginsights.com/stats/countries/united-kingdom
+71,Germany,13,2017,https://tracinginsights.com/stats/countries/germany
+71,Monaco,13,2024,https://tracinginsights.com/stats/countries/monaco
 83,United States,12,1961,https://tracinginsights.com/stats/countries/united-states-of-america
 83,United Kingdom,12,1962,https://tracinginsights.com/stats/countries/united-kingdom
 83,United Kingdom,12,1966,https://tracinginsights.com/stats/countries/united-kingdom
@@ -289,46 +289,46 @@ rank,name,value,context,url
 250,Finland,5,2016,https://tracinginsights.com/stats/countries/finland
 250,Mexico,5,2021,https://tracinginsights.com/stats/countries/mexico
 250,Spain,5,2021,https://tracinginsights.com/stats/countries/spain
-291,United States,4,1951,https://tracinginsights.com/stats/countries/united-states-of-america
-291,United States,4,1953,https://tracinginsights.com/stats/countries/united-states-of-america
-291,France,4,1955,https://tracinginsights.com/stats/countries/france
-291,United States,4,1955,https://tracinginsights.com/stats/countries/united-states-of-america
-291,Germany,4,1961,https://tracinginsights.com/stats/countries/germany
-291,Italy,4,1964,https://tracinginsights.com/stats/countries/italy
-291,United States,4,1964,https://tracinginsights.com/stats/countries/united-states-of-america
-291,New Zealand,4,1966,https://tracinginsights.com/stats/countries/new-zealand
-291,Australia,4,1970,https://tracinginsights.com/stats/countries/australia
-291,United Kingdom,4,1970,https://tracinginsights.com/stats/countries/united-kingdom
-291,Switzerland,4,1970,https://tracinginsights.com/stats/countries/switzerland
-291,France,4,1971,https://tracinginsights.com/stats/countries/france
-291,Belgium,4,1972,https://tracinginsights.com/stats/countries/belgium
-291,United States,4,1972,https://tracinginsights.com/stats/countries/united-states-of-america
-291,Sweden,4,1974,https://tracinginsights.com/stats/countries/sweden
-291,United Kingdom,4,1974,https://tracinginsights.com/stats/countries/united-kingdom
-291,Argentina,4,1974,https://tracinginsights.com/stats/countries/argentina
-291,Germany,4,1975,https://tracinginsights.com/stats/countries/germany
-291,Switzerland,4,1976,https://tracinginsights.com/stats/countries/switzerland
-291,Germany,4,1977,https://tracinginsights.com/stats/countries/germany
-291,United Kingdom,4,1978,https://tracinginsights.com/stats/countries/united-kingdom
-291,South Africa,4,1978,https://tracinginsights.com/stats/countries/south-africa
-291,Argentina,4,1979,https://tracinginsights.com/stats/countries/argentina
-291,United States,4,1982,https://tracinginsights.com/stats/countries/united-states-of-america
-291,United States,4,1983,https://tracinginsights.com/stats/countries/united-states-of-america
-291,United Kingdom,4,1983,https://tracinginsights.com/stats/countries/united-kingdom
-291,Sweden,4,1986,https://tracinginsights.com/stats/countries/sweden
-291,Finland,4,1996,https://tracinginsights.com/stats/countries/finland
-291,Colombia,4,2001,https://tracinginsights.com/stats/countries/colombia
-291,Finland,4,2002,https://tracinginsights.com/stats/countries/finland
-291,Spain,4,2003,https://tracinginsights.com/stats/countries/spain
-291,Spain,4,2004,https://tracinginsights.com/stats/countries/spain
-291,Finland,4,2004,https://tracinginsights.com/stats/countries/finland
-291,Brazil,4,2005,https://tracinginsights.com/stats/countries/brazil
-291,United Kingdom,4,2006,https://tracinginsights.com/stats/countries/united-kingdom
-291,Italy,4,2009,https://tracinginsights.com/stats/countries/italy
-291,Australia,4,2012,https://tracinginsights.com/stats/countries/australia
-291,Netherlands,4,2017,https://tracinginsights.com/stats/countries/netherlands
-291,Mexico,4,2024,https://tracinginsights.com/stats/countries/mexico
-291,Australia,4,2026,https://tracinginsights.com/stats/countries/australia
+250,Australia,5,2026,https://tracinginsights.com/stats/countries/australia
+292,United States,4,1951,https://tracinginsights.com/stats/countries/united-states-of-america
+292,United States,4,1953,https://tracinginsights.com/stats/countries/united-states-of-america
+292,France,4,1955,https://tracinginsights.com/stats/countries/france
+292,United States,4,1955,https://tracinginsights.com/stats/countries/united-states-of-america
+292,Germany,4,1961,https://tracinginsights.com/stats/countries/germany
+292,Italy,4,1964,https://tracinginsights.com/stats/countries/italy
+292,United States,4,1964,https://tracinginsights.com/stats/countries/united-states-of-america
+292,New Zealand,4,1966,https://tracinginsights.com/stats/countries/new-zealand
+292,Australia,4,1970,https://tracinginsights.com/stats/countries/australia
+292,United Kingdom,4,1970,https://tracinginsights.com/stats/countries/united-kingdom
+292,Switzerland,4,1970,https://tracinginsights.com/stats/countries/switzerland
+292,France,4,1971,https://tracinginsights.com/stats/countries/france
+292,Belgium,4,1972,https://tracinginsights.com/stats/countries/belgium
+292,United States,4,1972,https://tracinginsights.com/stats/countries/united-states-of-america
+292,Sweden,4,1974,https://tracinginsights.com/stats/countries/sweden
+292,United Kingdom,4,1974,https://tracinginsights.com/stats/countries/united-kingdom
+292,Argentina,4,1974,https://tracinginsights.com/stats/countries/argentina
+292,Germany,4,1975,https://tracinginsights.com/stats/countries/germany
+292,Switzerland,4,1976,https://tracinginsights.com/stats/countries/switzerland
+292,Germany,4,1977,https://tracinginsights.com/stats/countries/germany
+292,United Kingdom,4,1978,https://tracinginsights.com/stats/countries/united-kingdom
+292,South Africa,4,1978,https://tracinginsights.com/stats/countries/south-africa
+292,Argentina,4,1979,https://tracinginsights.com/stats/countries/argentina
+292,United States,4,1982,https://tracinginsights.com/stats/countries/united-states-of-america
+292,United States,4,1983,https://tracinginsights.com/stats/countries/united-states-of-america
+292,United Kingdom,4,1983,https://tracinginsights.com/stats/countries/united-kingdom
+292,Sweden,4,1986,https://tracinginsights.com/stats/countries/sweden
+292,Finland,4,1996,https://tracinginsights.com/stats/countries/finland
+292,Colombia,4,2001,https://tracinginsights.com/stats/countries/colombia
+292,Finland,4,2002,https://tracinginsights.com/stats/countries/finland
+292,Spain,4,2003,https://tracinginsights.com/stats/countries/spain
+292,Spain,4,2004,https://tracinginsights.com/stats/countries/spain
+292,Finland,4,2004,https://tracinginsights.com/stats/countries/finland
+292,Brazil,4,2005,https://tracinginsights.com/stats/countries/brazil
+292,United Kingdom,4,2006,https://tracinginsights.com/stats/countries/united-kingdom
+292,Italy,4,2009,https://tracinginsights.com/stats/countries/italy
+292,Australia,4,2012,https://tracinginsights.com/stats/countries/australia
+292,Netherlands,4,2017,https://tracinginsights.com/stats/countries/netherlands
+292,Mexico,4,2024,https://tracinginsights.com/stats/countries/mexico
 331,United States,3,1950,https://tracinginsights.com/stats/countries/united-states-of-america
 331,Argentina,3,1950,https://tracinginsights.com/stats/countries/argentina
 331,United States,3,1952,https://tracinginsights.com/stats/countries/united-states-of-america

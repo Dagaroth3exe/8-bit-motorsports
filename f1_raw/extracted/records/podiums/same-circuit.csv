@@ -31,32 +31,32 @@ rank,name,value,context,url
 21,Lewis Hamilton,8,Monaco,https://tracinginsights.com/stats/drivers/lewis-hamilton
 21,Max Verstappen,8,Austin,https://tracinginsights.com/stats/drivers/max-verstappen
 21,Max Verstappen,8,Interlagos,https://tracinginsights.com/stats/drivers/max-verstappen
-33,Graham Hill,7,Monaco,https://tracinginsights.com/stats/drivers/graham-hill
-33,Ayrton Senna,7,Hungaroring,https://tracinginsights.com/stats/drivers/ayrton-senna
-33,Alain Prost,7,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/alain-prost
-33,Alain Prost,7,Estoril,https://tracinginsights.com/stats/drivers/alain-prost
-33,Michael Schumacher,7,Monaco,https://tracinginsights.com/stats/drivers/michael-schumacher
-33,Michael Schumacher,7,Hungaroring,https://tracinginsights.com/stats/drivers/michael-schumacher
-33,Michael Schumacher,7,Silverstone,https://tracinginsights.com/stats/drivers/michael-schumacher
-33,Michael Schumacher,7,Indianapolis,https://tracinginsights.com/stats/drivers/michael-schumacher
-33,Michael Schumacher,7,Hockenheim,https://tracinginsights.com/stats/drivers/michael-schumacher
-33,Fernando Alonso,7,Barcelona,https://tracinginsights.com/stats/drivers/fernando-alonso
-33,Sebastian Vettel,7,Melbourne,https://tracinginsights.com/stats/drivers/sebastian-vettel
-33,Kimi Räikkönen,7,Silverstone,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-33,Kimi Räikkönen,7,Interlagos,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-33,Sebastian Vettel,7,Yas Marina,https://tracinginsights.com/stats/drivers/sebastian-vettel
-33,Sebastian Vettel,7,Monaco,https://tracinginsights.com/stats/drivers/sebastian-vettel
-33,Sebastian Vettel,7,Hungaroring,https://tracinginsights.com/stats/drivers/sebastian-vettel
-33,Lewis Hamilton,7,Suzuka,https://tracinginsights.com/stats/drivers/lewis-hamilton
-33,Valtteri Bottas,7,Spielberg,https://tracinginsights.com/stats/drivers/valtteri-bottas
-33,Lewis Hamilton,7,Sirius,https://tracinginsights.com/stats/drivers/lewis-hamilton
-33,Lewis Hamilton,7,Interlagos,https://tracinginsights.com/stats/drivers/lewis-hamilton
-33,Lewis Hamilton,7,Singapore,https://tracinginsights.com/stats/drivers/lewis-hamilton
-33,Max Verstappen,7,Suzuka,https://tracinginsights.com/stats/drivers/max-verstappen
-33,Max Verstappen,7,Yas Marina,https://tracinginsights.com/stats/drivers/max-verstappen
-33,Lewis Hamilton,7,Kuala Lumpur,https://tracinginsights.com/stats/drivers/lewis-hamilton
-33,Lewis Hamilton,7,Mexico City,https://tracinginsights.com/stats/drivers/lewis-hamilton
-33,Max Verstappen,7,Mexico City,https://tracinginsights.com/stats/drivers/max-verstappen
+21,Max Verstappen,8,Yas Marina,https://tracinginsights.com/stats/drivers/max-verstappen
+34,Graham Hill,7,Monaco,https://tracinginsights.com/stats/drivers/graham-hill
+34,Ayrton Senna,7,Hungaroring,https://tracinginsights.com/stats/drivers/ayrton-senna
+34,Alain Prost,7,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/alain-prost
+34,Alain Prost,7,Estoril,https://tracinginsights.com/stats/drivers/alain-prost
+34,Michael Schumacher,7,Monaco,https://tracinginsights.com/stats/drivers/michael-schumacher
+34,Michael Schumacher,7,Hungaroring,https://tracinginsights.com/stats/drivers/michael-schumacher
+34,Michael Schumacher,7,Silverstone,https://tracinginsights.com/stats/drivers/michael-schumacher
+34,Michael Schumacher,7,Indianapolis,https://tracinginsights.com/stats/drivers/michael-schumacher
+34,Michael Schumacher,7,Hockenheim,https://tracinginsights.com/stats/drivers/michael-schumacher
+34,Fernando Alonso,7,Barcelona,https://tracinginsights.com/stats/drivers/fernando-alonso
+34,Sebastian Vettel,7,Melbourne,https://tracinginsights.com/stats/drivers/sebastian-vettel
+34,Kimi Räikkönen,7,Silverstone,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+34,Kimi Räikkönen,7,Interlagos,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+34,Sebastian Vettel,7,Yas Marina,https://tracinginsights.com/stats/drivers/sebastian-vettel
+34,Sebastian Vettel,7,Monaco,https://tracinginsights.com/stats/drivers/sebastian-vettel
+34,Sebastian Vettel,7,Hungaroring,https://tracinginsights.com/stats/drivers/sebastian-vettel
+34,Lewis Hamilton,7,Suzuka,https://tracinginsights.com/stats/drivers/lewis-hamilton
+34,Valtteri Bottas,7,Spielberg,https://tracinginsights.com/stats/drivers/valtteri-bottas
+34,Lewis Hamilton,7,Sirius,https://tracinginsights.com/stats/drivers/lewis-hamilton
+34,Lewis Hamilton,7,Interlagos,https://tracinginsights.com/stats/drivers/lewis-hamilton
+34,Lewis Hamilton,7,Singapore,https://tracinginsights.com/stats/drivers/lewis-hamilton
+34,Max Verstappen,7,Suzuka,https://tracinginsights.com/stats/drivers/max-verstappen
+34,Lewis Hamilton,7,Kuala Lumpur,https://tracinginsights.com/stats/drivers/lewis-hamilton
+34,Lewis Hamilton,7,Mexico City,https://tracinginsights.com/stats/drivers/lewis-hamilton
+34,Max Verstappen,7,Mexico City,https://tracinginsights.com/stats/drivers/max-verstappen
 59,Jim Clark,6,Zandvoort,https://tracinginsights.com/stats/drivers/jim-clark
 59,Graham Hill,6,Watkins Glen,https://tracinginsights.com/stats/drivers/graham-hill
 59,Niki Lauda,6,Zandvoort,https://tracinginsights.com/stats/drivers/niki-lauda
@@ -815,876 +815,877 @@ rank,name,value,context,url
 421,George Russell,2,Zandvoort,https://tracinginsights.com/stats/drivers/george-russell
 421,Lando Norris,2,Zandvoort,https://tracinginsights.com/stats/drivers/lando-norris
 421,George Russell,2,Monza,https://tracinginsights.com/stats/drivers/george-russell
-817,Luigi Fagioli,1,Silverstone,https://tracinginsights.com/stats/drivers/luigi-fagioli
-817,Reg Parnell,1,Silverstone,https://tracinginsights.com/stats/drivers/reg-parnell
-817,Alberto Ascari,1,Monaco,https://tracinginsights.com/stats/drivers/alberto-ascari
-817,Louis Chiron,1,Monaco,https://tracinginsights.com/stats/drivers/louis-chiron
-817,Bill Holland,1,Indianapolis,https://tracinginsights.com/stats/drivers/bill-holland
-817,Johnnie Parsons,1,Indianapolis,https://tracinginsights.com/stats/drivers/johnnie-parsons
-817,Mauri Rose,1,Indianapolis,https://tracinginsights.com/stats/drivers/mauri-rose
-817,Louis Rosier,1,Bremgarten,https://tracinginsights.com/stats/drivers/louis-rosier
-817,Luigi Fagioli,1,Bremgarten,https://tracinginsights.com/stats/drivers/luigi-fagioli
-817,Louis Rosier,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/louis-rosier
-817,Luigi Fagioli,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/luigi-fagioli
-817,Peter Whitehead,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/peter-whitehead
-817,Dorino Serafini,1,Monza,https://tracinginsights.com/stats/drivers/dorino-serafini
-817,Luigi Fagioli,1,Monza,https://tracinginsights.com/stats/drivers/luigi-fagioli
-817,Lee Wallard,1,Indianapolis,https://tracinginsights.com/stats/drivers/lee-wallard
-817,Manny Ayulo,1,Indianapolis,https://tracinginsights.com/stats/drivers/manny-ayulo
-817,Mike Nazaruk,1,Indianapolis,https://tracinginsights.com/stats/drivers/mike-nazaruk
-817,Alberto Ascari,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/alberto-ascari
-817,Luigi Villoresi,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/luigi-villoresi
-817,Luigi Villoresi,1,Silverstone,https://tracinginsights.com/stats/drivers/luigi-villoresi
-817,Felice Bonetto,1,Monza,https://tracinginsights.com/stats/drivers/felice-bonetto
-817,José Froilán González,1,Pedralbes,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
-817,Nino Farina,1,Pedralbes,https://tracinginsights.com/stats/drivers/nino-farina
-817,Jean Behra,1,Bremgarten,https://tracinginsights.com/stats/drivers/jean-behra
-817,Rudi Fischer,1,Bremgarten,https://tracinginsights.com/stats/drivers/rudi-fischer
-817,Troy Ruttman,1,Indianapolis,https://tracinginsights.com/stats/drivers/troy-ruttman
-817,Robert Manzon,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/robert-manzon
-817,Alberto Ascari,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/alberto-ascari
-817,Nino Farina,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/nino-farina
-817,Piero Taruffi,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/piero-taruffi
-817,Piero Taruffi,1,Silverstone,https://tracinginsights.com/stats/drivers/piero-taruffi
-817,Rudi Fischer,1,Nürburgring,https://tracinginsights.com/stats/drivers/rudi-fischer
-817,Luigi Villoresi,1,Zandvoort,https://tracinginsights.com/stats/drivers/luigi-villoresi
-817,Alberto Ascari,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/alberto-ascari
-817,Luigi Villoresi,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/luigi-villoresi
-817,Art Cross,1,Indianapolis,https://tracinginsights.com/stats/drivers/art-cross
-817,Duane Carter,1,Indianapolis,https://tracinginsights.com/stats/drivers/duane-carter
-817,Felice Bonetto,1,Zandvoort,https://tracinginsights.com/stats/drivers/felice-bonetto
-817,José Froilán González,1,Zandvoort,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
-817,Onofre Marimón,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/onofre-marimon
-817,Alberto Ascari,1,Bremgarten,https://tracinginsights.com/stats/drivers/alberto-ascari
-817,Mike Hawthorn,1,Bremgarten,https://tracinginsights.com/stats/drivers/mike-hawthorn
-817,Maurice Trintignant,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/maurice-trintignant
-817,Karl Kling,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/karl-kling
-817,Robert Manzon,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/robert-manzon
-817,Onofre Marimón,1,Silverstone,https://tracinginsights.com/stats/drivers/onofre-marimon
-817,Hans Herrmann,1,Bremgarten,https://tracinginsights.com/stats/drivers/hans-herrmann
-817,José Froilán González,1,Bremgarten,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
-817,Umberto Maglioli,1,Monza,https://tracinginsights.com/stats/drivers/umberto-maglioli
-817,Luigi Musso,1,Pedralbes,https://tracinginsights.com/stats/drivers/luigi-musso
-817,Mike Hawthorn,1,Pedralbes,https://tracinginsights.com/stats/drivers/mike-hawthorn
-817,Umberto Maglioli,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/umberto-maglioli
-817,Cesare Perdisa,1,Monaco,https://tracinginsights.com/stats/drivers/cesare-perdisa
-817,Eugenio Castellotti,1,Monaco,https://tracinginsights.com/stats/drivers/eugenio-castellotti
-817,Bob Sweikert,1,Indianapolis,https://tracinginsights.com/stats/drivers/bob-sweikert
-817,Jimmy Davies,1,Indianapolis,https://tracinginsights.com/stats/drivers/jimmy-davies
-817,Paul Russo,1,Indianapolis,https://tracinginsights.com/stats/drivers/paul-russo
-817,Tony Bettenhausen,1,Indianapolis,https://tracinginsights.com/stats/drivers/tony-bettenhausen
-817,Juan Manuel Fangio,1,Zandvoort,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-817,Luigi Musso,1,Zandvoort,https://tracinginsights.com/stats/drivers/luigi-musso
-817,Juan Manuel Fangio,1,Aintree,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-817,Karl Kling,1,Aintree,https://tracinginsights.com/stats/drivers/karl-kling
-817,Eugenio Castellotti,1,Monza,https://tracinginsights.com/stats/drivers/eugenio-castellotti
-817,Piero Taruffi,1,Monza,https://tracinginsights.com/stats/drivers/piero-taruffi
-817,Don Freeland,1,Indianapolis,https://tracinginsights.com/stats/drivers/don-freeland
-817,Pat Flaherty,1,Indianapolis,https://tracinginsights.com/stats/drivers/pat-flaherty
-817,Cesare Perdisa,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/cesare-perdisa
-817,Paul Frère,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/paul-frere
-817,Peter Collins,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/peter-collins
-817,Eugenio Castellotti,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/eugenio-castellotti
-817,Jean Behra,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/jean-behra
-817,Peter Collins,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/peter-collins
-817,Alfonso de Portago,1,Silverstone,https://tracinginsights.com/stats/drivers/alfonso-de-portago
-817,Jean Behra,1,Silverstone,https://tracinginsights.com/stats/drivers/jean-behra
-817,Jean Behra,1,Nürburgring,https://tracinginsights.com/stats/drivers/jean-behra
-817,Peter Collins,1,Monza,https://tracinginsights.com/stats/drivers/peter-collins
-817,Ron Flockhart,1,Monza,https://tracinginsights.com/stats/drivers/ron-flockhart
-817,Carlos Menditéguy,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/carlos-menditeguy
-817,Masten Gregory,1,Monaco,https://tracinginsights.com/stats/drivers/masten-gregory
-817,Juan Manuel Fangio,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-817,Luigi Musso,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/luigi-musso
-817,Peter Collins,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/peter-collins
-817,Luigi Musso,1,Aintree,https://tracinginsights.com/stats/drivers/luigi-musso
-817,Mike Hawthorn,1,Aintree,https://tracinginsights.com/stats/drivers/mike-hawthorn
-817,Tony Brooks,1,Aintree,https://tracinginsights.com/stats/drivers/tony-brooks
-817,Peter Collins,1,Nürburgring,https://tracinginsights.com/stats/drivers/peter-collins
-817,Harry Schell,1,Pescara,https://tracinginsights.com/stats/drivers/harry-schell
-817,Juan Manuel Fangio,1,Pescara,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-817,Stirling Moss,1,Pescara,https://tracinginsights.com/stats/drivers/stirling-moss
-817,Wolfgang von Trips,1,Monza,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
-817,Luigi Musso,1,Monaco,https://tracinginsights.com/stats/drivers/luigi-musso
-817,Harry Schell,1,Zandvoort,https://tracinginsights.com/stats/drivers/harry-schell
-817,Jean Behra,1,Zandvoort,https://tracinginsights.com/stats/drivers/jean-behra
-817,George Amick,1,Indianapolis,https://tracinginsights.com/stats/drivers/george-amick
-817,Johnny Boyd,1,Indianapolis,https://tracinginsights.com/stats/drivers/johnny-boyd
-817,Mike Hawthorn,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/mike-hawthorn
-817,Stuart Lewis-Evans,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/stuart-lewis-evans
-817,Tony Brooks,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/tony-brooks
-817,Stirling Moss,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/stirling-moss
-817,Wolfgang von Trips,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
-817,Roy Salvadori,1,Silverstone,https://tracinginsights.com/stats/drivers/roy-salvadori
-817,Roy Salvadori,1,Nürburgring,https://tracinginsights.com/stats/drivers/roy-salvadori
-817,Tony Brooks,1,Nürburgring,https://tracinginsights.com/stats/drivers/tony-brooks
-817,Mike Hawthorn,1,Boavista,https://tracinginsights.com/stats/drivers/mike-hawthorn
-817,Stirling Moss,1,Boavista,https://tracinginsights.com/stats/drivers/stirling-moss
-817,Stuart Lewis-Evans,1,Boavista,https://tracinginsights.com/stats/drivers/stuart-lewis-evans
-817,Tony Brooks,1,Monza,https://tracinginsights.com/stats/drivers/tony-brooks
-817,Mike Hawthorn,1,Ain-Diab,https://tracinginsights.com/stats/drivers/mike-hawthorn
-817,Phil Hill,1,Ain-Diab,https://tracinginsights.com/stats/drivers/phil-hill
-817,Stirling Moss,1,Ain-Diab,https://tracinginsights.com/stats/drivers/stirling-moss
-817,Johnny Thomson,1,Indianapolis,https://tracinginsights.com/stats/drivers/johnny-thomson
-817,Jo Bonnier,1,Zandvoort,https://tracinginsights.com/stats/drivers/jo-bonnier
-817,Masten Gregory,1,Zandvoort,https://tracinginsights.com/stats/drivers/masten-gregory
-817,Phil Hill,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/phil-hill
-817,Tony Brooks,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/tony-brooks
-817,Jack Brabham,1,Aintree,https://tracinginsights.com/stats/drivers/jack-brabham
-817,Dan Gurney,1,AVUS,https://tracinginsights.com/stats/drivers/dan-gurney
-817,Phil Hill,1,AVUS,https://tracinginsights.com/stats/drivers/phil-hill
-817,Tony Brooks,1,AVUS,https://tracinginsights.com/stats/drivers/tony-brooks
-817,Dan Gurney,1,Monsanto,https://tracinginsights.com/stats/drivers/dan-gurney
-817,Masten Gregory,1,Monsanto,https://tracinginsights.com/stats/drivers/masten-gregory
-817,Stirling Moss,1,Monsanto,https://tracinginsights.com/stats/drivers/stirling-moss
-817,Bruce McLaren,1,Sebring,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Maurice Trintignant,1,Sebring,https://tracinginsights.com/stats/drivers/maurice-trintignant
-817,Tony Brooks,1,Sebring,https://tracinginsights.com/stats/drivers/tony-brooks
-817,Bruce McLaren,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Cliff Allison,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/cliff-allison
-817,Paul Goldsmith,1,Indianapolis,https://tracinginsights.com/stats/drivers/paul-goldsmith
-817,Innes Ireland,1,Zandvoort,https://tracinginsights.com/stats/drivers/innes-ireland
-817,Olivier Gendebien,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/olivier-gendebien
-817,Bruce McLaren,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Olivier Gendebien,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/olivier-gendebien
-817,Innes Ireland,1,Silverstone,https://tracinginsights.com/stats/drivers/innes-ireland
-817,Jack Brabham,1,Silverstone,https://tracinginsights.com/stats/drivers/jack-brabham
-817,Bruce McLaren,1,Boavista,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Jack Brabham,1,Boavista,https://tracinginsights.com/stats/drivers/jack-brabham
-817,Jim Clark,1,Boavista,https://tracinginsights.com/stats/drivers/jim-clark
-817,Willy Mairesse,1,Monza,https://tracinginsights.com/stats/drivers/willy-mairesse
-817,Bruce McLaren,1,Riverside,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Innes Ireland,1,Riverside,https://tracinginsights.com/stats/drivers/innes-ireland
-817,Stirling Moss,1,Riverside,https://tracinginsights.com/stats/drivers/stirling-moss
-817,Wolfgang von Trips,1,Zandvoort,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
-817,Richie Ginther,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/richie-ginther
-817,Wolfgang von Trips,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
-817,Dan Gurney,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/dan-gurney
-817,Giancarlo Baghetti,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/giancarlo-baghetti
-817,Phil Hill,1,Aintree,https://tracinginsights.com/stats/drivers/phil-hill
-817,Richie Ginther,1,Aintree,https://tracinginsights.com/stats/drivers/richie-ginther
-817,Wolfgang von Trips,1,Aintree,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
-817,Phil Hill,1,Nürburgring,https://tracinginsights.com/stats/drivers/phil-hill
-817,Wolfgang von Trips,1,Nürburgring,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
-817,Innes Ireland,1,Watkins Glen,https://tracinginsights.com/stats/drivers/innes-ireland
-817,Tony Brooks,1,Watkins Glen,https://tracinginsights.com/stats/drivers/tony-brooks
-817,Trevor Taylor,1,Zandvoort,https://tracinginsights.com/stats/drivers/trevor-taylor
-817,Graham Hill,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/graham-hill
-817,Richie Ginther,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/richie-ginther
-817,Tony Maggs,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/tony-maggs
-817,Jim Clark,1,Aintree,https://tracinginsights.com/stats/drivers/jim-clark
-817,John Surtees,1,Aintree,https://tracinginsights.com/stats/drivers/john-surtees
-817,Bruce McLaren,1,Watkins Glen,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Bruce McLaren,1,Prince George,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Tony Maggs,1,Prince George,https://tracinginsights.com/stats/drivers/tony-maggs
-817,Graham Hill,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/graham-hill
-817,Tony Maggs,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/tony-maggs
-817,Richie Ginther,1,Nürburgring,https://tracinginsights.com/stats/drivers/richie-ginther
-817,Richie Ginther,1,Watkins Glen,https://tracinginsights.com/stats/drivers/richie-ginther
-817,Dan Gurney,1,Prince George,https://tracinginsights.com/stats/drivers/dan-gurney
-817,Peter Arundell,1,Monaco,https://tracinginsights.com/stats/drivers/peter-arundell
-817,Peter Arundell,1,Zandvoort,https://tracinginsights.com/stats/drivers/peter-arundell
-817,Graham Hill,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/graham-hill
-817,Jack Brabham,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/jack-brabham
-817,Jim Clark,1,Brands Hatch,https://tracinginsights.com/stats/drivers/jim-clark
-817,John Surtees,1,Brands Hatch,https://tracinginsights.com/stats/drivers/john-surtees
-817,Lorenzo Bandini,1,Nürburgring,https://tracinginsights.com/stats/drivers/lorenzo-bandini
-817,Bob Anderson,1,Zeltweg,https://tracinginsights.com/stats/drivers/bob-anderson
-817,Lorenzo Bandini,1,Zeltweg,https://tracinginsights.com/stats/drivers/lorenzo-bandini
-817,Richie Ginther,1,Zeltweg,https://tracinginsights.com/stats/drivers/richie-ginther
-817,Lorenzo Bandini,1,Monza,https://tracinginsights.com/stats/drivers/lorenzo-bandini
-817,Lorenzo Bandini,1,Mexico City,https://tracinginsights.com/stats/drivers/lorenzo-bandini
-817,John Surtees,1,Prince George,https://tracinginsights.com/stats/drivers/john-surtees
-817,Jim Clark,1,Charade,https://tracinginsights.com/stats/drivers/jim-clark
-817,John Surtees,1,Charade,https://tracinginsights.com/stats/drivers/john-surtees
-817,Jack Brabham,1,Watkins Glen,https://tracinginsights.com/stats/drivers/jack-brabham
-817,Mike Spence,1,Mexico City,https://tracinginsights.com/stats/drivers/mike-spence
-817,Jochen Rindt,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jochen-rindt
-817,John Surtees,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/john-surtees
-817,Lorenzo Bandini,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/lorenzo-bandini
-817,Denny Hulme,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/denny-hulme
-817,Mike Parkes,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/mike-parkes
-817,Ludovico Scarfiotti,1,Monza,https://tracinginsights.com/stats/drivers/ludovico-scarfiotti
-817,Mike Parkes,1,Monza,https://tracinginsights.com/stats/drivers/mike-parkes
-817,John Love,1,Kyalami,https://tracinginsights.com/stats/drivers/john-love
-817,John Surtees,1,Kyalami,https://tracinginsights.com/stats/drivers/john-surtees
-817,Pedro Rodríguez,1,Kyalami,https://tracinginsights.com/stats/drivers/pedro-rodriguez
-817,Chris Amon,1,Monaco,https://tracinginsights.com/stats/drivers/chris-amon
-817,Denny Hulme,1,Monaco,https://tracinginsights.com/stats/drivers/denny-hulme
-817,Denny Hulme,1,Zandvoort,https://tracinginsights.com/stats/drivers/denny-hulme
-817,Denny Hulme,1,Bugatti,https://tracinginsights.com/stats/drivers/denny-hulme
-817,Jack Brabham,1,Bugatti,https://tracinginsights.com/stats/drivers/jack-brabham
-817,Jackie Stewart,1,Bugatti,https://tracinginsights.com/stats/drivers/jackie-stewart
-817,Chris Amon,1,Silverstone,https://tracinginsights.com/stats/drivers/chris-amon
-817,Chris Amon,1,Nürburgring,https://tracinginsights.com/stats/drivers/chris-amon
-817,Denny Hulme,1,Nürburgring,https://tracinginsights.com/stats/drivers/denny-hulme
-817,Dan Gurney,1,Mosport,https://tracinginsights.com/stats/drivers/dan-gurney
-817,Jim Clark,1,Kyalami,https://tracinginsights.com/stats/drivers/jim-clark
-817,Jochen Rindt,1,Kyalami,https://tracinginsights.com/stats/drivers/jochen-rindt
-817,Brian Redman,1,Jarama,https://tracinginsights.com/stats/drivers/brian-redman
-817,Denny Hulme,1,Jarama,https://tracinginsights.com/stats/drivers/denny-hulme
-817,Graham Hill,1,Jarama,https://tracinginsights.com/stats/drivers/graham-hill
-817,Lucien Bianchi,1,Monaco,https://tracinginsights.com/stats/drivers/lucien-bianchi
-817,Richard Attwood,1,Monaco,https://tracinginsights.com/stats/drivers/richard-attwood
-817,Jacky Ickx,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Jean-Pierre Beltoise,1,Zandvoort,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
-817,Jackie Stewart,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/jackie-stewart
-817,Jacky Ickx,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,John Surtees,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/john-surtees
-817,Chris Amon,1,Brands Hatch,https://tracinginsights.com/stats/drivers/chris-amon
-817,Jo Siffert,1,Brands Hatch,https://tracinginsights.com/stats/drivers/jo-siffert
-817,Jacky Ickx,1,Monza,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Johnny Servoz-Gavin,1,Monza,https://tracinginsights.com/stats/drivers/johnny-servoz-gavin
-817,Bruce McLaren,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Denny Hulme,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/denny-hulme
-817,Pedro Rodríguez,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/pedro-rodriguez
-817,Bruce McLaren,1,Mexico City,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Graham Hill,1,Mexico City,https://tracinginsights.com/stats/drivers/graham-hill
-817,Jackie Oliver,1,Mexico City,https://tracinginsights.com/stats/drivers/jackie-oliver
-817,Bruce McLaren,1,Montjuïc,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Jean-Pierre Beltoise,1,Montjuïc,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
-817,Jo Siffert,1,Monaco,https://tracinginsights.com/stats/drivers/jo-siffert
-817,Piers Courage,1,Monaco,https://tracinginsights.com/stats/drivers/piers-courage
-817,Chris Amon,1,Zandvoort,https://tracinginsights.com/stats/drivers/chris-amon
-817,Jo Siffert,1,Zandvoort,https://tracinginsights.com/stats/drivers/jo-siffert
-817,Jacky Ickx,1,Charade,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Jean-Pierre Beltoise,1,Charade,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
-817,Bruce McLaren,1,Silverstone,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Jacky Ickx,1,Silverstone,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Bruce McLaren,1,Nürburgring,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Jochen Rindt,1,Monza,https://tracinginsights.com/stats/drivers/jochen-rindt
-817,Jacky Ickx,1,Mosport,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Jochen Rindt,1,Mosport,https://tracinginsights.com/stats/drivers/jochen-rindt
-817,Piers Courage,1,Watkins Glen,https://tracinginsights.com/stats/drivers/piers-courage
-817,Jack Brabham,1,Kyalami,https://tracinginsights.com/stats/drivers/jack-brabham
-817,Bruce McLaren,1,Jarama,https://tracinginsights.com/stats/drivers/bruce-mclaren
-817,Jackie Stewart,1,Jarama,https://tracinginsights.com/stats/drivers/jackie-stewart
-817,Henri Pescarolo,1,Monaco,https://tracinginsights.com/stats/drivers/henri-pescarolo
-817,Jochen Rindt,1,Monaco,https://tracinginsights.com/stats/drivers/jochen-rindt
-817,Jean-Pierre Beltoise,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
-817,Jochen Rindt,1,Zandvoort,https://tracinginsights.com/stats/drivers/jochen-rindt
-817,Jack Brabham,1,Charade,https://tracinginsights.com/stats/drivers/jack-brabham
-817,Jochen Rindt,1,Charade,https://tracinginsights.com/stats/drivers/jochen-rindt
-817,Jochen Rindt,1,Brands Hatch,https://tracinginsights.com/stats/drivers/jochen-rindt
-817,Denny Hulme,1,Hockenheim,https://tracinginsights.com/stats/drivers/denny-hulme
-817,Jacky Ickx,1,Hockenheim,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Jochen Rindt,1,Hockenheim,https://tracinginsights.com/stats/drivers/jochen-rindt
-817,Clay Regazzoni,1,Österreichring,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Jacky Ickx,1,Österreichring,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Rolf Stommelen,1,Österreichring,https://tracinginsights.com/stats/drivers/rolf-stommelen
-817,Chris Amon,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/chris-amon
-817,Clay Regazzoni,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Jacky Ickx,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Pedro Rodríguez,1,Watkins Glen,https://tracinginsights.com/stats/drivers/pedro-rodriguez
-817,Reine Wisell,1,Watkins Glen,https://tracinginsights.com/stats/drivers/reine-wisell
-817,Clay Regazzoni,1,Mexico City,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Clay Regazzoni,1,Kyalami,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Mario Andretti,1,Kyalami,https://tracinginsights.com/stats/drivers/mario-andretti
-817,Chris Amon,1,Montjuïc,https://tracinginsights.com/stats/drivers/chris-amon
-817,Emerson Fittipaldi,1,Le Castellet,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-817,Jackie Stewart,1,Le Castellet,https://tracinginsights.com/stats/drivers/jackie-stewart
-817,Jo Siffert,1,Österreichring,https://tracinginsights.com/stats/drivers/jo-siffert
-817,Tim Schenken,1,Österreichring,https://tracinginsights.com/stats/drivers/tim-schenken
-817,François Cevert,1,Monza,https://tracinginsights.com/stats/drivers/francois-cevert
-817,Peter Gethin,1,Monza,https://tracinginsights.com/stats/drivers/peter-gethin
-817,Mark Donohue,1,Mosport,https://tracinginsights.com/stats/drivers/mark-donohue
-817,Jacky Ickx,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Jacky Ickx,1,Jarama,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Jean-Pierre Beltoise,1,Monaco,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
-817,Denny Hulme,1,Nivelles-Baulers,https://tracinginsights.com/stats/drivers/denny-hulme
-817,François Cevert,1,Nivelles-Baulers,https://tracinginsights.com/stats/drivers/francois-cevert
-817,Emerson Fittipaldi,1,Charade,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-817,Jackie Stewart,1,Brands Hatch,https://tracinginsights.com/stats/drivers/jackie-stewart
-817,Peter Revson,1,Brands Hatch,https://tracinginsights.com/stats/drivers/peter-revson
-817,Ronnie Peterson,1,Nürburgring,https://tracinginsights.com/stats/drivers/ronnie-peterson
-817,Peter Revson,1,Österreichring,https://tracinginsights.com/stats/drivers/peter-revson
-817,Mike Hailwood,1,Monza,https://tracinginsights.com/stats/drivers/mike-hailwood
-817,François Cevert,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/francois-cevert
-817,Denny Hulme,1,Interlagos,https://tracinginsights.com/stats/drivers/denny-hulme
-817,Jackie Stewart,1,Interlagos,https://tracinginsights.com/stats/drivers/jackie-stewart
-817,Emerson Fittipaldi,1,Montjuïc,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-817,François Cevert,1,Montjuïc,https://tracinginsights.com/stats/drivers/francois-cevert
-817,George Follmer,1,Montjuïc,https://tracinginsights.com/stats/drivers/george-follmer
-817,Emerson Fittipaldi,1,Zolder,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-817,François Cevert,1,Zolder,https://tracinginsights.com/stats/drivers/francois-cevert
-817,Jackie Stewart,1,Zolder,https://tracinginsights.com/stats/drivers/jackie-stewart
-817,Denny Hulme,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/denny-hulme
-817,François Cevert,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/francois-cevert
-817,Carlos Reutemann,1,Le Castellet,https://tracinginsights.com/stats/drivers/carlos-reutemann
-817,Peter Revson,1,Silverstone,https://tracinginsights.com/stats/drivers/peter-revson
-817,François Cevert,1,Zandvoort,https://tracinginsights.com/stats/drivers/francois-cevert
-817,Carlos Pace,1,Österreichring,https://tracinginsights.com/stats/drivers/carlos-pace
-817,Jackie Stewart,1,Österreichring,https://tracinginsights.com/stats/drivers/jackie-stewart
-817,Peter Revson,1,Monza,https://tracinginsights.com/stats/drivers/peter-revson
-817,Jackie Oliver,1,Mosport,https://tracinginsights.com/stats/drivers/jackie-oliver
-817,Clay Regazzoni,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Clay Regazzoni,1,Interlagos,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Jacky Ickx,1,Interlagos,https://tracinginsights.com/stats/drivers/jacky-ickx
-817,Jean-Pierre Beltoise,1,Kyalami,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
-817,Mike Hailwood,1,Kyalami,https://tracinginsights.com/stats/drivers/mike-hailwood
-817,Jody Scheckter,1,Nivelles-Baulers,https://tracinginsights.com/stats/drivers/jody-scheckter
-817,Niki Lauda,1,Nivelles-Baulers,https://tracinginsights.com/stats/drivers/niki-lauda
-817,Jean-Pierre Jarier,1,Monaco,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
-817,James Hunt,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/james-hunt
-817,Emerson Fittipaldi,1,Zandvoort,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-817,Clay Regazzoni,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Ronnie Peterson,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/ronnie-peterson
-817,Clay Regazzoni,1,Mosport,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Carlos Pace,1,Watkins Glen,https://tracinginsights.com/stats/drivers/carlos-pace
-817,James Hunt,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/james-hunt
-817,Carlos Pace,1,Interlagos,https://tracinginsights.com/stats/drivers/carlos-pace
-817,Jochen Mass,1,Interlagos,https://tracinginsights.com/stats/drivers/jochen-mass
-817,Carlos Reutemann,1,Montjuïc,https://tracinginsights.com/stats/drivers/carlos-reutemann
-817,Jochen Mass,1,Montjuïc,https://tracinginsights.com/stats/drivers/jochen-mass
-817,Carlos Pace,1,Monaco,https://tracinginsights.com/stats/drivers/carlos-pace
-817,Clay Regazzoni,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Jochen Mass,1,Le Castellet,https://tracinginsights.com/stats/drivers/jochen-mass
-817,Niki Lauda,1,Le Castellet,https://tracinginsights.com/stats/drivers/niki-lauda
-817,Carlos Pace,1,Silverstone,https://tracinginsights.com/stats/drivers/carlos-pace
-817,Jody Scheckter,1,Silverstone,https://tracinginsights.com/stats/drivers/jody-scheckter
-817,Niki Lauda,1,Nürburgring,https://tracinginsights.com/stats/drivers/niki-lauda
-817,Tom Pryce,1,Österreichring,https://tracinginsights.com/stats/drivers/tom-pryce
-817,Vittorio Brambilla,1,Österreichring,https://tracinginsights.com/stats/drivers/vittorio-brambilla
-817,Jochen Mass,1,Watkins Glen,https://tracinginsights.com/stats/drivers/jochen-mass
-817,Tom Pryce,1,Interlagos,https://tracinginsights.com/stats/drivers/tom-pryce
-817,James Hunt,1,Kyalami,https://tracinginsights.com/stats/drivers/james-hunt
-817,Jochen Mass,1,Kyalami,https://tracinginsights.com/stats/drivers/jochen-mass
-817,Clay Regazzoni,1,Long Beach,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Gunnar Nilsson,1,Jarama,https://tracinginsights.com/stats/drivers/gunnar-nilsson
-817,James Hunt,1,Jarama,https://tracinginsights.com/stats/drivers/james-hunt
-817,Clay Regazzoni,1,Zolder,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,John Watson,1,Le Castellet,https://tracinginsights.com/stats/drivers/john-watson
-817,Patrick Depailler,1,Le Castellet,https://tracinginsights.com/stats/drivers/patrick-depailler
-817,James Hunt,1,Nürburgring,https://tracinginsights.com/stats/drivers/james-hunt
-817,Jochen Mass,1,Nürburgring,https://tracinginsights.com/stats/drivers/jochen-mass
-817,Gunnar Nilsson,1,Österreichring,https://tracinginsights.com/stats/drivers/gunnar-nilsson
-817,John Watson,1,Österreichring,https://tracinginsights.com/stats/drivers/john-watson
-817,Jacques Laffite,1,Monza,https://tracinginsights.com/stats/drivers/jacques-laffite
-817,James Hunt,1,Mosport,https://tracinginsights.com/stats/drivers/james-hunt
-817,Mario Andretti,1,Mosport,https://tracinginsights.com/stats/drivers/mario-andretti
-817,Mario Andretti,1,Fuji,https://tracinginsights.com/stats/drivers/mario-andretti
-817,Carlos Pace,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/carlos-pace
-817,Jody Scheckter,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/jody-scheckter
-817,James Hunt,1,Interlagos,https://tracinginsights.com/stats/drivers/james-hunt
-817,Jody Scheckter,1,Jarama,https://tracinginsights.com/stats/drivers/jody-scheckter
-817,Gunnar Nilsson,1,Zolder,https://tracinginsights.com/stats/drivers/gunnar-nilsson
-817,Jacques Laffite,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/jacques-laffite
-817,Jochen Mass,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/jochen-mass
-817,James Hunt,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/james-hunt
-817,Mario Andretti,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/mario-andretti
-817,Gunnar Nilsson,1,Silverstone,https://tracinginsights.com/stats/drivers/gunnar-nilsson
-817,James Hunt,1,Silverstone,https://tracinginsights.com/stats/drivers/james-hunt
-817,Niki Lauda,1,Silverstone,https://tracinginsights.com/stats/drivers/niki-lauda
-817,Hans-Joachim Stuck,1,Hockenheim,https://tracinginsights.com/stats/drivers/hans-joachim-stuck
-817,Hans-Joachim Stuck,1,Österreichring,https://tracinginsights.com/stats/drivers/hans-joachim-stuck
-817,Mario Andretti,1,Watkins Glen,https://tracinginsights.com/stats/drivers/mario-andretti
-817,Jochen Mass,1,Mosport,https://tracinginsights.com/stats/drivers/jochen-mass
-817,Jody Scheckter,1,Mosport,https://tracinginsights.com/stats/drivers/jody-scheckter
-817,Carlos Reutemann,1,Fuji,https://tracinginsights.com/stats/drivers/carlos-reutemann
-817,Mario Andretti,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/mario-andretti
-817,Patrick Depailler,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/patrick-depailler
-817,Emerson Fittipaldi,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-817,John Watson,1,Kyalami,https://tracinginsights.com/stats/drivers/john-watson
-817,Ronnie Peterson,1,Kyalami,https://tracinginsights.com/stats/drivers/ronnie-peterson
-817,Mario Andretti,1,Zolder,https://tracinginsights.com/stats/drivers/mario-andretti
-817,Ronnie Peterson,1,Jarama,https://tracinginsights.com/stats/drivers/ronnie-peterson
-817,Riccardo Patrese,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/riccardo-patrese
-817,Mario Andretti,1,Le Castellet,https://tracinginsights.com/stats/drivers/mario-andretti
-817,Mario Andretti,1,Hockenheim,https://tracinginsights.com/stats/drivers/mario-andretti
-817,Patrick Depailler,1,Österreichring,https://tracinginsights.com/stats/drivers/patrick-depailler
-817,Ronnie Peterson,1,Zandvoort,https://tracinginsights.com/stats/drivers/ronnie-peterson
-817,John Watson,1,Monza,https://tracinginsights.com/stats/drivers/john-watson
-817,Jody Scheckter,1,Montreal,https://tracinginsights.com/stats/drivers/jody-scheckter
-817,Jacques Laffite,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/jacques-laffite
-817,John Watson,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/john-watson
-817,Jacques Laffite,1,Interlagos,https://tracinginsights.com/stats/drivers/jacques-laffite
-817,Gilles Villeneuve,1,Kyalami,https://tracinginsights.com/stats/drivers/gilles-villeneuve
-817,Jean-Pierre Jarier,1,Kyalami,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
-817,Gilles Villeneuve,1,Long Beach,https://tracinginsights.com/stats/drivers/gilles-villeneuve
-817,Patrick Depailler,1,Jarama,https://tracinginsights.com/stats/drivers/patrick-depailler
-817,Clay Regazzoni,1,Monaco,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Gilles Villeneuve,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/gilles-villeneuve
-817,Jean-Pierre Jabouille,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-817,René Arnoux,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/rene-arnoux
-817,Clay Regazzoni,1,Silverstone,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Jean-Pierre Jarier,1,Silverstone,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
-817,René Arnoux,1,Silverstone,https://tracinginsights.com/stats/drivers/rene-arnoux
-817,Clay Regazzoni,1,Hockenheim,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Gilles Villeneuve,1,Monza,https://tracinginsights.com/stats/drivers/gilles-villeneuve
-817,Clay Regazzoni,1,Montreal,https://tracinginsights.com/stats/drivers/clay-regazzoni
-817,Gilles Villeneuve,1,Watkins Glen,https://tracinginsights.com/stats/drivers/gilles-villeneuve
-817,René Arnoux,1,Watkins Glen,https://tracinginsights.com/stats/drivers/rene-arnoux
-817,Alan Jones,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/alan-jones
-817,Keke Rosberg,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Alan Jones,1,Interlagos,https://tracinginsights.com/stats/drivers/alan-jones
-817,Elio de Angelis,1,Interlagos,https://tracinginsights.com/stats/drivers/elio-de-angelis
-817,René Arnoux,1,Interlagos,https://tracinginsights.com/stats/drivers/rene-arnoux
-817,Didier Pironi,1,Kyalami,https://tracinginsights.com/stats/drivers/didier-pironi
-817,Jacques Laffite,1,Kyalami,https://tracinginsights.com/stats/drivers/jacques-laffite
-817,Emerson Fittipaldi,1,Long Beach,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-817,Alan Jones,1,Zolder,https://tracinginsights.com/stats/drivers/alan-jones
-817,Alan Jones,1,Le Castellet,https://tracinginsights.com/stats/drivers/alan-jones
-817,Jacques Laffite,1,Le Castellet,https://tracinginsights.com/stats/drivers/jacques-laffite
-817,Alan Jones,1,Brands Hatch,https://tracinginsights.com/stats/drivers/alan-jones
-817,Carlos Reutemann,1,Hockenheim,https://tracinginsights.com/stats/drivers/carlos-reutemann
-817,Jean-Pierre Jabouille,1,Österreichring,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-817,Alan Jones,1,Imola,https://tracinginsights.com/stats/drivers/alan-jones
-817,Didier Pironi,1,Montreal,https://tracinginsights.com/stats/drivers/didier-pironi
-817,Alan Jones,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/alan-jones
-817,Riccardo Patrese,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/riccardo-patrese
-817,Alain Prost,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/alain-prost
-817,Nigel Mansell,1,Zolder,https://tracinginsights.com/stats/drivers/nigel-mansell
-817,Alan Jones,1,Monaco,https://tracinginsights.com/stats/drivers/alan-jones
-817,Gilles Villeneuve,1,Monaco,https://tracinginsights.com/stats/drivers/gilles-villeneuve
-817,Gilles Villeneuve,1,Jarama,https://tracinginsights.com/stats/drivers/gilles-villeneuve
-817,John Watson,1,Jarama,https://tracinginsights.com/stats/drivers/john-watson
-817,Nelson Piquet,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/nelson-piquet
-817,Carlos Reutemann,1,Silverstone,https://tracinginsights.com/stats/drivers/carlos-reutemann
-817,John Watson,1,Silverstone,https://tracinginsights.com/stats/drivers/john-watson
-817,Jacques Laffite,1,Montreal,https://tracinginsights.com/stats/drivers/jacques-laffite
-817,Alain Prost,1,Caesars Palace,https://tracinginsights.com/stats/drivers/alain-prost
-817,Alan Jones,1,Caesars Palace,https://tracinginsights.com/stats/drivers/alan-jones
-817,Bruno Giacomelli,1,Caesars Palace,https://tracinginsights.com/stats/drivers/bruno-giacomelli
-817,John Watson,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/john-watson
-817,Keke Rosberg,1,Long Beach,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Didier Pironi,1,Imola,https://tracinginsights.com/stats/drivers/didier-pironi
-817,Gilles Villeneuve,1,Imola,https://tracinginsights.com/stats/drivers/gilles-villeneuve
-817,Eddie Cheever,1,Zolder,https://tracinginsights.com/stats/drivers/eddie-cheever
-817,John Watson,1,Zolder,https://tracinginsights.com/stats/drivers/john-watson
-817,Keke Rosberg,1,Zolder,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Andrea de Cesaris,1,Monaco,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
-817,Didier Pironi,1,Monaco,https://tracinginsights.com/stats/drivers/didier-pironi
-817,Didier Pironi,1,Detroit,https://tracinginsights.com/stats/drivers/didier-pironi
-817,Eddie Cheever,1,Detroit,https://tracinginsights.com/stats/drivers/eddie-cheever
-817,Didier Pironi,1,Zandvoort,https://tracinginsights.com/stats/drivers/didier-pironi
-817,Keke Rosberg,1,Zandvoort,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Didier Pironi,1,Brands Hatch,https://tracinginsights.com/stats/drivers/didier-pironi
-817,Patrick Tambay,1,Brands Hatch,https://tracinginsights.com/stats/drivers/patrick-tambay
-817,René Arnoux,1,Le Castellet,https://tracinginsights.com/stats/drivers/rene-arnoux
-817,Keke Rosberg,1,Hockenheim,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Patrick Tambay,1,Hockenheim,https://tracinginsights.com/stats/drivers/patrick-tambay
-817,Elio de Angelis,1,Österreichring,https://tracinginsights.com/stats/drivers/elio-de-angelis
-817,Keke Rosberg,1,Österreichring,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Keke Rosberg,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Patrick Tambay,1,Monza,https://tracinginsights.com/stats/drivers/patrick-tambay
-817,Eddie Cheever,1,Caesars Palace,https://tracinginsights.com/stats/drivers/eddie-cheever
-817,John Watson,1,Caesars Palace,https://tracinginsights.com/stats/drivers/john-watson
-817,Michele Alboreto,1,Caesars Palace,https://tracinginsights.com/stats/drivers/michele-alboreto
-817,John Watson,1,Long Beach,https://tracinginsights.com/stats/drivers/john-watson
-817,René Arnoux,1,Long Beach,https://tracinginsights.com/stats/drivers/rene-arnoux
-817,Eddie Cheever,1,Le Castellet,https://tracinginsights.com/stats/drivers/eddie-cheever
-817,Eddie Cheever,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/eddie-cheever
-817,Patrick Tambay,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/patrick-tambay
-817,Eddie Cheever,1,Montreal,https://tracinginsights.com/stats/drivers/eddie-cheever
-817,Patrick Tambay,1,Montreal,https://tracinginsights.com/stats/drivers/patrick-tambay
-817,René Arnoux,1,Montreal,https://tracinginsights.com/stats/drivers/rene-arnoux
-817,Patrick Tambay,1,Silverstone,https://tracinginsights.com/stats/drivers/patrick-tambay
-817,Andrea de Cesaris,1,Hockenheim,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
-817,John Watson,1,Zandvoort,https://tracinginsights.com/stats/drivers/john-watson
-817,Patrick Tambay,1,Zandvoort,https://tracinginsights.com/stats/drivers/patrick-tambay
-817,Andrea de Cesaris,1,Kyalami,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
-817,Nelson Piquet,1,Kyalami,https://tracinginsights.com/stats/drivers/nelson-piquet
-817,Keke Rosberg,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Derek Warwick,1,Kyalami,https://tracinginsights.com/stats/drivers/derek-warwick
-817,Derek Warwick,1,Zolder,https://tracinginsights.com/stats/drivers/derek-warwick
-817,Michele Alboreto,1,Zolder,https://tracinginsights.com/stats/drivers/michele-alboreto
-817,René Arnoux,1,Zolder,https://tracinginsights.com/stats/drivers/rene-arnoux
-817,Nigel Mansell,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/nigel-mansell
-817,Patrick Tambay,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/patrick-tambay
-817,René Arnoux,1,Monaco,https://tracinginsights.com/stats/drivers/rene-arnoux
-817,Niki Lauda,1,Montreal,https://tracinginsights.com/stats/drivers/niki-lauda
-817,Elio de Angelis,1,Detroit,https://tracinginsights.com/stats/drivers/elio-de-angelis
-817,Teo Fabi,1,Detroit,https://tracinginsights.com/stats/drivers/teo-fabi
-817,Elio de Angelis,1,Fair Park,https://tracinginsights.com/stats/drivers/elio-de-angelis
-817,Keke Rosberg,1,Fair Park,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,René Arnoux,1,Fair Park,https://tracinginsights.com/stats/drivers/rene-arnoux
-817,Derek Warwick,1,Brands Hatch,https://tracinginsights.com/stats/drivers/derek-warwick
-817,Derek Warwick,1,Hockenheim,https://tracinginsights.com/stats/drivers/derek-warwick
-817,Nigel Mansell,1,Zandvoort,https://tracinginsights.com/stats/drivers/nigel-mansell
-817,Riccardo Patrese,1,Monza,https://tracinginsights.com/stats/drivers/riccardo-patrese
-817,Nelson Piquet,1,Nürburgring,https://tracinginsights.com/stats/drivers/nelson-piquet
-817,Niki Lauda,1,Estoril,https://tracinginsights.com/stats/drivers/niki-lauda
-817,Michele Alboreto,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/michele-alboreto
-817,Michele Alboreto,1,Estoril,https://tracinginsights.com/stats/drivers/michele-alboreto
-817,Patrick Tambay,1,Estoril,https://tracinginsights.com/stats/drivers/patrick-tambay
-817,Thierry Boutsen,1,Imola,https://tracinginsights.com/stats/drivers/thierry-boutsen
-817,Elio de Angelis,1,Monaco,https://tracinginsights.com/stats/drivers/elio-de-angelis
-817,Michele Alboreto,1,Montreal,https://tracinginsights.com/stats/drivers/michele-alboreto
-817,Stefan Johansson,1,Montreal,https://tracinginsights.com/stats/drivers/stefan-johansson
-817,Stefan Johansson,1,Detroit,https://tracinginsights.com/stats/drivers/stefan-johansson
-817,Keke Rosberg,1,Le Castellet,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Michele Alboreto,1,Silverstone,https://tracinginsights.com/stats/drivers/michele-alboreto
-817,Ayrton Senna,1,Österreichring,https://tracinginsights.com/stats/drivers/ayrton-senna
-817,Ayrton Senna,1,Zandvoort,https://tracinginsights.com/stats/drivers/ayrton-senna
-817,Keke Rosberg,1,Brands Hatch,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Keke Rosberg,1,Kyalami,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Jacques Laffite,1,Adelaide,https://tracinginsights.com/stats/drivers/jacques-laffite
-817,Keke Rosberg,1,Adelaide,https://tracinginsights.com/stats/drivers/keke-rosberg
-817,Philippe Streiff,1,Adelaide,https://tracinginsights.com/stats/drivers/philippe-streiff
-817,Ayrton Senna,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/ayrton-senna
-817,Jacques Laffite,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/jacques-laffite
-817,Jacques Laffite,1,Detroit,https://tracinginsights.com/stats/drivers/jacques-laffite
-817,Stefan Johansson,1,Österreichring,https://tracinginsights.com/stats/drivers/stefan-johansson
-817,Stefan Johansson,1,Monza,https://tracinginsights.com/stats/drivers/stefan-johansson
-817,Stefan Johansson,1,Adelaide,https://tracinginsights.com/stats/drivers/stefan-johansson
-817,Stefan Johansson,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/stefan-johansson
-817,Andrea de Cesaris,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
-817,Stefan Johansson,1,Hockenheim,https://tracinginsights.com/stats/drivers/stefan-johansson
-817,Nigel Mansell,1,Österreichring,https://tracinginsights.com/stats/drivers/nigel-mansell
-817,Teo Fabi,1,Österreichring,https://tracinginsights.com/stats/drivers/teo-fabi
-817,Stefan Johansson,1,Jerez,https://tracinginsights.com/stats/drivers/stefan-johansson
-817,Nelson Piquet,1,Mexico City,https://tracinginsights.com/stats/drivers/nelson-piquet
-817,Stefan Johansson,1,Suzuka,https://tracinginsights.com/stats/drivers/stefan-johansson
-817,Michele Alboreto,1,Adelaide,https://tracinginsights.com/stats/drivers/michele-alboreto
-817,Gerhard Berger,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/gerhard-berger
-817,Thierry Boutsen,1,Detroit,https://tracinginsights.com/stats/drivers/thierry-boutsen
-817,Michele Alboreto,1,Le Castellet,https://tracinginsights.com/stats/drivers/michele-alboreto
-817,Ivan Capelli,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/ivan-capelli
-817,Ivan Capelli,1,Estoril,https://tracinginsights.com/stats/drivers/ivan-capelli
-817,Thierry Boutsen,1,Estoril,https://tracinginsights.com/stats/drivers/thierry-boutsen
-817,Maurício Gugelmin,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/mauricio-gugelmin
-817,Stefano Modena,1,Monaco,https://tracinginsights.com/stats/drivers/stefano-modena
-817,Michele Alboreto,1,Mexico City,https://tracinginsights.com/stats/drivers/michele-alboreto
-817,Eddie Cheever,1,Phoenix,https://tracinginsights.com/stats/drivers/eddie-cheever
-817,Riccardo Patrese,1,Phoenix,https://tracinginsights.com/stats/drivers/riccardo-patrese
-817,Andrea de Cesaris,1,Montreal,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
-817,Riccardo Patrese,1,Le Castellet,https://tracinginsights.com/stats/drivers/riccardo-patrese
-817,Thierry Boutsen,1,Monza,https://tracinginsights.com/stats/drivers/thierry-boutsen
-817,Stefan Johansson,1,Estoril,https://tracinginsights.com/stats/drivers/stefan-johansson
-817,Gerhard Berger,1,Jerez,https://tracinginsights.com/stats/drivers/gerhard-berger
-817,Alessandro Nannini,1,Suzuka,https://tracinginsights.com/stats/drivers/alessandro-nannini
-817,Alessandro Nannini,1,Adelaide,https://tracinginsights.com/stats/drivers/alessandro-nannini
-817,Riccardo Patrese,1,Adelaide,https://tracinginsights.com/stats/drivers/riccardo-patrese
-817,Jean Alesi,1,Phoenix,https://tracinginsights.com/stats/drivers/jean-alesi
-817,Thierry Boutsen,1,Phoenix,https://tracinginsights.com/stats/drivers/thierry-boutsen
-817,Alain Prost,1,Interlagos,https://tracinginsights.com/stats/drivers/alain-prost
-817,Ivan Capelli,1,Le Castellet,https://tracinginsights.com/stats/drivers/ivan-capelli
-817,Thierry Boutsen,1,Silverstone,https://tracinginsights.com/stats/drivers/thierry-boutsen
-817,Alessandro Nannini,1,Hockenheim,https://tracinginsights.com/stats/drivers/alessandro-nannini
-817,Aguri Suzuki,1,Suzuka,https://tracinginsights.com/stats/drivers/aguri-suzuki
-817,Nelson Piquet,1,Suzuka,https://tracinginsights.com/stats/drivers/nelson-piquet
-817,Roberto Moreno,1,Suzuka,https://tracinginsights.com/stats/drivers/roberto-moreno
-817,Nelson Piquet,1,Phoenix,https://tracinginsights.com/stats/drivers/nelson-piquet
-817,JJ Lehto,1,Imola,https://tracinginsights.com/stats/drivers/jj-lehto
-817,Stefano Modena,1,Montreal,https://tracinginsights.com/stats/drivers/stefano-modena
-817,Ayrton Senna,1,Magny-Cours,https://tracinginsights.com/stats/drivers/ayrton-senna
-817,Nelson Piquet,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/nelson-piquet
-817,Jean Alesi,1,Estoril,https://tracinginsights.com/stats/drivers/jean-alesi
-817,Riccardo Patrese,1,Estoril,https://tracinginsights.com/stats/drivers/riccardo-patrese
-817,Riccardo Patrese,1,Barcelona,https://tracinginsights.com/stats/drivers/riccardo-patrese
-817,Michael Schumacher,1,Mexico City,https://tracinginsights.com/stats/drivers/michael-schumacher
-817,Nigel Mansell,1,Interlagos,https://tracinginsights.com/stats/drivers/nigel-mansell
-817,Gerhard Berger,1,Montreal,https://tracinginsights.com/stats/drivers/gerhard-berger
-817,Martin Brundle,1,Magny-Cours,https://tracinginsights.com/stats/drivers/martin-brundle
-817,Riccardo Patrese,1,Magny-Cours,https://tracinginsights.com/stats/drivers/riccardo-patrese
-817,Martin Brundle,1,Silverstone,https://tracinginsights.com/stats/drivers/martin-brundle
-817,Riccardo Patrese,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/riccardo-patrese
-817,Martin Brundle,1,Monza,https://tracinginsights.com/stats/drivers/martin-brundle
-817,Martin Brundle,1,Suzuka,https://tracinginsights.com/stats/drivers/martin-brundle
-817,Michael Schumacher,1,Adelaide,https://tracinginsights.com/stats/drivers/michael-schumacher
-817,Mark Blundell,1,Kyalami,https://tracinginsights.com/stats/drivers/mark-blundell
-817,Alain Prost,1,Donington Park,https://tracinginsights.com/stats/drivers/alain-prost
-817,Ayrton Senna,1,Donington Park,https://tracinginsights.com/stats/drivers/ayrton-senna
-817,Damon Hill,1,Donington Park,https://tracinginsights.com/stats/drivers/damon-hill
-817,Martin Brundle,1,Imola,https://tracinginsights.com/stats/drivers/martin-brundle
-817,Ayrton Senna,1,Barcelona,https://tracinginsights.com/stats/drivers/ayrton-senna
-817,Mark Blundell,1,Hockenheim,https://tracinginsights.com/stats/drivers/mark-blundell
-817,Michael Andretti,1,Monza,https://tracinginsights.com/stats/drivers/michael-andretti
-817,Gerhard Berger,1,Aida,https://tracinginsights.com/stats/drivers/gerhard-berger
-817,Rubens Barrichello,1,Aida,https://tracinginsights.com/stats/drivers/rubens-barrichello
-817,Nicola Larini,1,Imola,https://tracinginsights.com/stats/drivers/nicola-larini
-817,Martin Brundle,1,Monaco,https://tracinginsights.com/stats/drivers/martin-brundle
-817,Damon Hill,1,Barcelona,https://tracinginsights.com/stats/drivers/damon-hill
-817,Mark Blundell,1,Barcelona,https://tracinginsights.com/stats/drivers/mark-blundell
-817,Gerhard Berger,1,Magny-Cours,https://tracinginsights.com/stats/drivers/gerhard-berger
-817,Damon Hill,1,Silverstone,https://tracinginsights.com/stats/drivers/damon-hill
-817,Éric Bernard,1,Hockenheim,https://tracinginsights.com/stats/drivers/eric-bernard
-817,Olivier Panis,1,Hockenheim,https://tracinginsights.com/stats/drivers/olivier-panis
-817,Jos Verstappen,1,Hungaroring,https://tracinginsights.com/stats/drivers/jos-verstappen
-817,Jos Verstappen,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jos-verstappen
-817,Mika Häkkinen,1,Estoril,https://tracinginsights.com/stats/drivers/mika-hakkinen
-817,Damon Hill,1,Jerez,https://tracinginsights.com/stats/drivers/damon-hill
-817,Michael Schumacher,1,Jerez,https://tracinginsights.com/stats/drivers/michael-schumacher
-817,Jean Alesi,1,Suzuka,https://tracinginsights.com/stats/drivers/jean-alesi
-817,Jean Alesi,1,Imola,https://tracinginsights.com/stats/drivers/jean-alesi
-817,Gerhard Berger,1,Barcelona,https://tracinginsights.com/stats/drivers/gerhard-berger
-817,Johnny Herbert,1,Barcelona,https://tracinginsights.com/stats/drivers/johnny-herbert
-817,Johnny Herbert,1,Silverstone,https://tracinginsights.com/stats/drivers/johnny-herbert
-817,Martin Brundle,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/martin-brundle
-817,Johnny Herbert,1,Monza,https://tracinginsights.com/stats/drivers/johnny-herbert
-817,Damon Hill,1,Aida,https://tracinginsights.com/stats/drivers/damon-hill
-817,David Coulthard,1,Aida,https://tracinginsights.com/stats/drivers/david-coulthard
-817,Johnny Herbert,1,Suzuka,https://tracinginsights.com/stats/drivers/johnny-herbert
-817,Gianni Morbidelli,1,Adelaide,https://tracinginsights.com/stats/drivers/gianni-morbidelli
-817,Olivier Panis,1,Adelaide,https://tracinginsights.com/stats/drivers/olivier-panis
-817,Damon Hill,1,Melbourne,https://tracinginsights.com/stats/drivers/damon-hill
-817,Jacques Villeneuve,1,Melbourne,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-817,Johnny Herbert,1,Monaco,https://tracinginsights.com/stats/drivers/johnny-herbert
-817,Olivier Panis,1,Monaco,https://tracinginsights.com/stats/drivers/olivier-panis
-817,Jacques Villeneuve,1,Montreal,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-817,Jacques Villeneuve,1,Magny-Cours,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-817,Jean Alesi,1,Magny-Cours,https://tracinginsights.com/stats/drivers/jean-alesi
-817,Damon Hill,1,Hockenheim,https://tracinginsights.com/stats/drivers/damon-hill
-817,Jean Alesi,1,Hungaroring,https://tracinginsights.com/stats/drivers/jean-alesi
-817,Jacques Villeneuve,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-817,Jacques Villeneuve,1,Estoril,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-817,Jacques Villeneuve,1,Interlagos,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-817,Olivier Panis,1,Interlagos,https://tracinginsights.com/stats/drivers/olivier-panis
-817,Ralf Schumacher,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/ralf-schumacher
-817,Heinz-Harald Frentzen,1,Imola,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
-817,Olivier Panis,1,Barcelona,https://tracinginsights.com/stats/drivers/olivier-panis
-817,Alexander Wurz,1,Silverstone,https://tracinginsights.com/stats/drivers/alexander-wurz
-817,Johnny Herbert,1,Hungaroring,https://tracinginsights.com/stats/drivers/johnny-herbert
-817,David Coulthard,1,Monza,https://tracinginsights.com/stats/drivers/david-coulthard
-817,Heinz-Harald Frentzen,1,Spielberg,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
-817,Jacques Villeneuve,1,Spielberg,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-817,Heinz-Harald Frentzen,1,Nürburgring,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
-817,Heinz-Harald Frentzen,1,Suzuka,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
-817,David Coulthard,1,Jerez,https://tracinginsights.com/stats/drivers/david-coulthard
-817,Jacques Villeneuve,1,Jerez,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-817,Mika Häkkinen,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/mika-hakkinen
-817,Jean Alesi,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jean-alesi
-817,Ralf Schumacher,1,Silverstone,https://tracinginsights.com/stats/drivers/ralf-schumacher
-817,Eddie Irvine,1,Spielberg,https://tracinginsights.com/stats/drivers/eddie-irvine
-817,Eddie Irvine,1,Hockenheim,https://tracinginsights.com/stats/drivers/eddie-irvine
-817,Heinz-Harald Frentzen,1,Hockenheim,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
-817,Mika Salo,1,Hockenheim,https://tracinginsights.com/stats/drivers/mika-salo
-817,Eddie Irvine,1,Hungaroring,https://tracinginsights.com/stats/drivers/eddie-irvine
-817,Mika Salo,1,Monza,https://tracinginsights.com/stats/drivers/mika-salo
-817,Jarno Trulli,1,Nürburgring,https://tracinginsights.com/stats/drivers/jarno-trulli
-817,Johnny Herbert,1,Nürburgring,https://tracinginsights.com/stats/drivers/johnny-herbert
-817,Eddie Irvine,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/eddie-irvine
-817,Mika Häkkinen,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/mika-hakkinen
-817,Nick Heidfeld,1,Interlagos,https://tracinginsights.com/stats/drivers/nick-heidfeld
-817,Mika Häkkinen,1,Indianapolis,https://tracinginsights.com/stats/drivers/mika-hakkinen
-817,Juan Pablo Montoya,1,Suzuka,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-817,Ralf Schumacher,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/ralf-schumacher
-817,Ralf Schumacher,1,Interlagos,https://tracinginsights.com/stats/drivers/ralf-schumacher
-817,Juan Pablo Montoya,1,Spielberg,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-817,Ralf Schumacher,1,Monaco,https://tracinginsights.com/stats/drivers/ralf-schumacher
-817,Juan Pablo Montoya,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-817,Kimi Räikkönen,1,Imola,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-817,Juan Pablo Montoya,1,Montreal,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-817,Ralf Schumacher,1,Nürburgring,https://tracinginsights.com/stats/drivers/ralf-schumacher
-817,Juan Pablo Montoya,1,Magny-Cours,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-817,Jarno Trulli,1,Hockenheim,https://tracinginsights.com/stats/drivers/jarno-trulli
-817,Juan Pablo Montoya,1,Hungaroring,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-817,Kimi Räikkönen,1,Indianapolis,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-817,Rubens Barrichello,1,Sakhir,https://tracinginsights.com/stats/drivers/rubens-barrichello
-817,Jenson Button,1,Imola,https://tracinginsights.com/stats/drivers/jenson-button
-817,Jarno Trulli,1,Monaco,https://tracinginsights.com/stats/drivers/jarno-trulli
-817,Jenson Button,1,Nürburgring,https://tracinginsights.com/stats/drivers/jenson-button
-817,Takuma Sato,1,Indianapolis,https://tracinginsights.com/stats/drivers/takuma-sato
-817,Rubens Barrichello,1,Shanghai,https://tracinginsights.com/stats/drivers/rubens-barrichello
-817,Ralf Schumacher,1,Suzuka,https://tracinginsights.com/stats/drivers/ralf-schumacher
-817,Rubens Barrichello,1,Interlagos,https://tracinginsights.com/stats/drivers/rubens-barrichello
-817,Giancarlo Fisichella,1,Melbourne,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
-817,Jarno Trulli,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/jarno-trulli
-817,Alexander Wurz,1,Imola,https://tracinginsights.com/stats/drivers/alexander-wurz
-817,Nick Heidfeld,1,Monaco,https://tracinginsights.com/stats/drivers/nick-heidfeld
-817,Nick Heidfeld,1,Nürburgring,https://tracinginsights.com/stats/drivers/nick-heidfeld
-817,Tiago Monteiro,1,Indianapolis,https://tracinginsights.com/stats/drivers/tiago-monteiro
-817,Juan Pablo Montoya,1,İstanbul Park,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-817,Giancarlo Fisichella,1,Monza,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
-817,Ralf Schumacher,1,Shanghai,https://tracinginsights.com/stats/drivers/ralf-schumacher
-817,Giancarlo Fisichella,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
-817,Giancarlo Fisichella,1,Barcelona,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
-817,Giancarlo Fisichella,1,Indianapolis,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
-817,Pedro de la Rosa,1,Hungaroring,https://tracinginsights.com/stats/drivers/pedro-de-la-rosa
-817,Michael Schumacher,1,İstanbul Park,https://tracinginsights.com/stats/drivers/michael-schumacher
-817,Giancarlo Fisichella,1,Shanghai,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
-817,Michael Schumacher,1,Shanghai,https://tracinginsights.com/stats/drivers/michael-schumacher
-817,Alexander Wurz,1,Montreal,https://tracinginsights.com/stats/drivers/alexander-wurz
-817,Fernando Alonso,1,Indianapolis,https://tracinginsights.com/stats/drivers/fernando-alonso
-817,Lewis Hamilton,1,Indianapolis,https://tracinginsights.com/stats/drivers/lewis-hamilton
-817,Lewis Hamilton,1,Magny-Cours,https://tracinginsights.com/stats/drivers/lewis-hamilton
-817,Heikki Kovalainen,1,Fuji,https://tracinginsights.com/stats/drivers/heikki-kovalainen
-817,Lewis Hamilton,1,Fuji,https://tracinginsights.com/stats/drivers/lewis-hamilton
-817,Nick Heidfeld,1,Melbourne,https://tracinginsights.com/stats/drivers/nick-heidfeld
-817,Heikki Kovalainen,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/heikki-kovalainen
-817,Robert Kubica,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/robert-kubica
-817,Robert Kubica,1,Sakhir,https://tracinginsights.com/stats/drivers/robert-kubica
-817,Robert Kubica,1,Montreal,https://tracinginsights.com/stats/drivers/robert-kubica
-817,Jarno Trulli,1,Magny-Cours,https://tracinginsights.com/stats/drivers/jarno-trulli
-817,Nick Heidfeld,1,Silverstone,https://tracinginsights.com/stats/drivers/nick-heidfeld
-817,Nelson Piquet Jr.,1,Hockenheim,https://tracinginsights.com/stats/drivers/nelson-piquet-jr
-817,Heikki Kovalainen,1,Hungaroring,https://tracinginsights.com/stats/drivers/heikki-kovalainen
-817,Timo Glock,1,Hungaroring,https://tracinginsights.com/stats/drivers/timo-glock
-817,Felipe Massa,1,Valencia,https://tracinginsights.com/stats/drivers/felipe-massa
-817,Robert Kubica,1,Valencia,https://tracinginsights.com/stats/drivers/robert-kubica
-817,Nick Heidfeld,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/nick-heidfeld
-817,Heikki Kovalainen,1,Monza,https://tracinginsights.com/stats/drivers/heikki-kovalainen
-817,Fernando Alonso,1,Fuji,https://tracinginsights.com/stats/drivers/fernando-alonso
-817,Robert Kubica,1,Fuji,https://tracinginsights.com/stats/drivers/robert-kubica
-817,Jarno Trulli,1,Melbourne,https://tracinginsights.com/stats/drivers/jarno-trulli
-817,Timo Glock,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/timo-glock
-817,Rubens Barrichello,1,Valencia,https://tracinginsights.com/stats/drivers/rubens-barrichello
-817,Timo Glock,1,Singapore,https://tracinginsights.com/stats/drivers/timo-glock
-817,Jarno Trulli,1,Suzuka,https://tracinginsights.com/stats/drivers/jarno-trulli
-817,Robert Kubica,1,Interlagos,https://tracinginsights.com/stats/drivers/robert-kubica
-817,Felipe Massa,1,Melbourne,https://tracinginsights.com/stats/drivers/felipe-massa
-817,Robert Kubica,1,Melbourne,https://tracinginsights.com/stats/drivers/robert-kubica
-817,Jenson Button,1,Valencia,https://tracinginsights.com/stats/drivers/jenson-button
-817,Robert Kubica,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/robert-kubica
-817,Felipe Massa,1,Yeongam,https://tracinginsights.com/stats/drivers/felipe-massa
-817,Vitaly Petrov,1,Melbourne,https://tracinginsights.com/stats/drivers/vitaly-petrov
-817,Mark Webber,1,Montreal,https://tracinginsights.com/stats/drivers/mark-webber
-817,Mark Webber,1,Valencia,https://tracinginsights.com/stats/drivers/mark-webber
-817,Jenson Button,1,New Delhi,https://tracinginsights.com/stats/drivers/jenson-button
-817,Sergio Pérez,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Pastor Maldonado,1,Barcelona,https://tracinginsights.com/stats/drivers/pastor-maldonado
-817,Romain Grosjean,1,Montreal,https://tracinginsights.com/stats/drivers/romain-grosjean
-817,Sergio Pérez,1,Montreal,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Michael Schumacher,1,Valencia,https://tracinginsights.com/stats/drivers/michael-schumacher
-817,Romain Grosjean,1,Hungaroring,https://tracinginsights.com/stats/drivers/romain-grosjean
-817,Kamui Kobayashi,1,Suzuka,https://tracinginsights.com/stats/drivers/kamui-kobayashi
-817,Mark Webber,1,New Delhi,https://tracinginsights.com/stats/drivers/mark-webber
-817,Fernando Alonso,1,Austin,https://tracinginsights.com/stats/drivers/fernando-alonso
-817,Romain Grosjean,1,Nürburgring,https://tracinginsights.com/stats/drivers/romain-grosjean
-817,Mark Webber,1,Monza,https://tracinginsights.com/stats/drivers/mark-webber
-817,Kimi Räikkönen,1,Yeongam,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-817,Romain Grosjean,1,Yeongam,https://tracinginsights.com/stats/drivers/romain-grosjean
-817,Romain Grosjean,1,Suzuka,https://tracinginsights.com/stats/drivers/romain-grosjean
-817,Nico Rosberg,1,New Delhi,https://tracinginsights.com/stats/drivers/nico-rosberg
-817,Romain Grosjean,1,New Delhi,https://tracinginsights.com/stats/drivers/romain-grosjean
-817,Mark Webber,1,Austin,https://tracinginsights.com/stats/drivers/mark-webber
-817,Romain Grosjean,1,Austin,https://tracinginsights.com/stats/drivers/romain-grosjean
-817,Kevin Magnussen,1,Melbourne,https://tracinginsights.com/stats/drivers/kevin-magnussen
-817,Daniel Ricciardo,1,Silverstone,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-817,Nico Rosberg,1,Hockenheim,https://tracinginsights.com/stats/drivers/nico-rosberg
-817,Felipe Massa,1,Yas Marina,https://tracinginsights.com/stats/drivers/felipe-massa
-817,Felipe Massa,1,Spielberg,https://tracinginsights.com/stats/drivers/felipe-massa
-817,Daniil Kvyat,1,Hungaroring,https://tracinginsights.com/stats/drivers/daniil-kvyat
-817,Romain Grosjean,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/romain-grosjean
-817,Sergio Pérez,1,Sirius,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Daniil Kvyat,1,Shanghai,https://tracinginsights.com/stats/drivers/daniil-kvyat
-817,Nico Rosberg,1,Baku,https://tracinginsights.com/stats/drivers/nico-rosberg
-817,Nico Rosberg,1,Hungaroring,https://tracinginsights.com/stats/drivers/nico-rosberg
-817,Daniel Ricciardo,1,Hockenheim,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-817,Daniel Ricciardo,1,Mexico City,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-817,Daniel Ricciardo,1,Baku,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-817,Lance Stroll,1,Baku,https://tracinginsights.com/stats/drivers/lance-stroll
-817,Daniel Ricciardo,1,Spielberg,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-817,Valtteri Bottas,1,Singapore,https://tracinginsights.com/stats/drivers/valtteri-bottas
-817,Daniel Ricciardo,1,Suzuka,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-817,Daniel Ricciardo,1,Shanghai,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-817,Kimi Räikkönen,1,Baku,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-817,Kimi Räikkönen,1,Le Castellet,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-817,Valtteri Bottas,1,Monaco,https://tracinginsights.com/stats/drivers/valtteri-bottas
-817,Charles Leclerc,1,Montreal,https://tracinginsights.com/stats/drivers/charles-leclerc
-817,Charles Leclerc,1,Le Castellet,https://tracinginsights.com/stats/drivers/charles-leclerc
-817,Valtteri Bottas,1,Le Castellet,https://tracinginsights.com/stats/drivers/valtteri-bottas
-817,Daniil Kvyat,1,Hockenheim,https://tracinginsights.com/stats/drivers/daniil-kvyat
-817,Charles Leclerc,1,Sirius,https://tracinginsights.com/stats/drivers/charles-leclerc
-817,Valtteri Bottas,1,Austin,https://tracinginsights.com/stats/drivers/valtteri-bottas
-817,Lance Stroll,1,Monza,https://tracinginsights.com/stats/drivers/lance-stroll
-817,Pierre Gasly,1,Monza,https://tracinginsights.com/stats/drivers/pierre-gasly
-817,Alexander Albon,1,Mugello,https://tracinginsights.com/stats/drivers/alexander-albon
-817,Lewis Hamilton,1,Mugello,https://tracinginsights.com/stats/drivers/lewis-hamilton
-817,Valtteri Bottas,1,Mugello,https://tracinginsights.com/stats/drivers/valtteri-bottas
-817,Daniel Ricciardo,1,Nürburgring,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-817,Max Verstappen,1,Nürburgring,https://tracinginsights.com/stats/drivers/max-verstappen
-817,Daniel Ricciardo,1,Imola,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-817,Valtteri Bottas,1,Imola,https://tracinginsights.com/stats/drivers/valtteri-bottas
-817,Alexander Albon,1,Sakhir,https://tracinginsights.com/stats/drivers/alexander-albon
-817,Esteban Ocon,1,Sakhir,https://tracinginsights.com/stats/drivers/esteban-ocon
-817,Lance Stroll,1,Sakhir,https://tracinginsights.com/stats/drivers/lance-stroll
-817,Pierre Gasly,1,Baku,https://tracinginsights.com/stats/drivers/pierre-gasly
-817,Sergio Pérez,1,Le Castellet,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Carlos Sainz Jr.,1,Hungaroring,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Esteban Ocon,1,Hungaroring,https://tracinginsights.com/stats/drivers/esteban-ocon
-817,George Russell,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/george-russell
-817,Lewis Hamilton,1,Zandvoort,https://tracinginsights.com/stats/drivers/lewis-hamilton
-817,Valtteri Bottas,1,Zandvoort,https://tracinginsights.com/stats/drivers/valtteri-bottas
-817,Daniel Ricciardo,1,Monza,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-817,Carlos Sainz Jr.,1,Sirius,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Max Verstappen,1,İstanbul Park,https://tracinginsights.com/stats/drivers/max-verstappen
-817,Valtteri Bottas,1,İstanbul Park,https://tracinginsights.com/stats/drivers/valtteri-bottas
-817,Sergio Pérez,1,Austin,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Fernando Alonso,1,Lusail,https://tracinginsights.com/stats/drivers/fernando-alonso
-817,Lewis Hamilton,1,Lusail,https://tracinginsights.com/stats/drivers/lewis-hamilton
-817,Lewis Hamilton,1,Jeddah,https://tracinginsights.com/stats/drivers/lewis-hamilton
-817,Valtteri Bottas,1,Jeddah,https://tracinginsights.com/stats/drivers/valtteri-bottas
-817,Carlos Sainz Jr.,1,Jeddah,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Sergio Pérez,1,Melbourne,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Sergio Pérez,1,Imola,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Carlos Sainz Jr.,1,Miami,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Sergio Pérez,1,Barcelona,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Carlos Sainz Jr.,1,Montreal,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Carlos Sainz Jr.,1,Silverstone,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Sergio Pérez,1,Silverstone,https://tracinginsights.com/stats/drivers/sergio-perez
-817,George Russell,1,Le Castellet,https://tracinginsights.com/stats/drivers/george-russell
-817,Carlos Sainz Jr.,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Sergio Pérez,1,Singapore,https://tracinginsights.com/stats/drivers/sergio-perez
-817,George Russell,1,Interlagos,https://tracinginsights.com/stats/drivers/george-russell
-817,Sergio Pérez,1,Yas Marina,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Fernando Alonso,1,Jeddah,https://tracinginsights.com/stats/drivers/fernando-alonso
-817,Fernando Alonso,1,Miami,https://tracinginsights.com/stats/drivers/fernando-alonso
-817,Sergio Pérez,1,Miami,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Esteban Ocon,1,Monaco,https://tracinginsights.com/stats/drivers/esteban-ocon
-817,Sergio Pérez,1,Spielberg,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Sergio Pérez,1,Hungaroring,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Fernando Alonso,1,Zandvoort,https://tracinginsights.com/stats/drivers/fernando-alonso
-817,Pierre Gasly,1,Zandvoort,https://tracinginsights.com/stats/drivers/pierre-gasly
-817,Lando Norris,1,Lusail,https://tracinginsights.com/stats/drivers/lando-norris
-817,Charles Leclerc,1,Las Vegas,https://tracinginsights.com/stats/drivers/charles-leclerc
-817,Sergio Pérez,1,Las Vegas,https://tracinginsights.com/stats/drivers/sergio-perez
-817,George Russell,1,Yas Marina,https://tracinginsights.com/stats/drivers/george-russell
-817,Carlos Sainz Jr.,1,Melbourne,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Carlos Sainz Jr.,1,Suzuka,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Sergio Pérez,1,Shanghai,https://tracinginsights.com/stats/drivers/sergio-perez
-817,Charles Leclerc,1,Imola,https://tracinginsights.com/stats/drivers/charles-leclerc
-817,Lando Norris,1,Montreal,https://tracinginsights.com/stats/drivers/lando-norris
-817,Carlos Sainz Jr.,1,Spielberg,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Oscar Piastri,1,Baku,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,Oscar Piastri,1,Singapore,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,Carlos Sainz Jr.,1,Mexico City,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Esteban Ocon,1,Interlagos,https://tracinginsights.com/stats/drivers/esteban-ocon
-817,Carlos Sainz Jr.,1,Las Vegas,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Lewis Hamilton,1,Las Vegas,https://tracinginsights.com/stats/drivers/lewis-hamilton
-817,Charles Leclerc,1,Lusail,https://tracinginsights.com/stats/drivers/charles-leclerc
-817,Oscar Piastri,1,Shanghai,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,George Russell,1,Sakhir,https://tracinginsights.com/stats/drivers/george-russell
-817,Lando Norris,1,Sakhir,https://tracinginsights.com/stats/drivers/lando-norris
-817,Oscar Piastri,1,Sakhir,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,Oscar Piastri,1,Jeddah,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,George Russell,1,Miami,https://tracinginsights.com/stats/drivers/george-russell
-817,Oscar Piastri,1,Imola,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,Charles Leclerc,1,Barcelona,https://tracinginsights.com/stats/drivers/charles-leclerc
-817,Oscar Piastri,1,Barcelona,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,Nico Hülkenberg,1,Silverstone,https://tracinginsights.com/stats/drivers/nico-hulkenberg
-817,Oscar Piastri,1,Silverstone,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,Lando Norris,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/lando-norris
-817,Isack Hadjar,1,Zandvoort,https://tracinginsights.com/stats/drivers/isack-hadjar
-817,Oscar Piastri,1,Zandvoort,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,Carlos Sainz Jr.,1,Baku,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,George Russell,1,Singapore,https://tracinginsights.com/stats/drivers/george-russell
-817,Kimi Antonelli,1,Interlagos,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Las Vegas,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Carlos Sainz Jr.,1,Lusail,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-817,Oscar Piastri,1,Yas Marina,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,Kimi Antonelli,1,Melbourne,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Shanghai,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Suzuka,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Miami,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Isack Hadjar,1,Monaco,https://tracinginsights.com/stats/drivers/isack-hadjar
-817,Kimi Antonelli,1,Monaco,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Spielberg,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,George Russell,1,Silverstone,https://tracinginsights.com/stats/drivers/george-russell
-817,Kimi Antonelli,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Hungaroring,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Zandvoort,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Monza,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Madring,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Lando Norris,1,Madring,https://tracinginsights.com/stats/drivers/lando-norris
-817,Max Verstappen,1,Madring,https://tracinginsights.com/stats/drivers/max-verstappen
-817,Isack Hadjar,1,Baku,https://tracinginsights.com/stats/drivers/isack-hadjar
-817,Kimi Antonelli,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Singapore,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Austin,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Kimi Antonelli,1,Mexico City,https://tracinginsights.com/stats/drivers/kimi-antonelli
-817,Isack Hadjar,1,Interlagos,https://tracinginsights.com/stats/drivers/isack-hadjar
-817,Lando Norris,1,Las Vegas,https://tracinginsights.com/stats/drivers/lando-norris
-817,Oscar Piastri,1,Las Vegas,https://tracinginsights.com/stats/drivers/oscar-piastri
-817,George Russell,1,Lusail,https://tracinginsights.com/stats/drivers/george-russell
-817,Kimi Antonelli,1,Lusail,https://tracinginsights.com/stats/drivers/kimi-antonelli
+421,Oscar Piastri,2,Yas Marina,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,Luigi Fagioli,1,Silverstone,https://tracinginsights.com/stats/drivers/luigi-fagioli
+818,Reg Parnell,1,Silverstone,https://tracinginsights.com/stats/drivers/reg-parnell
+818,Alberto Ascari,1,Monaco,https://tracinginsights.com/stats/drivers/alberto-ascari
+818,Louis Chiron,1,Monaco,https://tracinginsights.com/stats/drivers/louis-chiron
+818,Bill Holland,1,Indianapolis,https://tracinginsights.com/stats/drivers/bill-holland
+818,Johnnie Parsons,1,Indianapolis,https://tracinginsights.com/stats/drivers/johnnie-parsons
+818,Mauri Rose,1,Indianapolis,https://tracinginsights.com/stats/drivers/mauri-rose
+818,Louis Rosier,1,Bremgarten,https://tracinginsights.com/stats/drivers/louis-rosier
+818,Luigi Fagioli,1,Bremgarten,https://tracinginsights.com/stats/drivers/luigi-fagioli
+818,Louis Rosier,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/louis-rosier
+818,Luigi Fagioli,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/luigi-fagioli
+818,Peter Whitehead,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/peter-whitehead
+818,Dorino Serafini,1,Monza,https://tracinginsights.com/stats/drivers/dorino-serafini
+818,Luigi Fagioli,1,Monza,https://tracinginsights.com/stats/drivers/luigi-fagioli
+818,Lee Wallard,1,Indianapolis,https://tracinginsights.com/stats/drivers/lee-wallard
+818,Manny Ayulo,1,Indianapolis,https://tracinginsights.com/stats/drivers/manny-ayulo
+818,Mike Nazaruk,1,Indianapolis,https://tracinginsights.com/stats/drivers/mike-nazaruk
+818,Alberto Ascari,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/alberto-ascari
+818,Luigi Villoresi,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/luigi-villoresi
+818,Luigi Villoresi,1,Silverstone,https://tracinginsights.com/stats/drivers/luigi-villoresi
+818,Felice Bonetto,1,Monza,https://tracinginsights.com/stats/drivers/felice-bonetto
+818,José Froilán González,1,Pedralbes,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
+818,Nino Farina,1,Pedralbes,https://tracinginsights.com/stats/drivers/nino-farina
+818,Jean Behra,1,Bremgarten,https://tracinginsights.com/stats/drivers/jean-behra
+818,Rudi Fischer,1,Bremgarten,https://tracinginsights.com/stats/drivers/rudi-fischer
+818,Troy Ruttman,1,Indianapolis,https://tracinginsights.com/stats/drivers/troy-ruttman
+818,Robert Manzon,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/robert-manzon
+818,Alberto Ascari,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/alberto-ascari
+818,Nino Farina,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/nino-farina
+818,Piero Taruffi,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/piero-taruffi
+818,Piero Taruffi,1,Silverstone,https://tracinginsights.com/stats/drivers/piero-taruffi
+818,Rudi Fischer,1,Nürburgring,https://tracinginsights.com/stats/drivers/rudi-fischer
+818,Luigi Villoresi,1,Zandvoort,https://tracinginsights.com/stats/drivers/luigi-villoresi
+818,Alberto Ascari,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/alberto-ascari
+818,Luigi Villoresi,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/luigi-villoresi
+818,Art Cross,1,Indianapolis,https://tracinginsights.com/stats/drivers/art-cross
+818,Duane Carter,1,Indianapolis,https://tracinginsights.com/stats/drivers/duane-carter
+818,Felice Bonetto,1,Zandvoort,https://tracinginsights.com/stats/drivers/felice-bonetto
+818,José Froilán González,1,Zandvoort,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
+818,Onofre Marimón,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/onofre-marimon
+818,Alberto Ascari,1,Bremgarten,https://tracinginsights.com/stats/drivers/alberto-ascari
+818,Mike Hawthorn,1,Bremgarten,https://tracinginsights.com/stats/drivers/mike-hawthorn
+818,Maurice Trintignant,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/maurice-trintignant
+818,Karl Kling,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/karl-kling
+818,Robert Manzon,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/robert-manzon
+818,Onofre Marimón,1,Silverstone,https://tracinginsights.com/stats/drivers/onofre-marimon
+818,Hans Herrmann,1,Bremgarten,https://tracinginsights.com/stats/drivers/hans-herrmann
+818,José Froilán González,1,Bremgarten,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
+818,Umberto Maglioli,1,Monza,https://tracinginsights.com/stats/drivers/umberto-maglioli
+818,Luigi Musso,1,Pedralbes,https://tracinginsights.com/stats/drivers/luigi-musso
+818,Mike Hawthorn,1,Pedralbes,https://tracinginsights.com/stats/drivers/mike-hawthorn
+818,Umberto Maglioli,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/umberto-maglioli
+818,Cesare Perdisa,1,Monaco,https://tracinginsights.com/stats/drivers/cesare-perdisa
+818,Eugenio Castellotti,1,Monaco,https://tracinginsights.com/stats/drivers/eugenio-castellotti
+818,Bob Sweikert,1,Indianapolis,https://tracinginsights.com/stats/drivers/bob-sweikert
+818,Jimmy Davies,1,Indianapolis,https://tracinginsights.com/stats/drivers/jimmy-davies
+818,Paul Russo,1,Indianapolis,https://tracinginsights.com/stats/drivers/paul-russo
+818,Tony Bettenhausen,1,Indianapolis,https://tracinginsights.com/stats/drivers/tony-bettenhausen
+818,Juan Manuel Fangio,1,Zandvoort,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+818,Luigi Musso,1,Zandvoort,https://tracinginsights.com/stats/drivers/luigi-musso
+818,Juan Manuel Fangio,1,Aintree,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+818,Karl Kling,1,Aintree,https://tracinginsights.com/stats/drivers/karl-kling
+818,Eugenio Castellotti,1,Monza,https://tracinginsights.com/stats/drivers/eugenio-castellotti
+818,Piero Taruffi,1,Monza,https://tracinginsights.com/stats/drivers/piero-taruffi
+818,Don Freeland,1,Indianapolis,https://tracinginsights.com/stats/drivers/don-freeland
+818,Pat Flaherty,1,Indianapolis,https://tracinginsights.com/stats/drivers/pat-flaherty
+818,Cesare Perdisa,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/cesare-perdisa
+818,Paul Frère,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/paul-frere
+818,Peter Collins,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/peter-collins
+818,Eugenio Castellotti,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/eugenio-castellotti
+818,Jean Behra,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/jean-behra
+818,Peter Collins,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/peter-collins
+818,Alfonso de Portago,1,Silverstone,https://tracinginsights.com/stats/drivers/alfonso-de-portago
+818,Jean Behra,1,Silverstone,https://tracinginsights.com/stats/drivers/jean-behra
+818,Jean Behra,1,Nürburgring,https://tracinginsights.com/stats/drivers/jean-behra
+818,Peter Collins,1,Monza,https://tracinginsights.com/stats/drivers/peter-collins
+818,Ron Flockhart,1,Monza,https://tracinginsights.com/stats/drivers/ron-flockhart
+818,Carlos Menditéguy,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/carlos-menditeguy
+818,Masten Gregory,1,Monaco,https://tracinginsights.com/stats/drivers/masten-gregory
+818,Juan Manuel Fangio,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+818,Luigi Musso,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/luigi-musso
+818,Peter Collins,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/peter-collins
+818,Luigi Musso,1,Aintree,https://tracinginsights.com/stats/drivers/luigi-musso
+818,Mike Hawthorn,1,Aintree,https://tracinginsights.com/stats/drivers/mike-hawthorn
+818,Tony Brooks,1,Aintree,https://tracinginsights.com/stats/drivers/tony-brooks
+818,Peter Collins,1,Nürburgring,https://tracinginsights.com/stats/drivers/peter-collins
+818,Harry Schell,1,Pescara,https://tracinginsights.com/stats/drivers/harry-schell
+818,Juan Manuel Fangio,1,Pescara,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+818,Stirling Moss,1,Pescara,https://tracinginsights.com/stats/drivers/stirling-moss
+818,Wolfgang von Trips,1,Monza,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
+818,Luigi Musso,1,Monaco,https://tracinginsights.com/stats/drivers/luigi-musso
+818,Harry Schell,1,Zandvoort,https://tracinginsights.com/stats/drivers/harry-schell
+818,Jean Behra,1,Zandvoort,https://tracinginsights.com/stats/drivers/jean-behra
+818,George Amick,1,Indianapolis,https://tracinginsights.com/stats/drivers/george-amick
+818,Johnny Boyd,1,Indianapolis,https://tracinginsights.com/stats/drivers/johnny-boyd
+818,Mike Hawthorn,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/mike-hawthorn
+818,Stuart Lewis-Evans,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/stuart-lewis-evans
+818,Tony Brooks,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/tony-brooks
+818,Stirling Moss,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/stirling-moss
+818,Wolfgang von Trips,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
+818,Roy Salvadori,1,Silverstone,https://tracinginsights.com/stats/drivers/roy-salvadori
+818,Roy Salvadori,1,Nürburgring,https://tracinginsights.com/stats/drivers/roy-salvadori
+818,Tony Brooks,1,Nürburgring,https://tracinginsights.com/stats/drivers/tony-brooks
+818,Mike Hawthorn,1,Boavista,https://tracinginsights.com/stats/drivers/mike-hawthorn
+818,Stirling Moss,1,Boavista,https://tracinginsights.com/stats/drivers/stirling-moss
+818,Stuart Lewis-Evans,1,Boavista,https://tracinginsights.com/stats/drivers/stuart-lewis-evans
+818,Tony Brooks,1,Monza,https://tracinginsights.com/stats/drivers/tony-brooks
+818,Mike Hawthorn,1,Ain-Diab,https://tracinginsights.com/stats/drivers/mike-hawthorn
+818,Phil Hill,1,Ain-Diab,https://tracinginsights.com/stats/drivers/phil-hill
+818,Stirling Moss,1,Ain-Diab,https://tracinginsights.com/stats/drivers/stirling-moss
+818,Johnny Thomson,1,Indianapolis,https://tracinginsights.com/stats/drivers/johnny-thomson
+818,Jo Bonnier,1,Zandvoort,https://tracinginsights.com/stats/drivers/jo-bonnier
+818,Masten Gregory,1,Zandvoort,https://tracinginsights.com/stats/drivers/masten-gregory
+818,Phil Hill,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/phil-hill
+818,Tony Brooks,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/tony-brooks
+818,Jack Brabham,1,Aintree,https://tracinginsights.com/stats/drivers/jack-brabham
+818,Dan Gurney,1,AVUS,https://tracinginsights.com/stats/drivers/dan-gurney
+818,Phil Hill,1,AVUS,https://tracinginsights.com/stats/drivers/phil-hill
+818,Tony Brooks,1,AVUS,https://tracinginsights.com/stats/drivers/tony-brooks
+818,Dan Gurney,1,Monsanto,https://tracinginsights.com/stats/drivers/dan-gurney
+818,Masten Gregory,1,Monsanto,https://tracinginsights.com/stats/drivers/masten-gregory
+818,Stirling Moss,1,Monsanto,https://tracinginsights.com/stats/drivers/stirling-moss
+818,Bruce McLaren,1,Sebring,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Maurice Trintignant,1,Sebring,https://tracinginsights.com/stats/drivers/maurice-trintignant
+818,Tony Brooks,1,Sebring,https://tracinginsights.com/stats/drivers/tony-brooks
+818,Bruce McLaren,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Cliff Allison,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/cliff-allison
+818,Paul Goldsmith,1,Indianapolis,https://tracinginsights.com/stats/drivers/paul-goldsmith
+818,Innes Ireland,1,Zandvoort,https://tracinginsights.com/stats/drivers/innes-ireland
+818,Olivier Gendebien,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/olivier-gendebien
+818,Bruce McLaren,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Olivier Gendebien,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/olivier-gendebien
+818,Innes Ireland,1,Silverstone,https://tracinginsights.com/stats/drivers/innes-ireland
+818,Jack Brabham,1,Silverstone,https://tracinginsights.com/stats/drivers/jack-brabham
+818,Bruce McLaren,1,Boavista,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Jack Brabham,1,Boavista,https://tracinginsights.com/stats/drivers/jack-brabham
+818,Jim Clark,1,Boavista,https://tracinginsights.com/stats/drivers/jim-clark
+818,Willy Mairesse,1,Monza,https://tracinginsights.com/stats/drivers/willy-mairesse
+818,Bruce McLaren,1,Riverside,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Innes Ireland,1,Riverside,https://tracinginsights.com/stats/drivers/innes-ireland
+818,Stirling Moss,1,Riverside,https://tracinginsights.com/stats/drivers/stirling-moss
+818,Wolfgang von Trips,1,Zandvoort,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
+818,Richie Ginther,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/richie-ginther
+818,Wolfgang von Trips,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
+818,Dan Gurney,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/dan-gurney
+818,Giancarlo Baghetti,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/giancarlo-baghetti
+818,Phil Hill,1,Aintree,https://tracinginsights.com/stats/drivers/phil-hill
+818,Richie Ginther,1,Aintree,https://tracinginsights.com/stats/drivers/richie-ginther
+818,Wolfgang von Trips,1,Aintree,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
+818,Phil Hill,1,Nürburgring,https://tracinginsights.com/stats/drivers/phil-hill
+818,Wolfgang von Trips,1,Nürburgring,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
+818,Innes Ireland,1,Watkins Glen,https://tracinginsights.com/stats/drivers/innes-ireland
+818,Tony Brooks,1,Watkins Glen,https://tracinginsights.com/stats/drivers/tony-brooks
+818,Trevor Taylor,1,Zandvoort,https://tracinginsights.com/stats/drivers/trevor-taylor
+818,Graham Hill,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/graham-hill
+818,Richie Ginther,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/richie-ginther
+818,Tony Maggs,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/tony-maggs
+818,Jim Clark,1,Aintree,https://tracinginsights.com/stats/drivers/jim-clark
+818,John Surtees,1,Aintree,https://tracinginsights.com/stats/drivers/john-surtees
+818,Bruce McLaren,1,Watkins Glen,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Bruce McLaren,1,Prince George,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Tony Maggs,1,Prince George,https://tracinginsights.com/stats/drivers/tony-maggs
+818,Graham Hill,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/graham-hill
+818,Tony Maggs,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/tony-maggs
+818,Richie Ginther,1,Nürburgring,https://tracinginsights.com/stats/drivers/richie-ginther
+818,Richie Ginther,1,Watkins Glen,https://tracinginsights.com/stats/drivers/richie-ginther
+818,Dan Gurney,1,Prince George,https://tracinginsights.com/stats/drivers/dan-gurney
+818,Peter Arundell,1,Monaco,https://tracinginsights.com/stats/drivers/peter-arundell
+818,Peter Arundell,1,Zandvoort,https://tracinginsights.com/stats/drivers/peter-arundell
+818,Graham Hill,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/graham-hill
+818,Jack Brabham,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/jack-brabham
+818,Jim Clark,1,Brands Hatch,https://tracinginsights.com/stats/drivers/jim-clark
+818,John Surtees,1,Brands Hatch,https://tracinginsights.com/stats/drivers/john-surtees
+818,Lorenzo Bandini,1,Nürburgring,https://tracinginsights.com/stats/drivers/lorenzo-bandini
+818,Bob Anderson,1,Zeltweg,https://tracinginsights.com/stats/drivers/bob-anderson
+818,Lorenzo Bandini,1,Zeltweg,https://tracinginsights.com/stats/drivers/lorenzo-bandini
+818,Richie Ginther,1,Zeltweg,https://tracinginsights.com/stats/drivers/richie-ginther
+818,Lorenzo Bandini,1,Monza,https://tracinginsights.com/stats/drivers/lorenzo-bandini
+818,Lorenzo Bandini,1,Mexico City,https://tracinginsights.com/stats/drivers/lorenzo-bandini
+818,John Surtees,1,Prince George,https://tracinginsights.com/stats/drivers/john-surtees
+818,Jim Clark,1,Charade,https://tracinginsights.com/stats/drivers/jim-clark
+818,John Surtees,1,Charade,https://tracinginsights.com/stats/drivers/john-surtees
+818,Jack Brabham,1,Watkins Glen,https://tracinginsights.com/stats/drivers/jack-brabham
+818,Mike Spence,1,Mexico City,https://tracinginsights.com/stats/drivers/mike-spence
+818,Jochen Rindt,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jochen-rindt
+818,John Surtees,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/john-surtees
+818,Lorenzo Bandini,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/lorenzo-bandini
+818,Denny Hulme,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/denny-hulme
+818,Mike Parkes,1,Reims-Gueux,https://tracinginsights.com/stats/drivers/mike-parkes
+818,Ludovico Scarfiotti,1,Monza,https://tracinginsights.com/stats/drivers/ludovico-scarfiotti
+818,Mike Parkes,1,Monza,https://tracinginsights.com/stats/drivers/mike-parkes
+818,John Love,1,Kyalami,https://tracinginsights.com/stats/drivers/john-love
+818,John Surtees,1,Kyalami,https://tracinginsights.com/stats/drivers/john-surtees
+818,Pedro Rodríguez,1,Kyalami,https://tracinginsights.com/stats/drivers/pedro-rodriguez
+818,Chris Amon,1,Monaco,https://tracinginsights.com/stats/drivers/chris-amon
+818,Denny Hulme,1,Monaco,https://tracinginsights.com/stats/drivers/denny-hulme
+818,Denny Hulme,1,Zandvoort,https://tracinginsights.com/stats/drivers/denny-hulme
+818,Denny Hulme,1,Bugatti,https://tracinginsights.com/stats/drivers/denny-hulme
+818,Jack Brabham,1,Bugatti,https://tracinginsights.com/stats/drivers/jack-brabham
+818,Jackie Stewart,1,Bugatti,https://tracinginsights.com/stats/drivers/jackie-stewart
+818,Chris Amon,1,Silverstone,https://tracinginsights.com/stats/drivers/chris-amon
+818,Chris Amon,1,Nürburgring,https://tracinginsights.com/stats/drivers/chris-amon
+818,Denny Hulme,1,Nürburgring,https://tracinginsights.com/stats/drivers/denny-hulme
+818,Dan Gurney,1,Mosport,https://tracinginsights.com/stats/drivers/dan-gurney
+818,Jim Clark,1,Kyalami,https://tracinginsights.com/stats/drivers/jim-clark
+818,Jochen Rindt,1,Kyalami,https://tracinginsights.com/stats/drivers/jochen-rindt
+818,Brian Redman,1,Jarama,https://tracinginsights.com/stats/drivers/brian-redman
+818,Denny Hulme,1,Jarama,https://tracinginsights.com/stats/drivers/denny-hulme
+818,Graham Hill,1,Jarama,https://tracinginsights.com/stats/drivers/graham-hill
+818,Lucien Bianchi,1,Monaco,https://tracinginsights.com/stats/drivers/lucien-bianchi
+818,Richard Attwood,1,Monaco,https://tracinginsights.com/stats/drivers/richard-attwood
+818,Jacky Ickx,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Jean-Pierre Beltoise,1,Zandvoort,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
+818,Jackie Stewart,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/jackie-stewart
+818,Jacky Ickx,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,John Surtees,1,Rouen-Les-Essarts,https://tracinginsights.com/stats/drivers/john-surtees
+818,Chris Amon,1,Brands Hatch,https://tracinginsights.com/stats/drivers/chris-amon
+818,Jo Siffert,1,Brands Hatch,https://tracinginsights.com/stats/drivers/jo-siffert
+818,Jacky Ickx,1,Monza,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Johnny Servoz-Gavin,1,Monza,https://tracinginsights.com/stats/drivers/johnny-servoz-gavin
+818,Bruce McLaren,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Denny Hulme,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/denny-hulme
+818,Pedro Rodríguez,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/pedro-rodriguez
+818,Bruce McLaren,1,Mexico City,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Graham Hill,1,Mexico City,https://tracinginsights.com/stats/drivers/graham-hill
+818,Jackie Oliver,1,Mexico City,https://tracinginsights.com/stats/drivers/jackie-oliver
+818,Bruce McLaren,1,Montjuïc,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Jean-Pierre Beltoise,1,Montjuïc,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
+818,Jo Siffert,1,Monaco,https://tracinginsights.com/stats/drivers/jo-siffert
+818,Piers Courage,1,Monaco,https://tracinginsights.com/stats/drivers/piers-courage
+818,Chris Amon,1,Zandvoort,https://tracinginsights.com/stats/drivers/chris-amon
+818,Jo Siffert,1,Zandvoort,https://tracinginsights.com/stats/drivers/jo-siffert
+818,Jacky Ickx,1,Charade,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Jean-Pierre Beltoise,1,Charade,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
+818,Bruce McLaren,1,Silverstone,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Jacky Ickx,1,Silverstone,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Bruce McLaren,1,Nürburgring,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Jochen Rindt,1,Monza,https://tracinginsights.com/stats/drivers/jochen-rindt
+818,Jacky Ickx,1,Mosport,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Jochen Rindt,1,Mosport,https://tracinginsights.com/stats/drivers/jochen-rindt
+818,Piers Courage,1,Watkins Glen,https://tracinginsights.com/stats/drivers/piers-courage
+818,Jack Brabham,1,Kyalami,https://tracinginsights.com/stats/drivers/jack-brabham
+818,Bruce McLaren,1,Jarama,https://tracinginsights.com/stats/drivers/bruce-mclaren
+818,Jackie Stewart,1,Jarama,https://tracinginsights.com/stats/drivers/jackie-stewart
+818,Henri Pescarolo,1,Monaco,https://tracinginsights.com/stats/drivers/henri-pescarolo
+818,Jochen Rindt,1,Monaco,https://tracinginsights.com/stats/drivers/jochen-rindt
+818,Jean-Pierre Beltoise,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
+818,Jochen Rindt,1,Zandvoort,https://tracinginsights.com/stats/drivers/jochen-rindt
+818,Jack Brabham,1,Charade,https://tracinginsights.com/stats/drivers/jack-brabham
+818,Jochen Rindt,1,Charade,https://tracinginsights.com/stats/drivers/jochen-rindt
+818,Jochen Rindt,1,Brands Hatch,https://tracinginsights.com/stats/drivers/jochen-rindt
+818,Denny Hulme,1,Hockenheim,https://tracinginsights.com/stats/drivers/denny-hulme
+818,Jacky Ickx,1,Hockenheim,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Jochen Rindt,1,Hockenheim,https://tracinginsights.com/stats/drivers/jochen-rindt
+818,Clay Regazzoni,1,Österreichring,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Jacky Ickx,1,Österreichring,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Rolf Stommelen,1,Österreichring,https://tracinginsights.com/stats/drivers/rolf-stommelen
+818,Chris Amon,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/chris-amon
+818,Clay Regazzoni,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Jacky Ickx,1,Mont-Tremblant,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Pedro Rodríguez,1,Watkins Glen,https://tracinginsights.com/stats/drivers/pedro-rodriguez
+818,Reine Wisell,1,Watkins Glen,https://tracinginsights.com/stats/drivers/reine-wisell
+818,Clay Regazzoni,1,Mexico City,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Clay Regazzoni,1,Kyalami,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Mario Andretti,1,Kyalami,https://tracinginsights.com/stats/drivers/mario-andretti
+818,Chris Amon,1,Montjuïc,https://tracinginsights.com/stats/drivers/chris-amon
+818,Emerson Fittipaldi,1,Le Castellet,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+818,Jackie Stewart,1,Le Castellet,https://tracinginsights.com/stats/drivers/jackie-stewart
+818,Jo Siffert,1,Österreichring,https://tracinginsights.com/stats/drivers/jo-siffert
+818,Tim Schenken,1,Österreichring,https://tracinginsights.com/stats/drivers/tim-schenken
+818,François Cevert,1,Monza,https://tracinginsights.com/stats/drivers/francois-cevert
+818,Peter Gethin,1,Monza,https://tracinginsights.com/stats/drivers/peter-gethin
+818,Mark Donohue,1,Mosport,https://tracinginsights.com/stats/drivers/mark-donohue
+818,Jacky Ickx,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Jacky Ickx,1,Jarama,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Jean-Pierre Beltoise,1,Monaco,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
+818,Denny Hulme,1,Nivelles-Baulers,https://tracinginsights.com/stats/drivers/denny-hulme
+818,François Cevert,1,Nivelles-Baulers,https://tracinginsights.com/stats/drivers/francois-cevert
+818,Emerson Fittipaldi,1,Charade,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+818,Jackie Stewart,1,Brands Hatch,https://tracinginsights.com/stats/drivers/jackie-stewart
+818,Peter Revson,1,Brands Hatch,https://tracinginsights.com/stats/drivers/peter-revson
+818,Ronnie Peterson,1,Nürburgring,https://tracinginsights.com/stats/drivers/ronnie-peterson
+818,Peter Revson,1,Österreichring,https://tracinginsights.com/stats/drivers/peter-revson
+818,Mike Hailwood,1,Monza,https://tracinginsights.com/stats/drivers/mike-hailwood
+818,François Cevert,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/francois-cevert
+818,Denny Hulme,1,Interlagos,https://tracinginsights.com/stats/drivers/denny-hulme
+818,Jackie Stewart,1,Interlagos,https://tracinginsights.com/stats/drivers/jackie-stewart
+818,Emerson Fittipaldi,1,Montjuïc,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+818,François Cevert,1,Montjuïc,https://tracinginsights.com/stats/drivers/francois-cevert
+818,George Follmer,1,Montjuïc,https://tracinginsights.com/stats/drivers/george-follmer
+818,Emerson Fittipaldi,1,Zolder,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+818,François Cevert,1,Zolder,https://tracinginsights.com/stats/drivers/francois-cevert
+818,Jackie Stewart,1,Zolder,https://tracinginsights.com/stats/drivers/jackie-stewart
+818,Denny Hulme,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/denny-hulme
+818,François Cevert,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/francois-cevert
+818,Carlos Reutemann,1,Le Castellet,https://tracinginsights.com/stats/drivers/carlos-reutemann
+818,Peter Revson,1,Silverstone,https://tracinginsights.com/stats/drivers/peter-revson
+818,François Cevert,1,Zandvoort,https://tracinginsights.com/stats/drivers/francois-cevert
+818,Carlos Pace,1,Österreichring,https://tracinginsights.com/stats/drivers/carlos-pace
+818,Jackie Stewart,1,Österreichring,https://tracinginsights.com/stats/drivers/jackie-stewart
+818,Peter Revson,1,Monza,https://tracinginsights.com/stats/drivers/peter-revson
+818,Jackie Oliver,1,Mosport,https://tracinginsights.com/stats/drivers/jackie-oliver
+818,Clay Regazzoni,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Clay Regazzoni,1,Interlagos,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Jacky Ickx,1,Interlagos,https://tracinginsights.com/stats/drivers/jacky-ickx
+818,Jean-Pierre Beltoise,1,Kyalami,https://tracinginsights.com/stats/drivers/jean-pierre-beltoise
+818,Mike Hailwood,1,Kyalami,https://tracinginsights.com/stats/drivers/mike-hailwood
+818,Jody Scheckter,1,Nivelles-Baulers,https://tracinginsights.com/stats/drivers/jody-scheckter
+818,Niki Lauda,1,Nivelles-Baulers,https://tracinginsights.com/stats/drivers/niki-lauda
+818,Jean-Pierre Jarier,1,Monaco,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
+818,James Hunt,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/james-hunt
+818,Emerson Fittipaldi,1,Zandvoort,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+818,Clay Regazzoni,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Ronnie Peterson,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/ronnie-peterson
+818,Clay Regazzoni,1,Mosport,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Carlos Pace,1,Watkins Glen,https://tracinginsights.com/stats/drivers/carlos-pace
+818,James Hunt,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/james-hunt
+818,Carlos Pace,1,Interlagos,https://tracinginsights.com/stats/drivers/carlos-pace
+818,Jochen Mass,1,Interlagos,https://tracinginsights.com/stats/drivers/jochen-mass
+818,Carlos Reutemann,1,Montjuïc,https://tracinginsights.com/stats/drivers/carlos-reutemann
+818,Jochen Mass,1,Montjuïc,https://tracinginsights.com/stats/drivers/jochen-mass
+818,Carlos Pace,1,Monaco,https://tracinginsights.com/stats/drivers/carlos-pace
+818,Clay Regazzoni,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Jochen Mass,1,Le Castellet,https://tracinginsights.com/stats/drivers/jochen-mass
+818,Niki Lauda,1,Le Castellet,https://tracinginsights.com/stats/drivers/niki-lauda
+818,Carlos Pace,1,Silverstone,https://tracinginsights.com/stats/drivers/carlos-pace
+818,Jody Scheckter,1,Silverstone,https://tracinginsights.com/stats/drivers/jody-scheckter
+818,Niki Lauda,1,Nürburgring,https://tracinginsights.com/stats/drivers/niki-lauda
+818,Tom Pryce,1,Österreichring,https://tracinginsights.com/stats/drivers/tom-pryce
+818,Vittorio Brambilla,1,Österreichring,https://tracinginsights.com/stats/drivers/vittorio-brambilla
+818,Jochen Mass,1,Watkins Glen,https://tracinginsights.com/stats/drivers/jochen-mass
+818,Tom Pryce,1,Interlagos,https://tracinginsights.com/stats/drivers/tom-pryce
+818,James Hunt,1,Kyalami,https://tracinginsights.com/stats/drivers/james-hunt
+818,Jochen Mass,1,Kyalami,https://tracinginsights.com/stats/drivers/jochen-mass
+818,Clay Regazzoni,1,Long Beach,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Gunnar Nilsson,1,Jarama,https://tracinginsights.com/stats/drivers/gunnar-nilsson
+818,James Hunt,1,Jarama,https://tracinginsights.com/stats/drivers/james-hunt
+818,Clay Regazzoni,1,Zolder,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,John Watson,1,Le Castellet,https://tracinginsights.com/stats/drivers/john-watson
+818,Patrick Depailler,1,Le Castellet,https://tracinginsights.com/stats/drivers/patrick-depailler
+818,James Hunt,1,Nürburgring,https://tracinginsights.com/stats/drivers/james-hunt
+818,Jochen Mass,1,Nürburgring,https://tracinginsights.com/stats/drivers/jochen-mass
+818,Gunnar Nilsson,1,Österreichring,https://tracinginsights.com/stats/drivers/gunnar-nilsson
+818,John Watson,1,Österreichring,https://tracinginsights.com/stats/drivers/john-watson
+818,Jacques Laffite,1,Monza,https://tracinginsights.com/stats/drivers/jacques-laffite
+818,James Hunt,1,Mosport,https://tracinginsights.com/stats/drivers/james-hunt
+818,Mario Andretti,1,Mosport,https://tracinginsights.com/stats/drivers/mario-andretti
+818,Mario Andretti,1,Fuji,https://tracinginsights.com/stats/drivers/mario-andretti
+818,Carlos Pace,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/carlos-pace
+818,Jody Scheckter,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/jody-scheckter
+818,James Hunt,1,Interlagos,https://tracinginsights.com/stats/drivers/james-hunt
+818,Jody Scheckter,1,Jarama,https://tracinginsights.com/stats/drivers/jody-scheckter
+818,Gunnar Nilsson,1,Zolder,https://tracinginsights.com/stats/drivers/gunnar-nilsson
+818,Jacques Laffite,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/jacques-laffite
+818,Jochen Mass,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/jochen-mass
+818,James Hunt,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/james-hunt
+818,Mario Andretti,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/mario-andretti
+818,Gunnar Nilsson,1,Silverstone,https://tracinginsights.com/stats/drivers/gunnar-nilsson
+818,James Hunt,1,Silverstone,https://tracinginsights.com/stats/drivers/james-hunt
+818,Niki Lauda,1,Silverstone,https://tracinginsights.com/stats/drivers/niki-lauda
+818,Hans-Joachim Stuck,1,Hockenheim,https://tracinginsights.com/stats/drivers/hans-joachim-stuck
+818,Hans-Joachim Stuck,1,Österreichring,https://tracinginsights.com/stats/drivers/hans-joachim-stuck
+818,Mario Andretti,1,Watkins Glen,https://tracinginsights.com/stats/drivers/mario-andretti
+818,Jochen Mass,1,Mosport,https://tracinginsights.com/stats/drivers/jochen-mass
+818,Jody Scheckter,1,Mosport,https://tracinginsights.com/stats/drivers/jody-scheckter
+818,Carlos Reutemann,1,Fuji,https://tracinginsights.com/stats/drivers/carlos-reutemann
+818,Mario Andretti,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/mario-andretti
+818,Patrick Depailler,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/patrick-depailler
+818,Emerson Fittipaldi,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+818,John Watson,1,Kyalami,https://tracinginsights.com/stats/drivers/john-watson
+818,Ronnie Peterson,1,Kyalami,https://tracinginsights.com/stats/drivers/ronnie-peterson
+818,Mario Andretti,1,Zolder,https://tracinginsights.com/stats/drivers/mario-andretti
+818,Ronnie Peterson,1,Jarama,https://tracinginsights.com/stats/drivers/ronnie-peterson
+818,Riccardo Patrese,1,Anderstorp Raceway,https://tracinginsights.com/stats/drivers/riccardo-patrese
+818,Mario Andretti,1,Le Castellet,https://tracinginsights.com/stats/drivers/mario-andretti
+818,Mario Andretti,1,Hockenheim,https://tracinginsights.com/stats/drivers/mario-andretti
+818,Patrick Depailler,1,Österreichring,https://tracinginsights.com/stats/drivers/patrick-depailler
+818,Ronnie Peterson,1,Zandvoort,https://tracinginsights.com/stats/drivers/ronnie-peterson
+818,John Watson,1,Monza,https://tracinginsights.com/stats/drivers/john-watson
+818,Jody Scheckter,1,Montreal,https://tracinginsights.com/stats/drivers/jody-scheckter
+818,Jacques Laffite,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/jacques-laffite
+818,John Watson,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/john-watson
+818,Jacques Laffite,1,Interlagos,https://tracinginsights.com/stats/drivers/jacques-laffite
+818,Gilles Villeneuve,1,Kyalami,https://tracinginsights.com/stats/drivers/gilles-villeneuve
+818,Jean-Pierre Jarier,1,Kyalami,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
+818,Gilles Villeneuve,1,Long Beach,https://tracinginsights.com/stats/drivers/gilles-villeneuve
+818,Patrick Depailler,1,Jarama,https://tracinginsights.com/stats/drivers/patrick-depailler
+818,Clay Regazzoni,1,Monaco,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Gilles Villeneuve,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/gilles-villeneuve
+818,Jean-Pierre Jabouille,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+818,René Arnoux,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/rene-arnoux
+818,Clay Regazzoni,1,Silverstone,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Jean-Pierre Jarier,1,Silverstone,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
+818,René Arnoux,1,Silverstone,https://tracinginsights.com/stats/drivers/rene-arnoux
+818,Clay Regazzoni,1,Hockenheim,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Gilles Villeneuve,1,Monza,https://tracinginsights.com/stats/drivers/gilles-villeneuve
+818,Clay Regazzoni,1,Montreal,https://tracinginsights.com/stats/drivers/clay-regazzoni
+818,Gilles Villeneuve,1,Watkins Glen,https://tracinginsights.com/stats/drivers/gilles-villeneuve
+818,René Arnoux,1,Watkins Glen,https://tracinginsights.com/stats/drivers/rene-arnoux
+818,Alan Jones,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/alan-jones
+818,Keke Rosberg,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Alan Jones,1,Interlagos,https://tracinginsights.com/stats/drivers/alan-jones
+818,Elio de Angelis,1,Interlagos,https://tracinginsights.com/stats/drivers/elio-de-angelis
+818,René Arnoux,1,Interlagos,https://tracinginsights.com/stats/drivers/rene-arnoux
+818,Didier Pironi,1,Kyalami,https://tracinginsights.com/stats/drivers/didier-pironi
+818,Jacques Laffite,1,Kyalami,https://tracinginsights.com/stats/drivers/jacques-laffite
+818,Emerson Fittipaldi,1,Long Beach,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+818,Alan Jones,1,Zolder,https://tracinginsights.com/stats/drivers/alan-jones
+818,Alan Jones,1,Le Castellet,https://tracinginsights.com/stats/drivers/alan-jones
+818,Jacques Laffite,1,Le Castellet,https://tracinginsights.com/stats/drivers/jacques-laffite
+818,Alan Jones,1,Brands Hatch,https://tracinginsights.com/stats/drivers/alan-jones
+818,Carlos Reutemann,1,Hockenheim,https://tracinginsights.com/stats/drivers/carlos-reutemann
+818,Jean-Pierre Jabouille,1,Österreichring,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+818,Alan Jones,1,Imola,https://tracinginsights.com/stats/drivers/alan-jones
+818,Didier Pironi,1,Montreal,https://tracinginsights.com/stats/drivers/didier-pironi
+818,Alan Jones,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/alan-jones
+818,Riccardo Patrese,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/riccardo-patrese
+818,Alain Prost,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/alain-prost
+818,Nigel Mansell,1,Zolder,https://tracinginsights.com/stats/drivers/nigel-mansell
+818,Alan Jones,1,Monaco,https://tracinginsights.com/stats/drivers/alan-jones
+818,Gilles Villeneuve,1,Monaco,https://tracinginsights.com/stats/drivers/gilles-villeneuve
+818,Gilles Villeneuve,1,Jarama,https://tracinginsights.com/stats/drivers/gilles-villeneuve
+818,John Watson,1,Jarama,https://tracinginsights.com/stats/drivers/john-watson
+818,Nelson Piquet,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/nelson-piquet
+818,Carlos Reutemann,1,Silverstone,https://tracinginsights.com/stats/drivers/carlos-reutemann
+818,John Watson,1,Silverstone,https://tracinginsights.com/stats/drivers/john-watson
+818,Jacques Laffite,1,Montreal,https://tracinginsights.com/stats/drivers/jacques-laffite
+818,Alain Prost,1,Caesars Palace,https://tracinginsights.com/stats/drivers/alain-prost
+818,Alan Jones,1,Caesars Palace,https://tracinginsights.com/stats/drivers/alan-jones
+818,Bruno Giacomelli,1,Caesars Palace,https://tracinginsights.com/stats/drivers/bruno-giacomelli
+818,John Watson,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/john-watson
+818,Keke Rosberg,1,Long Beach,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Didier Pironi,1,Imola,https://tracinginsights.com/stats/drivers/didier-pironi
+818,Gilles Villeneuve,1,Imola,https://tracinginsights.com/stats/drivers/gilles-villeneuve
+818,Eddie Cheever,1,Zolder,https://tracinginsights.com/stats/drivers/eddie-cheever
+818,John Watson,1,Zolder,https://tracinginsights.com/stats/drivers/john-watson
+818,Keke Rosberg,1,Zolder,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Andrea de Cesaris,1,Monaco,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
+818,Didier Pironi,1,Monaco,https://tracinginsights.com/stats/drivers/didier-pironi
+818,Didier Pironi,1,Detroit,https://tracinginsights.com/stats/drivers/didier-pironi
+818,Eddie Cheever,1,Detroit,https://tracinginsights.com/stats/drivers/eddie-cheever
+818,Didier Pironi,1,Zandvoort,https://tracinginsights.com/stats/drivers/didier-pironi
+818,Keke Rosberg,1,Zandvoort,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Didier Pironi,1,Brands Hatch,https://tracinginsights.com/stats/drivers/didier-pironi
+818,Patrick Tambay,1,Brands Hatch,https://tracinginsights.com/stats/drivers/patrick-tambay
+818,René Arnoux,1,Le Castellet,https://tracinginsights.com/stats/drivers/rene-arnoux
+818,Keke Rosberg,1,Hockenheim,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Patrick Tambay,1,Hockenheim,https://tracinginsights.com/stats/drivers/patrick-tambay
+818,Elio de Angelis,1,Österreichring,https://tracinginsights.com/stats/drivers/elio-de-angelis
+818,Keke Rosberg,1,Österreichring,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Keke Rosberg,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Patrick Tambay,1,Monza,https://tracinginsights.com/stats/drivers/patrick-tambay
+818,Eddie Cheever,1,Caesars Palace,https://tracinginsights.com/stats/drivers/eddie-cheever
+818,John Watson,1,Caesars Palace,https://tracinginsights.com/stats/drivers/john-watson
+818,Michele Alboreto,1,Caesars Palace,https://tracinginsights.com/stats/drivers/michele-alboreto
+818,John Watson,1,Long Beach,https://tracinginsights.com/stats/drivers/john-watson
+818,René Arnoux,1,Long Beach,https://tracinginsights.com/stats/drivers/rene-arnoux
+818,Eddie Cheever,1,Le Castellet,https://tracinginsights.com/stats/drivers/eddie-cheever
+818,Eddie Cheever,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/eddie-cheever
+818,Patrick Tambay,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/patrick-tambay
+818,Eddie Cheever,1,Montreal,https://tracinginsights.com/stats/drivers/eddie-cheever
+818,Patrick Tambay,1,Montreal,https://tracinginsights.com/stats/drivers/patrick-tambay
+818,René Arnoux,1,Montreal,https://tracinginsights.com/stats/drivers/rene-arnoux
+818,Patrick Tambay,1,Silverstone,https://tracinginsights.com/stats/drivers/patrick-tambay
+818,Andrea de Cesaris,1,Hockenheim,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
+818,John Watson,1,Zandvoort,https://tracinginsights.com/stats/drivers/john-watson
+818,Patrick Tambay,1,Zandvoort,https://tracinginsights.com/stats/drivers/patrick-tambay
+818,Andrea de Cesaris,1,Kyalami,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
+818,Nelson Piquet,1,Kyalami,https://tracinginsights.com/stats/drivers/nelson-piquet
+818,Keke Rosberg,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Derek Warwick,1,Kyalami,https://tracinginsights.com/stats/drivers/derek-warwick
+818,Derek Warwick,1,Zolder,https://tracinginsights.com/stats/drivers/derek-warwick
+818,Michele Alboreto,1,Zolder,https://tracinginsights.com/stats/drivers/michele-alboreto
+818,René Arnoux,1,Zolder,https://tracinginsights.com/stats/drivers/rene-arnoux
+818,Nigel Mansell,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/nigel-mansell
+818,Patrick Tambay,1,Dijon-Prenois,https://tracinginsights.com/stats/drivers/patrick-tambay
+818,René Arnoux,1,Monaco,https://tracinginsights.com/stats/drivers/rene-arnoux
+818,Niki Lauda,1,Montreal,https://tracinginsights.com/stats/drivers/niki-lauda
+818,Elio de Angelis,1,Detroit,https://tracinginsights.com/stats/drivers/elio-de-angelis
+818,Teo Fabi,1,Detroit,https://tracinginsights.com/stats/drivers/teo-fabi
+818,Elio de Angelis,1,Fair Park,https://tracinginsights.com/stats/drivers/elio-de-angelis
+818,Keke Rosberg,1,Fair Park,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,René Arnoux,1,Fair Park,https://tracinginsights.com/stats/drivers/rene-arnoux
+818,Derek Warwick,1,Brands Hatch,https://tracinginsights.com/stats/drivers/derek-warwick
+818,Derek Warwick,1,Hockenheim,https://tracinginsights.com/stats/drivers/derek-warwick
+818,Nigel Mansell,1,Zandvoort,https://tracinginsights.com/stats/drivers/nigel-mansell
+818,Riccardo Patrese,1,Monza,https://tracinginsights.com/stats/drivers/riccardo-patrese
+818,Nelson Piquet,1,Nürburgring,https://tracinginsights.com/stats/drivers/nelson-piquet
+818,Niki Lauda,1,Estoril,https://tracinginsights.com/stats/drivers/niki-lauda
+818,Michele Alboreto,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/michele-alboreto
+818,Michele Alboreto,1,Estoril,https://tracinginsights.com/stats/drivers/michele-alboreto
+818,Patrick Tambay,1,Estoril,https://tracinginsights.com/stats/drivers/patrick-tambay
+818,Thierry Boutsen,1,Imola,https://tracinginsights.com/stats/drivers/thierry-boutsen
+818,Elio de Angelis,1,Monaco,https://tracinginsights.com/stats/drivers/elio-de-angelis
+818,Michele Alboreto,1,Montreal,https://tracinginsights.com/stats/drivers/michele-alboreto
+818,Stefan Johansson,1,Montreal,https://tracinginsights.com/stats/drivers/stefan-johansson
+818,Stefan Johansson,1,Detroit,https://tracinginsights.com/stats/drivers/stefan-johansson
+818,Keke Rosberg,1,Le Castellet,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Michele Alboreto,1,Silverstone,https://tracinginsights.com/stats/drivers/michele-alboreto
+818,Ayrton Senna,1,Österreichring,https://tracinginsights.com/stats/drivers/ayrton-senna
+818,Ayrton Senna,1,Zandvoort,https://tracinginsights.com/stats/drivers/ayrton-senna
+818,Keke Rosberg,1,Brands Hatch,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Keke Rosberg,1,Kyalami,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Jacques Laffite,1,Adelaide,https://tracinginsights.com/stats/drivers/jacques-laffite
+818,Keke Rosberg,1,Adelaide,https://tracinginsights.com/stats/drivers/keke-rosberg
+818,Philippe Streiff,1,Adelaide,https://tracinginsights.com/stats/drivers/philippe-streiff
+818,Ayrton Senna,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/ayrton-senna
+818,Jacques Laffite,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/jacques-laffite
+818,Jacques Laffite,1,Detroit,https://tracinginsights.com/stats/drivers/jacques-laffite
+818,Stefan Johansson,1,Österreichring,https://tracinginsights.com/stats/drivers/stefan-johansson
+818,Stefan Johansson,1,Monza,https://tracinginsights.com/stats/drivers/stefan-johansson
+818,Stefan Johansson,1,Adelaide,https://tracinginsights.com/stats/drivers/stefan-johansson
+818,Stefan Johansson,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/stefan-johansson
+818,Andrea de Cesaris,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
+818,Stefan Johansson,1,Hockenheim,https://tracinginsights.com/stats/drivers/stefan-johansson
+818,Nigel Mansell,1,Österreichring,https://tracinginsights.com/stats/drivers/nigel-mansell
+818,Teo Fabi,1,Österreichring,https://tracinginsights.com/stats/drivers/teo-fabi
+818,Stefan Johansson,1,Jerez,https://tracinginsights.com/stats/drivers/stefan-johansson
+818,Nelson Piquet,1,Mexico City,https://tracinginsights.com/stats/drivers/nelson-piquet
+818,Stefan Johansson,1,Suzuka,https://tracinginsights.com/stats/drivers/stefan-johansson
+818,Michele Alboreto,1,Adelaide,https://tracinginsights.com/stats/drivers/michele-alboreto
+818,Gerhard Berger,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/gerhard-berger
+818,Thierry Boutsen,1,Detroit,https://tracinginsights.com/stats/drivers/thierry-boutsen
+818,Michele Alboreto,1,Le Castellet,https://tracinginsights.com/stats/drivers/michele-alboreto
+818,Ivan Capelli,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/ivan-capelli
+818,Ivan Capelli,1,Estoril,https://tracinginsights.com/stats/drivers/ivan-capelli
+818,Thierry Boutsen,1,Estoril,https://tracinginsights.com/stats/drivers/thierry-boutsen
+818,Maurício Gugelmin,1,Jacarepaguá,https://tracinginsights.com/stats/drivers/mauricio-gugelmin
+818,Stefano Modena,1,Monaco,https://tracinginsights.com/stats/drivers/stefano-modena
+818,Michele Alboreto,1,Mexico City,https://tracinginsights.com/stats/drivers/michele-alboreto
+818,Eddie Cheever,1,Phoenix,https://tracinginsights.com/stats/drivers/eddie-cheever
+818,Riccardo Patrese,1,Phoenix,https://tracinginsights.com/stats/drivers/riccardo-patrese
+818,Andrea de Cesaris,1,Montreal,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
+818,Riccardo Patrese,1,Le Castellet,https://tracinginsights.com/stats/drivers/riccardo-patrese
+818,Thierry Boutsen,1,Monza,https://tracinginsights.com/stats/drivers/thierry-boutsen
+818,Stefan Johansson,1,Estoril,https://tracinginsights.com/stats/drivers/stefan-johansson
+818,Gerhard Berger,1,Jerez,https://tracinginsights.com/stats/drivers/gerhard-berger
+818,Alessandro Nannini,1,Suzuka,https://tracinginsights.com/stats/drivers/alessandro-nannini
+818,Alessandro Nannini,1,Adelaide,https://tracinginsights.com/stats/drivers/alessandro-nannini
+818,Riccardo Patrese,1,Adelaide,https://tracinginsights.com/stats/drivers/riccardo-patrese
+818,Jean Alesi,1,Phoenix,https://tracinginsights.com/stats/drivers/jean-alesi
+818,Thierry Boutsen,1,Phoenix,https://tracinginsights.com/stats/drivers/thierry-boutsen
+818,Alain Prost,1,Interlagos,https://tracinginsights.com/stats/drivers/alain-prost
+818,Ivan Capelli,1,Le Castellet,https://tracinginsights.com/stats/drivers/ivan-capelli
+818,Thierry Boutsen,1,Silverstone,https://tracinginsights.com/stats/drivers/thierry-boutsen
+818,Alessandro Nannini,1,Hockenheim,https://tracinginsights.com/stats/drivers/alessandro-nannini
+818,Aguri Suzuki,1,Suzuka,https://tracinginsights.com/stats/drivers/aguri-suzuki
+818,Nelson Piquet,1,Suzuka,https://tracinginsights.com/stats/drivers/nelson-piquet
+818,Roberto Moreno,1,Suzuka,https://tracinginsights.com/stats/drivers/roberto-moreno
+818,Nelson Piquet,1,Phoenix,https://tracinginsights.com/stats/drivers/nelson-piquet
+818,JJ Lehto,1,Imola,https://tracinginsights.com/stats/drivers/jj-lehto
+818,Stefano Modena,1,Montreal,https://tracinginsights.com/stats/drivers/stefano-modena
+818,Ayrton Senna,1,Magny-Cours,https://tracinginsights.com/stats/drivers/ayrton-senna
+818,Nelson Piquet,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/nelson-piquet
+818,Jean Alesi,1,Estoril,https://tracinginsights.com/stats/drivers/jean-alesi
+818,Riccardo Patrese,1,Estoril,https://tracinginsights.com/stats/drivers/riccardo-patrese
+818,Riccardo Patrese,1,Barcelona,https://tracinginsights.com/stats/drivers/riccardo-patrese
+818,Michael Schumacher,1,Mexico City,https://tracinginsights.com/stats/drivers/michael-schumacher
+818,Nigel Mansell,1,Interlagos,https://tracinginsights.com/stats/drivers/nigel-mansell
+818,Gerhard Berger,1,Montreal,https://tracinginsights.com/stats/drivers/gerhard-berger
+818,Martin Brundle,1,Magny-Cours,https://tracinginsights.com/stats/drivers/martin-brundle
+818,Riccardo Patrese,1,Magny-Cours,https://tracinginsights.com/stats/drivers/riccardo-patrese
+818,Martin Brundle,1,Silverstone,https://tracinginsights.com/stats/drivers/martin-brundle
+818,Riccardo Patrese,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/riccardo-patrese
+818,Martin Brundle,1,Monza,https://tracinginsights.com/stats/drivers/martin-brundle
+818,Martin Brundle,1,Suzuka,https://tracinginsights.com/stats/drivers/martin-brundle
+818,Michael Schumacher,1,Adelaide,https://tracinginsights.com/stats/drivers/michael-schumacher
+818,Mark Blundell,1,Kyalami,https://tracinginsights.com/stats/drivers/mark-blundell
+818,Alain Prost,1,Donington Park,https://tracinginsights.com/stats/drivers/alain-prost
+818,Ayrton Senna,1,Donington Park,https://tracinginsights.com/stats/drivers/ayrton-senna
+818,Damon Hill,1,Donington Park,https://tracinginsights.com/stats/drivers/damon-hill
+818,Martin Brundle,1,Imola,https://tracinginsights.com/stats/drivers/martin-brundle
+818,Ayrton Senna,1,Barcelona,https://tracinginsights.com/stats/drivers/ayrton-senna
+818,Mark Blundell,1,Hockenheim,https://tracinginsights.com/stats/drivers/mark-blundell
+818,Michael Andretti,1,Monza,https://tracinginsights.com/stats/drivers/michael-andretti
+818,Gerhard Berger,1,Aida,https://tracinginsights.com/stats/drivers/gerhard-berger
+818,Rubens Barrichello,1,Aida,https://tracinginsights.com/stats/drivers/rubens-barrichello
+818,Nicola Larini,1,Imola,https://tracinginsights.com/stats/drivers/nicola-larini
+818,Martin Brundle,1,Monaco,https://tracinginsights.com/stats/drivers/martin-brundle
+818,Damon Hill,1,Barcelona,https://tracinginsights.com/stats/drivers/damon-hill
+818,Mark Blundell,1,Barcelona,https://tracinginsights.com/stats/drivers/mark-blundell
+818,Gerhard Berger,1,Magny-Cours,https://tracinginsights.com/stats/drivers/gerhard-berger
+818,Damon Hill,1,Silverstone,https://tracinginsights.com/stats/drivers/damon-hill
+818,Éric Bernard,1,Hockenheim,https://tracinginsights.com/stats/drivers/eric-bernard
+818,Olivier Panis,1,Hockenheim,https://tracinginsights.com/stats/drivers/olivier-panis
+818,Jos Verstappen,1,Hungaroring,https://tracinginsights.com/stats/drivers/jos-verstappen
+818,Jos Verstappen,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jos-verstappen
+818,Mika Häkkinen,1,Estoril,https://tracinginsights.com/stats/drivers/mika-hakkinen
+818,Damon Hill,1,Jerez,https://tracinginsights.com/stats/drivers/damon-hill
+818,Michael Schumacher,1,Jerez,https://tracinginsights.com/stats/drivers/michael-schumacher
+818,Jean Alesi,1,Suzuka,https://tracinginsights.com/stats/drivers/jean-alesi
+818,Jean Alesi,1,Imola,https://tracinginsights.com/stats/drivers/jean-alesi
+818,Gerhard Berger,1,Barcelona,https://tracinginsights.com/stats/drivers/gerhard-berger
+818,Johnny Herbert,1,Barcelona,https://tracinginsights.com/stats/drivers/johnny-herbert
+818,Johnny Herbert,1,Silverstone,https://tracinginsights.com/stats/drivers/johnny-herbert
+818,Martin Brundle,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/martin-brundle
+818,Johnny Herbert,1,Monza,https://tracinginsights.com/stats/drivers/johnny-herbert
+818,Damon Hill,1,Aida,https://tracinginsights.com/stats/drivers/damon-hill
+818,David Coulthard,1,Aida,https://tracinginsights.com/stats/drivers/david-coulthard
+818,Johnny Herbert,1,Suzuka,https://tracinginsights.com/stats/drivers/johnny-herbert
+818,Gianni Morbidelli,1,Adelaide,https://tracinginsights.com/stats/drivers/gianni-morbidelli
+818,Olivier Panis,1,Adelaide,https://tracinginsights.com/stats/drivers/olivier-panis
+818,Damon Hill,1,Melbourne,https://tracinginsights.com/stats/drivers/damon-hill
+818,Jacques Villeneuve,1,Melbourne,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+818,Johnny Herbert,1,Monaco,https://tracinginsights.com/stats/drivers/johnny-herbert
+818,Olivier Panis,1,Monaco,https://tracinginsights.com/stats/drivers/olivier-panis
+818,Jacques Villeneuve,1,Montreal,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+818,Jacques Villeneuve,1,Magny-Cours,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+818,Jean Alesi,1,Magny-Cours,https://tracinginsights.com/stats/drivers/jean-alesi
+818,Damon Hill,1,Hockenheim,https://tracinginsights.com/stats/drivers/damon-hill
+818,Jean Alesi,1,Hungaroring,https://tracinginsights.com/stats/drivers/jean-alesi
+818,Jacques Villeneuve,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+818,Jacques Villeneuve,1,Estoril,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+818,Jacques Villeneuve,1,Interlagos,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+818,Olivier Panis,1,Interlagos,https://tracinginsights.com/stats/drivers/olivier-panis
+818,Ralf Schumacher,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/ralf-schumacher
+818,Heinz-Harald Frentzen,1,Imola,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
+818,Olivier Panis,1,Barcelona,https://tracinginsights.com/stats/drivers/olivier-panis
+818,Alexander Wurz,1,Silverstone,https://tracinginsights.com/stats/drivers/alexander-wurz
+818,Johnny Herbert,1,Hungaroring,https://tracinginsights.com/stats/drivers/johnny-herbert
+818,David Coulthard,1,Monza,https://tracinginsights.com/stats/drivers/david-coulthard
+818,Heinz-Harald Frentzen,1,Spielberg,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
+818,Jacques Villeneuve,1,Spielberg,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+818,Heinz-Harald Frentzen,1,Nürburgring,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
+818,Heinz-Harald Frentzen,1,Suzuka,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
+818,David Coulthard,1,Jerez,https://tracinginsights.com/stats/drivers/david-coulthard
+818,Jacques Villeneuve,1,Jerez,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+818,Mika Häkkinen,1,Juan y Oscar Gálvez,https://tracinginsights.com/stats/drivers/mika-hakkinen
+818,Jean Alesi,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/jean-alesi
+818,Ralf Schumacher,1,Silverstone,https://tracinginsights.com/stats/drivers/ralf-schumacher
+818,Eddie Irvine,1,Spielberg,https://tracinginsights.com/stats/drivers/eddie-irvine
+818,Eddie Irvine,1,Hockenheim,https://tracinginsights.com/stats/drivers/eddie-irvine
+818,Heinz-Harald Frentzen,1,Hockenheim,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
+818,Mika Salo,1,Hockenheim,https://tracinginsights.com/stats/drivers/mika-salo
+818,Eddie Irvine,1,Hungaroring,https://tracinginsights.com/stats/drivers/eddie-irvine
+818,Mika Salo,1,Monza,https://tracinginsights.com/stats/drivers/mika-salo
+818,Jarno Trulli,1,Nürburgring,https://tracinginsights.com/stats/drivers/jarno-trulli
+818,Johnny Herbert,1,Nürburgring,https://tracinginsights.com/stats/drivers/johnny-herbert
+818,Eddie Irvine,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/eddie-irvine
+818,Mika Häkkinen,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/mika-hakkinen
+818,Nick Heidfeld,1,Interlagos,https://tracinginsights.com/stats/drivers/nick-heidfeld
+818,Mika Häkkinen,1,Indianapolis,https://tracinginsights.com/stats/drivers/mika-hakkinen
+818,Juan Pablo Montoya,1,Suzuka,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+818,Ralf Schumacher,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/ralf-schumacher
+818,Ralf Schumacher,1,Interlagos,https://tracinginsights.com/stats/drivers/ralf-schumacher
+818,Juan Pablo Montoya,1,Spielberg,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+818,Ralf Schumacher,1,Monaco,https://tracinginsights.com/stats/drivers/ralf-schumacher
+818,Juan Pablo Montoya,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+818,Kimi Räikkönen,1,Imola,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+818,Juan Pablo Montoya,1,Montreal,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+818,Ralf Schumacher,1,Nürburgring,https://tracinginsights.com/stats/drivers/ralf-schumacher
+818,Juan Pablo Montoya,1,Magny-Cours,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+818,Jarno Trulli,1,Hockenheim,https://tracinginsights.com/stats/drivers/jarno-trulli
+818,Juan Pablo Montoya,1,Hungaroring,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+818,Kimi Räikkönen,1,Indianapolis,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+818,Rubens Barrichello,1,Sakhir,https://tracinginsights.com/stats/drivers/rubens-barrichello
+818,Jenson Button,1,Imola,https://tracinginsights.com/stats/drivers/jenson-button
+818,Jarno Trulli,1,Monaco,https://tracinginsights.com/stats/drivers/jarno-trulli
+818,Jenson Button,1,Nürburgring,https://tracinginsights.com/stats/drivers/jenson-button
+818,Takuma Sato,1,Indianapolis,https://tracinginsights.com/stats/drivers/takuma-sato
+818,Rubens Barrichello,1,Shanghai,https://tracinginsights.com/stats/drivers/rubens-barrichello
+818,Ralf Schumacher,1,Suzuka,https://tracinginsights.com/stats/drivers/ralf-schumacher
+818,Rubens Barrichello,1,Interlagos,https://tracinginsights.com/stats/drivers/rubens-barrichello
+818,Giancarlo Fisichella,1,Melbourne,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
+818,Jarno Trulli,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/jarno-trulli
+818,Alexander Wurz,1,Imola,https://tracinginsights.com/stats/drivers/alexander-wurz
+818,Nick Heidfeld,1,Monaco,https://tracinginsights.com/stats/drivers/nick-heidfeld
+818,Nick Heidfeld,1,Nürburgring,https://tracinginsights.com/stats/drivers/nick-heidfeld
+818,Tiago Monteiro,1,Indianapolis,https://tracinginsights.com/stats/drivers/tiago-monteiro
+818,Juan Pablo Montoya,1,İstanbul Park,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+818,Giancarlo Fisichella,1,Monza,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
+818,Ralf Schumacher,1,Shanghai,https://tracinginsights.com/stats/drivers/ralf-schumacher
+818,Giancarlo Fisichella,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
+818,Giancarlo Fisichella,1,Barcelona,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
+818,Giancarlo Fisichella,1,Indianapolis,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
+818,Pedro de la Rosa,1,Hungaroring,https://tracinginsights.com/stats/drivers/pedro-de-la-rosa
+818,Michael Schumacher,1,İstanbul Park,https://tracinginsights.com/stats/drivers/michael-schumacher
+818,Giancarlo Fisichella,1,Shanghai,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
+818,Michael Schumacher,1,Shanghai,https://tracinginsights.com/stats/drivers/michael-schumacher
+818,Alexander Wurz,1,Montreal,https://tracinginsights.com/stats/drivers/alexander-wurz
+818,Fernando Alonso,1,Indianapolis,https://tracinginsights.com/stats/drivers/fernando-alonso
+818,Lewis Hamilton,1,Indianapolis,https://tracinginsights.com/stats/drivers/lewis-hamilton
+818,Lewis Hamilton,1,Magny-Cours,https://tracinginsights.com/stats/drivers/lewis-hamilton
+818,Heikki Kovalainen,1,Fuji,https://tracinginsights.com/stats/drivers/heikki-kovalainen
+818,Lewis Hamilton,1,Fuji,https://tracinginsights.com/stats/drivers/lewis-hamilton
+818,Nick Heidfeld,1,Melbourne,https://tracinginsights.com/stats/drivers/nick-heidfeld
+818,Heikki Kovalainen,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/heikki-kovalainen
+818,Robert Kubica,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/robert-kubica
+818,Robert Kubica,1,Sakhir,https://tracinginsights.com/stats/drivers/robert-kubica
+818,Robert Kubica,1,Montreal,https://tracinginsights.com/stats/drivers/robert-kubica
+818,Jarno Trulli,1,Magny-Cours,https://tracinginsights.com/stats/drivers/jarno-trulli
+818,Nick Heidfeld,1,Silverstone,https://tracinginsights.com/stats/drivers/nick-heidfeld
+818,Nelson Piquet Jr.,1,Hockenheim,https://tracinginsights.com/stats/drivers/nelson-piquet-jr
+818,Heikki Kovalainen,1,Hungaroring,https://tracinginsights.com/stats/drivers/heikki-kovalainen
+818,Timo Glock,1,Hungaroring,https://tracinginsights.com/stats/drivers/timo-glock
+818,Felipe Massa,1,Valencia,https://tracinginsights.com/stats/drivers/felipe-massa
+818,Robert Kubica,1,Valencia,https://tracinginsights.com/stats/drivers/robert-kubica
+818,Nick Heidfeld,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/nick-heidfeld
+818,Heikki Kovalainen,1,Monza,https://tracinginsights.com/stats/drivers/heikki-kovalainen
+818,Fernando Alonso,1,Fuji,https://tracinginsights.com/stats/drivers/fernando-alonso
+818,Robert Kubica,1,Fuji,https://tracinginsights.com/stats/drivers/robert-kubica
+818,Jarno Trulli,1,Melbourne,https://tracinginsights.com/stats/drivers/jarno-trulli
+818,Timo Glock,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/timo-glock
+818,Rubens Barrichello,1,Valencia,https://tracinginsights.com/stats/drivers/rubens-barrichello
+818,Timo Glock,1,Singapore,https://tracinginsights.com/stats/drivers/timo-glock
+818,Jarno Trulli,1,Suzuka,https://tracinginsights.com/stats/drivers/jarno-trulli
+818,Robert Kubica,1,Interlagos,https://tracinginsights.com/stats/drivers/robert-kubica
+818,Felipe Massa,1,Melbourne,https://tracinginsights.com/stats/drivers/felipe-massa
+818,Robert Kubica,1,Melbourne,https://tracinginsights.com/stats/drivers/robert-kubica
+818,Jenson Button,1,Valencia,https://tracinginsights.com/stats/drivers/jenson-button
+818,Robert Kubica,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/robert-kubica
+818,Felipe Massa,1,Yeongam,https://tracinginsights.com/stats/drivers/felipe-massa
+818,Vitaly Petrov,1,Melbourne,https://tracinginsights.com/stats/drivers/vitaly-petrov
+818,Mark Webber,1,Montreal,https://tracinginsights.com/stats/drivers/mark-webber
+818,Mark Webber,1,Valencia,https://tracinginsights.com/stats/drivers/mark-webber
+818,Jenson Button,1,New Delhi,https://tracinginsights.com/stats/drivers/jenson-button
+818,Sergio Pérez,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Pastor Maldonado,1,Barcelona,https://tracinginsights.com/stats/drivers/pastor-maldonado
+818,Romain Grosjean,1,Montreal,https://tracinginsights.com/stats/drivers/romain-grosjean
+818,Sergio Pérez,1,Montreal,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Michael Schumacher,1,Valencia,https://tracinginsights.com/stats/drivers/michael-schumacher
+818,Romain Grosjean,1,Hungaroring,https://tracinginsights.com/stats/drivers/romain-grosjean
+818,Kamui Kobayashi,1,Suzuka,https://tracinginsights.com/stats/drivers/kamui-kobayashi
+818,Mark Webber,1,New Delhi,https://tracinginsights.com/stats/drivers/mark-webber
+818,Fernando Alonso,1,Austin,https://tracinginsights.com/stats/drivers/fernando-alonso
+818,Romain Grosjean,1,Nürburgring,https://tracinginsights.com/stats/drivers/romain-grosjean
+818,Mark Webber,1,Monza,https://tracinginsights.com/stats/drivers/mark-webber
+818,Kimi Räikkönen,1,Yeongam,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+818,Romain Grosjean,1,Yeongam,https://tracinginsights.com/stats/drivers/romain-grosjean
+818,Romain Grosjean,1,Suzuka,https://tracinginsights.com/stats/drivers/romain-grosjean
+818,Nico Rosberg,1,New Delhi,https://tracinginsights.com/stats/drivers/nico-rosberg
+818,Romain Grosjean,1,New Delhi,https://tracinginsights.com/stats/drivers/romain-grosjean
+818,Mark Webber,1,Austin,https://tracinginsights.com/stats/drivers/mark-webber
+818,Romain Grosjean,1,Austin,https://tracinginsights.com/stats/drivers/romain-grosjean
+818,Kevin Magnussen,1,Melbourne,https://tracinginsights.com/stats/drivers/kevin-magnussen
+818,Daniel Ricciardo,1,Silverstone,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+818,Nico Rosberg,1,Hockenheim,https://tracinginsights.com/stats/drivers/nico-rosberg
+818,Felipe Massa,1,Yas Marina,https://tracinginsights.com/stats/drivers/felipe-massa
+818,Felipe Massa,1,Spielberg,https://tracinginsights.com/stats/drivers/felipe-massa
+818,Daniil Kvyat,1,Hungaroring,https://tracinginsights.com/stats/drivers/daniil-kvyat
+818,Romain Grosjean,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/romain-grosjean
+818,Sergio Pérez,1,Sirius,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Daniil Kvyat,1,Shanghai,https://tracinginsights.com/stats/drivers/daniil-kvyat
+818,Nico Rosberg,1,Baku,https://tracinginsights.com/stats/drivers/nico-rosberg
+818,Nico Rosberg,1,Hungaroring,https://tracinginsights.com/stats/drivers/nico-rosberg
+818,Daniel Ricciardo,1,Hockenheim,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+818,Daniel Ricciardo,1,Mexico City,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+818,Daniel Ricciardo,1,Baku,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+818,Lance Stroll,1,Baku,https://tracinginsights.com/stats/drivers/lance-stroll
+818,Daniel Ricciardo,1,Spielberg,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+818,Valtteri Bottas,1,Singapore,https://tracinginsights.com/stats/drivers/valtteri-bottas
+818,Daniel Ricciardo,1,Suzuka,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+818,Daniel Ricciardo,1,Shanghai,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+818,Kimi Räikkönen,1,Baku,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+818,Kimi Räikkönen,1,Le Castellet,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+818,Valtteri Bottas,1,Monaco,https://tracinginsights.com/stats/drivers/valtteri-bottas
+818,Charles Leclerc,1,Montreal,https://tracinginsights.com/stats/drivers/charles-leclerc
+818,Charles Leclerc,1,Le Castellet,https://tracinginsights.com/stats/drivers/charles-leclerc
+818,Valtteri Bottas,1,Le Castellet,https://tracinginsights.com/stats/drivers/valtteri-bottas
+818,Daniil Kvyat,1,Hockenheim,https://tracinginsights.com/stats/drivers/daniil-kvyat
+818,Charles Leclerc,1,Sirius,https://tracinginsights.com/stats/drivers/charles-leclerc
+818,Valtteri Bottas,1,Austin,https://tracinginsights.com/stats/drivers/valtteri-bottas
+818,Lance Stroll,1,Monza,https://tracinginsights.com/stats/drivers/lance-stroll
+818,Pierre Gasly,1,Monza,https://tracinginsights.com/stats/drivers/pierre-gasly
+818,Alexander Albon,1,Mugello,https://tracinginsights.com/stats/drivers/alexander-albon
+818,Lewis Hamilton,1,Mugello,https://tracinginsights.com/stats/drivers/lewis-hamilton
+818,Valtteri Bottas,1,Mugello,https://tracinginsights.com/stats/drivers/valtteri-bottas
+818,Daniel Ricciardo,1,Nürburgring,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+818,Max Verstappen,1,Nürburgring,https://tracinginsights.com/stats/drivers/max-verstappen
+818,Daniel Ricciardo,1,Imola,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+818,Valtteri Bottas,1,Imola,https://tracinginsights.com/stats/drivers/valtteri-bottas
+818,Alexander Albon,1,Sakhir,https://tracinginsights.com/stats/drivers/alexander-albon
+818,Esteban Ocon,1,Sakhir,https://tracinginsights.com/stats/drivers/esteban-ocon
+818,Lance Stroll,1,Sakhir,https://tracinginsights.com/stats/drivers/lance-stroll
+818,Pierre Gasly,1,Baku,https://tracinginsights.com/stats/drivers/pierre-gasly
+818,Sergio Pérez,1,Le Castellet,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Carlos Sainz Jr.,1,Hungaroring,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Esteban Ocon,1,Hungaroring,https://tracinginsights.com/stats/drivers/esteban-ocon
+818,George Russell,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/george-russell
+818,Lewis Hamilton,1,Zandvoort,https://tracinginsights.com/stats/drivers/lewis-hamilton
+818,Valtteri Bottas,1,Zandvoort,https://tracinginsights.com/stats/drivers/valtteri-bottas
+818,Daniel Ricciardo,1,Monza,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+818,Carlos Sainz Jr.,1,Sirius,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Max Verstappen,1,İstanbul Park,https://tracinginsights.com/stats/drivers/max-verstappen
+818,Valtteri Bottas,1,İstanbul Park,https://tracinginsights.com/stats/drivers/valtteri-bottas
+818,Sergio Pérez,1,Austin,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Fernando Alonso,1,Lusail,https://tracinginsights.com/stats/drivers/fernando-alonso
+818,Lewis Hamilton,1,Lusail,https://tracinginsights.com/stats/drivers/lewis-hamilton
+818,Lewis Hamilton,1,Jeddah,https://tracinginsights.com/stats/drivers/lewis-hamilton
+818,Valtteri Bottas,1,Jeddah,https://tracinginsights.com/stats/drivers/valtteri-bottas
+818,Carlos Sainz Jr.,1,Jeddah,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Sergio Pérez,1,Melbourne,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Sergio Pérez,1,Imola,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Carlos Sainz Jr.,1,Miami,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Sergio Pérez,1,Barcelona,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Carlos Sainz Jr.,1,Montreal,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Carlos Sainz Jr.,1,Silverstone,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Sergio Pérez,1,Silverstone,https://tracinginsights.com/stats/drivers/sergio-perez
+818,George Russell,1,Le Castellet,https://tracinginsights.com/stats/drivers/george-russell
+818,Carlos Sainz Jr.,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Sergio Pérez,1,Singapore,https://tracinginsights.com/stats/drivers/sergio-perez
+818,George Russell,1,Interlagos,https://tracinginsights.com/stats/drivers/george-russell
+818,Sergio Pérez,1,Yas Marina,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Fernando Alonso,1,Jeddah,https://tracinginsights.com/stats/drivers/fernando-alonso
+818,Fernando Alonso,1,Miami,https://tracinginsights.com/stats/drivers/fernando-alonso
+818,Sergio Pérez,1,Miami,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Esteban Ocon,1,Monaco,https://tracinginsights.com/stats/drivers/esteban-ocon
+818,Sergio Pérez,1,Spielberg,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Sergio Pérez,1,Hungaroring,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Fernando Alonso,1,Zandvoort,https://tracinginsights.com/stats/drivers/fernando-alonso
+818,Pierre Gasly,1,Zandvoort,https://tracinginsights.com/stats/drivers/pierre-gasly
+818,Lando Norris,1,Lusail,https://tracinginsights.com/stats/drivers/lando-norris
+818,Charles Leclerc,1,Las Vegas,https://tracinginsights.com/stats/drivers/charles-leclerc
+818,Sergio Pérez,1,Las Vegas,https://tracinginsights.com/stats/drivers/sergio-perez
+818,George Russell,1,Yas Marina,https://tracinginsights.com/stats/drivers/george-russell
+818,Carlos Sainz Jr.,1,Melbourne,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Carlos Sainz Jr.,1,Suzuka,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Sergio Pérez,1,Shanghai,https://tracinginsights.com/stats/drivers/sergio-perez
+818,Charles Leclerc,1,Imola,https://tracinginsights.com/stats/drivers/charles-leclerc
+818,Lando Norris,1,Montreal,https://tracinginsights.com/stats/drivers/lando-norris
+818,Carlos Sainz Jr.,1,Spielberg,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Oscar Piastri,1,Baku,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,Oscar Piastri,1,Singapore,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,Carlos Sainz Jr.,1,Mexico City,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Esteban Ocon,1,Interlagos,https://tracinginsights.com/stats/drivers/esteban-ocon
+818,Carlos Sainz Jr.,1,Las Vegas,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Lewis Hamilton,1,Las Vegas,https://tracinginsights.com/stats/drivers/lewis-hamilton
+818,Charles Leclerc,1,Lusail,https://tracinginsights.com/stats/drivers/charles-leclerc
+818,Oscar Piastri,1,Shanghai,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,George Russell,1,Sakhir,https://tracinginsights.com/stats/drivers/george-russell
+818,Lando Norris,1,Sakhir,https://tracinginsights.com/stats/drivers/lando-norris
+818,Oscar Piastri,1,Sakhir,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,Oscar Piastri,1,Jeddah,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,George Russell,1,Miami,https://tracinginsights.com/stats/drivers/george-russell
+818,Oscar Piastri,1,Imola,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,Charles Leclerc,1,Barcelona,https://tracinginsights.com/stats/drivers/charles-leclerc
+818,Oscar Piastri,1,Barcelona,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,Nico Hülkenberg,1,Silverstone,https://tracinginsights.com/stats/drivers/nico-hulkenberg
+818,Oscar Piastri,1,Silverstone,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,Lando Norris,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/lando-norris
+818,Isack Hadjar,1,Zandvoort,https://tracinginsights.com/stats/drivers/isack-hadjar
+818,Oscar Piastri,1,Zandvoort,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,Carlos Sainz Jr.,1,Baku,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,George Russell,1,Singapore,https://tracinginsights.com/stats/drivers/george-russell
+818,Kimi Antonelli,1,Interlagos,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Las Vegas,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Carlos Sainz Jr.,1,Lusail,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+818,Kimi Antonelli,1,Melbourne,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Shanghai,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Suzuka,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Miami,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Isack Hadjar,1,Monaco,https://tracinginsights.com/stats/drivers/isack-hadjar
+818,Kimi Antonelli,1,Monaco,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Spielberg,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,George Russell,1,Silverstone,https://tracinginsights.com/stats/drivers/george-russell
+818,Kimi Antonelli,1,Spa-Francorchamps,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Hungaroring,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Zandvoort,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Monza,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Madring,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Lando Norris,1,Madring,https://tracinginsights.com/stats/drivers/lando-norris
+818,Max Verstappen,1,Madring,https://tracinginsights.com/stats/drivers/max-verstappen
+818,Isack Hadjar,1,Baku,https://tracinginsights.com/stats/drivers/isack-hadjar
+818,Kimi Antonelli,1,Kuala Lumpur,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Singapore,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Austin,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Mexico City,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Isack Hadjar,1,Interlagos,https://tracinginsights.com/stats/drivers/isack-hadjar
+818,Lando Norris,1,Las Vegas,https://tracinginsights.com/stats/drivers/lando-norris
+818,Oscar Piastri,1,Las Vegas,https://tracinginsights.com/stats/drivers/oscar-piastri
+818,George Russell,1,Lusail,https://tracinginsights.com/stats/drivers/george-russell
+818,Kimi Antonelli,1,Lusail,https://tracinginsights.com/stats/drivers/kimi-antonelli
+818,Kimi Antonelli,1,Yas Marina,https://tracinginsights.com/stats/drivers/kimi-antonelli

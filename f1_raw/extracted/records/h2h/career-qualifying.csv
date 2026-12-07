@@ -1,31 +1,31 @@
 rank,name,value,context,url
-1,Fernando Alonso,338,338–108 (446 duels),https://tracinginsights.com/stats/drivers/fernando-alonso
-2,Michael Schumacher,232,232–76 (308 duels),https://tracinginsights.com/stats/drivers/michael-schumacher
-2,Lewis Hamilton,232,232–170 (402 duels),https://tracinginsights.com/stats/drivers/lewis-hamilton
-4,Max Verstappen,203,203–50 (253 duels),https://tracinginsights.com/stats/drivers/max-verstappen
+1,Fernando Alonso,339,339–108 (447 duels),https://tracinginsights.com/stats/drivers/fernando-alonso
+2,Lewis Hamilton,233,233–170 (403 duels),https://tracinginsights.com/stats/drivers/lewis-hamilton
+3,Michael Schumacher,232,232–76 (308 duels),https://tracinginsights.com/stats/drivers/michael-schumacher
+4,Max Verstappen,203,203–51 (254 duels),https://tracinginsights.com/stats/drivers/max-verstappen
 5,Sebastian Vettel,190,190–108 (298 duels),https://tracinginsights.com/stats/drivers/sebastian-vettel
 6,Rubens Barrichello,169,169–156 (325 duels),https://tracinginsights.com/stats/drivers/rubens-barrichello
 7,Kimi Räikkönen,168,168–184 (352 duels),https://tracinginsights.com/stats/drivers/kimi-raikkonen
-8,Nico Hülkenberg,167,167–108 (275 duels),https://tracinginsights.com/stats/drivers/nico-hulkenberg
+7,Nico Hülkenberg,168,168–108 (276 duels),https://tracinginsights.com/stats/drivers/nico-hulkenberg
 9,Jarno Trulli,160,160–96 (256 duels),https://tracinginsights.com/stats/drivers/jarno-trulli
 10,Nelson Piquet,148,148–59 (207 duels),https://tracinginsights.com/stats/drivers/nelson-piquet
-11,Valtteri Bottas,145,145–124 (269 duels),https://tracinginsights.com/stats/drivers/valtteri-bottas
+11,Valtteri Bottas,146,146–124 (270 duels),https://tracinginsights.com/stats/drivers/valtteri-bottas
 12,Riccardo Patrese,142,142–110 (252 duels),https://tracinginsights.com/stats/drivers/riccardo-patrese
 13,Ayrton Senna,140,140–18 (158 duels),https://tracinginsights.com/stats/drivers/ayrton-senna
 14,Giancarlo Fisichella,137,137–93 (230 duels),https://tracinginsights.com/stats/drivers/giancarlo-fisichella
 15,Alain Prost,135,135–66 (201 duels),https://tracinginsights.com/stats/drivers/alain-prost
 16,Jenson Button,133,133–175 (308 duels),https://tracinginsights.com/stats/drivers/jenson-button
 16,Daniel Ricciardo,133,133–123 (256 duels),https://tracinginsights.com/stats/drivers/daniel-ricciardo
-18,Charles Leclerc,132,132–63 (195 duels),https://tracinginsights.com/stats/drivers/charles-leclerc
+18,Charles Leclerc,132,132–64 (196 duels),https://tracinginsights.com/stats/drivers/charles-leclerc
 19,Juan Manuel Fangio,131,131–8 (139 duels),https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-20,Pierre Gasly,129,129–69 (198 duels),https://tracinginsights.com/stats/drivers/pierre-gasly
-21,George Russell,127,127–47 (174 duels),https://tracinginsights.com/stats/drivers/george-russell
+20,Pierre Gasly,130,130–69 (199 duels),https://tracinginsights.com/stats/drivers/pierre-gasly
+21,George Russell,127,127–48 (175 duels),https://tracinginsights.com/stats/drivers/george-russell
 22,Nico Rosberg,126,126–80 (206 duels),https://tracinginsights.com/stats/drivers/nico-rosberg
 23,Mark Webber,125,125–91 (216 duels),https://tracinginsights.com/stats/drivers/mark-webber
 24,Jean Alesi,124,124–78 (202 duels),https://tracinginsights.com/stats/drivers/jean-alesi
-24,Sergio Pérez,124,124–181 (305 duels),https://tracinginsights.com/stats/drivers/sergio-perez
-26,Carlos Sainz Jr.,122,122–131 (253 duels),https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-27,Lando Norris,118,118–56 (174 duels),https://tracinginsights.com/stats/drivers/lando-norris
+24,Sergio Pérez,124,124–182 (306 duels),https://tracinginsights.com/stats/drivers/sergio-perez
+26,Carlos Sainz Jr.,123,123–131 (254 duels),https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+27,Lando Norris,118,118–57 (175 duels),https://tracinginsights.com/stats/drivers/lando-norris
 28,Graham Hill,117,117–67 (184 duels),https://tracinginsights.com/stats/drivers/graham-hill
 29,Mika Häkkinen,116,116–49 (165 duels),https://tracinginsights.com/stats/drivers/mika-hakkinen
 30,Michele Alboreto,113,113–92 (205 duels),https://tracinginsights.com/stats/drivers/michele-alboreto
@@ -53,7 +53,7 @@ rank,name,value,context,url
 50,Esteban Ocon,83,83–113 (196 duels),https://tracinginsights.com/stats/drivers/esteban-ocon
 53,Stirling Moss,81,81–19 (100 duels),https://tracinginsights.com/stats/drivers/stirling-moss
 53,Jackie Stewart,81,81–20 (101 duels),https://tracinginsights.com/stats/drivers/jackie-stewart
-53,Alexander Albon,81,81–66 (147 duels),https://tracinginsights.com/stats/drivers/alexander-albon
+53,Alexander Albon,81,81–67 (148 duels),https://tracinginsights.com/stats/drivers/alexander-albon
 56,Pierluigi Martini,80,80–27 (107 duels),https://tracinginsights.com/stats/drivers/pierluigi-martini
 57,René Arnoux,78,78–78 (156 duels),https://tracinginsights.com/stats/drivers/rene-arnoux
 58,Adrian Sutil,77,77–51 (128 duels),https://tracinginsights.com/stats/drivers/adrian-sutil
@@ -98,7 +98,7 @@ rank,name,value,context,url
 96,Robert Kubica,46,46–53 (99 duels),https://tracinginsights.com/stats/drivers/robert-kubica
 98,José Froilán González,45,45–18 (63 duels),https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
 98,Yuki Tsunoda,45,45–72 (117 duels),https://tracinginsights.com/stats/drivers/yuki-tsunoda
-98,Lance Stroll,45,45–167 (212 duels),https://tracinginsights.com/stats/drivers/lance-stroll
+98,Lance Stroll,45,45–168 (213 duels),https://tracinginsights.com/stats/drivers/lance-stroll
 101,Pedro Rodríguez,44,44–26 (70 duels),https://tracinginsights.com/stats/drivers/pedro-rodriguez
 101,Carlos Pace,44,44–30 (74 duels),https://tracinginsights.com/stats/drivers/carlos-pace
 101,Alan Jones,44,44–35 (79 duels),https://tracinginsights.com/stats/drivers/alan-jones
@@ -128,18 +128,18 @@ rank,name,value,context,url
 125,Bertrand Gachot,34,34–23 (57 duels),https://tracinginsights.com/stats/drivers/bertrand-gachot
 128,Peter Gethin,33,33–43 (76 duels),https://tracinginsights.com/stats/drivers/peter-gethin
 128,Antonio Giovinazzi,33,33–29 (62 duels),https://tracinginsights.com/stats/drivers/antonio-giovinazzi
-130,Jo Siffert,32,32–24 (56 duels),https://tracinginsights.com/stats/drivers/jo-siffert
-130,Didier Pironi,32,32–39 (71 duels),https://tracinginsights.com/stats/drivers/didier-pironi
-130,Luca Badoer,32,32–26 (58 duels),https://tracinginsights.com/stats/drivers/luca-badoer
-130,Oliver Bearman,32,32–16 (48 duels),https://tracinginsights.com/stats/drivers/oliver-bearman
+128,Oliver Bearman,33,33–16 (49 duels),https://tracinginsights.com/stats/drivers/oliver-bearman
+131,Jo Siffert,32,32–24 (56 duels),https://tracinginsights.com/stats/drivers/jo-siffert
+131,Didier Pironi,32,32–39 (71 duels),https://tracinginsights.com/stats/drivers/didier-pironi
+131,Luca Badoer,32,32–26 (58 duels),https://tracinginsights.com/stats/drivers/luca-badoer
 134,Masten Gregory,31,31–17 (48 duels),https://tracinginsights.com/stats/drivers/masten-gregory
 135,Eugenio Castellotti,30,30–15 (45 duels),https://tracinginsights.com/stats/drivers/eugenio-castellotti
 135,Jochen Mass,30,30–78 (108 duels),https://tracinginsights.com/stats/drivers/jochen-mass
 135,Marc Surer,30,30–34 (64 duels),https://tracinginsights.com/stats/drivers/marc-surer
 135,Érik Comas,30,30–32 (62 duels),https://tracinginsights.com/stats/drivers/erik-comas
-139,Jackie Oliver,29,29–44 (73 duels),https://tracinginsights.com/stats/drivers/jackie-oliver
-139,Jules Bianchi,29,29–5 (34 duels),https://tracinginsights.com/stats/drivers/jules-bianchi
-139,Oscar Piastri,29,29–63 (92 duels),https://tracinginsights.com/stats/drivers/oscar-piastri
+135,Oscar Piastri,30,30–63 (93 duels),https://tracinginsights.com/stats/drivers/oscar-piastri
+140,Jackie Oliver,29,29–44 (73 duels),https://tracinginsights.com/stats/drivers/jackie-oliver
+140,Jules Bianchi,29,29–5 (34 duels),https://tracinginsights.com/stats/drivers/jules-bianchi
 142,Paul di Resta,28,28–31 (59 duels),https://tracinginsights.com/stats/drivers/paul-di-resta
 143,Wolfgang von Trips,27,27–39 (66 duels),https://tracinginsights.com/stats/drivers/wolfgang-von-trips
 143,Bruno Giacomelli,27,27–44 (71 duels),https://tracinginsights.com/stats/drivers/bruno-giacomelli
@@ -153,10 +153,10 @@ rank,name,value,context,url
 152,Tom Pryce,23,23–18 (41 duels),https://tracinginsights.com/stats/drivers/tom-pryce
 152,Gabriele Tarquini,23,23–8 (31 duels),https://tracinginsights.com/stats/drivers/gabriele-tarquini
 152,JJ Lehto,23,23–39 (62 duels),https://tracinginsights.com/stats/drivers/jj-lehto
-155,Aguri Suzuki,22,22–49 (71 duels),https://tracinginsights.com/stats/drivers/aguri-suzuki
-155,Éric Bernard,22,22–24 (46 duels),https://tracinginsights.com/stats/drivers/eric-bernard
-155,Gabriel Bortoleto,22,22–23 (45 duels),https://tracinginsights.com/stats/drivers/gabriel-bortoleto
-155,Isack Hadjar,22,22–20 (42 duels),https://tracinginsights.com/stats/drivers/isack-hadjar
+152,Isack Hadjar,23,23–20 (43 duels),https://tracinginsights.com/stats/drivers/isack-hadjar
+156,Aguri Suzuki,22,22–49 (71 duels),https://tracinginsights.com/stats/drivers/aguri-suzuki
+156,Éric Bernard,22,22–24 (46 duels),https://tracinginsights.com/stats/drivers/eric-bernard
+156,Gabriel Bortoleto,22,22–24 (46 duels),https://tracinginsights.com/stats/drivers/gabriel-bortoleto
 159,Reine Wisell,21,21–17 (38 duels),https://tracinginsights.com/stats/drivers/reine-wisell
 159,Karl Wendlinger,21,21–20 (41 duels),https://tracinginsights.com/stats/drivers/karl-wendlinger
 159,Toranosuke Takagi,21,21–10 (31 duels),https://tracinginsights.com/stats/drivers/toranosuke-takagi
@@ -177,15 +177,15 @@ rank,name,value,context,url
 175,Henri Pescarolo,17,17–36 (53 duels),https://tracinginsights.com/stats/drivers/henri-pescarolo
 175,Nicola Larini,17,17–17 (34 duels),https://tracinginsights.com/stats/drivers/nicola-larini
 175,Charles Pic,17,17–21 (38 duels),https://tracinginsights.com/stats/drivers/charles-pic
-175,Liam Lawson,17,17–40 (57 duels),https://tracinginsights.com/stats/drivers/liam-lawson
+175,Liam Lawson,17,17–41 (58 duels),https://tracinginsights.com/stats/drivers/liam-lawson
 180,Roberto Mieres,16,16–26 (42 duels),https://tracinginsights.com/stats/drivers/roberto-mieres
 180,Peter Revson,16,16–22 (38 duels),https://tracinginsights.com/stats/drivers/peter-revson
 180,Arturo Merzario,16,16–17 (33 duels),https://tracinginsights.com/stats/drivers/arturo-merzario
 180,Alexander Wurz,16,16–53 (69 duels),https://tracinginsights.com/stats/drivers/alexander-wurz
-184,Tiago Monteiro,15,15–22 (37 duels),https://tracinginsights.com/stats/drivers/tiago-monteiro
-184,Jaime Alguersuari,15,15–31 (46 duels),https://tracinginsights.com/stats/drivers/jaime-alguersuari
-184,Jean-Éric Vergne,15,15–43 (58 duels),https://tracinginsights.com/stats/drivers/jean-eric-vergne
-184,Kimi Antonelli,15,15–31 (46 duels),https://tracinginsights.com/stats/drivers/kimi-antonelli
+180,Kimi Antonelli,16,16–31 (47 duels),https://tracinginsights.com/stats/drivers/kimi-antonelli
+185,Tiago Monteiro,15,15–22 (37 duels),https://tracinginsights.com/stats/drivers/tiago-monteiro
+185,Jaime Alguersuari,15,15–31 (46 duels),https://tracinginsights.com/stats/drivers/jaime-alguersuari
+185,Jean-Éric Vergne,15,15–43 (58 duels),https://tracinginsights.com/stats/drivers/jean-eric-vergne
 188,Carlos Menditéguy,14,14–21 (35 duels),https://tracinginsights.com/stats/drivers/carlos-menditeguy
 188,Willy Mairesse,14,14–14 (28 duels),https://tracinginsights.com/stats/drivers/willy-mairesse
 188,Lorenzo Bandini,14,14–33 (47 duels),https://tracinginsights.com/stats/drivers/lorenzo-bandini
@@ -202,14 +202,14 @@ rank,name,value,context,url
 196,Alex Zanardi,13,13–30 (43 duels),https://tracinginsights.com/stats/drivers/alex-zanardi
 196,Narain Karthikeyan,13,13–33 (46 duels),https://tracinginsights.com/stats/drivers/narain-karthikeyan
 196,Sergey Sirotkin,13,13–8 (21 duels),https://tracinginsights.com/stats/drivers/sergey-sirotkin
-204,Lance Macklin,12,12–13 (25 duels),https://tracinginsights.com/stats/drivers/lance-macklin
-204,Paul Frère,12,12–9 (21 duels),https://tracinginsights.com/stats/drivers/paul-frere
-204,Olivier Gendebien,12,12–27 (39 duels),https://tracinginsights.com/stats/drivers/olivier-gendebien
-204,Christian Danner,12,12–24 (36 duels),https://tracinginsights.com/stats/drivers/christian-danner
-204,Shinji Nakano,12,12–21 (33 duels),https://tracinginsights.com/stats/drivers/shinji-nakano
-204,Anthony Davidson,12,12–12 (24 duels),https://tracinginsights.com/stats/drivers/anthony-davidson
-204,Franco Colapinto,12,12–37 (49 duels),https://tracinginsights.com/stats/drivers/franco-colapinto
-204,Arvid Lindblad,12,12–10 (22 duels),https://tracinginsights.com/stats/drivers/arvid-lindblad
+196,Arvid Lindblad,13,13–10 (23 duels),https://tracinginsights.com/stats/drivers/arvid-lindblad
+205,Lance Macklin,12,12–13 (25 duels),https://tracinginsights.com/stats/drivers/lance-macklin
+205,Paul Frère,12,12–9 (21 duels),https://tracinginsights.com/stats/drivers/paul-frere
+205,Olivier Gendebien,12,12–27 (39 duels),https://tracinginsights.com/stats/drivers/olivier-gendebien
+205,Christian Danner,12,12–24 (36 duels),https://tracinginsights.com/stats/drivers/christian-danner
+205,Shinji Nakano,12,12–21 (33 duels),https://tracinginsights.com/stats/drivers/shinji-nakano
+205,Anthony Davidson,12,12–12 (24 duels),https://tracinginsights.com/stats/drivers/anthony-davidson
+205,Franco Colapinto,12,12–38 (50 duels),https://tracinginsights.com/stats/drivers/franco-colapinto
 212,Andrea de Adamich,11,11–27 (38 duels),https://tracinginsights.com/stats/drivers/andrea-de-adamich
 212,Nanni Galli,11,11–17 (28 duels),https://tracinginsights.com/stats/drivers/nanni-galli
 212,François Cevert,11,11–40 (51 duels),https://tracinginsights.com/stats/drivers/francois-cevert
@@ -488,4 +488,4 @@ rank,name,value,context,url
 401,Nelson Piquet Jr.,1,1–27 (28 duels),https://tracinginsights.com/stats/drivers/nelson-piquet-jr
 401,André Lotterer,1,1–0 (1 duel),https://tracinginsights.com/stats/drivers/andre-lotterer
 401,Jack Doohan,1,1–6 (7 duels),https://tracinginsights.com/stats/drivers/jack-doohan
-401,Rafael Câmara,1,1–2 (3 duels),https://tracinginsights.com/stats/drivers/rafael-camara
+401,Rafael Câmara,1,1–3 (4 duels),https://tracinginsights.com/stats/drivers/rafael-camara

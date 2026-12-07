@@ -10,11 +10,11 @@ rank,name,value,context,url
 8,Imola,10,McLaren,https://tracinginsights.com/stats/circuits/imola
 8,Barcelona,10,Mercedes,https://tracinginsights.com/stats/circuits/catalunya
 8,Hungaroring,10,McLaren,https://tracinginsights.com/stats/circuits/hungaroring
-12,Zandvoort,8,Lotus,https://tracinginsights.com/stats/circuits/zandvoort
-12,Magny-Cours,8,Williams,https://tracinginsights.com/stats/circuits/magny-cours
-12,Montreal,8,"Ferrari, McLaren, Williams",https://tracinginsights.com/stats/circuits/montreal
-12,Yas Marina,8,Red Bull,https://tracinginsights.com/stats/circuits/yas-marina
-12,Shanghai,8,Mercedes,https://tracinginsights.com/stats/circuits/shanghai
+12,Yas Marina,9,Red Bull,https://tracinginsights.com/stats/circuits/yas-marina
+13,Zandvoort,8,Lotus,https://tracinginsights.com/stats/circuits/zandvoort
+13,Magny-Cours,8,Williams,https://tracinginsights.com/stats/circuits/magny-cours
+13,Montreal,8,"Ferrari, McLaren, Williams",https://tracinginsights.com/stats/circuits/montreal
+13,Shanghai,8,Mercedes,https://tracinginsights.com/stats/circuits/shanghai
 17,Watkins Glen,7,Lotus,https://tracinginsights.com/stats/circuits/watkins-glen
 17,Kuala Lumpur,7,Ferrari,https://tracinginsights.com/stats/circuits/sepang
 17,Sakhir,7,Mercedes,https://tracinginsights.com/stats/circuits/bahrain

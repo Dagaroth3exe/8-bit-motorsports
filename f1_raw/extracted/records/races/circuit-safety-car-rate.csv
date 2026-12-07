@@ -30,8 +30,8 @@ rank,name,value,context,url
 29,Kuala Lumpur,30,6,https://tracinginsights.com/stats/circuits/sepang
 30,Monza,29.41,10,https://tracinginsights.com/stats/circuits/monza
 30,Nürburgring,29.41,5,https://tracinginsights.com/stats/circuits/nurburgring
-30,Yas Marina,29.41,5,https://tracinginsights.com/stats/circuits/yas-marina
-33,Hockenheim,28.57,6,https://tracinginsights.com/stats/circuits/hockenheimring
+32,Hockenheim,28.57,6,https://tracinginsights.com/stats/circuits/hockenheimring
+33,Yas Marina,27.78,5,https://tracinginsights.com/stats/circuits/yas-marina
 34,Indianapolis,25,2,https://tracinginsights.com/stats/circuits/indianapolis
 35,İstanbul Park,22.22,2,https://tracinginsights.com/stats/circuits/istanbul
 36,Barcelona,20.59,7,https://tracinginsights.com/stats/circuits/catalunya

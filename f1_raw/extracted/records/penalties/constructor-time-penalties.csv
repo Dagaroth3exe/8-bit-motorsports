@@ -2,8 +2,8 @@ rank,name,value,context,url
 1,Haas,32,,https://tracinginsights.com/stats/constructors/haas
 2,Williams,26,,https://tracinginsights.com/stats/constructors/williams
 2,Red Bull,26,,https://tracinginsights.com/stats/constructors/red-bull
-4,Ferrari,24,,https://tracinginsights.com/stats/constructors/ferrari
-4,McLaren,24,,https://tracinginsights.com/stats/constructors/mclaren
+4,McLaren,25,,https://tracinginsights.com/stats/constructors/mclaren
+5,Ferrari,24,,https://tracinginsights.com/stats/constructors/ferrari
 6,Toro Rosso,21,,https://tracinginsights.com/stats/constructors/toro-rosso
 6,Mercedes,21,,https://tracinginsights.com/stats/constructors/mercedes
 6,Alpine,21,,https://tracinginsights.com/stats/constructors/alpine
@@ -19,10 +19,10 @@ rank,name,value,context,url
 18,Toyota,3,,https://tracinginsights.com/stats/constructors/toyota
 18,Marussia,3,,https://tracinginsights.com/stats/constructors/marussia
 18,Racing Point,3,,https://tracinginsights.com/stats/constructors/racing-point
-21,HRT,2,,https://tracinginsights.com/stats/constructors/hrt
-21,Manor,2,,https://tracinginsights.com/stats/constructors/manor
-21,Racing Bulls,2,,https://tracinginsights.com/stats/constructors/racing-bulls
-21,Cadillac,2,,https://tracinginsights.com/stats/constructors/cadillac
+18,Racing Bulls,3,,https://tracinginsights.com/stats/constructors/racing-bulls
+22,HRT,2,,https://tracinginsights.com/stats/constructors/hrt
+22,Manor,2,,https://tracinginsights.com/stats/constructors/manor
+22,Cadillac,2,,https://tracinginsights.com/stats/constructors/cadillac
 25,Shadow,1,,https://tracinginsights.com/stats/constructors/shadow
 25,Ligier,1,,https://tracinginsights.com/stats/constructors/ligier
 25,BAR,1,,https://tracinginsights.com/stats/constructors/bar

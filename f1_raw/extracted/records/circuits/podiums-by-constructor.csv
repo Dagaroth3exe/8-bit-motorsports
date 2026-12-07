@@ -21,9 +21,9 @@ rank,name,value,context,url
 20,Indianapolis,16,Kurtis Kraft,https://tracinginsights.com/stats/circuits/indianapolis
 20,Mexico City,16,Ferrari,https://tracinginsights.com/stats/circuits/mexico-city
 22,Shanghai,15,Mercedes,https://tracinginsights.com/stats/circuits/shanghai
-23,Yas Marina,14,"Mercedes, Red Bull",https://tracinginsights.com/stats/circuits/yas-marina
-23,Kuala Lumpur,14,Ferrari,https://tracinginsights.com/stats/circuits/sepang
-23,Austin,14,Red Bull,https://tracinginsights.com/stats/circuits/austin
+22,Yas Marina,15,"Mercedes, Red Bull",https://tracinginsights.com/stats/circuits/yas-marina
+24,Kuala Lumpur,14,Ferrari,https://tracinginsights.com/stats/circuits/sepang
+24,Austin,14,Red Bull,https://tracinginsights.com/stats/circuits/austin
 26,Reims-Gueux,13,Ferrari,https://tracinginsights.com/stats/circuits/reims
 26,Kyalami,13,McLaren,https://tracinginsights.com/stats/circuits/kyalami
 26,Estoril,13,Williams,https://tracinginsights.com/stats/circuits/estoril

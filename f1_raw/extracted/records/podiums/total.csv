@@ -1,7 +1,7 @@
 rank,name,value,context,url
 1,Lewis Hamilton,209,,https://tracinginsights.com/stats/drivers/lewis-hamilton
 2,Michael Schumacher,155,,https://tracinginsights.com/stats/drivers/michael-schumacher
-3,Max Verstappen,140,,https://tracinginsights.com/stats/drivers/max-verstappen
+3,Max Verstappen,141,,https://tracinginsights.com/stats/drivers/max-verstappen
 4,Sebastian Vettel,122,,https://tracinginsights.com/stats/drivers/sebastian-vettel
 5,Alain Prost,106,,https://tracinginsights.com/stats/drivers/alain-prost
 5,Fernando Alonso,106,,https://tracinginsights.com/stats/drivers/fernando-alonso
@@ -37,8 +37,8 @@ rank,name,value,context,url
 34,Jean Alesi,32,,https://tracinginsights.com/stats/drivers/jean-alesi
 34,Daniel Ricciardo,32,,https://tracinginsights.com/stats/drivers/daniel-ricciardo
 38,Jack Brabham,31,,https://tracinginsights.com/stats/drivers/jack-brabham
-39,Juan Pablo Montoya,30,,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-39,Oscar Piastri,30,,https://tracinginsights.com/stats/drivers/oscar-piastri
+38,Oscar Piastri,31,,https://tracinginsights.com/stats/drivers/oscar-piastri
+40,Juan Pablo Montoya,30,,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
 41,Carlos Sainz Jr.,29,,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
 42,Clay Regazzoni,28,,https://tracinginsights.com/stats/drivers/clay-regazzoni
 43,Bruce McLaren,27,,https://tracinginsights.com/stats/drivers/bruce-mclaren
@@ -53,9 +53,9 @@ rank,name,value,context,url
 51,Michele Alboreto,23,,https://tracinginsights.com/stats/drivers/michele-alboreto
 51,Jacques Villeneuve,23,,https://tracinginsights.com/stats/drivers/jacques-villeneuve
 54,René Arnoux,22,,https://tracinginsights.com/stats/drivers/rene-arnoux
-55,Nino Farina,20,,https://tracinginsights.com/stats/drivers/nino-farina
-55,John Watson,20,,https://tracinginsights.com/stats/drivers/john-watson
-55,Kimi Antonelli,20,,https://tracinginsights.com/stats/drivers/kimi-antonelli
+55,Kimi Antonelli,21,,https://tracinginsights.com/stats/drivers/kimi-antonelli
+56,Nino Farina,20,,https://tracinginsights.com/stats/drivers/nino-farina
+56,John Watson,20,,https://tracinginsights.com/stats/drivers/john-watson
 58,Dan Gurney,19,,https://tracinginsights.com/stats/drivers/dan-gurney
 58,Patrick Depailler,19,,https://tracinginsights.com/stats/drivers/patrick-depailler
 58,Mario Andretti,19,,https://tracinginsights.com/stats/drivers/mario-andretti
