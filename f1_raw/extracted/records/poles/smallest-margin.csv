@@ -231,915 +231,909 @@ rank,name,value,context,url
 227,Damon Hill,0.08,Germany 1995,https://tracinginsights.com/stats/drivers/damon-hill
 231,Michael Schumacher,0.082,Great Britain 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
 231,Oscar Piastri,0.082,China 2025,https://tracinginsights.com/stats/drivers/oscar-piastri
-233,Kimi Räikkönen,0.083,Monaco 2005,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-234,Max Verstappen,0.084,Monaco 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-234,Lando Norris,0.084,Australia 2025,https://tracinginsights.com/stats/drivers/lando-norris
-236,Michael Schumacher,0.085,Spain 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
-236,Mark Webber,0.085,Belgium 2010,https://tracinginsights.com/stats/drivers/mark-webber
-236,Lando Norris,0.085,Belgium 2025,https://tracinginsights.com/stats/drivers/lando-norris
-239,Ayrton Senna,0.086,Monaco 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
-239,Sebastian Vettel,0.086,Mexico 2017,https://tracinginsights.com/stats/drivers/sebastian-vettel
-239,Lewis Hamilton,0.086,Monaco 2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
-242,Keke Rosberg,0.087,Great Britain 1982,https://tracinginsights.com/stats/drivers/keke-rosberg
-242,Nelson Piquet,0.087,Italy 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
-242,Giancarlo Fisichella,0.087,Belgium 2009,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
-242,Sebastian Vettel,0.087,Canada 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
-242,Felipe Massa,0.087,Austria 2014,https://tracinginsights.com/stats/drivers/felipe-massa
-242,Sebastian Vettel,0.087,China 2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
-248,Alain Prost,0.088,South Africa 1993,https://tracinginsights.com/stats/drivers/alain-prost
-249,Ronnie Peterson,0.089,Sweden 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
-249,Mika Häkkinen,0.089,Luxembourg 1997,https://tracinginsights.com/stats/drivers/mika-hakkinen
-251,Mario Andretti,0.09,Argentina 1978,https://tracinginsights.com/stats/drivers/mario-andretti
-251,Mario Andretti,0.09,Germany 1978,https://tracinginsights.com/stats/drivers/mario-andretti
-253,Alain Prost,0.091,Monaco 1984,https://tracinginsights.com/stats/drivers/alain-prost
-253,Mika Häkkinen,0.091,San Marino 2000,https://tracinginsights.com/stats/drivers/mika-hakkinen
-253,Kimi Räikkönen,0.091,Spain 2008,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-253,Nico Rosberg,0.091,Monaco 2013,https://tracinginsights.com/stats/drivers/nico-rosberg
-253,Sebastian Vettel,0.091,Singapore 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
-258,Jenson Button,0.092,Malaysia 2009,https://tracinginsights.com/stats/drivers/jenson-button
-258,Rubens Barrichello,0.092,Brazil 2009,https://tracinginsights.com/stats/drivers/rubens-barrichello
-260,Sebastian Vettel,0.093,Canada 2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
-260,Lewis Hamilton,0.093,Brazil 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
-262,Jacques Villeneuve,0.094,Austria 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-263,Michele Alboreto,0.096,Brazil 1985,https://tracinginsights.com/stats/drivers/michele-alboreto
-264,Alain Prost,0.097,Belgium 1985,https://tracinginsights.com/stats/drivers/alain-prost
-264,Ayrton Senna,0.097,Canada 1992,https://tracinginsights.com/stats/drivers/ayrton-senna
-264,Valtteri Bottas,0.097,Emilia Romagna 2020,https://tracinginsights.com/stats/drivers/valtteri-bottas
-267,Alain Prost,0.098,San Marino 1993,https://tracinginsights.com/stats/drivers/alain-prost
-267,Michael Schumacher,0.098,Canada 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
-267,Sebastian Vettel,0.098,Bahrain 2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
-267,George Russell,0.098,Las Vegas 2024,https://tracinginsights.com/stats/drivers/george-russell
-271,Nelson Piquet,0.099,Italy 1987,https://tracinginsights.com/stats/drivers/nelson-piquet
-271,Michael Schumacher,0.099,Canada 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
-271,Michael Schumacher,0.099,Malaysia 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
-274,Nino Farina,0.1,Argentina 1954,https://tracinginsights.com/stats/drivers/nino-farina
-274,José Froilán González,0.1,Argentina 1955,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
-274,Mike Hawthorn,0.1,Morocco 1958,https://tracinginsights.com/stats/drivers/mike-hawthorn
-274,Stirling Moss,0.1,Italy 1959,https://tracinginsights.com/stats/drivers/stirling-moss
-274,Stirling Moss,0.1,Monaco 1961,https://tracinginsights.com/stats/drivers/stirling-moss
-274,Wolfgang von Trips,0.1,Italy 1961,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
-274,John Surtees,0.1,Netherlands 1962,https://tracinginsights.com/stats/drivers/john-surtees
-274,Graham Hill,0.1,United States 1963,https://tracinginsights.com/stats/drivers/graham-hill
-274,Jim Clark,0.1,South Africa 1963,https://tracinginsights.com/stats/drivers/jim-clark
-274,Jim Clark,0.1,Monaco 1964,https://tracinginsights.com/stats/drivers/jim-clark
-274,Dan Gurney,0.1,Netherlands 1964,https://tracinginsights.com/stats/drivers/dan-gurney
-274,Graham Hill,0.1,United States 1965,https://tracinginsights.com/stats/drivers/graham-hill
-274,Graham Hill,0.1,France 1967,https://tracinginsights.com/stats/drivers/graham-hill
-274,Jackie Stewart,0.1,Canada 1970,https://tracinginsights.com/stats/drivers/jackie-stewart
-274,Jacky Ickx,0.1,Spain 1971,https://tracinginsights.com/stats/drivers/jacky-ickx
-274,Niki Lauda,0.1,Spain 1975,https://tracinginsights.com/stats/drivers/niki-lauda
-274,James Hunt,0.1,South Africa 1976,https://tracinginsights.com/stats/drivers/james-hunt
-291,René Arnoux,0.101,Canada 1983,https://tracinginsights.com/stats/drivers/rene-arnoux
-292,Nelson Piquet,0.102,Austria 1987,https://tracinginsights.com/stats/drivers/nelson-piquet
-292,David Coulthard,0.102,San Marino 1998,https://tracinginsights.com/stats/drivers/david-coulthard
-292,Michael Schumacher,0.102,France 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
-292,Lewis Hamilton,0.102,Great Britain 2007,https://tracinginsights.com/stats/drivers/lewis-hamilton
-292,Lewis Hamilton,0.102,Brazil 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
-292,Lewis Hamilton,0.102,Portugal 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
-292,Lando Norris,0.102,Netherlands 2026,https://tracinginsights.com/stats/drivers/lando-norris
-299,Lewis Hamilton,0.103,Germany 2013,https://tracinginsights.com/stats/drivers/lewis-hamilton
-299,Sebastian Vettel,0.103,United States 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
-299,Max Verstappen,0.103,Great Britain 2025,https://tracinginsights.com/stats/drivers/max-verstappen
-302,Sebastian Vettel,0.104,Malaysia 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-303,Sebastian Vettel,0.105,Turkey 2009,https://tracinginsights.com/stats/drivers/sebastian-vettel
-303,Nico Rosberg,0.105,United States 2015,https://tracinginsights.com/stats/drivers/nico-rosberg
-305,Mark Webber,0.106,Spain 2010,https://tracinginsights.com/stats/drivers/mark-webber
-306,Patrick Tambay,0.107,Germany 1983,https://tracinginsights.com/stats/drivers/patrick-tambay
-306,Mika Häkkinen,0.107,Hungary 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
-306,Nico Rosberg,0.107,Germany 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
-306,Lewis Hamilton,0.107,Hungary 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
-310,Ayrton Senna,0.108,Hungary 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-310,Oscar Piastri,0.108,Qatar 2025,https://tracinginsights.com/stats/drivers/oscar-piastri
-312,Fernando Alonso,0.109,France 2005,https://tracinginsights.com/stats/drivers/fernando-alonso
-312,Sebastian Vettel,0.109,United States 2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
-312,Lando Norris,0.109,Italy 2024,https://tracinginsights.com/stats/drivers/lando-norris
-312,Lando Norris,0.109,Monaco 2025,https://tracinginsights.com/stats/drivers/lando-norris
-316,Jack Brabham,0.11,United States 1966,https://tracinginsights.com/stats/drivers/jack-brabham
-316,Niki Lauda,0.11,Italy 1974,https://tracinginsights.com/stats/drivers/niki-lauda
-316,Nigel Mansell,0.11,France 1990,https://tracinginsights.com/stats/drivers/nigel-mansell
-319,Nelson Piquet,0.111,San Marino 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
-319,Lewis Hamilton,0.111,Saudi Arabia 2021,https://tracinginsights.com/stats/drivers/lewis-hamilton
-321,Felipe Massa,0.112,Japan 2006,https://tracinginsights.com/stats/drivers/felipe-massa
-321,Lewis Hamilton,0.112,Australia 2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
-323,Lewis Hamilton,0.113,Great Britain 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
-324,Nick Heidfeld,0.116,Europe 2005,https://tracinginsights.com/stats/drivers/nick-heidfeld
-324,Sebastian Vettel,0.116,Australia 2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
-326,Ralf Schumacher,0.117,France 2003,https://tracinginsights.com/stats/drivers/ralf-schumacher
-326,Isack Hadjar,0.117,Abu Dhabi 2026,https://tracinginsights.com/stats/drivers/isack-hadjar
-328,Mark Webber,0.118,Abu Dhabi 2013,https://tracinginsights.com/stats/drivers/mark-webber
-328,Lewis Hamilton,0.118,France 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
-330,Niki Lauda,0.12,Austria 1975,https://tracinginsights.com/stats/drivers/niki-lauda
-330,Andrea de Cesaris,0.12,United States West 1982,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
-330,Ayrton Senna,0.12,San Marino 1987,https://tracinginsights.com/stats/drivers/ayrton-senna
-330,Fernando Alonso,0.12,Monaco 2006,https://tracinginsights.com/stats/drivers/fernando-alonso
-334,Fernando Alonso,0.122,Italy 2010,https://tracinginsights.com/stats/drivers/fernando-alonso
-335,Damon Hill,0.123,Australia 1995,https://tracinginsights.com/stats/drivers/damon-hill
-335,Lewis Hamilton,0.123,Italy 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
-335,Max Verstappen,0.123,Brazil 2019,https://tracinginsights.com/stats/drivers/max-verstappen
-335,Charles Leclerc,0.123,Bahrain 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
-339,Jean-Pierre Jabouille,0.124,Italy 1979,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-339,Nigel Mansell,0.124,South Africa 1985,https://tracinginsights.com/stats/drivers/nigel-mansell
-339,Michael Schumacher,0.124,Austria 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
-339,Kimi Räikkönen,0.124,United States 2003,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-343,Michael Schumacher,0.126,United States 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
-344,Juan Pablo Montoya,0.127,Brazil 2002,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-344,Mark Webber,0.127,Germany 2009,https://tracinginsights.com/stats/drivers/mark-webber
-346,Alain Prost,0.128,Great Britain 1993,https://tracinginsights.com/stats/drivers/alain-prost
-346,George Russell,0.128,Qatar 2026,https://tracinginsights.com/stats/drivers/george-russell
-348,Jim Clark,0.13,United States 1964,https://tracinginsights.com/stats/drivers/jim-clark
-348,Denny Hulme,0.13,South Africa 1973,https://tracinginsights.com/stats/drivers/denny-hulme
-348,Niki Lauda,0.13,Austria 1977,https://tracinginsights.com/stats/drivers/niki-lauda
-348,Alain Prost,0.13,Japan 1993,https://tracinginsights.com/stats/drivers/alain-prost
-348,Michael Schumacher,0.13,Europe 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
-348,Charles Leclerc,0.13,United States 2023,https://tracinginsights.com/stats/drivers/charles-leclerc
-354,Mika Häkkinen,0.131,Spain 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
-355,Ayrton Senna,0.132,Australia 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-356,Ayrton Senna,0.133,Italy 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
-356,Jenson Button,0.133,Spain 2009,https://tracinginsights.com/stats/drivers/jenson-button
-358,Jean Alesi,0.134,Italy 1994,https://tracinginsights.com/stats/drivers/jean-alesi
-358,Jacques Villeneuve,0.134,Great Britain 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-360,Kimi Räikkönen,0.135,Germany 2006,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-361,Patrick Tambay,0.136,France 1984,https://tracinginsights.com/stats/drivers/patrick-tambay
-361,Lewis Hamilton,0.136,China 2007,https://tracinginsights.com/stats/drivers/lewis-hamilton
-363,Nelson Piquet,0.137,Belgium 1986,https://tracinginsights.com/stats/drivers/nelson-piquet
-364,Jacques Villeneuve,0.138,Australia 1996,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-364,David Coulthard,0.138,Europe 2000,https://tracinginsights.com/stats/drivers/david-coulthard
-364,Mark Webber,0.138,Turkey 2010,https://tracinginsights.com/stats/drivers/mark-webber
-364,Max Verstappen,0.138,Bahrain 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-368,Max Verstappen,0.139,Abu Dhabi 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-369,Tom Pryce,0.14,Great Britain 1975,https://tracinginsights.com/stats/drivers/tom-pryce
-370,Mario Andretti,0.141,Sweden 1977,https://tracinginsights.com/stats/drivers/mario-andretti
-370,Sebastian Vettel,0.141,Bahrain 2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
-370,Sebastian Vettel,0.141,Abu Dhabi 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-370,Max Verstappen,0.141,Miami 2024,https://tracinginsights.com/stats/drivers/max-verstappen
-374,Damon Hill,0.142,France 1993,https://tracinginsights.com/stats/drivers/damon-hill
-375,Sebastian Vettel,0.143,Great Britain 2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
-375,Nico Rosberg,0.143,Hungary 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
-375,Sebastian Vettel,0.143,Bahrain 2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
-378,Fernando Alonso,0.144,Great Britain 2006,https://tracinginsights.com/stats/drivers/fernando-alonso
-379,Valtteri Bottas,0.145,Russia 2018,https://tracinginsights.com/stats/drivers/valtteri-bottas
-379,Valtteri Bottas,0.145,Mexico City 2021,https://tracinginsights.com/stats/drivers/valtteri-bottas
-379,Charles Leclerc,0.145,Italy 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
-382,Keke Rosberg,0.146,Brazil 1983,https://tracinginsights.com/stats/drivers/keke-rosberg
-382,Ayrton Senna,0.146,Italy 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
-382,Giancarlo Fisichella,0.146,Malaysia 2006,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
-385,Mika Häkkinen,0.147,Brazil 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
-386,Nelson Piquet,0.148,Canada 1981,https://tracinginsights.com/stats/drivers/nelson-piquet
-387,Lewis Hamilton,0.149,Malaysia 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
-387,Nico Rosberg,0.149,Belgium 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
-389,Emerson Fittipaldi,0.15,Belgium 1972,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-390,Felipe Massa,0.151,Brazil 2007,https://tracinginsights.com/stats/drivers/felipe-massa
-391,Lewis Hamilton,0.152,Australia 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
-392,Keke Rosberg,0.153,Germany 1986,https://tracinginsights.com/stats/drivers/keke-rosberg
-393,Charles Leclerc,0.154,Monaco 2024,https://tracinginsights.com/stats/drivers/charles-leclerc
-394,Mika Häkkinen,0.155,Belgium 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
-394,Lewis Hamilton,0.155,Australia 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
-394,Sergio Pérez,0.155,Saudi Arabia 2023,https://tracinginsights.com/stats/drivers/sergio-perez
-397,Alain Prost,0.157,Germany 1993,https://tracinginsights.com/stats/drivers/alain-prost
-397,Fernando Alonso,0.157,Brazil 2005,https://tracinginsights.com/stats/drivers/fernando-alonso
-399,Gerhard Berger,0.158,Portugal 1994,https://tracinginsights.com/stats/drivers/gerhard-berger
-399,Mika Häkkinen,0.158,Hungary 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
-401,Chris Amon,0.16,Netherlands 1968,https://tracinginsights.com/stats/drivers/chris-amon
-401,Niki Lauda,0.16,Austria 1974,https://tracinginsights.com/stats/drivers/niki-lauda
-401,Mario Andretti,0.16,Japan 1977,https://tracinginsights.com/stats/drivers/mario-andretti
-401,George Russell,0.16,Canada 2025,https://tracinginsights.com/stats/drivers/george-russell
-405,Kimi Räikkönen,0.161,Italy 2018,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-406,Lewis Hamilton,0.162,Abu Dhabi 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
-407,Mika Häkkinen,0.163,Belgium 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
-407,Sebastian Vettel,0.163,Hungary 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-409,Rubens Barrichello,0.166,China 2004,https://tracinginsights.com/stats/drivers/rubens-barrichello
-409,Kimi Antonelli,0.166,Miami 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
-411,Ayrton Senna,0.167,Great Britain 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-411,Riccardo Patrese,0.167,Hungary 1992,https://tracinginsights.com/stats/drivers/riccardo-patrese
-413,Lewis Hamilton,0.168,Spain 2014,https://tracinginsights.com/stats/drivers/lewis-hamilton
-413,Sebastian Vettel,0.168,Hungary 2017,https://tracinginsights.com/stats/drivers/sebastian-vettel
-413,Oscar Piastri,0.168,Bahrain 2025,https://tracinginsights.com/stats/drivers/oscar-piastri
-416,Lewis Hamilton,0.169,United States 2007,https://tracinginsights.com/stats/drivers/lewis-hamilton
-416,Daniel Ricciardo,0.169,Monaco 2016,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-418,George Russell,0.171,Great Britain 2024,https://tracinginsights.com/stats/drivers/george-russell
-419,Rubens Barrichello,0.172,Great Britain 2003,https://tracinginsights.com/stats/drivers/rubens-barrichello
-419,Valtteri Bottas,0.172,Abu Dhabi 2017,https://tracinginsights.com/stats/drivers/valtteri-bottas
-421,Fernando Alonso,0.173,Malaysia 2003,https://tracinginsights.com/stats/drivers/fernando-alonso
-421,Lando Norris,0.173,São Paulo 2024,https://tracinginsights.com/stats/drivers/lando-norris
-423,Carlos Reutemann,0.174,Caesars Palace 1981,https://tracinginsights.com/stats/drivers/carlos-reutemann
-423,Mika Häkkinen,0.174,Brazil 2000,https://tracinginsights.com/stats/drivers/mika-hakkinen
-423,Mark Webber,0.174,Japan 2013,https://tracinginsights.com/stats/drivers/mark-webber
-423,Lando Norris,0.174,São Paulo 2025,https://tracinginsights.com/stats/drivers/lando-norris
-427,Kimi Antonelli,0.175,Great Britain 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
-428,Rubens Barrichello,0.177,United States 2004,https://tracinginsights.com/stats/drivers/rubens-barrichello
-428,Michael Schumacher,0.177,Hungary 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
-430,Michael Schumacher,0.178,Japan 1998,https://tracinginsights.com/stats/drivers/michael-schumacher
-431,Fernando Alonso,0.179,Monaco 2007,https://tracinginsights.com/stats/drivers/fernando-alonso
-431,Sebastian Vettel,0.179,Azerbaijan 2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
-431,Kimi Antonelli,0.179,United States 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
-434,Ronnie Peterson,0.18,Argentina 1974,https://tracinginsights.com/stats/drivers/ronnie-peterson
-435,Michael Schumacher,0.181,Germany 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
-435,Sebastian Vettel,0.181,Brazil 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-437,Ayrton Senna,0.182,Canada 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-437,Juan Pablo Montoya,0.182,Canada 2002,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-437,George Russell,0.182,Singapore 2025,https://tracinginsights.com/stats/drivers/george-russell
-440,René Arnoux,0.185,Netherlands 1979,https://tracinginsights.com/stats/drivers/rene-arnoux
-440,Sebastian Vettel,0.185,Canada 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-442,Lewis Hamilton,0.186,China 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
-443,Nelson Piquet,0.187,South Africa 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
-443,Nigel Mansell,0.187,Germany 1991,https://tracinginsights.com/stats/drivers/nigel-mansell
-443,Michael Schumacher,0.187,Hungary 1997,https://tracinginsights.com/stats/drivers/michael-schumacher
-446,Sebastian Vettel,0.188,Europe 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-446,Lewis Hamilton,0.188,Belgium 2013,https://tracinginsights.com/stats/drivers/lewis-hamilton
-446,Nico Rosberg,0.188,Mexico 2015,https://tracinginsights.com/stats/drivers/nico-rosberg
-446,Charles Leclerc,0.188,Azerbaijan 2023,https://tracinginsights.com/stats/drivers/charles-leclerc
-450,Damon Hill,0.189,Portugal 1993,https://tracinginsights.com/stats/drivers/damon-hill
-450,Sebastian Vettel,0.189,Japan 2019,https://tracinginsights.com/stats/drivers/sebastian-vettel
-452,Charles Leclerc,0.19,Miami 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
-453,Felipe Massa,0.191,Turkey 2008,https://tracinginsights.com/stats/drivers/felipe-massa
-453,Charles Leclerc,0.191,Singapore 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
-455,Clay Regazzoni,0.193,United States West 1976,https://tracinginsights.com/stats/drivers/clay-regazzoni
-455,Michael Schumacher,0.193,San Marino 2006,https://tracinginsights.com/stats/drivers/michael-schumacher
-455,Lewis Hamilton,0.193,Germany 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
-458,Teo Fabi,0.194,Austria 1986,https://tracinginsights.com/stats/drivers/teo-fabi
-458,Lewis Hamilton,0.194,Abu Dhabi 2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
-458,Max Verstappen,0.194,Styria 2021,https://tracinginsights.com/stats/drivers/max-verstappen
-461,Damon Hill,0.195,Great Britain 1996,https://tracinginsights.com/stats/drivers/damon-hill
-461,Lewis Hamilton,0.195,Italy 2009,https://tracinginsights.com/stats/drivers/lewis-hamilton
-463,Sebastian Vettel,0.197,China 2009,https://tracinginsights.com/stats/drivers/sebastian-vettel
-463,Nico Rosberg,0.197,Japan 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
-465,Gerhard Berger,0.198,Japan 1991,https://tracinginsights.com/stats/drivers/gerhard-berger
-466,René Arnoux,0.199,Detroit 1983,https://tracinginsights.com/stats/drivers/rene-arnoux
-466,Gerhard Berger,0.199,Great Britain 1988,https://tracinginsights.com/stats/drivers/gerhard-berger
-466,Mika Häkkinen,0.199,Austria 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
-469,Nino Farina,0.2,Great Britain 1950,https://tracinginsights.com/stats/drivers/nino-farina
-469,Juan Manuel Fangio,0.2,Italy 1950,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-469,José Froilán González,0.2,Switzerland 1954,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
-469,Juan Manuel Fangio,0.2,Italy 1954,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-469,Stirling Moss,0.2,Great Britain 1955,https://tracinginsights.com/stats/drivers/stirling-moss
-469,Stirling Moss,0.2,Great Britain 1957,https://tracinginsights.com/stats/drivers/stirling-moss
-469,Stirling Moss,0.2,Netherlands 1960,https://tracinginsights.com/stats/drivers/stirling-moss
-469,Jim Clark,0.2,France 1962,https://tracinginsights.com/stats/drivers/jim-clark
-469,Jim Clark,0.2,Great Britain 1963,https://tracinginsights.com/stats/drivers/jim-clark
-469,Jim Clark,0.2,Great Britain 1964,https://tracinginsights.com/stats/drivers/jim-clark
-469,Jim Clark,0.2,Great Britain 1965,https://tracinginsights.com/stats/drivers/jim-clark
-469,Jim Clark,0.2,Italy 1965,https://tracinginsights.com/stats/drivers/jim-clark
-469,Jim Clark,0.2,Monaco 1966,https://tracinginsights.com/stats/drivers/jim-clark
-469,Chris Amon,0.2,Spain 1968,https://tracinginsights.com/stats/drivers/chris-amon
-469,Jack Brabham,0.2,South Africa 1969,https://tracinginsights.com/stats/drivers/jack-brabham
-469,Jack Brabham,0.2,Spain 1970,https://tracinginsights.com/stats/drivers/jack-brabham
-469,Jacky Ickx,0.2,Germany 1970,https://tracinginsights.com/stats/drivers/jacky-ickx
-469,Jackie Stewart,0.2,Germany 1971,https://tracinginsights.com/stats/drivers/jackie-stewart
-469,Jackie Stewart,0.2,Canada 1971,https://tracinginsights.com/stats/drivers/jackie-stewart
-469,Emerson Fittipaldi,0.2,Monaco 1972,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-469,Ronnie Peterson,0.2,Brazil 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
-469,Jackie Stewart,0.2,Monaco 1973,https://tracinginsights.com/stats/drivers/jackie-stewart
-469,Ronnie Peterson,0.2,Great Britain 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
-469,Carlos Reutemann,0.2,United States West 1978,https://tracinginsights.com/stats/drivers/carlos-reutemann
-469,David Coulthard,0.2,Pacific 1995,https://tracinginsights.com/stats/drivers/david-coulthard
-469,Mark Webber,0.2,Spain 2011,https://tracinginsights.com/stats/drivers/mark-webber
-469,Lewis Hamilton,0.2,Russia 2014,https://tracinginsights.com/stats/drivers/lewis-hamilton
-469,Lewis Hamilton,0.2,Austria 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
-497,Michael Schumacher,0.201,France 1997,https://tracinginsights.com/stats/drivers/michael-schumacher
-497,David Coulthard,0.201,Monaco 2001,https://tracinginsights.com/stats/drivers/david-coulthard
-497,Max Verstappen,0.201,Abu Dhabi 2025,https://tracinginsights.com/stats/drivers/max-verstappen
-500,Lando Norris,0.203,Singapore 2024,https://tracinginsights.com/stats/drivers/lando-norris
-501,Alain Prost,0.204,Hungary 1993,https://tracinginsights.com/stats/drivers/alain-prost
-501,Rubens Barrichello,0.204,Brazil 2004,https://tracinginsights.com/stats/drivers/rubens-barrichello
-501,Sebastian Vettel,0.204,Germany 2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
-501,Lando Norris,0.204,São Paulo 2026,https://tracinginsights.com/stats/drivers/lando-norris
-505,Sebastian Vettel,0.206,Canada 2019,https://tracinginsights.com/stats/drivers/sebastian-vettel
-506,Nelson Piquet,0.207,Great Britain 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
-507,Fernando Alonso,0.209,Europe 2006,https://tracinginsights.com/stats/drivers/fernando-alonso
-507,Max Verstappen,0.209,United States 2021,https://tracinginsights.com/stats/drivers/max-verstappen
-507,Lando Norris,0.209,Abu Dhabi 2024,https://tracinginsights.com/stats/drivers/lando-norris
-507,Oscar Piastri,0.209,Spain 2025,https://tracinginsights.com/stats/drivers/oscar-piastri
-511,Jochen Rindt,0.21,Italy 1969,https://tracinginsights.com/stats/drivers/jochen-rindt
-511,Jo Siffert,0.21,Austria 1971,https://tracinginsights.com/stats/drivers/jo-siffert
-511,René Arnoux,0.21,Austria 1979,https://tracinginsights.com/stats/drivers/rene-arnoux
-511,Jean-Pierre Jabouille,0.21,South Africa 1980,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-511,Felipe Massa,0.21,Europe 2008,https://tracinginsights.com/stats/drivers/felipe-massa
-516,Sebastian Vettel,0.213,Italy 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
-517,Michael Schumacher,0.215,San Marino 1996,https://tracinginsights.com/stats/drivers/michael-schumacher
-518,Lewis Hamilton,0.216,United States 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
-519,Sebastian Vettel,0.218,Korea 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
-520,Gerhard Berger,0.219,Spain 1991,https://tracinginsights.com/stats/drivers/gerhard-berger
-520,Nico Rosberg,0.219,Germany 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
-522,Jacky Ickx,0.22,Italy 1970,https://tracinginsights.com/stats/drivers/jacky-ickx
-522,Carlos Reutemann,0.22,Argentina 1972,https://tracinginsights.com/stats/drivers/carlos-reutemann
-522,Riccardo Patrese,0.22,Portugal 1991,https://tracinginsights.com/stats/drivers/riccardo-patrese
-525,Ayrton Senna,0.222,Pacific 1994,https://tracinginsights.com/stats/drivers/ayrton-senna
-525,Lewis Hamilton,0.222,Korea 2011,https://tracinginsights.com/stats/drivers/lewis-hamilton
-525,Kimi Antonelli,0.222,China 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
-528,Ayrton Senna,0.225,San Marino 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-528,Charles Leclerc,0.225,Monaco 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
-528,Carlos Sainz Jr.,0.225,Mexico City 2024,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
-531,David Coulthard,0.228,San Marino 2001,https://tracinginsights.com/stats/drivers/david-coulthard
-531,Nico Rosberg,0.228,Belgium 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
-531,Max Verstappen,0.228,Abu Dhabi 2022,https://tracinginsights.com/stats/drivers/max-verstappen
-531,Max Verstappen,0.228,Bahrain 2024,https://tracinginsights.com/stats/drivers/max-verstappen
-535,Ayrton Senna,0.229,France 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
-535,Daniel Ricciardo,0.229,Monaco 2018,https://tracinginsights.com/stats/drivers/daniel-ricciardo
-537,Jochen Rindt,0.23,Netherlands 1970,https://tracinginsights.com/stats/drivers/jochen-rindt
-537,Alan Jones,0.23,Belgium 1980,https://tracinginsights.com/stats/drivers/alan-jones
-537,Riccardo Patrese,0.23,France 1991,https://tracinginsights.com/stats/drivers/riccardo-patrese
-537,Mika Häkkinen,0.23,France 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
-537,Charles Leclerc,0.23,Monaco 2021,https://tracinginsights.com/stats/drivers/charles-leclerc
-542,Michael Schumacher,0.231,Malaysia 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
-543,Ayrton Senna,0.232,Japan 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
-543,Charles Leclerc,0.232,Azerbaijan 2021,https://tracinginsights.com/stats/drivers/charles-leclerc
-545,David Coulthard,0.234,Europe 1995,https://tracinginsights.com/stats/drivers/david-coulthard
-545,Lewis Hamilton,0.234,Italy 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
-547,Ayrton Senna,0.236,Germany 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
-547,Fernando Alonso,0.236,Canada 2006,https://tracinginsights.com/stats/drivers/fernando-alonso
-547,Max Verstappen,0.236,Australia 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-547,George Russell,0.236,Austria 2026,https://tracinginsights.com/stats/drivers/george-russell
-551,Michael Schumacher,0.237,United States 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
-552,Niki Lauda,0.238,United States West 1977,https://tracinginsights.com/stats/drivers/niki-lauda
-552,Patrick Tambay,0.238,South Africa 1983,https://tracinginsights.com/stats/drivers/patrick-tambay
-554,Gerhard Berger,0.239,Belgium 1995,https://tracinginsights.com/stats/drivers/gerhard-berger
-554,Lewis Hamilton,0.239,United States 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
-556,Emerson Fittipaldi,0.24,Brazil 1974,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-556,Jean-Pierre Jabouille,0.24,South Africa 1979,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-556,Lewis Hamilton,0.24,Japan 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
-559,Lewis Hamilton,0.241,Hungary 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
-559,Max Verstappen,0.241,Great Britain 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-561,Kimi Räikkönen,0.242,Turkey 2005,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-561,Lewis Hamilton,0.242,Belgium 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
-563,Michael Schumacher,0.245,Australia 2003,https://tracinginsights.com/stats/drivers/michael-schumacher
-564,Kimi Räikkönen,0.247,Spain 2005,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-565,James Hunt,0.248,United States 1976,https://tracinginsights.com/stats/drivers/james-hunt
-565,Sebastian Vettel,0.248,China 2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
-567,Elio de Angelis,0.249,Canada 1985,https://tracinginsights.com/stats/drivers/elio-de-angelis
-568,Niki Lauda,0.25,South Africa 1978,https://tracinginsights.com/stats/drivers/niki-lauda
-568,Jean-Pierre Jabouille,0.25,Brazil 1980,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-570,Sebastian Vettel,0.251,Japan 2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
-571,Damon Hill,0.252,Argentina 1996,https://tracinginsights.com/stats/drivers/damon-hill
-572,Fernando Alonso,0.253,Malaysia 2005,https://tracinginsights.com/stats/drivers/fernando-alonso
-573,Nico Rosberg,0.254,Bahrain 2013,https://tracinginsights.com/stats/drivers/nico-rosberg
-573,Nico Rosberg,0.254,Spain 2013,https://tracinginsights.com/stats/drivers/nico-rosberg
-573,Lewis Hamilton,0.254,Mexico 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
-576,Fernando Alonso,0.256,Hungary 2003,https://tracinginsights.com/stats/drivers/fernando-alonso
-576,Valtteri Bottas,0.256,Eifel 2020,https://tracinginsights.com/stats/drivers/valtteri-bottas
-578,Nigel Mansell,0.257,Germany 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
-578,Juan Pablo Montoya,0.257,Italy 2002,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-580,Michael Schumacher,0.258,Spain 2003,https://tracinginsights.com/stats/drivers/michael-schumacher
-580,Jenson Button,0.258,San Marino 2004,https://tracinginsights.com/stats/drivers/jenson-button
-580,Jenson Button,0.258,Canada 2005,https://tracinginsights.com/stats/drivers/jenson-button
-580,Max Verstappen,0.258,France 2021,https://tracinginsights.com/stats/drivers/max-verstappen
-584,Charles Leclerc,0.259,Austria 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
-585,Niki Lauda,0.26,Monaco 1976,https://tracinginsights.com/stats/drivers/niki-lauda
-585,Ronnie Peterson,0.26,Great Britain 1978,https://tracinginsights.com/stats/drivers/ronnie-peterson
-585,Jean-Pierre Jabouille,0.26,France 1979,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-585,Lewis Hamilton,0.26,Hungary 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
-589,Lando Norris,0.262,Mexico City 2025,https://tracinginsights.com/stats/drivers/lando-norris
-590,Jacques Villeneuve,0.266,Spain 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-590,Heinz-Harald Frentzen,0.266,Europe 1999,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
-590,Michael Schumacher,0.266,Europe 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
-593,Felipe Massa,0.267,Malaysia 2007,https://tracinginsights.com/stats/drivers/felipe-massa
-593,Nico Rosberg,0.267,Spain 2015,https://tracinginsights.com/stats/drivers/nico-rosberg
-595,Michael Schumacher,0.268,United States 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
-595,Lewis Hamilton,0.268,Canada 2010,https://tracinginsights.com/stats/drivers/lewis-hamilton
-595,Lewis Hamilton,0.268,Australia 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
-598,Jody Scheckter,0.27,Germany 1977,https://tracinginsights.com/stats/drivers/jody-scheckter
-598,Jean-Pierre Jabouille,0.27,Germany 1979,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
-598,Alan Jones,0.27,Argentina 1980,https://tracinginsights.com/stats/drivers/alan-jones
-598,Jacques Laffite,0.27,Spain 1981,https://tracinginsights.com/stats/drivers/jacques-laffite
-598,Max Verstappen,0.27,Australia 2024,https://tracinginsights.com/stats/drivers/max-verstappen
-603,Gerhard Berger,0.271,Mexico 1990,https://tracinginsights.com/stats/drivers/gerhard-berger
-603,Michael Schumacher,0.271,Monaco 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
-605,Michael Schumacher,0.272,Italy 1998,https://tracinginsights.com/stats/drivers/michael-schumacher
-606,Damon Hill,0.273,Great Britain 1995,https://tracinginsights.com/stats/drivers/damon-hill
-606,Fernando Alonso,0.273,France 2004,https://tracinginsights.com/stats/drivers/fernando-alonso
-608,René Arnoux,0.274,South Africa 1982,https://tracinginsights.com/stats/drivers/rene-arnoux
-608,Ayrton Senna,0.274,Spain 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-608,Lewis Hamilton,0.274,Italy 2014,https://tracinginsights.com/stats/drivers/lewis-hamilton
-611,James Hunt,0.275,United States 1977,https://tracinginsights.com/stats/drivers/james-hunt
-612,Ayrton Senna,0.277,Germany 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-612,Lewis Hamilton,0.277,China 2013,https://tracinginsights.com/stats/drivers/lewis-hamilton
-614,Nico Rosberg,0.279,Bahrain 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
-615,Graham Hill,0.28,Austria 1964,https://tracinginsights.com/stats/drivers/graham-hill
-615,Niki Lauda,0.28,Netherlands 1975,https://tracinginsights.com/stats/drivers/niki-lauda
-615,James Hunt,0.28,France 1976,https://tracinginsights.com/stats/drivers/james-hunt
-615,James Hunt,0.28,Argentina 1977,https://tracinginsights.com/stats/drivers/james-hunt
-615,James Hunt,0.28,Great Britain 1977,https://tracinginsights.com/stats/drivers/james-hunt
-615,Lewis Hamilton,0.28,Spain 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
-621,Jarno Trulli,0.281,Bahrain 2009,https://tracinginsights.com/stats/drivers/jarno-trulli
-622,René Arnoux,0.282,France 1982,https://tracinginsights.com/stats/drivers/rene-arnoux
-622,Riccardo Patrese,0.282,Mexico 1991,https://tracinginsights.com/stats/drivers/riccardo-patrese
-622,Rubens Barrichello,0.282,Austria 2002,https://tracinginsights.com/stats/drivers/rubens-barrichello
-622,Charles Leclerc,0.282,Azerbaijan 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
-626,Felipe Massa,0.283,Bahrain 2007,https://tracinginsights.com/stats/drivers/felipe-massa
-627,Lewis Hamilton,0.286,France 2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
-627,Charles Leclerc,0.286,Australia 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
-629,Damon Hill,0.287,France 1995,https://tracinginsights.com/stats/drivers/damon-hill
-629,Kimi Räikkönen,0.287,Hungary 2006,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-631,Ayrton Senna,0.289,Mexico 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
-631,Lewis Hamilton,0.289,Bahrain 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
-633,Jochen Rindt,0.29,Netherlands 1969,https://tracinginsights.com/stats/drivers/jochen-rindt
-633,Niki Lauda,0.29,France 1974,https://tracinginsights.com/stats/drivers/niki-lauda
-633,Mario Andretti,0.29,Spain 1978,https://tracinginsights.com/stats/drivers/mario-andretti
-633,Jacques Laffite,0.29,Spain 1979,https://tracinginsights.com/stats/drivers/jacques-laffite
-633,Lance Stroll,0.29,Turkey 2020,https://tracinginsights.com/stats/drivers/lance-stroll
-638,Kimi Räikkönen,0.291,Europe 2007,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-638,Max Verstappen,0.291,United States 2025,https://tracinginsights.com/stats/drivers/max-verstappen
-640,George Russell,0.293,Australia 2026,https://tracinginsights.com/stats/drivers/george-russell
-641,Mark Webber,0.294,Monaco 2010,https://tracinginsights.com/stats/drivers/mark-webber
-641,Charles Leclerc,0.294,Bahrain 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
-641,Max Verstappen,0.294,São Paulo 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-644,Sebastian Vettel,0.296,India 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-645,Jenson Button,0.298,Belgium 2012,https://tracinginsights.com/stats/drivers/jenson-button
-645,Kimi Antonelli,0.298,Japan 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
-645,Max Verstappen,0.298,Bahrain 2026,https://tracinginsights.com/stats/drivers/max-verstappen
-648,Lewis Hamilton,0.299,Japan 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
-649,Alberto Ascari,0.3,France 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
-649,Juan Manuel Fangio,0.3,Italy 1955,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-649,Juan Manuel Fangio,0.3,Germany 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-649,Stuart Lewis-Evans,0.3,Italy 1957,https://tracinginsights.com/stats/drivers/stuart-lewis-evans
-649,Tony Brooks,0.3,France 1959,https://tracinginsights.com/stats/drivers/tony-brooks
-649,Jim Clark,0.3,South Africa 1962,https://tracinginsights.com/stats/drivers/jim-clark
-649,Graham Hill,0.3,Monaco 1965,https://tracinginsights.com/stats/drivers/graham-hill
-649,Graham Hill,0.3,Netherlands 1965,https://tracinginsights.com/stats/drivers/graham-hill
-649,Jack Brabham,0.3,Great Britain 1966,https://tracinginsights.com/stats/drivers/jack-brabham
-649,Mike Parkes,0.3,Italy 1966,https://tracinginsights.com/stats/drivers/mike-parkes
-649,Jim Clark,0.3,Canada 1967,https://tracinginsights.com/stats/drivers/jim-clark
-649,Jim Clark,0.3,Italy 1967,https://tracinginsights.com/stats/drivers/jim-clark
-649,Jacky Ickx,0.3,Germany 1969,https://tracinginsights.com/stats/drivers/jacky-ickx
-649,Jackie Stewart,0.3,South Africa 1972,https://tracinginsights.com/stats/drivers/jackie-stewart
-649,Peter Revson,0.3,Canada 1972,https://tracinginsights.com/stats/drivers/peter-revson
-649,Clay Regazzoni,0.3,Argentina 1973,https://tracinginsights.com/stats/drivers/clay-regazzoni
-649,Niki Lauda,0.3,Monaco 1974,https://tracinginsights.com/stats/drivers/niki-lauda
-649,Niki Lauda,0.3,Germany 1974,https://tracinginsights.com/stats/drivers/niki-lauda
-649,René Arnoux,0.3,Netherlands 1980,https://tracinginsights.com/stats/drivers/rene-arnoux
-668,Damon Hill,0.301,Brazil 1995,https://tracinginsights.com/stats/drivers/damon-hill
-669,René Arnoux,0.303,Austria 1981,https://tracinginsights.com/stats/drivers/rene-arnoux
-669,Ayrton Senna,0.303,Italy 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-669,Jenson Button,0.303,Australia 2009,https://tracinginsights.com/stats/drivers/jenson-button
-669,Sebastian Vettel,0.303,Canada 2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
-669,Lewis Hamilton,0.303,Abu Dhabi 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
-674,Nelson Piquet,0.304,Europe 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
-674,Alain Prost,0.304,Europe 1993,https://tracinginsights.com/stats/drivers/alain-prost
-674,Charles Leclerc,0.304,France 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
-674,Max Verstappen,0.304,Mexico City 2022,https://tracinginsights.com/stats/drivers/max-verstappen
-678,Alain Prost,0.305,Netherlands 1984,https://tracinginsights.com/stats/drivers/alain-prost
-679,Jacques Villeneuve,0.309,Belgium 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-679,Lewis Hamilton,0.309,Canada 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
-681,Michael Schumacher,0.31,Brazil 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
-682,Nelson Piquet,0.311,Brazil 1981,https://tracinginsights.com/stats/drivers/nelson-piquet
-682,Nigel Mansell,0.311,Australia 1986,https://tracinginsights.com/stats/drivers/nigel-mansell
-684,Alain Prost,0.312,Italy 1993,https://tracinginsights.com/stats/drivers/alain-prost
-684,Juan Pablo Montoya,0.312,Italy 2001,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-686,Ayrton Senna,0.313,Europe 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
-686,Riccardo Patrese,0.313,Hungary 1989,https://tracinginsights.com/stats/drivers/riccardo-patrese
-686,Lewis Hamilton,0.313,Singapore 2009,https://tracinginsights.com/stats/drivers/lewis-hamilton
-686,Lewis Hamilton,0.313,Great Britain 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
-690,Lewis Hamilton,0.315,Hungary 2021,https://tracinginsights.com/stats/drivers/lewis-hamilton
-691,Nelson Piquet,0.316,Argentina 1981,https://tracinginsights.com/stats/drivers/nelson-piquet
-692,Damon Hill,0.317,Italy 1996,https://tracinginsights.com/stats/drivers/damon-hill
-692,Lewis Hamilton,0.317,Australia 2014,https://tracinginsights.com/stats/drivers/lewis-hamilton
-692,Kimi Antonelli,0.317,Belgium 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
-695,Patrick Depailler,0.318,Sweden 1974,https://tracinginsights.com/stats/drivers/patrick-depailler
-696,Lewis Hamilton,0.319,Great Britain 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
-696,Lewis Hamilton,0.319,Singapore 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
-696,Max Verstappen,0.319,Saudi Arabia 2024,https://tracinginsights.com/stats/drivers/max-verstappen
-699,John Surtees,0.32,Mexico 1966,https://tracinginsights.com/stats/drivers/john-surtees
-699,James Hunt,0.32,Spain 1976,https://tracinginsights.com/stats/drivers/james-hunt
-699,Nico Rosberg,0.32,Russia 2015,https://tracinginsights.com/stats/drivers/nico-rosberg
-702,Fernando Alonso,0.321,China 2005,https://tracinginsights.com/stats/drivers/fernando-alonso
-702,Max Verstappen,0.321,Belgium 2021,https://tracinginsights.com/stats/drivers/max-verstappen
-702,Charles Leclerc,0.321,Azerbaijan 2024,https://tracinginsights.com/stats/drivers/charles-leclerc
-705,Max Verstappen,0.322,China 2024,https://tracinginsights.com/stats/drivers/max-verstappen
-706,Sebastian Vettel,0.323,Singapore 2017,https://tracinginsights.com/stats/drivers/sebastian-vettel
-706,Charles Leclerc,0.323,Spain 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
-706,Lando Norris,0.323,Las Vegas 2025,https://tracinginsights.com/stats/drivers/lando-norris
-709,Ayrton Senna,0.324,Japan 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-709,Sebastian Vettel,0.324,Europe 2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
-711,Michael Schumacher,0.326,Spain 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
-712,Ayrton Senna,0.328,Brazil 1994,https://tracinginsights.com/stats/drivers/ayrton-senna
-713,Lewis Hamilton,0.33,Canada 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
-714,Gerhard Berger,0.331,Portugal 1987,https://tracinginsights.com/stats/drivers/gerhard-berger
-714,Rubens Barrichello,0.331,Belgium 1994,https://tracinginsights.com/stats/drivers/rubens-barrichello
-716,Lewis Hamilton,0.332,Japan 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
-717,Alain Prost,0.335,Detroit 1982,https://tracinginsights.com/stats/drivers/alain-prost
-717,Ayrton Senna,0.335,Hungary 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
-719,Ayrton Senna,0.337,San Marino 1994,https://tracinginsights.com/stats/drivers/ayrton-senna
-720,Mika Häkkinen,0.339,Monaco 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
-721,Mario Andretti,0.34,Italy 1978,https://tracinginsights.com/stats/drivers/mario-andretti
-721,Lewis Hamilton,0.34,Belgium 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
-723,Alain Prost,0.342,Monaco 1983,https://tracinginsights.com/stats/drivers/alain-prost
-723,Lewis Hamilton,0.342,China 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
-723,Lewis Hamilton,0.342,Monaco 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
-726,Jacques Villeneuve,0.343,San Marino 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-727,Ayrton Senna,0.344,Australia 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
-728,Michael Schumacher,0.346,Luxembourg 1998,https://tracinginsights.com/stats/drivers/michael-schumacher
-728,Lewis Hamilton,0.346,Germany 2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
-730,Sebastian Vettel,0.347,Great Britain 2009,https://tracinginsights.com/stats/drivers/sebastian-vettel
-731,Lewis Hamilton,0.348,Abu Dhabi 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
-732,Jody Scheckter,0.349,Sweden 1976,https://tracinginsights.com/stats/drivers/jody-scheckter
-733,Nigel Mansell,0.35,Germany 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-733,Michael Schumacher,0.35,Japan 1999,https://tracinginsights.com/stats/drivers/michael-schumacher
-735,René Arnoux,0.351,Italy 1980,https://tracinginsights.com/stats/drivers/rene-arnoux
-735,Sebastian Vettel,0.351,Singapore 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-737,Mika Häkkinen,0.354,Australia 2000,https://tracinginsights.com/stats/drivers/mika-hakkinen
-738,Ronnie Peterson,0.356,United States 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
-738,Lando Norris,0.356,Netherlands 2024,https://tracinginsights.com/stats/drivers/lando-norris
-740,Niki Lauda,0.357,United States 1975,https://tracinginsights.com/stats/drivers/niki-lauda
-741,Nelson Piquet,0.359,Austria 1982,https://tracinginsights.com/stats/drivers/nelson-piquet
-742,Alain Prost,0.36,Switzerland 1982,https://tracinginsights.com/stats/drivers/alain-prost
-742,Jarno Trulli,0.36,Monaco 2004,https://tracinginsights.com/stats/drivers/jarno-trulli
-742,Lewis Hamilton,0.36,Australia 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
-745,Sergio Pérez,0.361,Miami 2023,https://tracinginsights.com/stats/drivers/sergio-perez
-746,Michael Schumacher,0.362,Germany 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
-747,Alain Prost,0.365,Brazil 1982,https://tracinginsights.com/stats/drivers/alain-prost
-748,Elio de Angelis,0.366,Europe 1983,https://tracinginsights.com/stats/drivers/elio-de-angelis
-749,David Coulthard,0.368,Portugal 1995,https://tracinginsights.com/stats/drivers/david-coulthard
-750,Felipe Massa,0.369,Brazil 2008,https://tracinginsights.com/stats/drivers/felipe-massa
-751,Michael Schumacher,0.371,Australia 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
-751,Max Verstappen,0.371,Abu Dhabi 2021,https://tracinginsights.com/stats/drivers/max-verstappen
-753,Michael Schumacher,0.372,Hungary 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
-754,Keke Rosberg,0.373,France 1985,https://tracinginsights.com/stats/drivers/keke-rosberg
-755,Nico Rosberg,0.376,United States 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
-756,Felipe Massa,0.377,Turkey 2006,https://tracinginsights.com/stats/drivers/felipe-massa
-756,Nico Rosberg,0.377,Abu Dhabi 2015,https://tracinginsights.com/stats/drivers/nico-rosberg
-758,Michael Schumacher,0.378,Canada 1995,https://tracinginsights.com/stats/drivers/michael-schumacher
-759,Vittorio Brambilla,0.38,Sweden 1975,https://tracinginsights.com/stats/drivers/vittorio-brambilla
-760,Ayrton Senna,0.383,Brazil 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
-761,Damon Hill,0.384,Hungary 1995,https://tracinginsights.com/stats/drivers/damon-hill
-762,Mika Häkkinen,0.385,Austria 2000,https://tracinginsights.com/stats/drivers/mika-hakkinen
-763,Didier Pironi,0.386,Canada 1982,https://tracinginsights.com/stats/drivers/didier-pironi
-763,Nico Rosberg,0.386,Abu Dhabi 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
-765,Damon Hill,0.387,Germany 1996,https://tracinginsights.com/stats/drivers/damon-hill
-766,Riccardo Patrese,0.388,Canada 1991,https://tracinginsights.com/stats/drivers/riccardo-patrese
-766,Max Verstappen,0.388,Bahrain 2021,https://tracinginsights.com/stats/drivers/max-verstappen
-768,Emerson Fittipaldi,0.39,Austria 1973,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
-769,Didier Pironi,0.391,Great Britain 1980,https://tracinginsights.com/stats/drivers/didier-pironi
-769,Michael Schumacher,0.391,Bahrain 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
-771,Juan Pablo Montoya,0.392,Monaco 2002,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-772,James Hunt,0.394,Canada 1976,https://tracinginsights.com/stats/drivers/james-hunt
-772,Ralf Schumacher,0.394,Canada 2003,https://tracinginsights.com/stats/drivers/ralf-schumacher
-774,David Coulthard,0.399,Argentina 1998,https://tracinginsights.com/stats/drivers/david-coulthard
-775,Juan Manuel Fangio,0.4,Netherlands 1955,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-775,Mike Hawthorn,0.4,Belgium 1958,https://tracinginsights.com/stats/drivers/mike-hawthorn
-775,Stirling Moss,0.4,Great Britain 1958,https://tracinginsights.com/stats/drivers/stirling-moss
-775,Stirling Moss,0.4,Monaco 1959,https://tracinginsights.com/stats/drivers/stirling-moss
-775,Jim Clark,0.4,Monaco 1962,https://tracinginsights.com/stats/drivers/jim-clark
-775,John Surtees,0.4,Germany 1964,https://tracinginsights.com/stats/drivers/john-surtees
-775,Jo Siffert,0.4,Mexico 1968,https://tracinginsights.com/stats/drivers/jo-siffert
-775,Jackie Stewart,0.4,Monaco 1969,https://tracinginsights.com/stats/drivers/jackie-stewart
-775,Jochen Rindt,0.4,Great Britain 1969,https://tracinginsights.com/stats/drivers/jochen-rindt
-775,Jacky Ickx,0.4,Great Britain 1972,https://tracinginsights.com/stats/drivers/jacky-ickx
-775,Niki Lauda,0.4,France 1975,https://tracinginsights.com/stats/drivers/niki-lauda
-786,Ayrton Senna,0.402,Italy 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
-786,Charles Leclerc,0.402,Russia 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
-788,Max Verstappen,0.404,Austria 2024,https://tracinginsights.com/stats/drivers/max-verstappen
-789,Sebastian Vettel,0.405,Turkey 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-789,Fernando Alonso,0.405,Germany 2012,https://tracinginsights.com/stats/drivers/fernando-alonso
-791,Jacques Villeneuve,0.406,Belgium 1996,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-791,Jenson Button,0.406,Australia 2006,https://tracinginsights.com/stats/drivers/jenson-button
-793,John Watson,0.41,Monaco 1977,https://tracinginsights.com/stats/drivers/john-watson
-793,René Arnoux,0.41,France 1981,https://tracinginsights.com/stats/drivers/rene-arnoux
-793,Ayrton Senna,0.41,Belgium 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-796,Sebastian Vettel,0.411,Hungary 2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
-796,Lewis Hamilton,0.411,Bahrain 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
-798,Ayrton Senna,0.413,Portugal 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
-798,Lewis Hamilton,0.413,Hungary 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
-800,Lewis Hamilton,0.414,Malaysia 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
-801,Mika Häkkinen,0.419,Great Britain 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
-802,Chris Amon,0.42,Italy 1971,https://tracinginsights.com/stats/drivers/chris-amon
-802,Alain Prost,0.42,Monaco 1986,https://tracinginsights.com/stats/drivers/alain-prost
-802,Sebastian Vettel,0.42,Australia 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
-805,Kimi Räikkönen,0.421,Australia 2007,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-806,Nigel Mansell,0.423,France 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
-807,Michael Schumacher,0.424,Belgium 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
-808,René Arnoux,0.427,Netherlands 1982,https://tracinginsights.com/stats/drivers/rene-arnoux
-809,Jean-Pierre Jarier,0.43,Argentina 1975,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
-809,Alain Prost,0.43,Caesars Palace 1982,https://tracinginsights.com/stats/drivers/alain-prost
-809,Gerhard Berger,0.43,Germany 1994,https://tracinginsights.com/stats/drivers/gerhard-berger
-812,Michael Schumacher,0.432,Japan 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
-812,Sebastian Vettel,0.432,Belgium 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-814,Damon Hill,0.434,Spain 1996,https://tracinginsights.com/stats/drivers/damon-hill
-814,Lewis Hamilton,0.434,Azerbaijan 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
-816,Teo Fabi,0.436,Italy 1986,https://tracinginsights.com/stats/drivers/teo-fabi
-816,Ayrton Senna,0.436,Australia 1993,https://tracinginsights.com/stats/drivers/ayrton-senna
-818,Ayrton Senna,0.437,Spain 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
-819,Nelson Piquet,0.438,Great Britain 1986,https://tracinginsights.com/stats/drivers/nelson-piquet
-820,Nigel Mansell,0.439,Brazil 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
-820,Kimi Räikkönen,0.439,Germany 2005,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-822,Rubens Barrichello,0.44,France 1999,https://tracinginsights.com/stats/drivers/rubens-barrichello
-823,Sebastian Vettel,0.441,Monaco 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-823,Max Verstappen,0.441,Qatar 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-825,Lewis Hamilton,0.442,Singapore 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
-826,Mika Häkkinen,0.449,Great Britain 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
-827,Sebastian Vettel,0.45,Italy 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-828,Lewis Hamilton,0.452,Great Britain 2013,https://tracinginsights.com/stats/drivers/lewis-hamilton
-829,Fernando Alonso,0.455,Bahrain 2005,https://tracinginsights.com/stats/drivers/fernando-alonso
-830,Lewis Hamilton,0.456,Canada 2007,https://tracinginsights.com/stats/drivers/lewis-hamilton
-831,Alain Prost,0.458,Portugal 1988,https://tracinginsights.com/stats/drivers/alain-prost
-831,Lewis Hamilton,0.458,Belgium 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
-833,Alain Prost,0.46,Germany 1981,https://tracinginsights.com/stats/drivers/alain-prost
-834,Jacques Villeneuve,0.461,Japan 1996,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-835,Ayrton Senna,0.462,Monaco 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
-835,Max Verstappen,0.462,Spain 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-837,Michael Schumacher,0.463,Malaysia 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
-838,Ayrton Senna,0.465,Monaco 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
-839,Nigel Mansell,0.468,France 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-840,Jochen Rindt,0.47,Austria 1970,https://tracinginsights.com/stats/drivers/jochen-rindt
-840,Nigel Mansell,0.47,Australia 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-842,Alain Prost,0.478,France 1988,https://tracinginsights.com/stats/drivers/alain-prost
-842,Lewis Hamilton,0.478,Italy 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
-842,Max Verstappen,0.478,Azerbaijan 2025,https://tracinginsights.com/stats/drivers/max-verstappen
-845,Jim Clark,0.48,Mexico 1967,https://tracinginsights.com/stats/drivers/jim-clark
-845,Jacky Ickx,0.48,France 1970,https://tracinginsights.com/stats/drivers/jacky-ickx
-847,Felipe Massa,0.482,Malaysia 2008,https://tracinginsights.com/stats/drivers/felipe-massa
-848,René Arnoux,0.484,San Marino 1982,https://tracinginsights.com/stats/drivers/rene-arnoux
-848,Mika Häkkinen,0.484,Australia 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
-850,Nico Rosberg,0.486,Hungary 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
-851,Michael Schumacher,0.487,Japan 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
-852,Ronnie Peterson,0.49,Italy 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
-852,Carlos Reutemann,0.49,Monaco 1978,https://tracinginsights.com/stats/drivers/carlos-reutemann
-852,Michael Schumacher,0.49,Japan 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
-855,Mika Häkkinen,0.494,Italy 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
-856,Alberto Ascari,0.5,Italy 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
-856,Eugenio Castellotti,0.5,Belgium 1955,https://tracinginsights.com/stats/drivers/eugenio-castellotti
-856,Jim Clark,0.5,France 1964,https://tracinginsights.com/stats/drivers/jim-clark
-856,Jim Clark,0.5,France 1965,https://tracinginsights.com/stats/drivers/jim-clark
-856,Graham Hill,0.5,Netherlands 1967,https://tracinginsights.com/stats/drivers/graham-hill
-856,Graham Hill,0.5,Great Britain 1968,https://tracinginsights.com/stats/drivers/graham-hill
-856,Jochen Rindt,0.5,Spain 1969,https://tracinginsights.com/stats/drivers/jochen-rindt
-856,Jacky Ickx,0.5,Canada 1969,https://tracinginsights.com/stats/drivers/jacky-ickx
-856,Ronnie Peterson,0.5,Netherlands 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
-856,Jackie Stewart,0.5,Germany 1973,https://tracinginsights.com/stats/drivers/jackie-stewart
-866,Nigel Mansell,0.502,Hungary 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
-867,Alain Prost,0.504,Canada 1993,https://tracinginsights.com/stats/drivers/alain-prost
-868,Heikki Kovalainen,0.505,Great Britain 2008,https://tracinginsights.com/stats/drivers/heikki-kovalainen
-868,Nico Rosberg,0.505,China 2012,https://tracinginsights.com/stats/drivers/nico-rosberg
-870,Elio de Angelis,0.506,Brazil 1984,https://tracinginsights.com/stats/drivers/elio-de-angelis
-871,Mika Häkkinen,0.509,Germany 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
-872,Niki Lauda,0.51,Italy 1975,https://tracinginsights.com/stats/drivers/niki-lauda
-872,René Arnoux,0.51,Monaco 1982,https://tracinginsights.com/stats/drivers/rene-arnoux
-872,Michael Schumacher,0.51,Monaco 1996,https://tracinginsights.com/stats/drivers/michael-schumacher
-875,Lewis Hamilton,0.511,Belgium 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
-876,Michael Schumacher,0.515,Canada 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
-876,Nico Rosberg,0.515,China 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
-878,Lando Norris,0.517,Russia 2021,https://tracinginsights.com/stats/drivers/lando-norris
-879,Ayrton Senna,0.519,San Marino 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
-880,Mario Andretti,0.52,France 1977,https://tracinginsights.com/stats/drivers/mario-andretti
-881,Lando Norris,0.521,Austria 2025,https://tracinginsights.com/stats/drivers/lando-norris
-882,Riccardo Patrese,0.528,Italy 1983,https://tracinginsights.com/stats/drivers/riccardo-patrese
-883,Rubens Barrichello,0.531,Italy 2004,https://tracinginsights.com/stats/drivers/rubens-barrichello
-883,Nico Rosberg,0.531,Singapore 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
-885,Ayrton Senna,0.536,Brazil 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-886,Alain Prost,0.537,Spain 1993,https://tracinginsights.com/stats/drivers/alain-prost
-886,Max Verstappen,0.537,Netherlands 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-888,Ayrton Senna,0.538,Detroit 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
-889,Ronnie Peterson,0.54,Belgium 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
-890,Sebastian Vettel,0.543,Singapore 2015,https://tracinginsights.com/stats/drivers/sebastian-vettel
-890,Lewis Hamilton,0.543,Austria 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
-892,Lewis Hamilton,0.547,Great Britain 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
-893,Jacky Ickx,0.55,United States 1970,https://tracinginsights.com/stats/drivers/jacky-ickx
-894,Michele Alboreto,0.552,Belgium 1984,https://tracinginsights.com/stats/drivers/michele-alboreto
-895,Mario Andretti,0.557,Canada 1977,https://tracinginsights.com/stats/drivers/mario-andretti
-896,Ayrton Senna,0.561,San Marino 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
-896,Kimi Räikkönen,0.561,San Marino 2005,https://tracinginsights.com/stats/drivers/kimi-raikkonen
-898,Alain Prost,0.562,Austria 1985,https://tracinginsights.com/stats/drivers/alain-prost
-899,Lewis Hamilton,0.563,Russia 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
-900,David Coulthard,0.564,Italy 1995,https://tracinginsights.com/stats/drivers/david-coulthard
-901,Michael Schumacher,0.566,Hungary 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
-902,Nelson Piquet,0.573,Netherlands 1985,https://tracinginsights.com/stats/drivers/nelson-piquet
-902,Ayrton Senna,0.573,Australia 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
-904,Lewis Hamilton,0.575,Hungary 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
-905,Max Verstappen,0.581,Japan 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-906,Ayrton Senna,0.583,Belgium 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
-907,Graham Hill,0.59,United States 1967,https://tracinginsights.com/stats/drivers/graham-hill
-907,Jacques Villeneuve,0.59,Brazil 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-909,Ayrton Senna,0.591,Portugal 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-910,Nigel Mansell,0.594,Dallas 1984,https://tracinginsights.com/stats/drivers/nigel-mansell
-910,Lewis Hamilton,0.594,Australia 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
-912,Lewis Hamilton,0.595,China 2014,https://tracinginsights.com/stats/drivers/lewis-hamilton
-913,Ayrton Senna,0.596,Belgium 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-914,Lewis Hamilton,0.597,Qatar 2021,https://tracinginsights.com/stats/drivers/lewis-hamilton
-915,Juan Manuel Fangio,0.6,Switzerland 1953,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-915,Juan Manuel Fangio,0.6,Monaco 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-915,Juan Manuel Fangio,0.6,Monaco 1957,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-915,Juan Manuel Fangio,0.6,Argentina 1958,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-915,Stirling Moss,0.6,United States 1960,https://tracinginsights.com/stats/drivers/stirling-moss
-915,Jim Clark,0.6,Great Britain 1962,https://tracinginsights.com/stats/drivers/jim-clark
-915,Jim Clark,0.6,Netherlands 1963,https://tracinginsights.com/stats/drivers/jim-clark
-915,Lorenzo Bandini,0.6,France 1966,https://tracinginsights.com/stats/drivers/lorenzo-bandini
-915,Jack Brabham,0.6,Netherlands 1966,https://tracinginsights.com/stats/drivers/jack-brabham
-915,Jack Brabham,0.6,South Africa 1967,https://tracinginsights.com/stats/drivers/jack-brabham
-915,Graham Hill,0.6,Monaco 1968,https://tracinginsights.com/stats/drivers/graham-hill
-915,Jackie Stewart,0.6,Monaco 1970,https://tracinginsights.com/stats/drivers/jackie-stewart
-915,Jackie Stewart,0.6,South Africa 1971,https://tracinginsights.com/stats/drivers/jackie-stewart
-915,Niki Lauda,0.6,Netherlands 1974,https://tracinginsights.com/stats/drivers/niki-lauda
-915,Alan Jones,0.6,Great Britain 1979,https://tracinginsights.com/stats/drivers/alan-jones
-915,Michael Schumacher,0.6,Spain 1995,https://tracinginsights.com/stats/drivers/michael-schumacher
-931,Nigel Mansell,0.601,Italy 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-932,Michael Schumacher,0.603,United States 2006,https://tracinginsights.com/stats/drivers/michael-schumacher
-933,Mario Andretti,0.61,Netherlands 1978,https://tracinginsights.com/stats/drivers/mario-andretti
-933,Jacques Laffite,0.61,France 1980,https://tracinginsights.com/stats/drivers/jacques-laffite
-933,Gerhard Berger,0.61,Japan 1987,https://tracinginsights.com/stats/drivers/gerhard-berger
-936,Ayrton Senna,0.611,Brazil 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
-937,Lewis Hamilton,0.612,Canada 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
-938,Michael Schumacher,0.617,Spain 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
-939,Felipe Massa,0.619,Brazil 2006,https://tracinginsights.com/stats/drivers/felipe-massa
-940,Mario Andretti,0.62,Netherlands 1977,https://tracinginsights.com/stats/drivers/mario-andretti
-940,Nelson Piquet,0.62,Spain 1987,https://tracinginsights.com/stats/drivers/nelson-piquet
-942,Sebastian Vettel,0.623,Brazil 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
-943,Ayrton Senna,0.629,Mexico 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-944,Nigel Mansell,0.631,Portugal 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-945,Fernando Alonso,0.632,China 2006,https://tracinginsights.com/stats/drivers/fernando-alonso
-946,Alain Prost,0.633,Monaco 1993,https://tracinginsights.com/stats/drivers/alain-prost
-947,Valtteri Bottas,0.634,Spain 2019,https://tracinginsights.com/stats/drivers/valtteri-bottas
-948,Michael Schumacher,0.635,Europe 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
-949,Michael Schumacher,0.641,Malaysia 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
-950,René Arnoux,0.642,Great Britain 1983,https://tracinginsights.com/stats/drivers/rene-arnoux
-951,Nigel Mansell,0.643,Great Britain 1990,https://tracinginsights.com/stats/drivers/nigel-mansell
-952,Max Verstappen,0.645,Canada 2022,https://tracinginsights.com/stats/drivers/max-verstappen
-953,Michael Schumacher,0.651,Spain 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
-954,Keke Rosberg,0.658,Great Britain 1985,https://tracinginsights.com/stats/drivers/keke-rosberg
-955,Nelson Piquet,0.66,Detroit 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
-956,Alan Jones,0.662,Canada 1979,https://tracinginsights.com/stats/drivers/alan-jones
-957,Felipe Massa,0.664,Singapore 2008,https://tracinginsights.com/stats/drivers/felipe-massa
-957,Lewis Hamilton,0.664,Australia 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
-959,Mika Häkkinen,0.665,Brazil 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
-960,Lewis Hamilton,0.667,Abu Dhabi 2009,https://tracinginsights.com/stats/drivers/lewis-hamilton
-961,Nigel Mansell,0.672,Monaco 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
-962,René Arnoux,0.673,Italy 1981,https://tracinginsights.com/stats/drivers/rene-arnoux
-963,Mario Andretti,0.679,Sweden 1978,https://tracinginsights.com/stats/drivers/mario-andretti
-963,Nigel Mansell,0.679,Great Britain 1991,https://tracinginsights.com/stats/drivers/nigel-mansell
-965,Niki Lauda,0.69,Monaco 1975,https://tracinginsights.com/stats/drivers/niki-lauda
-966,Ayrton Senna,0.694,Australia 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
-967,Rubens Barrichello,0.699,Japan 2003,https://tracinginsights.com/stats/drivers/rubens-barrichello
-968,Juan Manuel Fangio,0.7,Switzerland 1950,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-968,Juan Manuel Fangio,0.7,Italy 1951,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-968,Alberto Ascari,0.7,Argentina 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
-968,Mike Hawthorn,0.7,France 1958,https://tracinginsights.com/stats/drivers/mike-hawthorn
-968,Jim Clark,0.7,Monaco 1963,https://tracinginsights.com/stats/drivers/jim-clark
-968,Jim Clark,0.7,France 1963,https://tracinginsights.com/stats/drivers/jim-clark
-968,Jack Brabham,0.7,Monaco 1967,https://tracinginsights.com/stats/drivers/jack-brabham
-968,Jim Clark,0.7,Great Britain 1967,https://tracinginsights.com/stats/drivers/jim-clark
-968,Jack Brabham,0.7,Mexico 1969,https://tracinginsights.com/stats/drivers/jack-brabham
-968,Ronnie Peterson,0.7,Spain 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
-968,Gerhard Berger,0.7,Australia 1987,https://tracinginsights.com/stats/drivers/gerhard-berger
-968,Michael Schumacher,0.7,Japan 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
-980,Gilles Villeneuve,0.706,San Marino 1981,https://tracinginsights.com/stats/drivers/gilles-villeneuve
-980,Nico Rosberg,0.706,Russia 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
-982,Sebastian Vettel,0.715,China 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-983,Giancarlo Fisichella,0.719,Austria 1998,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
-984,Mario Andretti,0.72,Spain 1977,https://tracinginsights.com/stats/drivers/mario-andretti
-985,René Arnoux,0.726,San Marino 1983,https://tracinginsights.com/stats/drivers/rene-arnoux
-985,Lewis Hamilton,0.726,Belgium 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
-987,Mika Häkkinen,0.734,Spain 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
-988,Ayrton Senna,0.738,Australia 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-989,Nelson Piquet,0.74,Netherlands 1983,https://tracinginsights.com/stats/drivers/nelson-piquet
-990,Nigel Mansell,0.741,South Africa 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-991,Charles Leclerc,0.748,Belgium 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
-992,Jacky Ickx,0.75,Spain 1972,https://tracinginsights.com/stats/drivers/jacky-ickx
-993,Sebastian Vettel,0.752,India 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
-994,Nelson Piquet,0.756,Canada 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
-995,Nico Rosberg,0.757,Europe 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
-996,Ayrton Senna,0.765,Brazil 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
-997,Ayrton Senna,0.771,San Marino 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-998,Mika Häkkinen,0.773,Belgium 2000,https://tracinginsights.com/stats/drivers/mika-hakkinen
-999,Sebastian Vettel,0.778,Australia 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
-1000,Damon Hill,0.78,Europe 1996,https://tracinginsights.com/stats/drivers/damon-hill
-1001,Bruno Giacomelli,0.789,United States 1980,https://tracinginsights.com/stats/drivers/bruno-giacomelli
-1002,Mario Andretti,0.79,Belgium 1978,https://tracinginsights.com/stats/drivers/mario-andretti
-1002,Damon Hill,0.79,Monaco 1995,https://tracinginsights.com/stats/drivers/damon-hill
-1004,Jacques Villeneuve,0.798,Argentina 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-1005,Juan Manuel Fangio,0.8,Italy 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1005,Phil Hill,0.8,Belgium 1961,https://tracinginsights.com/stats/drivers/phil-hill
-1005,Jim Clark,0.8,United States 1962,https://tracinginsights.com/stats/drivers/jim-clark
-1005,John Surtees,0.8,Italy 1964,https://tracinginsights.com/stats/drivers/john-surtees
-1005,Chris Amon,0.8,France 1972,https://tracinginsights.com/stats/drivers/chris-amon
-1005,Jean-Pierre Jarier,0.8,Brazil 1975,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
-1011,Michael Schumacher,0.801,Hungary 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
-1012,Jackie Stewart,0.81,France 1973,https://tracinginsights.com/stats/drivers/jackie-stewart
-1013,Ayrton Senna,0.816,Portugal 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
-1013,David Coulthard,0.816,Argentina 1995,https://tracinginsights.com/stats/drivers/david-coulthard
-1015,Patrick Tambay,0.818,United States West 1983,https://tracinginsights.com/stats/drivers/patrick-tambay
-1016,Jackie Stewart,0.82,France 1971,https://tracinginsights.com/stats/drivers/jackie-stewart
-1016,James Hunt,0.82,Austria 1976,https://tracinginsights.com/stats/drivers/james-hunt
-1018,Ayrton Senna,0.826,Spain 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
-1019,Nelson Piquet,0.836,Canada 1980,https://tracinginsights.com/stats/drivers/nelson-piquet
-1020,George Russell,0.837,Azerbaijan 2026,https://tracinginsights.com/stats/drivers/george-russell
-1021,Carlos Reutemann,0.85,Belgium 1981,https://tracinginsights.com/stats/drivers/carlos-reutemann
-1021,Ayrton Senna,0.85,Belgium 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
-1023,Ayrton Senna,0.858,Detroit 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-1024,Nigel Mansell,0.859,Japan 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-1025,Jim Clark,0.86,Mexico 1964,https://tracinginsights.com/stats/drivers/jim-clark
-1026,Michael Schumacher,0.865,Japan 1995,https://tracinginsights.com/stats/drivers/michael-schumacher
-1027,Ayrton Senna,0.87,Brazil 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-1028,Nigel Mansell,0.873,Monaco 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-1029,Juan Pablo Montoya,0.887,Belgium 2001,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
-1030,Alain Prost,0.895,Belgium 1993,https://tracinginsights.com/stats/drivers/alain-prost
-1031,Ayrton Senna,0.897,Mexico 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-1031,Michael Schumacher,0.897,Hungary 2005,https://tracinginsights.com/stats/drivers/michael-schumacher
-1033,Alberto Ascari,0.9,Italy 1952,https://tracinginsights.com/stats/drivers/alberto-ascari
-1033,Stuart Lewis-Evans,0.9,Netherlands 1958,https://tracinginsights.com/stats/drivers/stuart-lewis-evans
-1033,Stirling Moss,0.9,Italy 1958,https://tracinginsights.com/stats/drivers/stirling-moss
-1033,Graham Hill,0.9,Belgium 1963,https://tracinginsights.com/stats/drivers/graham-hill
-1033,Jim Clark,0.9,Germany 1963,https://tracinginsights.com/stats/drivers/jim-clark
-1033,Jim Clark,0.9,South Africa 1965,https://tracinginsights.com/stats/drivers/jim-clark
-1033,James Hunt,0.9,Germany 1976,https://tracinginsights.com/stats/drivers/james-hunt
-1040,Sebastian Vettel,0.913,Malaysia 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
-1041,Jacques Laffite,0.92,Brazil 1979,https://tracinginsights.com/stats/drivers/jacques-laffite
-1042,Michael Schumacher,0.928,Monaco 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
-1043,Didier Pironi,0.943,Germany 1982,https://tracinginsights.com/stats/drivers/didier-pironi
-1044,Michael Schumacher,0.947,Malaysia 1999,https://tracinginsights.com/stats/drivers/michael-schumacher
-1045,Damon Hill,0.981,Brazil 1996,https://tracinginsights.com/stats/drivers/damon-hill
-1046,Alain Prost,0.993,Brazil 1993,https://tracinginsights.com/stats/drivers/alain-prost
-1047,Nelson Piquet,0.995,United States West 1980,https://tracinginsights.com/stats/drivers/nelson-piquet
-1047,Ayrton Senna,0.995,Germany 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-1049,José Froilán González,1,Great Britain 1951,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
-1049,Alberto Ascari,1,Great Britain 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
-1049,Juan Manuel Fangio,1,France 1954,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1049,Juan Manuel Fangio,1,Great Britain 1954,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1049,Alberto Ascari,1,Spain 1954,https://tracinginsights.com/stats/drivers/alberto-ascari
-1049,Stirling Moss,1,Great Britain 1956,https://tracinginsights.com/stats/drivers/stirling-moss
-1049,Tony Brooks,1,Monaco 1958,https://tracinginsights.com/stats/drivers/tony-brooks
-1049,Mike Hawthorn,1,Germany 1958,https://tracinginsights.com/stats/drivers/mike-hawthorn
-1049,Stirling Moss,1,Monaco 1960,https://tracinginsights.com/stats/drivers/stirling-moss
-1049,Jack Brabham,1,Great Britain 1960,https://tracinginsights.com/stats/drivers/jack-brabham
-1049,Jim Clark,1,South Africa 1968,https://tracinginsights.com/stats/drivers/jim-clark
-1060,Nigel Mansell,1.005,Spain 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-1061,Ayrton Senna,1.014,Italy 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-1062,Ronnie Peterson,1.04,Canada 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
-1062,Clay Regazzoni,1.04,Belgium 1974,https://tracinginsights.com/stats/drivers/clay-regazzoni
-1062,Jacques Laffite,1.04,Argentina 1979,https://tracinginsights.com/stats/drivers/jacques-laffite
-1065,Nico Hülkenberg,1.049,Brazil 2010,https://tracinginsights.com/stats/drivers/nico-hulkenberg
-1066,Nigel Mansell,1.053,San Marino 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-1067,Mario Andretti,1.065,United States 1978,https://tracinginsights.com/stats/drivers/mario-andretti
-1068,Stirling Moss,1.1,Argentina 1957,https://tracinginsights.com/stats/drivers/stirling-moss
-1068,Juan Manuel Fangio,1.1,France 1957,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1068,Jack Brabham,1.1,United States 1961,https://tracinginsights.com/stats/drivers/jack-brabham
-1071,Ayrton Senna,1.121,United States 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
-1072,Ayrton Senna,1.148,Monaco 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-1072,Lewis Hamilton,1.148,Italy 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
-1074,Teo Fabi,1.187,Germany 1985,https://tracinginsights.com/stats/drivers/teo-fabi
-1075,Nigel Mansell,1.191,Brazil 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-1076,Ayrton Senna,1.198,Detroit 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
-1077,John Surtees,1.2,Italy 1963,https://tracinginsights.com/stats/drivers/john-surtees
-1077,Jochen Rindt,1.2,France 1968,https://tracinginsights.com/stats/drivers/jochen-rindt
-1077,Jackie Stewart,1.2,Monaco 1971,https://tracinginsights.com/stats/drivers/jackie-stewart
-1080,René Arnoux,1.21,Austria 1980,https://tracinginsights.com/stats/drivers/rene-arnoux
-1081,Lewis Hamilton,1.216,Styria 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
-1082,Ayrton Senna,1.232,Hungary 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
-1083,Max Verstappen,1.244,Canada 2023,https://tracinginsights.com/stats/drivers/max-verstappen
-1084,Alan Jones,1.299,United States 1979,https://tracinginsights.com/stats/drivers/alan-jones
-1085,Juan Manuel Fangio,1.3,France 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1086,Nigel Mansell,1.343,Detroit 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
-1087,Mark Webber,1.346,Malaysia 2010,https://tracinginsights.com/stats/drivers/mark-webber
-1088,David Coulthard,1.366,Germany 2000,https://tracinginsights.com/stats/drivers/david-coulthard
-1089,Nigel Mansell,1.39,Belgium 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
-1090,Alberto Ascari,1.4,France 1952,https://tracinginsights.com/stats/drivers/alberto-ascari
-1090,Jack Brabham,1.4,France 1960,https://tracinginsights.com/stats/drivers/jack-brabham
-1090,Niki Lauda,1.4,Germany 1975,https://tracinginsights.com/stats/drivers/niki-lauda
-1093,Ayrton Senna,1.409,United States 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-1094,Ayrton Senna,1.427,Monaco 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
-1095,Juan Manuel Fangio,1.5,Belgium 1954,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1095,Phil Hill,1.5,France 1961,https://tracinginsights.com/stats/drivers/phil-hill
-1095,Jim Clark,1.5,Germany 1966,https://tracinginsights.com/stats/drivers/jim-clark
-1098,Mario Andretti,1.54,Belgium 1977,https://tracinginsights.com/stats/drivers/mario-andretti
-1099,Alberto Ascari,1.6,Netherlands 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
-1099,Stirling Moss,1.6,Argentina 1960,https://tracinginsights.com/stats/drivers/stirling-moss
-1101,Nico Rosberg,1.62,Great Britain 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
-1102,Alberto Ascari,1.68,Spain 1951,https://tracinginsights.com/stats/drivers/alberto-ascari
-1103,Juan Manuel Fangio,1.7,France 1951,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1103,Alberto Ascari,1.7,Germany 1951,https://tracinginsights.com/stats/drivers/alberto-ascari
-1103,Jim Clark,1.7,Mexico 1963,https://tracinginsights.com/stats/drivers/jim-clark
-1103,Jacky Ickx,1.7,Germany 1972,https://tracinginsights.com/stats/drivers/jacky-ickx
-1107,Ayrton Senna,1.73,Japan 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
-1108,Jacques Villeneuve,1.754,Australia 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
-1109,Graham Hill,1.8,Belgium 1962,https://tracinginsights.com/stats/drivers/graham-hill
-1109,Dan Gurney,1.8,Belgium 1964,https://tracinginsights.com/stats/drivers/dan-gurney
-1109,Jackie Stewart,1.8,France 1969,https://tracinginsights.com/stats/drivers/jackie-stewart
-1112,Juan Manuel Fangio,1.9,France 1950,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1112,Juan Manuel Fangio,1.9,Switzerland 1951,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1112,Juan Manuel Fangio,1.9,Belgium 1953,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1112,Phil Hill,1.9,Italy 1960,https://tracinginsights.com/stats/drivers/phil-hill
-1116,Nigel Mansell,1.919,Great Britain 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-1117,Stirling Moss,2.06,Portugal 1959,https://tracinginsights.com/stats/drivers/stirling-moss
-1118,Alberto Ascari,2.1,Netherlands 1952,https://tracinginsights.com/stats/drivers/alberto-ascari
-1118,Graham Hill,2.1,Belgium 1965,https://tracinginsights.com/stats/drivers/graham-hill
-1118,Jackie Stewart,2.1,Belgium 1970,https://tracinginsights.com/stats/drivers/jackie-stewart
-1121,Nigel Mansell,2.198,Belgium 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
-1122,Juan Manuel Fangio,2.2,Argentina 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1123,Alain Prost,2.308,France 1983,https://tracinginsights.com/stats/drivers/alain-prost
-1124,Jack Brabham,2.5,Belgium 1960,https://tracinginsights.com/stats/drivers/jack-brabham
-1125,Juan Manuel Fangio,2.6,Monaco 1950,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1125,Nino Farina,2.6,Switzerland 1952,https://tracinginsights.com/stats/drivers/nino-farina
-1127,Juan Manuel Fangio,2.8,Germany 1957,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1128,Alberto Ascari,2.9,Germany 1952,https://tracinginsights.com/stats/drivers/alberto-ascari
-1129,Giancarlo Fisichella,2.969,Australia 2005,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
-1130,Juan Manuel Fangio,3,Belgium 1951,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1130,Alberto Ascari,3,Belgium 1952,https://tracinginsights.com/stats/drivers/alberto-ascari
-1130,Stirling Moss,3,United States 1959,https://tracinginsights.com/stats/drivers/stirling-moss
-1130,Dan Gurney,3,Germany 1962,https://tracinginsights.com/stats/drivers/dan-gurney
-1134,Jim Clark,3.1,Belgium 1967,https://tracinginsights.com/stats/drivers/jim-clark
-1135,Juan Manuel Fangio,3.2,Germany 1954,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1135,John Surtees,3.2,Belgium 1966,https://tracinginsights.com/stats/drivers/john-surtees
-1137,Jim Clark,3.4,Germany 1965,https://tracinginsights.com/stats/drivers/jim-clark
-1138,Chris Amon,3.7,Belgium 1968,https://tracinginsights.com/stats/drivers/chris-amon
-1139,Alberto Ascari,3.9,Germany 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
-1140,Juan Manuel Fangio,4.9,Belgium 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1141,Phil Hill,6.2,Germany 1961,https://tracinginsights.com/stats/drivers/phil-hill
-1142,Jim Clark,9.4,Germany 1967,https://tracinginsights.com/stats/drivers/jim-clark
-1143,Juan Manuel Fangio,10.1,Pescara 1957,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
-1144,Jacky Ickx,10.9,Germany 1968,https://tracinginsights.com/stats/drivers/jacky-ickx
+233,Max Verstappen,0.084,Monaco 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+233,Lando Norris,0.084,Australia 2025,https://tracinginsights.com/stats/drivers/lando-norris
+235,Michael Schumacher,0.085,Spain 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
+235,Mark Webber,0.085,Belgium 2010,https://tracinginsights.com/stats/drivers/mark-webber
+235,Lando Norris,0.085,Belgium 2025,https://tracinginsights.com/stats/drivers/lando-norris
+238,Ayrton Senna,0.086,Monaco 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
+238,Sebastian Vettel,0.086,Mexico 2017,https://tracinginsights.com/stats/drivers/sebastian-vettel
+238,Lewis Hamilton,0.086,Monaco 2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
+241,Keke Rosberg,0.087,Great Britain 1982,https://tracinginsights.com/stats/drivers/keke-rosberg
+241,Nelson Piquet,0.087,Italy 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
+241,Giancarlo Fisichella,0.087,Belgium 2009,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
+241,Sebastian Vettel,0.087,Canada 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
+241,Felipe Massa,0.087,Austria 2014,https://tracinginsights.com/stats/drivers/felipe-massa
+241,Sebastian Vettel,0.087,China 2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
+247,Alain Prost,0.088,South Africa 1993,https://tracinginsights.com/stats/drivers/alain-prost
+248,Ronnie Peterson,0.089,Sweden 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
+248,Mika Häkkinen,0.089,Luxembourg 1997,https://tracinginsights.com/stats/drivers/mika-hakkinen
+250,Mario Andretti,0.09,Argentina 1978,https://tracinginsights.com/stats/drivers/mario-andretti
+250,Mario Andretti,0.09,Germany 1978,https://tracinginsights.com/stats/drivers/mario-andretti
+252,Alain Prost,0.091,Monaco 1984,https://tracinginsights.com/stats/drivers/alain-prost
+252,Mika Häkkinen,0.091,San Marino 2000,https://tracinginsights.com/stats/drivers/mika-hakkinen
+252,Kimi Räikkönen,0.091,Spain 2008,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+252,Nico Rosberg,0.091,Monaco 2013,https://tracinginsights.com/stats/drivers/nico-rosberg
+252,Sebastian Vettel,0.091,Singapore 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
+257,Jenson Button,0.092,Malaysia 2009,https://tracinginsights.com/stats/drivers/jenson-button
+257,Rubens Barrichello,0.092,Brazil 2009,https://tracinginsights.com/stats/drivers/rubens-barrichello
+259,Sebastian Vettel,0.093,Canada 2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
+259,Lewis Hamilton,0.093,Brazil 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
+261,Jacques Villeneuve,0.094,Austria 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+262,Michele Alboreto,0.096,Brazil 1985,https://tracinginsights.com/stats/drivers/michele-alboreto
+263,Alain Prost,0.097,Belgium 1985,https://tracinginsights.com/stats/drivers/alain-prost
+263,Ayrton Senna,0.097,Canada 1992,https://tracinginsights.com/stats/drivers/ayrton-senna
+263,Valtteri Bottas,0.097,Emilia Romagna 2020,https://tracinginsights.com/stats/drivers/valtteri-bottas
+266,Alain Prost,0.098,San Marino 1993,https://tracinginsights.com/stats/drivers/alain-prost
+266,Michael Schumacher,0.098,Canada 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
+266,Sebastian Vettel,0.098,Bahrain 2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
+266,George Russell,0.098,Las Vegas 2024,https://tracinginsights.com/stats/drivers/george-russell
+270,Nelson Piquet,0.099,Italy 1987,https://tracinginsights.com/stats/drivers/nelson-piquet
+270,Michael Schumacher,0.099,Canada 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
+270,Michael Schumacher,0.099,Malaysia 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
+273,Nino Farina,0.1,Argentina 1954,https://tracinginsights.com/stats/drivers/nino-farina
+273,José Froilán González,0.1,Argentina 1955,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
+273,Mike Hawthorn,0.1,Morocco 1958,https://tracinginsights.com/stats/drivers/mike-hawthorn
+273,Stirling Moss,0.1,Italy 1959,https://tracinginsights.com/stats/drivers/stirling-moss
+273,Stirling Moss,0.1,Monaco 1961,https://tracinginsights.com/stats/drivers/stirling-moss
+273,Wolfgang von Trips,0.1,Italy 1961,https://tracinginsights.com/stats/drivers/wolfgang-von-trips
+273,John Surtees,0.1,Netherlands 1962,https://tracinginsights.com/stats/drivers/john-surtees
+273,Graham Hill,0.1,United States 1963,https://tracinginsights.com/stats/drivers/graham-hill
+273,Jim Clark,0.1,South Africa 1963,https://tracinginsights.com/stats/drivers/jim-clark
+273,Jim Clark,0.1,Monaco 1964,https://tracinginsights.com/stats/drivers/jim-clark
+273,Dan Gurney,0.1,Netherlands 1964,https://tracinginsights.com/stats/drivers/dan-gurney
+273,Graham Hill,0.1,United States 1965,https://tracinginsights.com/stats/drivers/graham-hill
+273,Graham Hill,0.1,France 1967,https://tracinginsights.com/stats/drivers/graham-hill
+273,Jackie Stewart,0.1,Canada 1970,https://tracinginsights.com/stats/drivers/jackie-stewart
+273,Jacky Ickx,0.1,Spain 1971,https://tracinginsights.com/stats/drivers/jacky-ickx
+273,Niki Lauda,0.1,Spain 1975,https://tracinginsights.com/stats/drivers/niki-lauda
+273,James Hunt,0.1,South Africa 1976,https://tracinginsights.com/stats/drivers/james-hunt
+290,René Arnoux,0.101,Canada 1983,https://tracinginsights.com/stats/drivers/rene-arnoux
+291,Nelson Piquet,0.102,Austria 1987,https://tracinginsights.com/stats/drivers/nelson-piquet
+291,David Coulthard,0.102,San Marino 1998,https://tracinginsights.com/stats/drivers/david-coulthard
+291,Michael Schumacher,0.102,France 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
+291,Lewis Hamilton,0.102,Great Britain 2007,https://tracinginsights.com/stats/drivers/lewis-hamilton
+291,Lewis Hamilton,0.102,Brazil 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
+291,Lewis Hamilton,0.102,Portugal 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
+291,Lando Norris,0.102,Netherlands 2026,https://tracinginsights.com/stats/drivers/lando-norris
+298,Lewis Hamilton,0.103,Germany 2013,https://tracinginsights.com/stats/drivers/lewis-hamilton
+298,Sebastian Vettel,0.103,United States 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
+298,Max Verstappen,0.103,Great Britain 2025,https://tracinginsights.com/stats/drivers/max-verstappen
+301,Sebastian Vettel,0.104,Malaysia 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+302,Sebastian Vettel,0.105,Turkey 2009,https://tracinginsights.com/stats/drivers/sebastian-vettel
+302,Nico Rosberg,0.105,United States 2015,https://tracinginsights.com/stats/drivers/nico-rosberg
+304,Mark Webber,0.106,Spain 2010,https://tracinginsights.com/stats/drivers/mark-webber
+305,Patrick Tambay,0.107,Germany 1983,https://tracinginsights.com/stats/drivers/patrick-tambay
+305,Mika Häkkinen,0.107,Hungary 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
+305,Nico Rosberg,0.107,Germany 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
+305,Lewis Hamilton,0.107,Hungary 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
+309,Ayrton Senna,0.108,Hungary 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+309,Oscar Piastri,0.108,Qatar 2025,https://tracinginsights.com/stats/drivers/oscar-piastri
+311,Fernando Alonso,0.109,France 2005,https://tracinginsights.com/stats/drivers/fernando-alonso
+311,Sebastian Vettel,0.109,United States 2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
+311,Lando Norris,0.109,Italy 2024,https://tracinginsights.com/stats/drivers/lando-norris
+311,Lando Norris,0.109,Monaco 2025,https://tracinginsights.com/stats/drivers/lando-norris
+315,Jack Brabham,0.11,United States 1966,https://tracinginsights.com/stats/drivers/jack-brabham
+315,Niki Lauda,0.11,Italy 1974,https://tracinginsights.com/stats/drivers/niki-lauda
+315,Nigel Mansell,0.11,France 1990,https://tracinginsights.com/stats/drivers/nigel-mansell
+318,Nelson Piquet,0.111,San Marino 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
+318,Lewis Hamilton,0.111,Saudi Arabia 2021,https://tracinginsights.com/stats/drivers/lewis-hamilton
+320,Felipe Massa,0.112,Japan 2006,https://tracinginsights.com/stats/drivers/felipe-massa
+320,Lewis Hamilton,0.112,Australia 2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
+322,Lewis Hamilton,0.113,Great Britain 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
+323,Nick Heidfeld,0.116,Europe 2005,https://tracinginsights.com/stats/drivers/nick-heidfeld
+323,Sebastian Vettel,0.116,Australia 2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
+325,Ralf Schumacher,0.117,France 2003,https://tracinginsights.com/stats/drivers/ralf-schumacher
+325,Isack Hadjar,0.117,Abu Dhabi 2026,https://tracinginsights.com/stats/drivers/isack-hadjar
+327,Mark Webber,0.118,Abu Dhabi 2013,https://tracinginsights.com/stats/drivers/mark-webber
+327,Lewis Hamilton,0.118,France 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
+329,Niki Lauda,0.12,Austria 1975,https://tracinginsights.com/stats/drivers/niki-lauda
+329,Andrea de Cesaris,0.12,United States West 1982,https://tracinginsights.com/stats/drivers/andrea-de-cesaris
+329,Ayrton Senna,0.12,San Marino 1987,https://tracinginsights.com/stats/drivers/ayrton-senna
+329,Fernando Alonso,0.12,Monaco 2006,https://tracinginsights.com/stats/drivers/fernando-alonso
+333,Fernando Alonso,0.122,Italy 2010,https://tracinginsights.com/stats/drivers/fernando-alonso
+334,Damon Hill,0.123,Australia 1995,https://tracinginsights.com/stats/drivers/damon-hill
+334,Lewis Hamilton,0.123,Italy 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
+334,Max Verstappen,0.123,Brazil 2019,https://tracinginsights.com/stats/drivers/max-verstappen
+334,Charles Leclerc,0.123,Bahrain 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
+338,Jean-Pierre Jabouille,0.124,Italy 1979,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+338,Nigel Mansell,0.124,South Africa 1985,https://tracinginsights.com/stats/drivers/nigel-mansell
+338,Michael Schumacher,0.124,Austria 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
+338,Kimi Räikkönen,0.124,United States 2003,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+342,Michael Schumacher,0.126,United States 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
+343,Juan Pablo Montoya,0.127,Brazil 2002,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+343,Mark Webber,0.127,Germany 2009,https://tracinginsights.com/stats/drivers/mark-webber
+345,Alain Prost,0.128,Great Britain 1993,https://tracinginsights.com/stats/drivers/alain-prost
+345,George Russell,0.128,Qatar 2026,https://tracinginsights.com/stats/drivers/george-russell
+347,Jim Clark,0.13,United States 1964,https://tracinginsights.com/stats/drivers/jim-clark
+347,Denny Hulme,0.13,South Africa 1973,https://tracinginsights.com/stats/drivers/denny-hulme
+347,Niki Lauda,0.13,Austria 1977,https://tracinginsights.com/stats/drivers/niki-lauda
+347,Alain Prost,0.13,Japan 1993,https://tracinginsights.com/stats/drivers/alain-prost
+347,Michael Schumacher,0.13,Europe 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
+347,Charles Leclerc,0.13,United States 2023,https://tracinginsights.com/stats/drivers/charles-leclerc
+353,Mika Häkkinen,0.131,Spain 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
+354,Ayrton Senna,0.132,Australia 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+355,Ayrton Senna,0.133,Italy 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
+355,Jenson Button,0.133,Spain 2009,https://tracinginsights.com/stats/drivers/jenson-button
+357,Jean Alesi,0.134,Italy 1994,https://tracinginsights.com/stats/drivers/jean-alesi
+357,Jacques Villeneuve,0.134,Great Britain 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+359,Kimi Räikkönen,0.135,Germany 2006,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+360,Patrick Tambay,0.136,France 1984,https://tracinginsights.com/stats/drivers/patrick-tambay
+360,Lewis Hamilton,0.136,China 2007,https://tracinginsights.com/stats/drivers/lewis-hamilton
+362,Nelson Piquet,0.137,Belgium 1986,https://tracinginsights.com/stats/drivers/nelson-piquet
+363,Jacques Villeneuve,0.138,Australia 1996,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+363,David Coulthard,0.138,Europe 2000,https://tracinginsights.com/stats/drivers/david-coulthard
+363,Mark Webber,0.138,Turkey 2010,https://tracinginsights.com/stats/drivers/mark-webber
+363,Max Verstappen,0.138,Bahrain 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+367,Max Verstappen,0.139,Abu Dhabi 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+368,Tom Pryce,0.14,Great Britain 1975,https://tracinginsights.com/stats/drivers/tom-pryce
+369,Mario Andretti,0.141,Sweden 1977,https://tracinginsights.com/stats/drivers/mario-andretti
+369,Sebastian Vettel,0.141,Bahrain 2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
+369,Sebastian Vettel,0.141,Abu Dhabi 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+369,Max Verstappen,0.141,Miami 2024,https://tracinginsights.com/stats/drivers/max-verstappen
+373,Damon Hill,0.142,France 1993,https://tracinginsights.com/stats/drivers/damon-hill
+374,Sebastian Vettel,0.143,Great Britain 2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
+374,Nico Rosberg,0.143,Hungary 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
+374,Sebastian Vettel,0.143,Bahrain 2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
+377,Fernando Alonso,0.144,Great Britain 2006,https://tracinginsights.com/stats/drivers/fernando-alonso
+378,Valtteri Bottas,0.145,Russia 2018,https://tracinginsights.com/stats/drivers/valtteri-bottas
+378,Valtteri Bottas,0.145,Mexico City 2021,https://tracinginsights.com/stats/drivers/valtteri-bottas
+378,Charles Leclerc,0.145,Italy 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
+381,Keke Rosberg,0.146,Brazil 1983,https://tracinginsights.com/stats/drivers/keke-rosberg
+381,Ayrton Senna,0.146,Italy 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
+381,Giancarlo Fisichella,0.146,Malaysia 2006,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
+384,Mika Häkkinen,0.147,Brazil 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
+385,Nelson Piquet,0.148,Canada 1981,https://tracinginsights.com/stats/drivers/nelson-piquet
+386,Lewis Hamilton,0.149,Malaysia 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
+386,Nico Rosberg,0.149,Belgium 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
+388,Emerson Fittipaldi,0.15,Belgium 1972,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+389,Felipe Massa,0.151,Brazil 2007,https://tracinginsights.com/stats/drivers/felipe-massa
+390,Lewis Hamilton,0.152,Australia 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
+391,Keke Rosberg,0.153,Germany 1986,https://tracinginsights.com/stats/drivers/keke-rosberg
+392,Charles Leclerc,0.154,Monaco 2024,https://tracinginsights.com/stats/drivers/charles-leclerc
+393,Mika Häkkinen,0.155,Belgium 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
+393,Lewis Hamilton,0.155,Australia 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
+393,Sergio Pérez,0.155,Saudi Arabia 2023,https://tracinginsights.com/stats/drivers/sergio-perez
+396,Alain Prost,0.157,Germany 1993,https://tracinginsights.com/stats/drivers/alain-prost
+396,Fernando Alonso,0.157,Brazil 2005,https://tracinginsights.com/stats/drivers/fernando-alonso
+398,Gerhard Berger,0.158,Portugal 1994,https://tracinginsights.com/stats/drivers/gerhard-berger
+398,Mika Häkkinen,0.158,Hungary 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
+400,Chris Amon,0.16,Netherlands 1968,https://tracinginsights.com/stats/drivers/chris-amon
+400,Niki Lauda,0.16,Austria 1974,https://tracinginsights.com/stats/drivers/niki-lauda
+400,Mario Andretti,0.16,Japan 1977,https://tracinginsights.com/stats/drivers/mario-andretti
+400,George Russell,0.16,Canada 2025,https://tracinginsights.com/stats/drivers/george-russell
+404,Kimi Räikkönen,0.161,Italy 2018,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+405,Lewis Hamilton,0.162,Abu Dhabi 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
+406,Mika Häkkinen,0.163,Belgium 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
+406,Sebastian Vettel,0.163,Hungary 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+408,Rubens Barrichello,0.166,China 2004,https://tracinginsights.com/stats/drivers/rubens-barrichello
+408,Kimi Antonelli,0.166,Miami 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
+410,Ayrton Senna,0.167,Great Britain 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+410,Riccardo Patrese,0.167,Hungary 1992,https://tracinginsights.com/stats/drivers/riccardo-patrese
+412,Lewis Hamilton,0.168,Spain 2014,https://tracinginsights.com/stats/drivers/lewis-hamilton
+412,Sebastian Vettel,0.168,Hungary 2017,https://tracinginsights.com/stats/drivers/sebastian-vettel
+412,Oscar Piastri,0.168,Bahrain 2025,https://tracinginsights.com/stats/drivers/oscar-piastri
+415,Lewis Hamilton,0.169,United States 2007,https://tracinginsights.com/stats/drivers/lewis-hamilton
+415,Daniel Ricciardo,0.169,Monaco 2016,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+417,George Russell,0.171,Great Britain 2024,https://tracinginsights.com/stats/drivers/george-russell
+418,Rubens Barrichello,0.172,Great Britain 2003,https://tracinginsights.com/stats/drivers/rubens-barrichello
+418,Valtteri Bottas,0.172,Abu Dhabi 2017,https://tracinginsights.com/stats/drivers/valtteri-bottas
+420,Fernando Alonso,0.173,Malaysia 2003,https://tracinginsights.com/stats/drivers/fernando-alonso
+420,Lando Norris,0.173,São Paulo 2024,https://tracinginsights.com/stats/drivers/lando-norris
+422,Carlos Reutemann,0.174,Caesars Palace 1981,https://tracinginsights.com/stats/drivers/carlos-reutemann
+422,Mika Häkkinen,0.174,Brazil 2000,https://tracinginsights.com/stats/drivers/mika-hakkinen
+422,Mark Webber,0.174,Japan 2013,https://tracinginsights.com/stats/drivers/mark-webber
+422,Lando Norris,0.174,São Paulo 2025,https://tracinginsights.com/stats/drivers/lando-norris
+426,Kimi Antonelli,0.175,Great Britain 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
+427,Rubens Barrichello,0.177,United States 2004,https://tracinginsights.com/stats/drivers/rubens-barrichello
+427,Michael Schumacher,0.177,Hungary 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
+429,Michael Schumacher,0.178,Japan 1998,https://tracinginsights.com/stats/drivers/michael-schumacher
+430,Fernando Alonso,0.179,Monaco 2007,https://tracinginsights.com/stats/drivers/fernando-alonso
+430,Sebastian Vettel,0.179,Azerbaijan 2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
+430,Kimi Antonelli,0.179,United States 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
+433,Ronnie Peterson,0.18,Argentina 1974,https://tracinginsights.com/stats/drivers/ronnie-peterson
+434,Michael Schumacher,0.181,Germany 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
+434,Sebastian Vettel,0.181,Brazil 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+436,Ayrton Senna,0.182,Canada 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+436,Juan Pablo Montoya,0.182,Canada 2002,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+436,George Russell,0.182,Singapore 2025,https://tracinginsights.com/stats/drivers/george-russell
+439,René Arnoux,0.185,Netherlands 1979,https://tracinginsights.com/stats/drivers/rene-arnoux
+439,Sebastian Vettel,0.185,Canada 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+441,Lewis Hamilton,0.186,China 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
+442,Nelson Piquet,0.187,South Africa 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
+442,Nigel Mansell,0.187,Germany 1991,https://tracinginsights.com/stats/drivers/nigel-mansell
+442,Michael Schumacher,0.187,Hungary 1997,https://tracinginsights.com/stats/drivers/michael-schumacher
+445,Sebastian Vettel,0.188,Europe 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+445,Lewis Hamilton,0.188,Belgium 2013,https://tracinginsights.com/stats/drivers/lewis-hamilton
+445,Nico Rosberg,0.188,Mexico 2015,https://tracinginsights.com/stats/drivers/nico-rosberg
+445,Charles Leclerc,0.188,Azerbaijan 2023,https://tracinginsights.com/stats/drivers/charles-leclerc
+449,Damon Hill,0.189,Portugal 1993,https://tracinginsights.com/stats/drivers/damon-hill
+449,Sebastian Vettel,0.189,Japan 2019,https://tracinginsights.com/stats/drivers/sebastian-vettel
+451,Charles Leclerc,0.19,Miami 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
+452,Felipe Massa,0.191,Turkey 2008,https://tracinginsights.com/stats/drivers/felipe-massa
+452,Charles Leclerc,0.191,Singapore 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
+454,Clay Regazzoni,0.193,United States West 1976,https://tracinginsights.com/stats/drivers/clay-regazzoni
+454,Michael Schumacher,0.193,San Marino 2006,https://tracinginsights.com/stats/drivers/michael-schumacher
+454,Lewis Hamilton,0.193,Germany 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
+457,Teo Fabi,0.194,Austria 1986,https://tracinginsights.com/stats/drivers/teo-fabi
+457,Lewis Hamilton,0.194,Abu Dhabi 2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
+457,Max Verstappen,0.194,Styria 2021,https://tracinginsights.com/stats/drivers/max-verstappen
+460,Damon Hill,0.195,Great Britain 1996,https://tracinginsights.com/stats/drivers/damon-hill
+460,Lewis Hamilton,0.195,Italy 2009,https://tracinginsights.com/stats/drivers/lewis-hamilton
+462,Sebastian Vettel,0.197,China 2009,https://tracinginsights.com/stats/drivers/sebastian-vettel
+462,Nico Rosberg,0.197,Japan 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
+464,Gerhard Berger,0.198,Japan 1991,https://tracinginsights.com/stats/drivers/gerhard-berger
+465,René Arnoux,0.199,Detroit 1983,https://tracinginsights.com/stats/drivers/rene-arnoux
+465,Gerhard Berger,0.199,Great Britain 1988,https://tracinginsights.com/stats/drivers/gerhard-berger
+465,Mika Häkkinen,0.199,Austria 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
+468,Nino Farina,0.2,Great Britain 1950,https://tracinginsights.com/stats/drivers/nino-farina
+468,Juan Manuel Fangio,0.2,Italy 1950,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+468,José Froilán González,0.2,Switzerland 1954,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
+468,Juan Manuel Fangio,0.2,Italy 1954,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+468,Stirling Moss,0.2,Great Britain 1955,https://tracinginsights.com/stats/drivers/stirling-moss
+468,Stirling Moss,0.2,Great Britain 1957,https://tracinginsights.com/stats/drivers/stirling-moss
+468,Stirling Moss,0.2,Netherlands 1960,https://tracinginsights.com/stats/drivers/stirling-moss
+468,Jim Clark,0.2,France 1962,https://tracinginsights.com/stats/drivers/jim-clark
+468,Jim Clark,0.2,Great Britain 1963,https://tracinginsights.com/stats/drivers/jim-clark
+468,Jim Clark,0.2,Great Britain 1964,https://tracinginsights.com/stats/drivers/jim-clark
+468,Jim Clark,0.2,Great Britain 1965,https://tracinginsights.com/stats/drivers/jim-clark
+468,Jim Clark,0.2,Italy 1965,https://tracinginsights.com/stats/drivers/jim-clark
+468,Jim Clark,0.2,Monaco 1966,https://tracinginsights.com/stats/drivers/jim-clark
+468,Chris Amon,0.2,Spain 1968,https://tracinginsights.com/stats/drivers/chris-amon
+468,Jack Brabham,0.2,South Africa 1969,https://tracinginsights.com/stats/drivers/jack-brabham
+468,Jack Brabham,0.2,Spain 1970,https://tracinginsights.com/stats/drivers/jack-brabham
+468,Jacky Ickx,0.2,Germany 1970,https://tracinginsights.com/stats/drivers/jacky-ickx
+468,Jackie Stewart,0.2,Germany 1971,https://tracinginsights.com/stats/drivers/jackie-stewart
+468,Jackie Stewart,0.2,Canada 1971,https://tracinginsights.com/stats/drivers/jackie-stewart
+468,Emerson Fittipaldi,0.2,Monaco 1972,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+468,Ronnie Peterson,0.2,Brazil 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
+468,Jackie Stewart,0.2,Monaco 1973,https://tracinginsights.com/stats/drivers/jackie-stewart
+468,Ronnie Peterson,0.2,Great Britain 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
+468,Carlos Reutemann,0.2,United States West 1978,https://tracinginsights.com/stats/drivers/carlos-reutemann
+468,David Coulthard,0.2,Pacific 1995,https://tracinginsights.com/stats/drivers/david-coulthard
+468,Mark Webber,0.2,Spain 2011,https://tracinginsights.com/stats/drivers/mark-webber
+468,Lewis Hamilton,0.2,Russia 2014,https://tracinginsights.com/stats/drivers/lewis-hamilton
+468,Lewis Hamilton,0.2,Austria 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
+496,Michael Schumacher,0.201,France 1997,https://tracinginsights.com/stats/drivers/michael-schumacher
+496,David Coulthard,0.201,Monaco 2001,https://tracinginsights.com/stats/drivers/david-coulthard
+496,Max Verstappen,0.201,Abu Dhabi 2025,https://tracinginsights.com/stats/drivers/max-verstappen
+499,Lando Norris,0.203,Singapore 2024,https://tracinginsights.com/stats/drivers/lando-norris
+500,Alain Prost,0.204,Hungary 1993,https://tracinginsights.com/stats/drivers/alain-prost
+500,Rubens Barrichello,0.204,Brazil 2004,https://tracinginsights.com/stats/drivers/rubens-barrichello
+500,Sebastian Vettel,0.204,Germany 2018,https://tracinginsights.com/stats/drivers/sebastian-vettel
+500,Lando Norris,0.204,São Paulo 2026,https://tracinginsights.com/stats/drivers/lando-norris
+504,Sebastian Vettel,0.206,Canada 2019,https://tracinginsights.com/stats/drivers/sebastian-vettel
+505,Nelson Piquet,0.207,Great Britain 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
+506,Fernando Alonso,0.209,Europe 2006,https://tracinginsights.com/stats/drivers/fernando-alonso
+506,Max Verstappen,0.209,United States 2021,https://tracinginsights.com/stats/drivers/max-verstappen
+506,Lando Norris,0.209,Abu Dhabi 2024,https://tracinginsights.com/stats/drivers/lando-norris
+506,Oscar Piastri,0.209,Spain 2025,https://tracinginsights.com/stats/drivers/oscar-piastri
+510,Jochen Rindt,0.21,Italy 1969,https://tracinginsights.com/stats/drivers/jochen-rindt
+510,Jo Siffert,0.21,Austria 1971,https://tracinginsights.com/stats/drivers/jo-siffert
+510,René Arnoux,0.21,Austria 1979,https://tracinginsights.com/stats/drivers/rene-arnoux
+510,Jean-Pierre Jabouille,0.21,South Africa 1980,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+510,Felipe Massa,0.21,Europe 2008,https://tracinginsights.com/stats/drivers/felipe-massa
+515,Sebastian Vettel,0.213,Italy 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
+516,Michael Schumacher,0.215,San Marino 1996,https://tracinginsights.com/stats/drivers/michael-schumacher
+517,Lewis Hamilton,0.216,United States 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
+518,Sebastian Vettel,0.218,Korea 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
+519,Gerhard Berger,0.219,Spain 1991,https://tracinginsights.com/stats/drivers/gerhard-berger
+519,Nico Rosberg,0.219,Germany 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
+521,Jacky Ickx,0.22,Italy 1970,https://tracinginsights.com/stats/drivers/jacky-ickx
+521,Carlos Reutemann,0.22,Argentina 1972,https://tracinginsights.com/stats/drivers/carlos-reutemann
+521,Riccardo Patrese,0.22,Portugal 1991,https://tracinginsights.com/stats/drivers/riccardo-patrese
+524,Ayrton Senna,0.222,Pacific 1994,https://tracinginsights.com/stats/drivers/ayrton-senna
+524,Lewis Hamilton,0.222,Korea 2011,https://tracinginsights.com/stats/drivers/lewis-hamilton
+524,Kimi Antonelli,0.222,China 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
+527,Ayrton Senna,0.225,San Marino 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+527,Charles Leclerc,0.225,Monaco 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
+527,Carlos Sainz Jr.,0.225,Mexico City 2024,https://tracinginsights.com/stats/drivers/carlos-sainz-jr
+530,David Coulthard,0.228,San Marino 2001,https://tracinginsights.com/stats/drivers/david-coulthard
+530,Nico Rosberg,0.228,Belgium 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
+530,Max Verstappen,0.228,Abu Dhabi 2022,https://tracinginsights.com/stats/drivers/max-verstappen
+530,Max Verstappen,0.228,Bahrain 2024,https://tracinginsights.com/stats/drivers/max-verstappen
+534,Ayrton Senna,0.229,France 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
+534,Daniel Ricciardo,0.229,Monaco 2018,https://tracinginsights.com/stats/drivers/daniel-ricciardo
+536,Jochen Rindt,0.23,Netherlands 1970,https://tracinginsights.com/stats/drivers/jochen-rindt
+536,Alan Jones,0.23,Belgium 1980,https://tracinginsights.com/stats/drivers/alan-jones
+536,Riccardo Patrese,0.23,France 1991,https://tracinginsights.com/stats/drivers/riccardo-patrese
+536,Mika Häkkinen,0.23,France 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
+536,Charles Leclerc,0.23,Monaco 2021,https://tracinginsights.com/stats/drivers/charles-leclerc
+541,Michael Schumacher,0.231,Malaysia 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
+542,Ayrton Senna,0.232,Japan 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
+542,Charles Leclerc,0.232,Azerbaijan 2021,https://tracinginsights.com/stats/drivers/charles-leclerc
+544,David Coulthard,0.234,Europe 1995,https://tracinginsights.com/stats/drivers/david-coulthard
+544,Lewis Hamilton,0.234,Italy 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
+546,Ayrton Senna,0.236,Germany 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
+546,Fernando Alonso,0.236,Canada 2006,https://tracinginsights.com/stats/drivers/fernando-alonso
+546,Max Verstappen,0.236,Australia 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+546,George Russell,0.236,Austria 2026,https://tracinginsights.com/stats/drivers/george-russell
+550,Michael Schumacher,0.237,United States 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
+551,Niki Lauda,0.238,United States West 1977,https://tracinginsights.com/stats/drivers/niki-lauda
+551,Patrick Tambay,0.238,South Africa 1983,https://tracinginsights.com/stats/drivers/patrick-tambay
+553,Gerhard Berger,0.239,Belgium 1995,https://tracinginsights.com/stats/drivers/gerhard-berger
+553,Lewis Hamilton,0.239,United States 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
+555,Emerson Fittipaldi,0.24,Brazil 1974,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+555,Jean-Pierre Jabouille,0.24,South Africa 1979,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+555,Lewis Hamilton,0.24,Japan 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
+558,Lewis Hamilton,0.241,Hungary 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
+558,Max Verstappen,0.241,Great Britain 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+560,Kimi Räikkönen,0.242,Turkey 2005,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+560,Lewis Hamilton,0.242,Belgium 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
+562,Michael Schumacher,0.245,Australia 2003,https://tracinginsights.com/stats/drivers/michael-schumacher
+563,James Hunt,0.248,United States 1976,https://tracinginsights.com/stats/drivers/james-hunt
+563,Sebastian Vettel,0.248,China 2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
+565,Elio de Angelis,0.249,Canada 1985,https://tracinginsights.com/stats/drivers/elio-de-angelis
+566,Niki Lauda,0.25,South Africa 1978,https://tracinginsights.com/stats/drivers/niki-lauda
+566,Jean-Pierre Jabouille,0.25,Brazil 1980,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+568,Sebastian Vettel,0.251,Japan 2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
+569,Damon Hill,0.252,Argentina 1996,https://tracinginsights.com/stats/drivers/damon-hill
+570,Nico Rosberg,0.254,Bahrain 2013,https://tracinginsights.com/stats/drivers/nico-rosberg
+570,Nico Rosberg,0.254,Spain 2013,https://tracinginsights.com/stats/drivers/nico-rosberg
+570,Lewis Hamilton,0.254,Mexico 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
+573,Fernando Alonso,0.256,Hungary 2003,https://tracinginsights.com/stats/drivers/fernando-alonso
+573,Valtteri Bottas,0.256,Eifel 2020,https://tracinginsights.com/stats/drivers/valtteri-bottas
+575,Nigel Mansell,0.257,Germany 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
+575,Juan Pablo Montoya,0.257,Italy 2002,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+577,Michael Schumacher,0.258,Spain 2003,https://tracinginsights.com/stats/drivers/michael-schumacher
+577,Jenson Button,0.258,San Marino 2004,https://tracinginsights.com/stats/drivers/jenson-button
+577,Jenson Button,0.258,Canada 2005,https://tracinginsights.com/stats/drivers/jenson-button
+577,Max Verstappen,0.258,France 2021,https://tracinginsights.com/stats/drivers/max-verstappen
+581,Charles Leclerc,0.259,Austria 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
+582,Niki Lauda,0.26,Monaco 1976,https://tracinginsights.com/stats/drivers/niki-lauda
+582,Ronnie Peterson,0.26,Great Britain 1978,https://tracinginsights.com/stats/drivers/ronnie-peterson
+582,Jean-Pierre Jabouille,0.26,France 1979,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+582,Lewis Hamilton,0.26,Hungary 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
+586,Lando Norris,0.262,Mexico City 2025,https://tracinginsights.com/stats/drivers/lando-norris
+587,Jacques Villeneuve,0.266,Spain 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+587,Heinz-Harald Frentzen,0.266,Europe 1999,https://tracinginsights.com/stats/drivers/heinz-harald-frentzen
+587,Michael Schumacher,0.266,Europe 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
+590,Felipe Massa,0.267,Malaysia 2007,https://tracinginsights.com/stats/drivers/felipe-massa
+590,Nico Rosberg,0.267,Spain 2015,https://tracinginsights.com/stats/drivers/nico-rosberg
+592,Michael Schumacher,0.268,United States 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
+592,Lewis Hamilton,0.268,Canada 2010,https://tracinginsights.com/stats/drivers/lewis-hamilton
+592,Lewis Hamilton,0.268,Australia 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
+595,Jody Scheckter,0.27,Germany 1977,https://tracinginsights.com/stats/drivers/jody-scheckter
+595,Jean-Pierre Jabouille,0.27,Germany 1979,https://tracinginsights.com/stats/drivers/jean-pierre-jabouille
+595,Alan Jones,0.27,Argentina 1980,https://tracinginsights.com/stats/drivers/alan-jones
+595,Jacques Laffite,0.27,Spain 1981,https://tracinginsights.com/stats/drivers/jacques-laffite
+595,Max Verstappen,0.27,Australia 2024,https://tracinginsights.com/stats/drivers/max-verstappen
+600,Gerhard Berger,0.271,Mexico 1990,https://tracinginsights.com/stats/drivers/gerhard-berger
+600,Michael Schumacher,0.271,Monaco 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
+602,Michael Schumacher,0.272,Italy 1998,https://tracinginsights.com/stats/drivers/michael-schumacher
+603,Damon Hill,0.273,Great Britain 1995,https://tracinginsights.com/stats/drivers/damon-hill
+603,Fernando Alonso,0.273,France 2004,https://tracinginsights.com/stats/drivers/fernando-alonso
+605,René Arnoux,0.274,South Africa 1982,https://tracinginsights.com/stats/drivers/rene-arnoux
+605,Ayrton Senna,0.274,Spain 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+605,Lewis Hamilton,0.274,Italy 2014,https://tracinginsights.com/stats/drivers/lewis-hamilton
+608,James Hunt,0.275,United States 1977,https://tracinginsights.com/stats/drivers/james-hunt
+609,Ayrton Senna,0.277,Germany 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+609,Lewis Hamilton,0.277,China 2013,https://tracinginsights.com/stats/drivers/lewis-hamilton
+611,Nico Rosberg,0.279,Bahrain 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
+612,Graham Hill,0.28,Austria 1964,https://tracinginsights.com/stats/drivers/graham-hill
+612,Niki Lauda,0.28,Netherlands 1975,https://tracinginsights.com/stats/drivers/niki-lauda
+612,James Hunt,0.28,France 1976,https://tracinginsights.com/stats/drivers/james-hunt
+612,James Hunt,0.28,Argentina 1977,https://tracinginsights.com/stats/drivers/james-hunt
+612,James Hunt,0.28,Great Britain 1977,https://tracinginsights.com/stats/drivers/james-hunt
+612,Lewis Hamilton,0.28,Spain 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
+618,Jarno Trulli,0.281,Bahrain 2009,https://tracinginsights.com/stats/drivers/jarno-trulli
+619,René Arnoux,0.282,France 1982,https://tracinginsights.com/stats/drivers/rene-arnoux
+619,Riccardo Patrese,0.282,Mexico 1991,https://tracinginsights.com/stats/drivers/riccardo-patrese
+619,Rubens Barrichello,0.282,Austria 2002,https://tracinginsights.com/stats/drivers/rubens-barrichello
+619,Charles Leclerc,0.282,Azerbaijan 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
+623,Felipe Massa,0.283,Bahrain 2007,https://tracinginsights.com/stats/drivers/felipe-massa
+624,Lewis Hamilton,0.286,France 2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
+624,Charles Leclerc,0.286,Australia 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
+626,Damon Hill,0.287,France 1995,https://tracinginsights.com/stats/drivers/damon-hill
+626,Kimi Räikkönen,0.287,Hungary 2006,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+628,Ayrton Senna,0.289,Mexico 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
+628,Lewis Hamilton,0.289,Bahrain 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
+630,Jochen Rindt,0.29,Netherlands 1969,https://tracinginsights.com/stats/drivers/jochen-rindt
+630,Niki Lauda,0.29,France 1974,https://tracinginsights.com/stats/drivers/niki-lauda
+630,Mario Andretti,0.29,Spain 1978,https://tracinginsights.com/stats/drivers/mario-andretti
+630,Jacques Laffite,0.29,Spain 1979,https://tracinginsights.com/stats/drivers/jacques-laffite
+630,Lance Stroll,0.29,Turkey 2020,https://tracinginsights.com/stats/drivers/lance-stroll
+635,Kimi Räikkönen,0.291,Europe 2007,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+635,Max Verstappen,0.291,United States 2025,https://tracinginsights.com/stats/drivers/max-verstappen
+637,George Russell,0.293,Australia 2026,https://tracinginsights.com/stats/drivers/george-russell
+638,Mark Webber,0.294,Monaco 2010,https://tracinginsights.com/stats/drivers/mark-webber
+638,Charles Leclerc,0.294,Bahrain 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
+638,Max Verstappen,0.294,São Paulo 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+641,Sebastian Vettel,0.296,India 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+642,Jenson Button,0.298,Belgium 2012,https://tracinginsights.com/stats/drivers/jenson-button
+642,Kimi Antonelli,0.298,Japan 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
+642,Max Verstappen,0.298,Bahrain 2026,https://tracinginsights.com/stats/drivers/max-verstappen
+645,Lewis Hamilton,0.299,Japan 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
+646,Alberto Ascari,0.3,France 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
+646,Juan Manuel Fangio,0.3,Italy 1955,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+646,Juan Manuel Fangio,0.3,Germany 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+646,Stuart Lewis-Evans,0.3,Italy 1957,https://tracinginsights.com/stats/drivers/stuart-lewis-evans
+646,Tony Brooks,0.3,France 1959,https://tracinginsights.com/stats/drivers/tony-brooks
+646,Jim Clark,0.3,South Africa 1962,https://tracinginsights.com/stats/drivers/jim-clark
+646,Graham Hill,0.3,Monaco 1965,https://tracinginsights.com/stats/drivers/graham-hill
+646,Graham Hill,0.3,Netherlands 1965,https://tracinginsights.com/stats/drivers/graham-hill
+646,Jack Brabham,0.3,Great Britain 1966,https://tracinginsights.com/stats/drivers/jack-brabham
+646,Mike Parkes,0.3,Italy 1966,https://tracinginsights.com/stats/drivers/mike-parkes
+646,Jim Clark,0.3,Canada 1967,https://tracinginsights.com/stats/drivers/jim-clark
+646,Jim Clark,0.3,Italy 1967,https://tracinginsights.com/stats/drivers/jim-clark
+646,Jacky Ickx,0.3,Germany 1969,https://tracinginsights.com/stats/drivers/jacky-ickx
+646,Jackie Stewart,0.3,South Africa 1972,https://tracinginsights.com/stats/drivers/jackie-stewart
+646,Peter Revson,0.3,Canada 1972,https://tracinginsights.com/stats/drivers/peter-revson
+646,Clay Regazzoni,0.3,Argentina 1973,https://tracinginsights.com/stats/drivers/clay-regazzoni
+646,Niki Lauda,0.3,Monaco 1974,https://tracinginsights.com/stats/drivers/niki-lauda
+646,Niki Lauda,0.3,Germany 1974,https://tracinginsights.com/stats/drivers/niki-lauda
+646,René Arnoux,0.3,Netherlands 1980,https://tracinginsights.com/stats/drivers/rene-arnoux
+665,Damon Hill,0.301,Brazil 1995,https://tracinginsights.com/stats/drivers/damon-hill
+666,René Arnoux,0.303,Austria 1981,https://tracinginsights.com/stats/drivers/rene-arnoux
+666,Ayrton Senna,0.303,Italy 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+666,Jenson Button,0.303,Australia 2009,https://tracinginsights.com/stats/drivers/jenson-button
+666,Sebastian Vettel,0.303,Canada 2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
+666,Lewis Hamilton,0.303,Abu Dhabi 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
+671,Nelson Piquet,0.304,Europe 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
+671,Alain Prost,0.304,Europe 1993,https://tracinginsights.com/stats/drivers/alain-prost
+671,Charles Leclerc,0.304,France 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
+671,Max Verstappen,0.304,Mexico City 2022,https://tracinginsights.com/stats/drivers/max-verstappen
+675,Alain Prost,0.305,Netherlands 1984,https://tracinginsights.com/stats/drivers/alain-prost
+676,Jacques Villeneuve,0.309,Belgium 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+676,Lewis Hamilton,0.309,Canada 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
+678,Michael Schumacher,0.31,Brazil 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
+679,Nelson Piquet,0.311,Brazil 1981,https://tracinginsights.com/stats/drivers/nelson-piquet
+679,Nigel Mansell,0.311,Australia 1986,https://tracinginsights.com/stats/drivers/nigel-mansell
+681,Alain Prost,0.312,Italy 1993,https://tracinginsights.com/stats/drivers/alain-prost
+681,Juan Pablo Montoya,0.312,Italy 2001,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+683,Ayrton Senna,0.313,Europe 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
+683,Riccardo Patrese,0.313,Hungary 1989,https://tracinginsights.com/stats/drivers/riccardo-patrese
+683,Lewis Hamilton,0.313,Singapore 2009,https://tracinginsights.com/stats/drivers/lewis-hamilton
+683,Lewis Hamilton,0.313,Great Britain 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
+687,Lewis Hamilton,0.315,Hungary 2021,https://tracinginsights.com/stats/drivers/lewis-hamilton
+688,Nelson Piquet,0.316,Argentina 1981,https://tracinginsights.com/stats/drivers/nelson-piquet
+689,Damon Hill,0.317,Italy 1996,https://tracinginsights.com/stats/drivers/damon-hill
+689,Lewis Hamilton,0.317,Australia 2014,https://tracinginsights.com/stats/drivers/lewis-hamilton
+689,Kimi Antonelli,0.317,Belgium 2026,https://tracinginsights.com/stats/drivers/kimi-antonelli
+692,Patrick Depailler,0.318,Sweden 1974,https://tracinginsights.com/stats/drivers/patrick-depailler
+693,Lewis Hamilton,0.319,Great Britain 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
+693,Lewis Hamilton,0.319,Singapore 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
+693,Max Verstappen,0.319,Saudi Arabia 2024,https://tracinginsights.com/stats/drivers/max-verstappen
+696,John Surtees,0.32,Mexico 1966,https://tracinginsights.com/stats/drivers/john-surtees
+696,James Hunt,0.32,Spain 1976,https://tracinginsights.com/stats/drivers/james-hunt
+696,Nico Rosberg,0.32,Russia 2015,https://tracinginsights.com/stats/drivers/nico-rosberg
+699,Fernando Alonso,0.321,China 2005,https://tracinginsights.com/stats/drivers/fernando-alonso
+699,Max Verstappen,0.321,Belgium 2021,https://tracinginsights.com/stats/drivers/max-verstappen
+699,Charles Leclerc,0.321,Azerbaijan 2024,https://tracinginsights.com/stats/drivers/charles-leclerc
+702,Max Verstappen,0.322,China 2024,https://tracinginsights.com/stats/drivers/max-verstappen
+703,Sebastian Vettel,0.323,Singapore 2017,https://tracinginsights.com/stats/drivers/sebastian-vettel
+703,Charles Leclerc,0.323,Spain 2022,https://tracinginsights.com/stats/drivers/charles-leclerc
+703,Lando Norris,0.323,Las Vegas 2025,https://tracinginsights.com/stats/drivers/lando-norris
+706,Ayrton Senna,0.324,Japan 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+706,Sebastian Vettel,0.324,Europe 2012,https://tracinginsights.com/stats/drivers/sebastian-vettel
+708,Michael Schumacher,0.326,Spain 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
+709,Ayrton Senna,0.328,Brazil 1994,https://tracinginsights.com/stats/drivers/ayrton-senna
+710,Lewis Hamilton,0.33,Canada 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
+711,Gerhard Berger,0.331,Portugal 1987,https://tracinginsights.com/stats/drivers/gerhard-berger
+711,Rubens Barrichello,0.331,Belgium 1994,https://tracinginsights.com/stats/drivers/rubens-barrichello
+713,Lewis Hamilton,0.332,Japan 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
+714,Alain Prost,0.335,Detroit 1982,https://tracinginsights.com/stats/drivers/alain-prost
+714,Ayrton Senna,0.335,Hungary 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
+716,Ayrton Senna,0.337,San Marino 1994,https://tracinginsights.com/stats/drivers/ayrton-senna
+717,Mika Häkkinen,0.339,Monaco 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
+718,Mario Andretti,0.34,Italy 1978,https://tracinginsights.com/stats/drivers/mario-andretti
+718,Lewis Hamilton,0.34,Belgium 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
+720,Alain Prost,0.342,Monaco 1983,https://tracinginsights.com/stats/drivers/alain-prost
+720,Lewis Hamilton,0.342,China 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
+720,Lewis Hamilton,0.342,Monaco 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
+723,Jacques Villeneuve,0.343,San Marino 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+724,Ayrton Senna,0.344,Australia 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
+725,Michael Schumacher,0.346,Luxembourg 1998,https://tracinginsights.com/stats/drivers/michael-schumacher
+725,Lewis Hamilton,0.346,Germany 2019,https://tracinginsights.com/stats/drivers/lewis-hamilton
+727,Sebastian Vettel,0.347,Great Britain 2009,https://tracinginsights.com/stats/drivers/sebastian-vettel
+728,Lewis Hamilton,0.348,Abu Dhabi 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
+729,Jody Scheckter,0.349,Sweden 1976,https://tracinginsights.com/stats/drivers/jody-scheckter
+730,Nigel Mansell,0.35,Germany 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+730,Michael Schumacher,0.35,Japan 1999,https://tracinginsights.com/stats/drivers/michael-schumacher
+732,René Arnoux,0.351,Italy 1980,https://tracinginsights.com/stats/drivers/rene-arnoux
+732,Sebastian Vettel,0.351,Singapore 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+734,Mika Häkkinen,0.354,Australia 2000,https://tracinginsights.com/stats/drivers/mika-hakkinen
+735,Ronnie Peterson,0.356,United States 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
+735,Lando Norris,0.356,Netherlands 2024,https://tracinginsights.com/stats/drivers/lando-norris
+737,Niki Lauda,0.357,United States 1975,https://tracinginsights.com/stats/drivers/niki-lauda
+738,Nelson Piquet,0.359,Austria 1982,https://tracinginsights.com/stats/drivers/nelson-piquet
+739,Alain Prost,0.36,Switzerland 1982,https://tracinginsights.com/stats/drivers/alain-prost
+739,Jarno Trulli,0.36,Monaco 2004,https://tracinginsights.com/stats/drivers/jarno-trulli
+739,Lewis Hamilton,0.36,Australia 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
+742,Sergio Pérez,0.361,Miami 2023,https://tracinginsights.com/stats/drivers/sergio-perez
+743,Michael Schumacher,0.362,Germany 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
+744,Alain Prost,0.365,Brazil 1982,https://tracinginsights.com/stats/drivers/alain-prost
+745,Elio de Angelis,0.366,Europe 1983,https://tracinginsights.com/stats/drivers/elio-de-angelis
+746,David Coulthard,0.368,Portugal 1995,https://tracinginsights.com/stats/drivers/david-coulthard
+747,Felipe Massa,0.369,Brazil 2008,https://tracinginsights.com/stats/drivers/felipe-massa
+748,Michael Schumacher,0.371,Australia 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
+748,Max Verstappen,0.371,Abu Dhabi 2021,https://tracinginsights.com/stats/drivers/max-verstappen
+750,Michael Schumacher,0.372,Hungary 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
+751,Keke Rosberg,0.373,France 1985,https://tracinginsights.com/stats/drivers/keke-rosberg
+752,Nico Rosberg,0.376,United States 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
+753,Felipe Massa,0.377,Turkey 2006,https://tracinginsights.com/stats/drivers/felipe-massa
+753,Nico Rosberg,0.377,Abu Dhabi 2015,https://tracinginsights.com/stats/drivers/nico-rosberg
+755,Michael Schumacher,0.378,Canada 1995,https://tracinginsights.com/stats/drivers/michael-schumacher
+756,Vittorio Brambilla,0.38,Sweden 1975,https://tracinginsights.com/stats/drivers/vittorio-brambilla
+757,Ayrton Senna,0.383,Brazil 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
+758,Damon Hill,0.384,Hungary 1995,https://tracinginsights.com/stats/drivers/damon-hill
+759,Mika Häkkinen,0.385,Austria 2000,https://tracinginsights.com/stats/drivers/mika-hakkinen
+760,Didier Pironi,0.386,Canada 1982,https://tracinginsights.com/stats/drivers/didier-pironi
+760,Nico Rosberg,0.386,Abu Dhabi 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
+762,Damon Hill,0.387,Germany 1996,https://tracinginsights.com/stats/drivers/damon-hill
+763,Riccardo Patrese,0.388,Canada 1991,https://tracinginsights.com/stats/drivers/riccardo-patrese
+763,Max Verstappen,0.388,Bahrain 2021,https://tracinginsights.com/stats/drivers/max-verstappen
+765,Emerson Fittipaldi,0.39,Austria 1973,https://tracinginsights.com/stats/drivers/emerson-fittipaldi
+766,Didier Pironi,0.391,Great Britain 1980,https://tracinginsights.com/stats/drivers/didier-pironi
+766,Michael Schumacher,0.391,Bahrain 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
+768,Juan Pablo Montoya,0.392,Monaco 2002,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+769,James Hunt,0.394,Canada 1976,https://tracinginsights.com/stats/drivers/james-hunt
+769,Ralf Schumacher,0.394,Canada 2003,https://tracinginsights.com/stats/drivers/ralf-schumacher
+771,David Coulthard,0.399,Argentina 1998,https://tracinginsights.com/stats/drivers/david-coulthard
+772,Juan Manuel Fangio,0.4,Netherlands 1955,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+772,Mike Hawthorn,0.4,Belgium 1958,https://tracinginsights.com/stats/drivers/mike-hawthorn
+772,Stirling Moss,0.4,Great Britain 1958,https://tracinginsights.com/stats/drivers/stirling-moss
+772,Stirling Moss,0.4,Monaco 1959,https://tracinginsights.com/stats/drivers/stirling-moss
+772,Jim Clark,0.4,Monaco 1962,https://tracinginsights.com/stats/drivers/jim-clark
+772,John Surtees,0.4,Germany 1964,https://tracinginsights.com/stats/drivers/john-surtees
+772,Jo Siffert,0.4,Mexico 1968,https://tracinginsights.com/stats/drivers/jo-siffert
+772,Jackie Stewart,0.4,Monaco 1969,https://tracinginsights.com/stats/drivers/jackie-stewart
+772,Jochen Rindt,0.4,Great Britain 1969,https://tracinginsights.com/stats/drivers/jochen-rindt
+772,Jacky Ickx,0.4,Great Britain 1972,https://tracinginsights.com/stats/drivers/jacky-ickx
+772,Niki Lauda,0.4,France 1975,https://tracinginsights.com/stats/drivers/niki-lauda
+783,Ayrton Senna,0.402,Italy 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
+783,Charles Leclerc,0.402,Russia 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
+785,Max Verstappen,0.404,Austria 2024,https://tracinginsights.com/stats/drivers/max-verstappen
+786,Sebastian Vettel,0.405,Turkey 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+786,Fernando Alonso,0.405,Germany 2012,https://tracinginsights.com/stats/drivers/fernando-alonso
+788,Jacques Villeneuve,0.406,Belgium 1996,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+788,Jenson Button,0.406,Australia 2006,https://tracinginsights.com/stats/drivers/jenson-button
+790,John Watson,0.41,Monaco 1977,https://tracinginsights.com/stats/drivers/john-watson
+790,René Arnoux,0.41,France 1981,https://tracinginsights.com/stats/drivers/rene-arnoux
+790,Ayrton Senna,0.41,Belgium 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+793,Sebastian Vettel,0.411,Hungary 2010,https://tracinginsights.com/stats/drivers/sebastian-vettel
+793,Lewis Hamilton,0.411,Bahrain 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
+795,Ayrton Senna,0.413,Portugal 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
+795,Lewis Hamilton,0.413,Hungary 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
+797,Lewis Hamilton,0.414,Malaysia 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
+798,Mika Häkkinen,0.419,Great Britain 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
+799,Chris Amon,0.42,Italy 1971,https://tracinginsights.com/stats/drivers/chris-amon
+799,Alain Prost,0.42,Monaco 1986,https://tracinginsights.com/stats/drivers/alain-prost
+799,Sebastian Vettel,0.42,Australia 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
+802,Kimi Räikkönen,0.421,Australia 2007,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+803,Nigel Mansell,0.423,France 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
+804,Michael Schumacher,0.424,Belgium 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
+805,René Arnoux,0.427,Netherlands 1982,https://tracinginsights.com/stats/drivers/rene-arnoux
+806,Jean-Pierre Jarier,0.43,Argentina 1975,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
+806,Alain Prost,0.43,Caesars Palace 1982,https://tracinginsights.com/stats/drivers/alain-prost
+806,Gerhard Berger,0.43,Germany 1994,https://tracinginsights.com/stats/drivers/gerhard-berger
+809,Michael Schumacher,0.432,Japan 2002,https://tracinginsights.com/stats/drivers/michael-schumacher
+809,Sebastian Vettel,0.432,Belgium 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+811,Damon Hill,0.434,Spain 1996,https://tracinginsights.com/stats/drivers/damon-hill
+811,Lewis Hamilton,0.434,Azerbaijan 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
+813,Teo Fabi,0.436,Italy 1986,https://tracinginsights.com/stats/drivers/teo-fabi
+813,Ayrton Senna,0.436,Australia 1993,https://tracinginsights.com/stats/drivers/ayrton-senna
+815,Ayrton Senna,0.437,Spain 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
+816,Nelson Piquet,0.438,Great Britain 1986,https://tracinginsights.com/stats/drivers/nelson-piquet
+817,Nigel Mansell,0.439,Brazil 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
+817,Kimi Räikkönen,0.439,Germany 2005,https://tracinginsights.com/stats/drivers/kimi-raikkonen
+819,Rubens Barrichello,0.44,France 1999,https://tracinginsights.com/stats/drivers/rubens-barrichello
+820,Sebastian Vettel,0.441,Monaco 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+820,Max Verstappen,0.441,Qatar 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+822,Lewis Hamilton,0.442,Singapore 2012,https://tracinginsights.com/stats/drivers/lewis-hamilton
+823,Mika Häkkinen,0.449,Great Britain 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
+824,Sebastian Vettel,0.45,Italy 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+825,Lewis Hamilton,0.452,Great Britain 2013,https://tracinginsights.com/stats/drivers/lewis-hamilton
+826,Lewis Hamilton,0.456,Canada 2007,https://tracinginsights.com/stats/drivers/lewis-hamilton
+827,Alain Prost,0.458,Portugal 1988,https://tracinginsights.com/stats/drivers/alain-prost
+827,Lewis Hamilton,0.458,Belgium 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
+829,Alain Prost,0.46,Germany 1981,https://tracinginsights.com/stats/drivers/alain-prost
+830,Jacques Villeneuve,0.461,Japan 1996,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+831,Ayrton Senna,0.462,Monaco 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
+831,Max Verstappen,0.462,Spain 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+833,Michael Schumacher,0.463,Malaysia 2000,https://tracinginsights.com/stats/drivers/michael-schumacher
+834,Ayrton Senna,0.465,Monaco 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
+835,Nigel Mansell,0.468,France 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+836,Jochen Rindt,0.47,Austria 1970,https://tracinginsights.com/stats/drivers/jochen-rindt
+836,Nigel Mansell,0.47,Australia 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+838,Alain Prost,0.478,France 1988,https://tracinginsights.com/stats/drivers/alain-prost
+838,Lewis Hamilton,0.478,Italy 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
+838,Max Verstappen,0.478,Azerbaijan 2025,https://tracinginsights.com/stats/drivers/max-verstappen
+841,Jim Clark,0.48,Mexico 1967,https://tracinginsights.com/stats/drivers/jim-clark
+841,Jacky Ickx,0.48,France 1970,https://tracinginsights.com/stats/drivers/jacky-ickx
+843,Felipe Massa,0.482,Malaysia 2008,https://tracinginsights.com/stats/drivers/felipe-massa
+844,René Arnoux,0.484,San Marino 1982,https://tracinginsights.com/stats/drivers/rene-arnoux
+844,Mika Häkkinen,0.484,Australia 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
+846,Nico Rosberg,0.486,Hungary 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
+847,Michael Schumacher,0.487,Japan 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
+848,Ronnie Peterson,0.49,Italy 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
+848,Carlos Reutemann,0.49,Monaco 1978,https://tracinginsights.com/stats/drivers/carlos-reutemann
+848,Michael Schumacher,0.49,Japan 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
+851,Mika Häkkinen,0.494,Italy 1999,https://tracinginsights.com/stats/drivers/mika-hakkinen
+852,Alberto Ascari,0.5,Italy 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
+852,Eugenio Castellotti,0.5,Belgium 1955,https://tracinginsights.com/stats/drivers/eugenio-castellotti
+852,Jim Clark,0.5,France 1964,https://tracinginsights.com/stats/drivers/jim-clark
+852,Jim Clark,0.5,France 1965,https://tracinginsights.com/stats/drivers/jim-clark
+852,Graham Hill,0.5,Netherlands 1967,https://tracinginsights.com/stats/drivers/graham-hill
+852,Graham Hill,0.5,Great Britain 1968,https://tracinginsights.com/stats/drivers/graham-hill
+852,Jochen Rindt,0.5,Spain 1969,https://tracinginsights.com/stats/drivers/jochen-rindt
+852,Jacky Ickx,0.5,Canada 1969,https://tracinginsights.com/stats/drivers/jacky-ickx
+852,Ronnie Peterson,0.5,Netherlands 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
+852,Jackie Stewart,0.5,Germany 1973,https://tracinginsights.com/stats/drivers/jackie-stewart
+862,Nigel Mansell,0.502,Hungary 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
+863,Alain Prost,0.504,Canada 1993,https://tracinginsights.com/stats/drivers/alain-prost
+864,Heikki Kovalainen,0.505,Great Britain 2008,https://tracinginsights.com/stats/drivers/heikki-kovalainen
+864,Nico Rosberg,0.505,China 2012,https://tracinginsights.com/stats/drivers/nico-rosberg
+866,Elio de Angelis,0.506,Brazil 1984,https://tracinginsights.com/stats/drivers/elio-de-angelis
+867,Mika Häkkinen,0.509,Germany 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
+868,Niki Lauda,0.51,Italy 1975,https://tracinginsights.com/stats/drivers/niki-lauda
+868,René Arnoux,0.51,Monaco 1982,https://tracinginsights.com/stats/drivers/rene-arnoux
+868,Michael Schumacher,0.51,Monaco 1996,https://tracinginsights.com/stats/drivers/michael-schumacher
+871,Lewis Hamilton,0.511,Belgium 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
+872,Michael Schumacher,0.515,Canada 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
+872,Nico Rosberg,0.515,China 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
+874,Lando Norris,0.517,Russia 2021,https://tracinginsights.com/stats/drivers/lando-norris
+875,Ayrton Senna,0.519,San Marino 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
+876,Mario Andretti,0.52,France 1977,https://tracinginsights.com/stats/drivers/mario-andretti
+877,Lando Norris,0.521,Austria 2025,https://tracinginsights.com/stats/drivers/lando-norris
+878,Riccardo Patrese,0.528,Italy 1983,https://tracinginsights.com/stats/drivers/riccardo-patrese
+879,Rubens Barrichello,0.531,Italy 2004,https://tracinginsights.com/stats/drivers/rubens-barrichello
+879,Nico Rosberg,0.531,Singapore 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
+881,Ayrton Senna,0.536,Brazil 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+882,Alain Prost,0.537,Spain 1993,https://tracinginsights.com/stats/drivers/alain-prost
+882,Max Verstappen,0.537,Netherlands 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+884,Ayrton Senna,0.538,Detroit 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
+885,Ronnie Peterson,0.54,Belgium 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
+886,Sebastian Vettel,0.543,Singapore 2015,https://tracinginsights.com/stats/drivers/sebastian-vettel
+886,Lewis Hamilton,0.543,Austria 2016,https://tracinginsights.com/stats/drivers/lewis-hamilton
+888,Lewis Hamilton,0.547,Great Britain 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
+889,Jacky Ickx,0.55,United States 1970,https://tracinginsights.com/stats/drivers/jacky-ickx
+890,Michele Alboreto,0.552,Belgium 1984,https://tracinginsights.com/stats/drivers/michele-alboreto
+891,Mario Andretti,0.557,Canada 1977,https://tracinginsights.com/stats/drivers/mario-andretti
+892,Ayrton Senna,0.561,San Marino 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
+893,Alain Prost,0.562,Austria 1985,https://tracinginsights.com/stats/drivers/alain-prost
+894,Lewis Hamilton,0.563,Russia 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
+895,David Coulthard,0.564,Italy 1995,https://tracinginsights.com/stats/drivers/david-coulthard
+896,Michael Schumacher,0.566,Hungary 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
+897,Nelson Piquet,0.573,Netherlands 1985,https://tracinginsights.com/stats/drivers/nelson-piquet
+897,Ayrton Senna,0.573,Australia 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
+899,Lewis Hamilton,0.575,Hungary 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
+900,Max Verstappen,0.581,Japan 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+901,Ayrton Senna,0.583,Belgium 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
+902,Graham Hill,0.59,United States 1967,https://tracinginsights.com/stats/drivers/graham-hill
+902,Jacques Villeneuve,0.59,Brazil 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+904,Ayrton Senna,0.591,Portugal 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+905,Nigel Mansell,0.594,Dallas 1984,https://tracinginsights.com/stats/drivers/nigel-mansell
+905,Lewis Hamilton,0.594,Australia 2015,https://tracinginsights.com/stats/drivers/lewis-hamilton
+907,Lewis Hamilton,0.595,China 2014,https://tracinginsights.com/stats/drivers/lewis-hamilton
+908,Ayrton Senna,0.596,Belgium 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+909,Lewis Hamilton,0.597,Qatar 2021,https://tracinginsights.com/stats/drivers/lewis-hamilton
+910,Juan Manuel Fangio,0.6,Switzerland 1953,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+910,Juan Manuel Fangio,0.6,Monaco 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+910,Juan Manuel Fangio,0.6,Monaco 1957,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+910,Juan Manuel Fangio,0.6,Argentina 1958,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+910,Stirling Moss,0.6,United States 1960,https://tracinginsights.com/stats/drivers/stirling-moss
+910,Jim Clark,0.6,Great Britain 1962,https://tracinginsights.com/stats/drivers/jim-clark
+910,Jim Clark,0.6,Netherlands 1963,https://tracinginsights.com/stats/drivers/jim-clark
+910,Lorenzo Bandini,0.6,France 1966,https://tracinginsights.com/stats/drivers/lorenzo-bandini
+910,Jack Brabham,0.6,Netherlands 1966,https://tracinginsights.com/stats/drivers/jack-brabham
+910,Jack Brabham,0.6,South Africa 1967,https://tracinginsights.com/stats/drivers/jack-brabham
+910,Graham Hill,0.6,Monaco 1968,https://tracinginsights.com/stats/drivers/graham-hill
+910,Jackie Stewart,0.6,Monaco 1970,https://tracinginsights.com/stats/drivers/jackie-stewart
+910,Jackie Stewart,0.6,South Africa 1971,https://tracinginsights.com/stats/drivers/jackie-stewart
+910,Niki Lauda,0.6,Netherlands 1974,https://tracinginsights.com/stats/drivers/niki-lauda
+910,Alan Jones,0.6,Great Britain 1979,https://tracinginsights.com/stats/drivers/alan-jones
+910,Michael Schumacher,0.6,Spain 1995,https://tracinginsights.com/stats/drivers/michael-schumacher
+926,Nigel Mansell,0.601,Italy 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+927,Michael Schumacher,0.603,United States 2006,https://tracinginsights.com/stats/drivers/michael-schumacher
+928,Mario Andretti,0.61,Netherlands 1978,https://tracinginsights.com/stats/drivers/mario-andretti
+928,Jacques Laffite,0.61,France 1980,https://tracinginsights.com/stats/drivers/jacques-laffite
+928,Gerhard Berger,0.61,Japan 1987,https://tracinginsights.com/stats/drivers/gerhard-berger
+931,Ayrton Senna,0.611,Brazil 1990,https://tracinginsights.com/stats/drivers/ayrton-senna
+932,Lewis Hamilton,0.612,Canada 2008,https://tracinginsights.com/stats/drivers/lewis-hamilton
+933,Michael Schumacher,0.617,Spain 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
+934,Felipe Massa,0.619,Brazil 2006,https://tracinginsights.com/stats/drivers/felipe-massa
+935,Mario Andretti,0.62,Netherlands 1977,https://tracinginsights.com/stats/drivers/mario-andretti
+935,Nelson Piquet,0.62,Spain 1987,https://tracinginsights.com/stats/drivers/nelson-piquet
+937,Sebastian Vettel,0.623,Brazil 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
+938,Ayrton Senna,0.629,Mexico 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+939,Nigel Mansell,0.631,Portugal 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+940,Fernando Alonso,0.632,China 2006,https://tracinginsights.com/stats/drivers/fernando-alonso
+941,Alain Prost,0.633,Monaco 1993,https://tracinginsights.com/stats/drivers/alain-prost
+942,Valtteri Bottas,0.634,Spain 2019,https://tracinginsights.com/stats/drivers/valtteri-bottas
+943,Michael Schumacher,0.635,Europe 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
+944,Michael Schumacher,0.641,Malaysia 2004,https://tracinginsights.com/stats/drivers/michael-schumacher
+945,René Arnoux,0.642,Great Britain 1983,https://tracinginsights.com/stats/drivers/rene-arnoux
+946,Nigel Mansell,0.643,Great Britain 1990,https://tracinginsights.com/stats/drivers/nigel-mansell
+947,Max Verstappen,0.645,Canada 2022,https://tracinginsights.com/stats/drivers/max-verstappen
+948,Michael Schumacher,0.651,Spain 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
+949,Keke Rosberg,0.658,Great Britain 1985,https://tracinginsights.com/stats/drivers/keke-rosberg
+950,Nelson Piquet,0.66,Detroit 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
+951,Alan Jones,0.662,Canada 1979,https://tracinginsights.com/stats/drivers/alan-jones
+952,Felipe Massa,0.664,Singapore 2008,https://tracinginsights.com/stats/drivers/felipe-massa
+952,Lewis Hamilton,0.664,Australia 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
+954,Mika Häkkinen,0.665,Brazil 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
+955,Lewis Hamilton,0.667,Abu Dhabi 2009,https://tracinginsights.com/stats/drivers/lewis-hamilton
+956,Nigel Mansell,0.672,Monaco 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
+957,René Arnoux,0.673,Italy 1981,https://tracinginsights.com/stats/drivers/rene-arnoux
+958,Mario Andretti,0.679,Sweden 1978,https://tracinginsights.com/stats/drivers/mario-andretti
+958,Nigel Mansell,0.679,Great Britain 1991,https://tracinginsights.com/stats/drivers/nigel-mansell
+960,Niki Lauda,0.69,Monaco 1975,https://tracinginsights.com/stats/drivers/niki-lauda
+961,Ayrton Senna,0.694,Australia 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
+962,Rubens Barrichello,0.699,Japan 2003,https://tracinginsights.com/stats/drivers/rubens-barrichello
+963,Juan Manuel Fangio,0.7,Switzerland 1950,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+963,Juan Manuel Fangio,0.7,Italy 1951,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+963,Alberto Ascari,0.7,Argentina 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
+963,Mike Hawthorn,0.7,France 1958,https://tracinginsights.com/stats/drivers/mike-hawthorn
+963,Jim Clark,0.7,Monaco 1963,https://tracinginsights.com/stats/drivers/jim-clark
+963,Jim Clark,0.7,France 1963,https://tracinginsights.com/stats/drivers/jim-clark
+963,Jack Brabham,0.7,Monaco 1967,https://tracinginsights.com/stats/drivers/jack-brabham
+963,Jim Clark,0.7,Great Britain 1967,https://tracinginsights.com/stats/drivers/jim-clark
+963,Jack Brabham,0.7,Mexico 1969,https://tracinginsights.com/stats/drivers/jack-brabham
+963,Ronnie Peterson,0.7,Spain 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
+963,Gerhard Berger,0.7,Australia 1987,https://tracinginsights.com/stats/drivers/gerhard-berger
+963,Michael Schumacher,0.7,Japan 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
+975,Gilles Villeneuve,0.706,San Marino 1981,https://tracinginsights.com/stats/drivers/gilles-villeneuve
+975,Nico Rosberg,0.706,Russia 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
+977,Sebastian Vettel,0.715,China 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+978,Giancarlo Fisichella,0.719,Austria 1998,https://tracinginsights.com/stats/drivers/giancarlo-fisichella
+979,Mario Andretti,0.72,Spain 1977,https://tracinginsights.com/stats/drivers/mario-andretti
+980,René Arnoux,0.726,San Marino 1983,https://tracinginsights.com/stats/drivers/rene-arnoux
+980,Lewis Hamilton,0.726,Belgium 2018,https://tracinginsights.com/stats/drivers/lewis-hamilton
+982,Mika Häkkinen,0.734,Spain 1998,https://tracinginsights.com/stats/drivers/mika-hakkinen
+983,Ayrton Senna,0.738,Australia 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+984,Nelson Piquet,0.74,Netherlands 1983,https://tracinginsights.com/stats/drivers/nelson-piquet
+985,Nigel Mansell,0.741,South Africa 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+986,Charles Leclerc,0.748,Belgium 2019,https://tracinginsights.com/stats/drivers/charles-leclerc
+987,Jacky Ickx,0.75,Spain 1972,https://tracinginsights.com/stats/drivers/jacky-ickx
+988,Sebastian Vettel,0.752,India 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
+989,Nelson Piquet,0.756,Canada 1984,https://tracinginsights.com/stats/drivers/nelson-piquet
+990,Nico Rosberg,0.757,Europe 2016,https://tracinginsights.com/stats/drivers/nico-rosberg
+991,Ayrton Senna,0.765,Brazil 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
+992,Ayrton Senna,0.771,San Marino 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+993,Mika Häkkinen,0.773,Belgium 2000,https://tracinginsights.com/stats/drivers/mika-hakkinen
+994,Sebastian Vettel,0.778,Australia 2011,https://tracinginsights.com/stats/drivers/sebastian-vettel
+995,Damon Hill,0.78,Europe 1996,https://tracinginsights.com/stats/drivers/damon-hill
+996,Bruno Giacomelli,0.789,United States 1980,https://tracinginsights.com/stats/drivers/bruno-giacomelli
+997,Mario Andretti,0.79,Belgium 1978,https://tracinginsights.com/stats/drivers/mario-andretti
+997,Damon Hill,0.79,Monaco 1995,https://tracinginsights.com/stats/drivers/damon-hill
+999,Jacques Villeneuve,0.798,Argentina 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+1000,Juan Manuel Fangio,0.8,Italy 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1000,Phil Hill,0.8,Belgium 1961,https://tracinginsights.com/stats/drivers/phil-hill
+1000,Jim Clark,0.8,United States 1962,https://tracinginsights.com/stats/drivers/jim-clark
+1000,John Surtees,0.8,Italy 1964,https://tracinginsights.com/stats/drivers/john-surtees
+1000,Chris Amon,0.8,France 1972,https://tracinginsights.com/stats/drivers/chris-amon
+1000,Jean-Pierre Jarier,0.8,Brazil 1975,https://tracinginsights.com/stats/drivers/jean-pierre-jarier
+1006,Michael Schumacher,0.801,Hungary 2001,https://tracinginsights.com/stats/drivers/michael-schumacher
+1007,Jackie Stewart,0.81,France 1973,https://tracinginsights.com/stats/drivers/jackie-stewart
+1008,Ayrton Senna,0.816,Portugal 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
+1008,David Coulthard,0.816,Argentina 1995,https://tracinginsights.com/stats/drivers/david-coulthard
+1010,Patrick Tambay,0.818,United States West 1983,https://tracinginsights.com/stats/drivers/patrick-tambay
+1011,Jackie Stewart,0.82,France 1971,https://tracinginsights.com/stats/drivers/jackie-stewart
+1011,James Hunt,0.82,Austria 1976,https://tracinginsights.com/stats/drivers/james-hunt
+1013,Ayrton Senna,0.826,Spain 1986,https://tracinginsights.com/stats/drivers/ayrton-senna
+1014,Nelson Piquet,0.836,Canada 1980,https://tracinginsights.com/stats/drivers/nelson-piquet
+1015,George Russell,0.837,Azerbaijan 2026,https://tracinginsights.com/stats/drivers/george-russell
+1016,Carlos Reutemann,0.85,Belgium 1981,https://tracinginsights.com/stats/drivers/carlos-reutemann
+1016,Ayrton Senna,0.85,Belgium 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
+1018,Ayrton Senna,0.858,Detroit 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+1019,Nigel Mansell,0.859,Japan 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+1020,Jim Clark,0.86,Mexico 1964,https://tracinginsights.com/stats/drivers/jim-clark
+1021,Michael Schumacher,0.865,Japan 1995,https://tracinginsights.com/stats/drivers/michael-schumacher
+1022,Ayrton Senna,0.87,Brazil 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+1023,Nigel Mansell,0.873,Monaco 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+1024,Juan Pablo Montoya,0.887,Belgium 2001,https://tracinginsights.com/stats/drivers/juan-pablo-montoya
+1025,Alain Prost,0.895,Belgium 1993,https://tracinginsights.com/stats/drivers/alain-prost
+1026,Ayrton Senna,0.897,Mexico 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+1026,Michael Schumacher,0.897,Hungary 2005,https://tracinginsights.com/stats/drivers/michael-schumacher
+1028,Alberto Ascari,0.9,Italy 1952,https://tracinginsights.com/stats/drivers/alberto-ascari
+1028,Stuart Lewis-Evans,0.9,Netherlands 1958,https://tracinginsights.com/stats/drivers/stuart-lewis-evans
+1028,Stirling Moss,0.9,Italy 1958,https://tracinginsights.com/stats/drivers/stirling-moss
+1028,Graham Hill,0.9,Belgium 1963,https://tracinginsights.com/stats/drivers/graham-hill
+1028,Jim Clark,0.9,Germany 1963,https://tracinginsights.com/stats/drivers/jim-clark
+1028,Jim Clark,0.9,South Africa 1965,https://tracinginsights.com/stats/drivers/jim-clark
+1028,James Hunt,0.9,Germany 1976,https://tracinginsights.com/stats/drivers/james-hunt
+1035,Sebastian Vettel,0.913,Malaysia 2013,https://tracinginsights.com/stats/drivers/sebastian-vettel
+1036,Jacques Laffite,0.92,Brazil 1979,https://tracinginsights.com/stats/drivers/jacques-laffite
+1037,Michael Schumacher,0.928,Monaco 1994,https://tracinginsights.com/stats/drivers/michael-schumacher
+1038,Didier Pironi,0.943,Germany 1982,https://tracinginsights.com/stats/drivers/didier-pironi
+1039,Michael Schumacher,0.947,Malaysia 1999,https://tracinginsights.com/stats/drivers/michael-schumacher
+1040,Damon Hill,0.981,Brazil 1996,https://tracinginsights.com/stats/drivers/damon-hill
+1041,Alain Prost,0.993,Brazil 1993,https://tracinginsights.com/stats/drivers/alain-prost
+1042,Nelson Piquet,0.995,United States West 1980,https://tracinginsights.com/stats/drivers/nelson-piquet
+1042,Ayrton Senna,0.995,Germany 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+1044,José Froilán González,1,Great Britain 1951,https://tracinginsights.com/stats/drivers/jose-froilan-gonzalez
+1044,Alberto Ascari,1,Great Britain 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
+1044,Juan Manuel Fangio,1,France 1954,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1044,Juan Manuel Fangio,1,Great Britain 1954,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1044,Alberto Ascari,1,Spain 1954,https://tracinginsights.com/stats/drivers/alberto-ascari
+1044,Stirling Moss,1,Great Britain 1956,https://tracinginsights.com/stats/drivers/stirling-moss
+1044,Tony Brooks,1,Monaco 1958,https://tracinginsights.com/stats/drivers/tony-brooks
+1044,Mike Hawthorn,1,Germany 1958,https://tracinginsights.com/stats/drivers/mike-hawthorn
+1044,Stirling Moss,1,Monaco 1960,https://tracinginsights.com/stats/drivers/stirling-moss
+1044,Jack Brabham,1,Great Britain 1960,https://tracinginsights.com/stats/drivers/jack-brabham
+1044,Jim Clark,1,South Africa 1968,https://tracinginsights.com/stats/drivers/jim-clark
+1055,Nigel Mansell,1.005,Spain 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+1056,Ayrton Senna,1.014,Italy 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+1057,Ronnie Peterson,1.04,Canada 1973,https://tracinginsights.com/stats/drivers/ronnie-peterson
+1057,Clay Regazzoni,1.04,Belgium 1974,https://tracinginsights.com/stats/drivers/clay-regazzoni
+1057,Jacques Laffite,1.04,Argentina 1979,https://tracinginsights.com/stats/drivers/jacques-laffite
+1060,Nico Hülkenberg,1.049,Brazil 2010,https://tracinginsights.com/stats/drivers/nico-hulkenberg
+1061,Nigel Mansell,1.053,San Marino 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+1062,Mario Andretti,1.065,United States 1978,https://tracinginsights.com/stats/drivers/mario-andretti
+1063,Stirling Moss,1.1,Argentina 1957,https://tracinginsights.com/stats/drivers/stirling-moss
+1063,Juan Manuel Fangio,1.1,France 1957,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1063,Jack Brabham,1.1,United States 1961,https://tracinginsights.com/stats/drivers/jack-brabham
+1066,Ayrton Senna,1.121,United States 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
+1067,Ayrton Senna,1.148,Monaco 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+1067,Lewis Hamilton,1.148,Italy 2017,https://tracinginsights.com/stats/drivers/lewis-hamilton
+1069,Teo Fabi,1.187,Germany 1985,https://tracinginsights.com/stats/drivers/teo-fabi
+1070,Nigel Mansell,1.191,Brazil 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+1071,Ayrton Senna,1.198,Detroit 1985,https://tracinginsights.com/stats/drivers/ayrton-senna
+1072,John Surtees,1.2,Italy 1963,https://tracinginsights.com/stats/drivers/john-surtees
+1072,Jochen Rindt,1.2,France 1968,https://tracinginsights.com/stats/drivers/jochen-rindt
+1072,Jackie Stewart,1.2,Monaco 1971,https://tracinginsights.com/stats/drivers/jackie-stewart
+1075,René Arnoux,1.21,Austria 1980,https://tracinginsights.com/stats/drivers/rene-arnoux
+1076,Lewis Hamilton,1.216,Styria 2020,https://tracinginsights.com/stats/drivers/lewis-hamilton
+1077,Ayrton Senna,1.232,Hungary 1991,https://tracinginsights.com/stats/drivers/ayrton-senna
+1078,Max Verstappen,1.244,Canada 2023,https://tracinginsights.com/stats/drivers/max-verstappen
+1079,Alan Jones,1.299,United States 1979,https://tracinginsights.com/stats/drivers/alan-jones
+1080,Juan Manuel Fangio,1.3,France 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1081,Nigel Mansell,1.343,Detroit 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
+1082,Mark Webber,1.346,Malaysia 2010,https://tracinginsights.com/stats/drivers/mark-webber
+1083,David Coulthard,1.366,Germany 2000,https://tracinginsights.com/stats/drivers/david-coulthard
+1084,Nigel Mansell,1.39,Belgium 1987,https://tracinginsights.com/stats/drivers/nigel-mansell
+1085,Alberto Ascari,1.4,France 1952,https://tracinginsights.com/stats/drivers/alberto-ascari
+1085,Jack Brabham,1.4,France 1960,https://tracinginsights.com/stats/drivers/jack-brabham
+1085,Niki Lauda,1.4,Germany 1975,https://tracinginsights.com/stats/drivers/niki-lauda
+1088,Ayrton Senna,1.409,United States 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+1089,Ayrton Senna,1.427,Monaco 1988,https://tracinginsights.com/stats/drivers/ayrton-senna
+1090,Juan Manuel Fangio,1.5,Belgium 1954,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1090,Phil Hill,1.5,France 1961,https://tracinginsights.com/stats/drivers/phil-hill
+1090,Jim Clark,1.5,Germany 1966,https://tracinginsights.com/stats/drivers/jim-clark
+1093,Mario Andretti,1.54,Belgium 1977,https://tracinginsights.com/stats/drivers/mario-andretti
+1094,Alberto Ascari,1.6,Netherlands 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
+1094,Stirling Moss,1.6,Argentina 1960,https://tracinginsights.com/stats/drivers/stirling-moss
+1096,Nico Rosberg,1.62,Great Britain 2014,https://tracinginsights.com/stats/drivers/nico-rosberg
+1097,Alberto Ascari,1.68,Spain 1951,https://tracinginsights.com/stats/drivers/alberto-ascari
+1098,Juan Manuel Fangio,1.7,France 1951,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1098,Alberto Ascari,1.7,Germany 1951,https://tracinginsights.com/stats/drivers/alberto-ascari
+1098,Jim Clark,1.7,Mexico 1963,https://tracinginsights.com/stats/drivers/jim-clark
+1098,Jacky Ickx,1.7,Germany 1972,https://tracinginsights.com/stats/drivers/jacky-ickx
+1102,Ayrton Senna,1.73,Japan 1989,https://tracinginsights.com/stats/drivers/ayrton-senna
+1103,Jacques Villeneuve,1.754,Australia 1997,https://tracinginsights.com/stats/drivers/jacques-villeneuve
+1104,Graham Hill,1.8,Belgium 1962,https://tracinginsights.com/stats/drivers/graham-hill
+1104,Dan Gurney,1.8,Belgium 1964,https://tracinginsights.com/stats/drivers/dan-gurney
+1104,Jackie Stewart,1.8,France 1969,https://tracinginsights.com/stats/drivers/jackie-stewart
+1107,Juan Manuel Fangio,1.9,France 1950,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1107,Juan Manuel Fangio,1.9,Switzerland 1951,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1107,Juan Manuel Fangio,1.9,Belgium 1953,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1107,Phil Hill,1.9,Italy 1960,https://tracinginsights.com/stats/drivers/phil-hill
+1111,Nigel Mansell,1.919,Great Britain 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+1112,Stirling Moss,2.06,Portugal 1959,https://tracinginsights.com/stats/drivers/stirling-moss
+1113,Alberto Ascari,2.1,Netherlands 1952,https://tracinginsights.com/stats/drivers/alberto-ascari
+1113,Graham Hill,2.1,Belgium 1965,https://tracinginsights.com/stats/drivers/graham-hill
+1113,Jackie Stewart,2.1,Belgium 1970,https://tracinginsights.com/stats/drivers/jackie-stewart
+1116,Nigel Mansell,2.198,Belgium 1992,https://tracinginsights.com/stats/drivers/nigel-mansell
+1117,Juan Manuel Fangio,2.2,Argentina 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1118,Alain Prost,2.308,France 1983,https://tracinginsights.com/stats/drivers/alain-prost
+1119,Jack Brabham,2.5,Belgium 1960,https://tracinginsights.com/stats/drivers/jack-brabham
+1120,Juan Manuel Fangio,2.6,Monaco 1950,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1120,Nino Farina,2.6,Switzerland 1952,https://tracinginsights.com/stats/drivers/nino-farina
+1122,Juan Manuel Fangio,2.8,Germany 1957,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1123,Alberto Ascari,2.9,Germany 1952,https://tracinginsights.com/stats/drivers/alberto-ascari
+1124,Juan Manuel Fangio,3,Belgium 1951,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1124,Alberto Ascari,3,Belgium 1952,https://tracinginsights.com/stats/drivers/alberto-ascari
+1124,Stirling Moss,3,United States 1959,https://tracinginsights.com/stats/drivers/stirling-moss
+1124,Dan Gurney,3,Germany 1962,https://tracinginsights.com/stats/drivers/dan-gurney
+1128,Jim Clark,3.1,Belgium 1967,https://tracinginsights.com/stats/drivers/jim-clark
+1129,Juan Manuel Fangio,3.2,Germany 1954,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1129,John Surtees,3.2,Belgium 1966,https://tracinginsights.com/stats/drivers/john-surtees
+1131,Jim Clark,3.4,Germany 1965,https://tracinginsights.com/stats/drivers/jim-clark
+1132,Chris Amon,3.7,Belgium 1968,https://tracinginsights.com/stats/drivers/chris-amon
+1133,Alberto Ascari,3.9,Germany 1953,https://tracinginsights.com/stats/drivers/alberto-ascari
+1134,Juan Manuel Fangio,4.9,Belgium 1956,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1135,Phil Hill,6.2,Germany 1961,https://tracinginsights.com/stats/drivers/phil-hill
+1136,Jim Clark,9.4,Germany 1967,https://tracinginsights.com/stats/drivers/jim-clark
+1137,Juan Manuel Fangio,10.1,Pescara 1957,https://tracinginsights.com/stats/drivers/juan-manuel-fangio
+1138,Jacky Ickx,10.9,Germany 1968,https://tracinginsights.com/stats/drivers/jacky-ickx
