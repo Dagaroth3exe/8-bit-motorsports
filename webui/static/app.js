@@ -65,6 +65,49 @@ function spriteCanvas(driver, scale = 2, cls = "") {
   return c;
 }
 
+// Driver portraits for the season-end podium: a free, licensed photo from
+// Wikipedia's API (with attribution below), falling back to initials if
+// none is found. We don't scrape or host photographer-copyrighted images.
+const wikiPhotoCache = new Map();
+async function wikiSummary(title) {
+  try {
+    const r = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title.replace(/ /g, "_"))}`);
+    return r.ok ? r.json() : null;
+  } catch (e) { return null; }
+}
+async function wikiPhoto(name) {
+  if (wikiPhotoCache.has(name)) return wikiPhotoCache.get(name);
+  const promise = (async () => {
+    // a common name (e.g. "George Russell") can be a disambiguation page;
+    // the F1 driver's article usually disambiguates as "(racing driver)".
+    let j = await wikiSummary(name);
+    if (!j || j.type === "disambiguation" || !(j.thumbnail && j.thumbnail.source)) {
+      j = await wikiSummary(`${name} (racing driver)`) || j;
+    }
+    return (j && j.thumbnail && j.thumbnail.source) || null;
+  })();
+  wikiPhotoCache.set(name, promise);
+  return promise;
+}
+
+function driverPhoto(driverId, name, teamColor) {
+  const initials = name.split(" ").map(w => w[0]).join("").slice(0, 2).toUpperCase();
+  const wrap = el("div", { class: "podium-photo-wrap", style: `--c:${teamColor}` },
+    el("span", { class: "podium-photo-fallback" }, initials));
+  const show = (src) => {
+    const img = new Image();
+    img.alt = name; img.className = "podium-photo-img"; img.loading = "lazy";
+    img.onload = () => wrap.replaceChildren(img);
+    img.src = src;
+  };
+  // your own photo (webui/static/podium/<driver-id>.jpg) wins if present, else a free Wikipedia photo.
+  const own = new Image();
+  own.onload = () => show(`podium/${driverId}.jpg`);
+  own.onerror = () => wikiPhoto(name).then(url => url && show(url));
+  own.src = `podium/${driverId}.jpg`;
+  return wrap;
+}
+
 function portrait(driver, scale = 4) {           // helmet + shoulders, RPG style
   const [c, g] = makeCanvas(20, 16, scale, "portrait");
   const pal = driverPalette(driver);
@@ -877,16 +920,62 @@ function wideThumb(v, small = false) {
   return img;
 }
 
-function renderHero(next, last, races) {
-  const box = $("#homeHero"); if (!box) return;
-  box.innerHTML = "";
-  const sch = S.schedule;
-  const feat = next || last;
-  if (!feat) {
-    box.append(el("div", { class: "hero-copy" }, el("h1", { class: "hero-title" }, "8-bit F1 World"),
-      el("p", { class: "hero-meta" }, "Standings, circuits, drivers and highlights since 1950.")));
-    return;
-  }
+// Source credit for a provided podium photo (webui/static/podium/finale-<year>.jpg).
+const PODIUM_PHOTO_SOURCE = {
+  2026: { label: "The Independent", url: "https://static.independent.co.uk/2026/11/05/09/807daddcf7ff212ac7f1ad1446646d85Y29udGVudHNlYXJjaGFwaSwxNzkzODM4NDgy-2.86364996.jpg" },
+};
+
+function buildChampionSlide(standings, races, sch) {
+  const slide = el("div", { class: "hero-slide" });
+  const champD = standings.drivers.find(r => r.champion) || standings.drivers[0];
+  const champT = standings.teams && standings.teams.find(r => r.champion);
+  const top3 = standings.drivers.slice(0, 3);
+  const art = el("div", { class: "hero-art podium-art" });
+  const buildStage = () => {
+    art.replaceChildren(el("div", { class: "podium-stage" },
+      [[top3[1], 2], [top3[0], 1], [top3[2], 3]].map(([r, pos]) => !r ? null : el("div", { class: `podium-stand pos-${pos}` },
+        driverPhoto(r.id, r.name, teamColors(r.team)[0]),
+        el("div", { class: "podium-stand-label" }, el("b", {}, r.name), el("span", {}, `${fmt(r.points)} pts`)),
+        el("div", { class: "podium-block" }, String(pos))))));
+    const credit = $(".podium-credit", slide);
+    if (credit) credit.textContent = "Driver photos: Wikipedia contributors";
+  };
+  // a provided season photo (webui/static/podium/finale-<year>.jpg) wins; else the per-driver stage.
+  const photo = new Image();
+  photo.onload = () => {
+    art.replaceChildren(photo);
+    const source = PODIUM_PHOTO_SOURCE[sch.season];
+    // appended to the slide (after hero-fade), not art, so it paints above the fade overlay
+    if (source) slide.append(el("a", { class: "podium-photo-credit", href: source.url, target: "_blank", rel: "noopener" }, `Photo: ${source.label}`));
+  };
+  photo.onerror = buildStage;
+  photo.alt = `${sch.season} championship podium`; photo.className = "podium-photo-full";
+  photo.src = `podium/finale-${sch.season}.jpg`;
+  slide.append(
+    art,
+    el("div", { class: "hero-fade" }),
+    el("div", { class: "hero-copy" },
+      el("div", { class: "hero-kicker" }, el("span", { class: "pill" }, "SEASON COMPLETE"), `${races.length} races · ${sch.season}`),
+      el("h1", { class: "hero-title" }, champD.name),
+      el("p", { class: "hero-meta" }, `${sch.season} World Champion · ${champD.team}`, el("br"),
+        champT ? `${champT.name} won the Constructors’ Championship` : null),
+      el("p", { class: "small podium-credit" }),
+      (() => {
+        const surname = champD.name.split(" ").pop().toLowerCase();
+        const match = (S.news && S.news.items || []).find(i => i.title.toLowerCase().includes(surname));
+        const champDriver = S.byId[champD.id];
+        if (!match || !champDriver) return null;
+        return el("a", { class: "champ-news", href: match.link, target: "_blank", rel: "noopener" },
+          spriteCanvas(champDriver, 2),
+          el("div", {}, el("span", { class: "pill" }, match.source), el("p", { class: "champ-news-title" }, match.title)));
+      })(),
+      el("div", { class: "hero-btns" },
+        el("button", { class: "btn-play", type: "button", onclick: () => showTab("drivers") }, "See the full grid"),
+        el("button", { class: "btn-sec", type: "button", onclick: () => showTab("tracks") }, "Next season's calendar"))));
+  return slide;
+}
+
+function buildRaceSlide(feat, next, races, sch) {
   const circ = circuitById(feat.circuit_id);
   const vids = S.hl ? S.hl.races.filter(r => r.video) : [];
   const latestVid = vids[vids.length - 1];
@@ -897,7 +986,7 @@ function renderHero(next, last, races) {
     S.dashTimer = setInterval(() => { cd.textContent = countdownText(next.start); }, 1000);
     status = el("div", { class: "hero-cd" }, el("small", {}, "LIGHTS OUT IN"), cd);
   } else status = el("div", { class: "hero-cd" }, el("small", {}, "WINNER"), el("b", {}, feat.winner));
-  box.append(
+  return el("div", { class: "hero-slide" },
     el("div", { class: "hero-art" }, trackMapCanvas(feat.circuit_id, 150, 100, 4)),
     el("div", { class: "hero-fade" }),
     el("div", { class: "hero-copy" },
@@ -915,6 +1004,93 @@ function renderHero(next, last, races) {
           sessionOnNow() ? "● Live timing" : "Replay last race") : null,
         el("button", { class: "btn-sec", type: "button", onclick: () => showTab("tracks") }, "Race weekend"),
         circ ? el("button", { class: "btn-sec", type: "button", onclick: () => openCircuit(circ) }, "Circuit info") : null)));
+}
+
+// News slides use the publisher's own RSS enclosure image (meant for downstream
+// display like this) or a plain icon when none is given; we never copy article text.
+function buildNewsSlide(item) {
+  let art;
+  if (item.image) {
+    const img = new Image();
+    img.src = item.image; img.alt = ""; img.loading = "lazy"; img.className = "track-map";
+    art = img;
+  } else {
+    art = el("div", { class: "news-art-fallback" }, icon("book", "ico news-ico"));
+  }
+  return el("div", { class: "hero-slide" },
+    el("div", { class: "hero-art" }, art),
+    el("div", { class: "hero-fade" }),
+    el("div", { class: "hero-copy" },
+      el("div", { class: "hero-kicker" }, el("span", { class: "pill" }, "F1 NEWS"), item.source),
+      el("h1", { class: "hero-title news-title" }, item.title),
+      el("p", { class: "hero-meta" }, item.summary),
+      el("div", { class: "hero-btns" },
+        el("a", { class: "btn-play", href: item.link, target: "_blank", rel: "noopener" }, `Read on ${item.source} ↗`))));
+}
+
+// 2027's provisional calendar (FIA/F1.com, announced 16 Sep 2026): round 1 is
+// Bahrain, 14 March. Session times aren't published yet, so we only show a day count.
+const NEXT_SEASON_OPENER = {
+  season: 2027, name: "Bahrain Grand Prix", circuit_id: "bahrain",
+  circuit_name: "Bahrain International Circuit", locality: "Sakhir", country: "Bahrain",
+  date: "2027-03-14", source: "https://en.wikipedia.org/wiki/2027_Formula_One_World_Championship",
+};
+
+function buildNextSeasonSlide() {
+  const o = NEXT_SEASON_OPENER;
+  const raceDate = new Date(`${o.date}T12:00:00Z`);
+  const days = Math.max(0, Math.ceil((raceDate - Date.now()) / 86400000));
+  return el("div", { class: "hero-slide" },
+    el("div", { class: "hero-art" }, trackMapCanvas(o.circuit_id, 150, 100, 4)),
+    el("div", { class: "hero-fade" }),
+    el("div", { class: "hero-copy" },
+      el("div", { class: "hero-kicker" }, el("span", { class: "pill live" }, "NEXT SEASON"), `Round 1 · ${o.season}`),
+      el("h1", { class: "hero-title" }, o.name),
+      el("p", { class: "hero-meta" }, `${o.circuit_name} · ${o.locality}, ${o.country}`, el("br"),
+        new Intl.DateTimeFormat(undefined, { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(raceDate)),
+      el("div", { class: "hero-cd" }, el("small", {}, "LIGHTS OUT IN"), el("div", { class: "countdown" }, `${days} DAYS`)),
+      el("p", { class: "small podium-credit" }, el("a", { href: o.source, target: "_blank", rel: "noopener" }, "Provisional calendar · Wikipedia ↗")),
+      el("div", { class: "hero-btns" },
+        el("button", { class: "btn-sec", type: "button", onclick: () => showTab("tracks") }, "Full calendar"))));
+}
+
+function renderHero(next, last, races, standings) {
+  const box = $("#homeHero"); if (!box) return;
+  box.innerHTML = ""; clearInterval(S.heroTimer);
+  const sch = S.schedule;
+  const feat = next || last;
+  const champion = !next && standings && standings.year === sch.season && standings.drivers && standings.drivers.length >= 3;
+  const slides = [buildNextSeasonSlide()];
+  if (champion) slides.push(buildChampionSlide(standings, races, sch));
+  if (feat) slides.push(buildRaceSlide(feat, next, races, sch));
+  const newsItems = S.news && S.news.items ? S.news.items : [];
+  // prefer headlines with a photo (most RaceFans items have none) so the carousel isn't mostly icon slides
+  [...newsItems.filter(i => i.image), ...newsItems.filter(i => !i.image)].slice(0, 4).forEach(item => slides.push(buildNewsSlide(item)));
+  if (!slides.length) {
+    box.append(el("div", { class: "hero-slide" }, el("div", { class: "hero-copy" }, el("h1", { class: "hero-title" }, "8-bit F1 World"),
+      el("p", { class: "hero-meta" }, "Standings, circuits, drivers and highlights since 1950."))));
+    return;
+  }
+  const track = el("div", { class: "hero-track" }, slides);
+  box.append(track);
+  if (slides.length < 2) return;   // no carousel chrome needed for a single slide
+  const go = (i) => track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" });
+  const current = () => Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+  const dots = el("div", { class: "hero-dots" }, slides.map((_, i) => el("button", { type: "button", "aria-label": `Slide ${i + 1}`,
+    onclick: () => go(i) })));
+  const mark = () => [...dots.children].forEach((d, i) => d.classList.toggle("on", i === Math.min(slides.length - 1, current())));
+  track.addEventListener("scroll", () => requestAnimationFrame(mark), { passive: true });
+  let paused = false;
+  ["touchstart", "pointerdown"].forEach(ev => track.addEventListener(ev, () => { paused = true; clearTimeout(S.heroResume); S.heroResume = setTimeout(() => paused = false, 8000); }, { passive: true }));
+  S.heroTimer = setInterval(() => {
+    if (paused || S.tab !== "home" || document.hidden) return;
+    go((current() + 1) % slides.length);
+  }, 7000);
+  box.append(
+    el("button", { class: "hero-arrow prev", type: "button", "aria-label": "Previous slide", onclick: () => go((current() - 1 + slides.length) % slides.length) }, "‹"),
+    el("button", { class: "hero-arrow next", type: "button", "aria-label": "Next slide", onclick: () => go((current() + 1) % slides.length) }, "›"),
+    dots);
+  mark();
 }
 
 // Home weather uses the circuit coordinates from the race calendar.
@@ -1085,7 +1261,7 @@ function renderDashboard() {
   const next = races.find(r => r.round === (sch && sch.next_round));
   const done = races.filter(r => r.winner);
   const last = done[done.length - 1];
-  renderHero(next, last, races);
+  renderHero(next, last, races, S.standings);
   renderCarousel(next, last, races);
   refreshTrackWeather();
 
@@ -1583,6 +1759,11 @@ async function loadHighlights(season) {
   try { S.hl = await api("/api/highlights" + (season ? `?season=${season}` : "")); }
   catch (e) { S.hl = null; }
   renderHighlights();
+}
+
+async function loadNews() {
+  try { S.news = await api("/api/news"); } catch (e) { S.news = null; }
+  if (S.tab === "home") renderDashboard();
 }
 
 function tvStatic(W = 64, H = 36) {
@@ -2192,7 +2373,7 @@ async function init() {
 
   S.legendEra = "all";
   try { S.legendCredits = await fetch("legends/credits.json").then(r => r.json()); } catch (e) { S.legendCredits = {}; }
-  setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
+  setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); loadNews(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
   if (S.sport === "motogp") setSport("motogp");
   else if (S.lastF1Tab !== "home") showTab(S.lastF1Tab);        // land back where you left off on refresh
   setInterval(refreshTrackWeather, 60 * 1000);

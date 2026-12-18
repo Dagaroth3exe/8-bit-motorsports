@@ -4,6 +4,7 @@ Serves the static UI from webui/static/ and a small JSON API:
     GET  /api/meta       data date, counts, whether the model is loaded
     GET  /api/drivers    every driver: stats, info, seasons (year -> team)
     GET  /api/teams      every constructor: stats, info
+    GET  /api/news       latest F1 headlines (Autosport + RaceFans RSS), cached
     POST /api/ask        {"q": "...", "session": "...", "mode": "fast"|"verify"}
 
 Usage (from the project root):
@@ -35,6 +36,7 @@ import json as _json
 
 sys.path.insert(0, os.path.join(ROOT, "webui"))
 from schedule import get_season, jolpica, schedule_answer
+from news import get_news
 import highlights
 import f1pull
 import live
@@ -254,6 +256,10 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
     @app.get("/api/schedule")
     def schedule(season: int = 0, refresh: bool = False):
         return get_season(season or None, force=refresh)
+
+    @app.get("/api/news")
+    def news(refresh: bool = False):
+        return get_news(force=refresh)
 
     @app.get("/api/highlights")
     def highlight_videos(season: int = 0):

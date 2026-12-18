@@ -12,7 +12,7 @@ COPY --chown=app:app rag.py ./
 COPY --chown=app:app rag_index/ rag_index/
 COPY --chown=app:app f1db_raw/extracted/ f1db_raw/extracted/
 COPY --chown=app:app f1_raw/extracted/ f1_raw/extracted/
-COPY --chown=app:app webui/server.py webui/schedule.py webui/highlights.py webui/
+COPY --chown=app:app webui/server.py webui/schedule.py webui/highlights.py webui/news.py webui/
 COPY --chown=app:app webui/cache/ webui/cache/
 COPY --chown=app:app webui/static/ webui/static/
 
