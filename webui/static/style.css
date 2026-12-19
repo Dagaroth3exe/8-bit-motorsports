@@ -1274,8 +1274,7 @@ body.app .legend-card::after { display: none; }
 }
 
 /* ---- Home: featured carousel */
-body.app .carousel { display: block; margin: 0 -16px 8px; }
-body.app #homeHero { display: none; }
+/* the hero carousel (#homeHero) replaces this older strip everywhere, including app mode */
 .car-track { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 16px; scrollbar-width: none; overscroll-behavior-x: contain; }
 .car-track::-webkit-scrollbar { display: none; }
 .car-slide { position: relative; flex: 0 0 100%; aspect-ratio: 4 / 5; max-height: 72vh; border-radius: 18px; overflow: hidden; scroll-snap-align: center;
@@ -1308,7 +1307,7 @@ body.app #homeHero { display: none; }
   .car-title { font-size: 40px; }
   .car-sprite { left: auto; right: 4%; transform: none; width: 42% !important; top: 4%; }
 }
-@media (min-width: 700px) { body.app .carousel { margin: 0 -24px 8px; } .car-track { padding: 4px 24px; } }
+@media (min-width: 700px) { .car-track { padding: 4px 24px; } }
 
 /* rails: Apple-style "Title ›" headers, edge-to-edge scrolling */
 body.app .rail { margin-top: 28px; }
