@@ -1241,12 +1241,17 @@ body.app.scrolled:not(.on-home) .brand { opacity: 0; transition: opacity .2s; }
 body.app main { padding: calc(54px + env(safe-area-inset-top)) 16px calc(40px + env(safe-area-inset-bottom)); max-width: none; }
 body.app footer { display: none; }
 
-/* home: let the hero run full-bleed behind the floating header instead of starting below it */
-body.app.on-home main { padding-top: env(safe-area-inset-top); }
-body.app.on-home #homeHero { position: relative; }
-body.app.on-home #homeHero::before { content: ""; position: absolute; top: 0; left: 0; right: 0;
-  height: calc(90px + env(safe-area-inset-top)); z-index: 2; pointer-events: none;
-  background: linear-gradient(180deg, rgba(0, 0, 0, .6), rgba(0, 0, 0, 0)); }
+/* home: the hero runs full-bleed behind the header, but the header stays frosted (blurred/
+   tinted ambience of the photo, not the sharp image) so the logo/menu/avatar never sit
+   directly on top of unblurred artwork. Scoped to the same width the hero itself switches
+   to a stacked (image-above-text) layout at -- outside that range the hero overlays its
+   title on the image, which would clash with a full-bleed header. */
+@media (max-width: 900px) {
+  body.app.on-home main { padding-top: calc(env(safe-area-inset-top) + 14px); }
+  body.app.on-home header { background: rgba(10, 10, 14, .32); border-bottom-color: rgba(255, 255, 255, .06);
+    backdrop-filter: saturate(160%) blur(20px); -webkit-backdrop-filter: saturate(160%) blur(20px); }
+  body.app.on-home.scrolled header { background: rgba(18, 18, 22, .82); }
+}
 
 /* large title + segmented control */
 body.app .app-head { display: block; margin: 4px 0 16px; }
