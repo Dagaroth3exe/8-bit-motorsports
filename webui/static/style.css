@@ -1091,7 +1091,7 @@ img, canvas, video, iframe { max-width: 100%; }
 }
 @media (max-width: 900px) {
   .hero-slide { flex-direction: column; align-items: stretch; min-height: 0; }
-  .hero-art { position: relative; width: auto; margin: 0 -24px; height: clamp(230px, 46vw, 420px);
+  .hero-art { position: relative; width: auto; margin: 0 -24px; height: clamp(280px, 58vw, 440px);
     -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent); }
   .hero-fade { display: none; }
   .hero-copy { padding: 0 0 34px; margin-top: -28px; max-width: none; }
@@ -1247,7 +1247,7 @@ body.app footer { display: none; }
    to a stacked (image-above-text) layout at -- outside that range the hero overlays its
    title on the image, which would clash with a full-bleed header. */
 @media (max-width: 900px) {
-  body.app.on-home main { padding-top: calc(env(safe-area-inset-top) + 14px); }
+  body.app.on-home main { padding-top: calc(env(safe-area-inset-top) + 45px); }
   body.app.on-home header { background: rgba(10, 10, 14, .32); border-bottom-color: rgba(255, 255, 255, .06);
     backdrop-filter: saturate(160%) blur(20px); -webkit-backdrop-filter: saturate(160%) blur(20px); }
   body.app.on-home.scrolled header { background: rgba(18, 18, 22, .82); }
