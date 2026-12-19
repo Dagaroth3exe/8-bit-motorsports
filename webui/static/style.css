@@ -1241,6 +1241,13 @@ body.app.scrolled:not(.on-home) .brand { opacity: 0; transition: opacity .2s; }
 body.app main { padding: calc(54px + env(safe-area-inset-top)) 16px calc(40px + env(safe-area-inset-bottom)); max-width: none; }
 body.app footer { display: none; }
 
+/* home: let the hero run full-bleed behind the floating header instead of starting below it */
+body.app.on-home main { padding-top: env(safe-area-inset-top); }
+body.app.on-home #homeHero { position: relative; }
+body.app.on-home #homeHero::before { content: ""; position: absolute; top: 0; left: 0; right: 0;
+  height: calc(90px + env(safe-area-inset-top)); z-index: 2; pointer-events: none;
+  background: linear-gradient(180deg, rgba(0, 0, 0, .6), rgba(0, 0, 0, 0)); }
+
 /* large title + segmented control */
 body.app .app-head { display: block; margin: 4px 0 16px; }
 body.app.on-home .app-head { display: none; }
