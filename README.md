@@ -1,4 +1,4 @@
-# 8-bit F1 World
+# 8-bit Motorsports
 
 A Formula 1 companion site with a pixel-art/streaming-app look, built around a small
 fine-tuned LLM + retrieval-augmented generation (RAG) pipeline for natural-language
