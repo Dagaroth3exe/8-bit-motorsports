@@ -1103,18 +1103,6 @@ function weatherRace(schedule, now) {
   return running || races.find(race => Date.parse(race.start) > now) || races.at(-1);
 }
 
-function weatherLabel(code, isDay) {
-  if (code === 0) return [isDay ? "☀" : "☾", isDay ? "Sunny" : "Clear"];
-  if (code === 1 || code === 2) return ["☁", code === 1 ? "Mostly clear" : "Partly cloudy"];
-  if (code === 3) return ["☁", "Overcast"];
-  if (code === 45 || code === 48) return ["≋", "Fog"];
-  if (code >= 51 && code <= 57) return ["☂", "Drizzle"];
-  if ((code >= 61 && code <= 67) || (code >= 80 && code <= 82)) return ["☂", "Rain"];
-  if ((code >= 71 && code <= 77) || code === 85 || code === 86) return ["❄", "Snow"];
-  if (code >= 95 && code <= 99) return ["ϟ", "Thunderstorms"];
-  return ["", "Current conditions"];
-}
-
 function raceStartConditions(hourly, start) {
   // Hourly precipitation is for the period ending at the timestamp. Check the
   // hour containing the start and the one before it for a potentially damp track.
@@ -1195,58 +1183,27 @@ async function refreshTrackWeather() {
   updateRaceTyrePanel(race, now, tyreForecast);
   if (previous && now < previous.refreshAt) return;
 
-  const box = $("#weatherConditions");
-  $("#weatherVenue").textContent = race ? race.circuit_name || race.locality || race.name : "";
-  const message = (text) => box.replaceChildren(el("p", { class: "small" }, text));
   const request = S.trackWeather = { key, refreshAt: Infinity, tyreForecast };
-  if (!hasCoords) {
-    message(race ? "Weather is unavailable for this circuit." : "Weather will appear when a race venue is available.");
-    return;
-  }
+  if (!hasCoords || !canForecast) return;
 
-  if (!previous) message("Loading track weather…");
   const query = new URLSearchParams({
     latitude: race.lat, longitude: race.lon,
-    current: "temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m,is_day",
-    timezone: "auto", timeformat: "unixtime", forecast_days: 1,
+    hourly: "precipitation,precipitation_probability,temperature_2m,weather_code",
+    timezone: "auto", timeformat: "unixtime", forecast_days: 9,
   });
-  if (canForecast) {
-    query.set("hourly", "precipitation,precipitation_probability,temperature_2m,weather_code");
-    query.set("forecast_days", "9");
-    if (start < now) query.set("past_days", "1");
-  }
+  if (start < now) query.set("past_days", "1");
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 8000);
   try {
     const response = await fetch(`https://api.open-meteo.com/v1/forecast?${query}`, { signal: controller.signal });
     if (!response.ok) throw new Error(`Weather request failed: ${response.status}`);
-    const { current, hourly, timezone } = await response.json();
+    const { hourly, timezone } = await response.json();
     if (S.trackWeather !== request) return;
-    request.tyreForecast = canForecast ? { hourly, timezone } : null;
+    request.tyreForecast = { hourly, timezone };
     updateRaceTyrePanel(race, Date.now(), request.tyreForecast, true);
-    if (!Number.isFinite(current?.temperature_2m)) {
-      message("Current conditions are unavailable.");
-      request.refreshAt = Date.now() + 60 * 1000;
-      return;
-    }
-    const [symbol, condition] = weatherLabel(current.weather_code, current.is_day);
-    const localTime = Number.isFinite(current.time) && new Intl.DateTimeFormat(undefined, {
-      hour: "numeric", minute: "2-digit", timeZone: timezone || "UTC", timeZoneName: "short",
-    }).format(current.time * 1000);
-    box.replaceChildren(
-      el("div", { class: "weather-reading" },
-        el("span", { class: "weather-icon", "aria-hidden": "true" }, symbol),
-        el("div", {}, el("strong", {}, `${Math.round(current.temperature_2m)}°C`), el("span", {}, condition))),
-      el("div", { class: "weather-details" },
-        Number.isFinite(current.wind_speed_10m) ? el("span", {}, `Wind ${Math.round(current.wind_speed_10m)} km/h`) : null,
-        Number.isFinite(current.relative_humidity_2m) ? el("span", {}, `Humidity ${current.relative_humidity_2m}%`) : null),
-      el("div", { class: "weather-source" },
-        localTime ? el("span", {}, `As of ${localTime}`) : null,
-        el("a", { href: "https://open-meteo.com/" }, "Open-Meteo")));
     request.refreshAt = Date.now() + 15 * 60 * 1000;
   } catch (error) {
     if (S.trackWeather !== request) return;
-    message("Track weather is temporarily unavailable.");
     request.tyreForecast = tyreForecast ? { timezone: tyreForecast.timezone } : null;
     updateRaceTyrePanel(race, Date.now(), request.tyreForecast, true);
     request.refreshAt = Date.now() + 60 * 1000;

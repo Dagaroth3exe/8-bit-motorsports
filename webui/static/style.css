@@ -920,21 +920,6 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
 .dash-winner b { display: block; font-size: 20px; line-height: 1.1; }
 .dash-last .hi-btn { margin-top: auto; align-self: flex-start; }
 .trackside { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr)); gap: 16px; margin: 14px 0; }
-.panel.track-weather { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 26px;
-  padding: 14px 20px; border-inline-start: 3px solid #80c4f8; }
-.weather-place { flex: 1 1 185px; min-width: 0; }
-.weather-place .panel-title { margin-bottom: 2px; }
-.weather-place p { margin: 0; color: var(--ink); font-weight: 700; }
-.weather-place p:empty { display: none; }
-.weather-conditions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; min-width: 0; }
-.weather-conditions > p { margin: 0; }
-.weather-reading { display: flex; align-items: center; gap: 10px; }
-.weather-icon { font: 27px/1.15 system-ui, sans-serif; color: #a5d9ff; }
-.weather-icon:empty { display: none; }
-.weather-reading strong { display: block; font: 700 24px/1.1 var(--mono); font-variant-numeric: tabular-nums; }
-.weather-reading div > span, .weather-details, .weather-source { font-size: 13px; color: var(--muted); }
-.weather-details, .weather-source { display: grid; gap: 2px; }
-.weather-source a { color: inherit; text-underline-offset: 2px; }
 .panel.race-tyres { padding: 14px 20px; }
 .race-tyres .panel-title { margin-bottom: 6px; }
 .race-tyres p { margin: 5px 0 0; }
@@ -947,9 +932,7 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
 .race-tyre-data { font-weight: 600; }
 @media (max-width: 760px) {
   .trackside { grid-template-columns: 1fr; gap: 10px; }
-  .panel.track-weather, .panel.race-tyres { padding: 12px 15px; }
-  .weather-place, .weather-conditions { flex-basis: 100%; }
-  .weather-conditions { column-gap: 16px; }
+  .panel.race-tyres { padding: 12px 15px; }
 }
 
 /* ---------------------------------------------------------------- home: rails */
