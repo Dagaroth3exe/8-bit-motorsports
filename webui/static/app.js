@@ -419,6 +419,28 @@ async function ask(q) {
 // above. Backed by /api/ask: RAG over rag_index/, answered by Groq when no local model
 // is loaded (e.g. on Vercel) - see webui/groq_client.py.
 
+const ASK_CARD_SUGGESTIONS = [
+  "Who won the 2008 Monaco Grand Prix?", "Who is the 2026 world champion?",
+  "Hamilton pole positions", "Ferrari vs McLaren", "What is a slipstream?", "What is DRS?",
+];
+
+// Types each suggestion into the input's placeholder, one at a time, pausing while
+// the input is focused or has text - stands in for the suggestion chips on mobile,
+// where they're hidden to keep just the bar over the carousel (see style.css).
+function cycleAskPlaceholder(input) {
+  let qi = 0, ci = 0, deleting = false;
+  const tick = () => {
+    if (document.activeElement === input || input.value) { setTimeout(tick, 400); return; }
+    const full = ASK_CARD_SUGGESTIONS[qi];
+    ci += deleting ? -1 : 1;
+    input.placeholder = full.slice(0, ci);
+    if (!deleting && ci >= full.length) { deleting = true; setTimeout(tick, 1900); return; }
+    if (deleting && ci <= 0) { deleting = false; qi = (qi + 1) % ASK_CARD_SUGGESTIONS.length; setTimeout(tick, 400); return; }
+    setTimeout(tick, deleting ? 16 : 38);
+  };
+  tick();
+}
+
 function setupAskCard() {
   const form = $("#askCardForm");
   if (!form) return;
@@ -429,6 +451,7 @@ function setupAskCard() {
     if (q) askCard(q);
   };
   $$(".ask-card-chip").forEach(b => b.onclick = () => askCard(b.textContent));
+  cycleAskPlaceholder($("#askCardInput"));
 }
 
 function askCardSession() {

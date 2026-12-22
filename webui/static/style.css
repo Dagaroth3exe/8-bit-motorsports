@@ -1129,13 +1129,27 @@ img, canvas, video, iframe { max-width: 100%; }
   .d-head { grid-template-columns: auto 1fr; }
   .d-team { grid-column: 1 / -1; }
 
-  /* below this width the side-by-side split doesn't have room: stack them
-     instead, each full width and inset like every other panel on the page
-     (no page-edge bleed) - the ask panel first, the carousel below it. */
-  .hero-stage { display: flex; flex-direction: column-reverse; }
-  .hero-carousel { flex: none; }
+  /* below this width the side-by-side split doesn't have room: merge the ask
+     bar onto the carousel itself instead of a separate panel - just the
+     search bar, floating over the top of the hero image, with the heading/
+     subtitle/chips hidden (the rotating placeholder in app.js takes over
+     showing example questions). An answer, when asked, opens as its own
+     floating panel just below the bar. */
+  .hero-stage { display: block; }
   .ask-card.ask-card-side {
-    flex: none; margin: 0 0 16px; max-height: none; border-radius: var(--radius);
+    position: absolute; left: 16px; right: 16px; top: 14px; z-index: 5;
+    flex: none; margin: 0; padding: 0; max-height: none; overflow: visible;
+    background: none; border: 0; box-shadow: none; backdrop-filter: none;
+  }
+  .ask-card-kicker, .ask-card-title, .ask-card-sub, .ask-card-chips { display: none; }
+  .ask-card-bar {
+    background: rgba(10, 10, 14, .55); backdrop-filter: blur(16px) saturate(160%); -webkit-backdrop-filter: blur(16px) saturate(160%);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, .4), 0 0 0 1px rgba(255, 255, 255, .1) inset;
+  }
+  .ask-card-out {
+    margin-top: 10px; padding: 16px 18px; border-top: 0; max-height: calc(clamp(280px, 58vw, 440px) - 110px);
+    overflow-y: auto; background: rgba(10, 10, 14, .78); backdrop-filter: blur(16px) saturate(160%);
+    -webkit-backdrop-filter: blur(16px) saturate(160%); border-radius: 14px; box-shadow: 0 14px 34px rgba(0, 0, 0, .4);
   }
 }
 
