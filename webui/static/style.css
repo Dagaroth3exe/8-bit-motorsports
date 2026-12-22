@@ -1146,7 +1146,10 @@ img, canvas, video, iframe { max-width: 100%; }
      showing example questions). An answer, when asked, opens as its own
      floating panel just below the bar. */
   .hero-stage { display: block; }
-  .ask-card.ask-card-side {
+  /* body.app .panel (the phone-app theme) sets a solid background on every panel,
+     ask-card-side included - needs matching specificity here to actually cancel it,
+     or that shows through as a squared card behind the pill-shaped bar. */
+  body.app .ask-card.ask-card-side {
     position: absolute; left: 16px; right: 16px; top: 14px; z-index: 5;
     flex: none; margin: 0; padding: 0; max-height: none; overflow: visible; border-radius: 0;
     background: none; border: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none;
