@@ -255,7 +255,6 @@ function showTab(name) {
   if (name === "stories") renderStories();
   updateAppChrome(name);
   if (name === "teams") openTeamPage();
-  if (name === "home") refreshTrackWeather();
   beep(660); vibrate(TAP);
 }
 
@@ -1094,7 +1093,13 @@ const NEXT_SEASON_OPENER = {
 function buildNextSeasonSlide() {
   const o = NEXT_SEASON_OPENER;
   const raceDate = new Date(`${o.date}T12:00:00Z`);
-  const days = Math.max(0, Math.ceil((raceDate - Date.now()) / 86400000));
+  // Calendar-day difference (UTC midnight to UTC midnight), not a fractional/noon-anchored
+  // one - otherwise the displayed count flips a day earlier or later depending on what
+  // time of day "now" happens to be, instead of changing once at the date boundary.
+  const now = new Date();
+  const todayUTC = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const raceUTC = Date.UTC(raceDate.getUTCFullYear(), raceDate.getUTCMonth(), raceDate.getUTCDate());
+  const days = Math.max(0, Math.round((raceUTC - todayUTC) / 86400000));
   return el("div", { class: "hero-slide" },
     el("div", { class: "hero-art" }, trackMapCanvas(o.circuit_id, 150, 100, 4)),
     el("div", { class: "hero-fade" }),
@@ -1148,125 +1153,6 @@ function renderHero(next, last, races, standings) {
   mark();
 }
 
-// Home weather uses the circuit coordinates from the race calendar.
-function weatherRace(schedule, now) {
-  const races = schedule?.races || [];
-  const running = races.find(race => {
-    const start = Date.parse(race.start);
-    return race.time_known && now >= start && now < start + 3 * 60 * 60 * 1000;
-  });
-  return running || races.find(race => Date.parse(race.start) > now) || races.at(-1);
-}
-
-function raceStartConditions(hourly, start) {
-  // Hourly precipitation is for the period ending at the timestamp. Check the
-  // hour containing the start and the one before it for a potentially damp track.
-  const startSeconds = start / 1000;
-  const i = hourly?.time?.findIndex(time => time > startSeconds) ?? -1;
-  if (i < 1 || hourly.time[i] - startSeconds > 3600) return null;
-  const precipitation = [hourly.precipitation?.[i - 1], hourly.precipitation?.[i]];
-  const probabilities = [hourly.precipitation_probability?.[i - 1], hourly.precipitation_probability?.[i]];
-  const codes = [hourly.weather_code?.[i - 1], hourly.weather_code?.[i]];
-  if (![...precipitation, ...probabilities, ...codes].every(Number.isFinite)) return null;
-  return { precipitation, chance: Math.max(...probabilities), codes, airTemp: hourly.temperature_2m?.[i - 1] };
-}
-
-function raceStartTyre({ precipitation: [recent, opening], chance, codes: [recentCode, openingCode] }) {
-  // The rainfall thresholds are heuristics. The forecast cannot see standing
-  // water, drainage or how much of the track has dried.
-  const frozen = (code) => [56, 57, 66, 67, 71, 73, 75, 77, 85, 86].includes(code);
-  const heavyRain = (code) => code === 65 || code === 82;
-  if (frozen(recentCode) || frozen(openingCode)) return ["uncertain", "Check track conditions", "Frozen precipitation is forecast. A tyre pick needs actual track conditions."];
-  if (opening >= 4 || heavyRain(openingCode)) return ["wet", "Full wet", "Heavy rain near lights out could leave standing water. Full wets suit a soaked track."];
-  if (recent >= 4 || heavyRain(recentCode)) return ["intermediate", "Intermediate if drying", "Heavy rain before the start could leave the track wet. Go to full wets if water is still pooling."];
-  if (opening >= 0.2 || recent >= 0.2) return ["intermediate", "Intermediate", "Rain around the start could leave the surface damp. Intermediates suit a damp or drying track."];
-  if (chance >= 40 || recentCode >= 95 || openingCode >= 95) return ["uncertain", "Medium slick if dry", "Showers are possible. Keep intermediates ready if the track gets damp before lights out."];
-  return ["medium", "Medium slick", "Dry conditions are favoured. Mediums balance grip and tyre life for the opening stint."];
-}
-
-function renderRaceTyre(box, hourly, start, timezone) {
-  const forecast = raceStartConditions(hourly, start);
-  if (!forecast) {
-    box.replaceChildren(el("p", { class: "small" }, "Race-start forecast is unavailable."));
-    return;
-  }
-  const [type, label, why] = raceStartTyre(forecast);
-  const localStart = new Intl.DateTimeFormat(undefined, {
-    weekday: "short", hour: "numeric", minute: "2-digit", timeZone: timezone || "UTC", timeZoneName: "short",
-  }).format(start);
-  const air = Number.isFinite(forecast.airTemp) ? ` · ${Math.round(forecast.airTemp)}°C air` : "";
-  box.replaceChildren(
-    el("div", { class: "race-tyre-pick" }, el("span", { class: `race-tyre-mark ${type}`, "aria-hidden": "true" }),
-      el("strong", {}, label)),
-    el("p", { class: "race-tyre-why" }, why),
-    el("p", { class: "small race-tyre-data" }, `${localStart} · ${forecast.chance}% chance of precipitation near start${air}`),
-    el("p", { class: "small race-tyre-note" }, "Forecast-based estimate. Teams make the call from the track surface and their race strategy."));
-}
-
-function isRaceTyreDay(race, now, timezone) {
-  if (!timezone) return false;
-  const formatDay = new Intl.DateTimeFormat("en-CA", { dateStyle: "short", timeZone: timezone });
-  const today = formatDay.format(now);
-  const isToday = (start) => {
-    const time = Date.parse(start);
-    return Number.isFinite(time) && formatDay.format(time) === today;
-  };
-  return isToday(race.start) || (race.sessions || []).some(session => session.name === "Qualifying" && isToday(session.start));
-}
-
-function updateRaceTyrePanel(race, now, forecast, refreshed = false) {
-  const panel = $("#raceTyrePanel");
-  const visible = !!forecast && isRaceTyreDay(race, now, forecast.timezone);
-  if (panel.hidden === !visible && !refreshed) return;
-  const box = $("#raceTyreForecast");
-  if (visible) renderRaceTyre(box, forecast.hourly, Date.parse(race.start), forecast.timezone);
-  else box.replaceChildren();
-  panel.hidden = !visible;
-}
-
-async function refreshTrackWeather() {
-  if (S.tab !== "home" || document.hidden) return;
-  const now = Date.now();
-  const race = weatherRace(S.schedule, now);
-  const hasCoords = Number.isFinite(race?.lat) && Number.isFinite(race?.lon);
-  const key = race ? `${race.start}:${race.circuit_id}:${race.lat}:${race.lon}` : "";
-  const previous = S.trackWeather?.key === key ? S.trackWeather : null;
-  const start = Date.parse(race?.start);
-  const ended = race?.winner || now >= start + 3 * 60 * 60 * 1000;
-  const canForecast = hasCoords && race.time_known && Number.isFinite(start) && !ended && start - now <= 7 * 24 * 60 * 60 * 1000;
-  const tyreForecast = canForecast ? previous?.tyreForecast : null;
-  updateRaceTyrePanel(race, now, tyreForecast);
-  if (previous && now < previous.refreshAt) return;
-
-  const request = S.trackWeather = { key, refreshAt: Infinity, tyreForecast };
-  if (!hasCoords || !canForecast) return;
-
-  const query = new URLSearchParams({
-    latitude: race.lat, longitude: race.lon,
-    hourly: "precipitation,precipitation_probability,temperature_2m,weather_code",
-    timezone: "auto", timeformat: "unixtime", forecast_days: 9,
-  });
-  if (start < now) query.set("past_days", "1");
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 8000);
-  try {
-    const response = await fetch(`https://api.open-meteo.com/v1/forecast?${query}`, { signal: controller.signal });
-    if (!response.ok) throw new Error(`Weather request failed: ${response.status}`);
-    const { hourly, timezone } = await response.json();
-    if (S.trackWeather !== request) return;
-    request.tyreForecast = { hourly, timezone };
-    updateRaceTyrePanel(race, Date.now(), request.tyreForecast, true);
-    request.refreshAt = Date.now() + 15 * 60 * 1000;
-  } catch (error) {
-    if (S.trackWeather !== request) return;
-    request.tyreForecast = tyreForecast ? { timezone: tyreForecast.timezone } : null;
-    updateRaceTyrePanel(race, Date.now(), request.tyreForecast, true);
-    request.refreshAt = Date.now() + 60 * 1000;
-  } finally {
-    clearTimeout(timeout);
-  }
-}
-
 function renderDashboard() {
   if (!$("#homeHero")) return;
   const sch = S.schedule, races = (sch && sch.races) || [];
@@ -1275,7 +1161,6 @@ function renderDashboard() {
   const last = done[done.length - 1];
   renderHero(next, last, races, S.standings);
   renderCarousel(next, last, races);
-  refreshTrackWeather();
 
   // last race panel
   const lb = $("#dashLast"); lb.innerHTML = "";
@@ -2388,7 +2273,6 @@ async function init() {
   setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupAskCard(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); loadNews(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
   if (S.sport === "motogp") setSport("motogp");
   else if (S.lastF1Tab !== "home") showTab(S.lastF1Tab);        // land back where you left off on refresh
-  setInterval(refreshTrackWeather, 60 * 1000);
   if (ASK_ENABLED) botSay(S.fav ? `Radio check, ${favDriver().name.split(" ")[0]} here. Ask me anything about F1, from 1950 to today.` :
                  "Welcome to 8-bit F1 World! Pick your team and driver to get started.");
   if (params.get("tab") && (LIVE_ENABLED || params.get("tab") !== "live")) showTab(params.get("tab"));

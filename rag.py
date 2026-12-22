@@ -106,6 +106,13 @@ class Retriever:
         # Entity names (drivers, constructors) as token tuples -> passage index.
         self.entities = [(tuple(tokenize(p["name"])), i) for i, p in enumerate(self.passages)
                          if p.get("name") and p["kind"] in ("driver", "constructor")]
+        # Glossary terms: match on their short aliases ("DRS", "halo", "slipstream"...)
+        # rather than the full (often verbose) passage name, so a query naming the
+        # term gets that exact passage boosted to the top like a driver/team name does.
+        for i, p in enumerate(self.passages):
+            if p["kind"] == "glossary":
+                for alias in p.get("aliases", []):
+                    self.entities.append((tuple(tokenize(alias)), i))
         # Circuit names/places for the router: "how long is Monza?" is F1. Grand Prix
         # titles are left out - they are mostly country names ("capital of Australia?").
         generic = {"grand", "prix", "circuit", "international", "street", "the", "de", "of", "park", "city"}
@@ -250,7 +257,14 @@ SMALL_TALK = re.compile(
 F1_WORDS = {stem(w) for w in """f1 formula grand prix gp race raced racing win won winner victory pole podium
     champion championship title driver team constructor season circuit track lap fastest born birthday birth
     nationality age old point start entry debut length long km turn corner lineup line teammate drive drove
-    driving retire retired record qualifying qualified grid car engine standings career""".split()}
+    driving retire retired record qualifying qualified grid car engine standings career
+    slipstream draft tow downforce drag drs ers mgu mgu-k mgu-h aero aerodynamic wing wings floor diffuser halo
+    turbo turbocharger chassis battery energy harvest deploy brake brakes tyre tyres tire tires compound slick
+    slicks intermediate wets undercut overcut apex chicane kerb curb marshal flag flags yellow red blue chequered
+    chequered-flag parc ferme penalty penalties sector sectors gap interval pit pitlane box chequered stewards
+    fia overtake overtaking dirty clean grip traction telemetry sprint practice fp1 fp2 fp3 safety vsc dnf
+    graining blistering formation sidepod nose cockpit wheelbase ballast steward
+    apex chicane hairpin kerb curb camber understeer oversteer principal power runoff""".split()}
 CHAT_SYSTEM = (
     "You are a friendly Formula 1 statistics assistant. Reply in one or two short sentences. "
     "You can answer questions about F1 drivers, teams, races, circuits and seasons from 1950 to 2026."

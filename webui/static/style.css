@@ -815,7 +815,11 @@ header::after, header::before { display: none; }
 footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 1600px; margin: 40px auto 0; }
 
 /* ---------------------------------------------------------------- home: hero banner (sliding carousel) */
-.hero-carousel { position: relative; margin: -28px -48px 0; overflow: hidden; }
+/* two zones: the carousel keeps running in the left ~2/3, the ask panel is a
+   fixed side panel in the right ~1/3 - not an overlay, so neither ever covers
+   the other's content. */
+.hero-stage { position: relative; display: flex; align-items: stretch; gap: 16px; }
+.hero-carousel { position: relative; overflow: hidden; flex: 2 1 0; min-width: 0; border-radius: 18px; }
 .hero-track { display: flex; width: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
   scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .hero-track::-webkit-scrollbar { display: none; }
@@ -925,6 +929,19 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
   backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
   box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
 }
+/* side-panel variant: a fixed column next to the carousel (not over it), so
+   neither ever covers the other's content. Frosted glass over a steady dark/red
+   gradient that doesn't change with the slides - a permanent fixture beside the
+   carousel rather than something reacting to it. */
+.ask-card.ask-card-side {
+  flex: 1 1 0; min-width: 260px; margin: 0; padding: 26px 28px;
+  display: flex; flex-direction: column; justify-content: center; overflow-y: auto;
+  background: radial-gradient(160% 140% at 100% 0%, rgba(225, 6, 0, .22), transparent 60%),
+              linear-gradient(185deg, rgba(255, 255, 255, .05), rgba(10, 10, 14, .55));
+  backdrop-filter: blur(22px) saturate(160%); -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border-radius: 18px; border: 1px solid rgba(255, 255, 255, .08);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .35);
+}
 .ask-card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--accent); margin-bottom: 10px; }
 .ask-card-title { margin: 0 0 8px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -.01em; line-height: 1.15; }
 .ask-card-sub { margin: 0 0 24px; color: var(--muted); font-size: 14px; }
@@ -963,21 +980,6 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
 @keyframes askCardIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 760px) {
   .panel.ask-card { padding: 24px 22px; border-radius: 16px; }
-}
-.trackside { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr)); gap: 16px; margin: 14px 0; }
-.panel.race-tyres { padding: 14px 20px; }
-.race-tyres .panel-title { margin-bottom: 6px; }
-.race-tyres p { margin: 5px 0 0; }
-.race-tyre-pick { display: flex; align-items: center; gap: 9px; font-size: 18px; }
-.race-tyre-mark { flex: none; width: 19px; height: 19px; border: 3px solid #a9a9b2; border-radius: 50%; background: #101014; }
-.race-tyre-mark.medium { border-color: #ffd321; }
-.race-tyre-mark.intermediate { border-color: #53db89; }
-.race-tyre-mark.wet { border-color: #67b5ff; }
-.race-tyre-why { font-size: 14px; }
-.race-tyre-data { font-weight: 600; }
-@media (max-width: 760px) {
-  .trackside { grid-template-columns: 1fr; gap: 10px; }
-  .panel.race-tyres { padding: 12px 15px; }
 }
 
 /* ---------------------------------------------------------------- home: rails */
@@ -1064,7 +1066,6 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
 @media (max-width: 700px) {
   main { padding: 20px 16px; }
   footer { padding: 20px 16px; }
-  .hero-carousel { margin: -20px -16px 0; }
   .hero-slide { padding: 0 16px; min-height: 0; flex-direction: column; align-items: stretch; }
   .hero-art { position: relative; width: auto; margin: 0 -16px; height: 240px;
     -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent); mask-image: linear-gradient(to bottom, #000 70%, transparent); }
@@ -1103,7 +1104,6 @@ img, canvas, video, iframe { max-width: 100%; }
   header { padding: 0 24px; gap: 14px; }
   main { padding: 24px 24px 20px; }
   footer { padding: 24px; }
-  .hero-carousel { margin: -24px -24px 0; }
   .hero-slide { padding: 0 24px; }
   .rail-body { margin: 0 -24px; }
   .rail-track { padding: 10px 24px 18px; scroll-padding: 0 24px; }
@@ -1128,6 +1128,14 @@ img, canvas, video, iframe { max-width: 100%; }
   .next-race .nr-right { padding-top: 0; }
   .d-head { grid-template-columns: auto 1fr; }
   .d-team { grid-column: 1 / -1; }
+
+  /* below this width the side-by-side split doesn't have room: stack the ask
+     panel under the carousel instead, each full width and inset like every
+     other panel on the page (no page-edge bleed). */
+  .hero-stage { display: block; }
+  .ask-card.ask-card-side {
+    margin: 16px 0 0; max-height: none; border-radius: var(--radius);
+  }
 }
 
 /* ---- phones */
@@ -1149,7 +1157,6 @@ img, canvas, video, iframe { max-width: 100%; }
 
   main { padding: 18px 16px 16px; }
   footer { padding: 20px 16px; flex-direction: column; }
-  .hero-carousel { margin: -18px -16px 0; }
   .hero-slide { padding: 0 16px; }
   .hero-art { margin: 0 -16px; }
   .hero-arrow { width: 34px; height: 34px; }

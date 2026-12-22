@@ -155,6 +155,27 @@ def team_history(years_teams, cname):
     return "; ".join((f"{a}" if a == b else f"{a}–{b}") + f" {label}" for a, b, label in spans)
 
 
+def glossary_passages():
+    """F1 jargon - track, car and race-day terms - one passage per term, so Ask
+    can answer "what is a slipstream/DRS/undercut" etc. Sourced from the same
+    text already shown in the site's own Learn F1 lessons (webui/static/learn.js),
+    kept in sync via webui/glossary_terms.json."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "webui", "glossary_terms.json")
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        terms = json.load(f)
+    out = []
+    for t in terms:
+        slug = re.sub(r"[^a-z0-9]+", "-", t["term"].lower()).strip("-")
+        p = {"id": f"glossary:{slug}", "kind": "glossary", "name": t["term"],
+             "text": f"{t['term']}: {t['text']}"}
+        if t.get("aliases"):
+            p["aliases"] = t["aliases"]
+        out.append(p)
+    return out
+
+
 def build_passages(data_dir, f1db_dir=None):
     drivers = {d["id"]: d for d in read(data_dir, "drivers.csv")}
     teams_of = driver_teams(data_dir)
@@ -289,6 +310,7 @@ def build_passages(data_dir, f1db_dir=None):
                 f"({len(ds)} driver{'s' if len(ds) != 1 else ''}).")
         out.append({"id": f"lineup:{y}-{c}", "kind": "lineup", "text": text})
 
+    out += glossary_passages()
     return out
 
 

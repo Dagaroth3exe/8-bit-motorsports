@@ -1,0 +1,598 @@
+[
+  {
+    "term": "What is Formula 1?",
+    "text": "Formula 1 is a season of races in cars each team designs. Every race has a winner, and drivers earn points toward two season titles: one for the driver and one for the team.",
+    "topic": "What is Formula 1?"
+  },
+  {
+    "term": "Speed you can feel",
+    "text": "A Formula 1 car brakes from 300 km/h to a hairpin in the length of a football pitch, and corners hard enough to press the driver sideways with five times their body weight.",
+    "topic": "What is Formula 1?"
+  },
+  {
+    "term": "A team sport and a solo sport",
+    "text": "11 teams, 22 drivers, two titles: the Drivers' Championship for the best driver and the Constructors' Championship for the best team (both drivers' points added up).",
+    "topic": "What is Formula 1?"
+  },
+  {
+    "term": "Chess at 300 km/h",
+    "text": "Tyres wear out, rain arrives, a safety car bunches the field: when to pit and which tyre to fit can win or lose a race. Strategy is half the fun.",
+    "topic": "What is Formula 1?"
+  },
+  {
+    "term": "Heroes and rivalries",
+    "text": "Senna vs Prost, Schumacher vs Häkkinen, Hamilton vs Verstappen: 75 years of legends. Meet them in the Legends section.",
+    "topic": "What is Formula 1?"
+  },
+  {
+    "term": "How a race weekend works",
+    "text": "A Grand Prix is the main race of the weekend. In practice, drivers learn the track. In qualifying, they race the clock to decide where they start. In the race, they compete for the win.",
+    "topic": "How a race weekend works"
+  },
+  {
+    "term": "Friday: practice",
+    "text": "Two one-hour practice sessions (FP1, FP2). Teams test set-ups and tyres and learn the track. Nothing is won yet.",
+    "topic": "How a race weekend works"
+  },
+  {
+    "term": "Saturday: qualifying",
+    "text": "After a final practice (FP3), drivers set their fastest laps in three rounds. In 2026, the slowest six drop out in Q1 and six more in Q2. The last ten compete in Q3 for pole position, the first spot on the starting grid.",
+    "topic": "How a race weekend works"
+  },
+  {
+    "term": "Sunday: the race",
+    "text": "About 305 km (Monaco is shorter), roughly 1.5 hours. Five red lights come on, go out together, and they're away. First across the line after the last lap wins.",
+    "topic": "How a race weekend works"
+  },
+  {
+    "term": "Sprint weekends",
+    "text": "Six weekends a year add a short Sprint race (about 100 km, no pit stop needed) with its own Sprint Qualifying. Points go to the top 8: 8, 7, 6, 5, 4, 3, 2, 1.",
+    "topic": "How a race weekend works"
+  },
+  {
+    "term": "Points",
+    "text": "The top 10 in each Grand Prix score 25, 18, 15, 12, 10, 8, 6, 4, 2 and 1 points. Most points at the end of the season wins the championship.",
+    "topic": "How a race weekend works"
+  },
+  {
+    "term": "How laps work",
+    "text": "One lap is one trip around the track. Races cover a set distance, so a shorter track usually means more laps.",
+    "topic": "How laps work"
+  },
+  {
+    "term": "Why the lap count changes",
+    "text": "Most 2026 Grands Prix are scheduled for just over 305 km. Monza is 5.8 km long and takes 53 laps. Spa takes 44. Monaco is the exception: it runs a shorter race of roughly 260 km, which still takes 78 laps on its tight 3.3 km track.",
+    "topic": "How laps work"
+  },
+  {
+    "term": "A closed circuit makes it a contest",
+    "text": "Every car runs the exact same road, so every lap can be timed to a thousandth of a second and compared. Fans see the cars dozens of times, and teams can pit for fresh tyres.",
+    "topic": "How laps work"
+  },
+  {
+    "term": "No two laps are the same",
+    "text": "Fuel burns off and the car gets lighter and faster. Tyres wear and lose grip. The track gets grippier as rubber is laid down. Gaps grow and shrink, pit stops reshuffle the order: a race is a 1.5-hour puzzle, not 50 identical laps.",
+    "topic": "How laps work"
+  },
+  {
+    "term": "Being lapped",
+    "text": "The leader can catch the slowest cars and go a whole lap ahead of them. Blue flags tell the slower car to let the leader through.",
+    "topic": "How laps work"
+  },
+  {
+    "term": "Read the timing screen",
+    "text": "Start with position and gap. P1 is first place. A gap of +2.0 means a driver is two seconds behind the leader. An interval tells you the time to the car directly ahead.",
+    "topic": "Read the timing screen"
+  },
+  {
+    "term": "Lap time",
+    "text": "Shown like 1:21.046: one minute, 21 seconds and 46 thousandths. Lower is faster.",
+    "topic": "Read the timing screen"
+  },
+  {
+    "term": "Sectors and their colours",
+    "text": "Each lap is split into three sectors. Purple = the fastest anyone has gone in that sector. Green = the driver's personal best. Yellow = slower than their best.",
+    "topic": "Read the timing screen"
+  },
+  {
+    "term": "Gap and interval",
+    "text": "Gap is the time to the leader; interval is the time to the car just ahead. \"+1 LAP\" means they've been lapped.",
+    "topic": "Read the timing screen"
+  },
+  {
+    "term": "Pole position and fastest lap",
+    "text": "Pole: the fastest lap in qualifying, so first on the grid. Fastest lap: the quickest single lap in the race.",
+    "topic": "Read the timing screen"
+  },
+  {
+    "term": "Pit stops",
+    "text": "A crew of about 20 changes four tyres in roughly 2–3 seconds. Driving through the pit lane costs about 20 seconds in total, which is why timing it right matters.",
+    "topic": "Read the timing screen"
+  },
+  {
+    "term": "Tyres and pit stops",
+    "text": "Soft tyres usually give more grip, while hard tyres usually last longer. Changing tyres costs time in the pits, but fresh tyres can help a driver win that time back on track.",
+    "topic": "Tyres and pit stops"
+  },
+  {
+    "term": "Slicks for dry weather",
+    "text": "Dry tyres have no tread at all: as much rubber as possible touching the road means maximum grip.",
+    "topic": "Tyres and pit stops"
+  },
+  {
+    "term": "Three dry compounds each weekend",
+    "text": "Pirelli has a range from C1 (hardest) to the softest. For each race it picks three and colours them: Soft (red), Medium (yellow) and Hard (white).",
+    "topic": "Tyres and pit stops"
+  },
+  {
+    "term": "Soft vs Hard",
+    "text": "Soft: most grip, fastest, but wears out quickly, great for qualifying and short stints. Medium: the all-rounder. Hard: slowest, but lasts the longest.",
+    "topic": "Tyres and pit stops"
+  },
+  {
+    "term": "Wet weather",
+    "text": "Intermediate (green): damp or drying track and light rain, its grooves clear some water. Full Wet (blue): heavy rain, it clears far more water but is slow on a drying track.",
+    "topic": "Tyres and pit stops"
+  },
+  {
+    "term": "The two-compound rule",
+    "text": "Drivers usually have to use at least two different types of dry tyre if they race entirely on dry tyres. That means changing tyres at least once. Choosing when to stop and what to fit is a big part of race strategy.",
+    "topic": "Tyres and pit stops"
+  },
+  {
+    "term": "Heat and track type",
+    "text": "Tyres work best around 100 °C; too cold and they slide, too hot and they wear fast and blister. Rough, high-speed tracks with long fast corners (Bahrain, Silverstone, Suzuka) get harder compounds; smooth, slow street circuits (Monaco, Singapore) get the softest.",
+    "topic": "Tyres and pit stops"
+  },
+  {
+    "term": "How the car gets its power",
+    "text": "An F1 car has a fuel-powered engine and an electric motor. Braking can recharge the battery, and that stored energy helps the car accelerate.",
+    "topic": "How the car gets its power"
+  },
+  {
+    "term": "Internal combustion engine (ICE)",
+    "text": "A 1.6-litre V6 with a turbocharger, about 400 kW. Since 2026 it runs on 100% sustainable fuel.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "ICE",
+      "internal combustion engine"
+    ]
+  },
+  {
+    "term": "Turbocharger",
+    "text": "Uses exhaust gas to spin a turbine that pushes more air into the engine for more power.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "turbocharger",
+      "turbo"
+    ]
+  },
+  {
+    "term": "MGU-K: the electric motor",
+    "text": "Motor Generator Unit – Kinetic. Under braking it works as a generator, turning the car's speed into electricity; on the straights it drives the wheels. In 2026 it nearly tripled in power, to 350 kW.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "MGU-K",
+      "MGUK",
+      "MGU K"
+    ]
+  },
+  {
+    "term": "Energy store",
+    "text": "The battery holds the energy the MGU-K recovers. How much a driver can store and spend per lap is limited, so drivers harvest in braking zones and deploy on the straights.",
+    "topic": "How the car gets its power"
+  },
+  {
+    "term": "Engine and electric power",
+    "text": "The two systems combine for roughly 1,000 horsepower in the 2026 cars, with the electric motor accounting for almost half of the power.",
+    "topic": "How the car gets its power"
+  },
+  {
+    "term": "MGU-H: gone for 2026",
+    "text": "The old heat-recovery motor on the turbo was dropped to make power units simpler and cheaper, which helped bring in new manufacturers.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "MGU-H",
+      "MGUH",
+      "MGU H"
+    ]
+  },
+  {
+    "term": "Wings, grip and overtaking",
+    "text": "Air pushes the car down onto the track. This is called downforce, and it helps the tyres grip in corners. On straights, the wings can open in certain sections so the car can go faster.",
+    "topic": "Wings, grip and overtaking"
+  },
+  {
+    "term": "Front wing",
+    "text": "The first part to meet the air. It makes downforce on the front tyres and steers the airflow around the rest of the car. Mechanics can change its flap angle at a pit stop to balance the car; a broken front wing means a slow car.",
+    "topic": "Wings, grip and overtaking",
+    "aliases": [
+      "front wing"
+    ]
+  },
+  {
+    "term": "Floor (ground effect)",
+    "text": "Air pressure drops as air flows under the car, helping pull it toward the track. The previous generation used deeper tunnels. The 2026 cars use a flatter floor.",
+    "topic": "Wings, grip and overtaking",
+    "aliases": [
+      "floor",
+      "ground effect",
+      "diffuser"
+    ]
+  },
+  {
+    "term": "Rear wing",
+    "text": "Adds downforce over the rear tyres; on fast tracks teams fit smaller wings for less drag and more top speed.",
+    "topic": "Wings, grip and overtaking",
+    "aliases": [
+      "rear wing"
+    ]
+  },
+  {
+    "term": "Dirty air and slipstream",
+    "text": "A car leaves turbulent \"dirty air\" behind it, so the car following loses downforce in corners. On straights it's the opposite: the leading car's slipstream (tow) lets the follower go faster.",
+    "topic": "Wings, grip and overtaking",
+    "aliases": [
+      "slipstream",
+      "dirty air",
+      "tow",
+      "draft",
+      "drafting"
+    ]
+  },
+  {
+    "term": "DRS (2011–2025)",
+    "text": "The Drag Reduction System let a driver within one second of the car ahead open a flap in the rear wing on certain straights: less drag, about 10–15 km/h more, easier overtaking. It was retired after 2025.",
+    "topic": "Wings, grip and overtaking",
+    "aliases": [
+      "DRS",
+      "drag reduction system"
+    ]
+  },
+  {
+    "term": "Active aero (2026)",
+    "text": "The front and rear wings can switch between Corner Mode for grip and Straight Mode for less air resistance. Any driver can use Straight Mode in designated zones when it is enabled.",
+    "topic": "Wings, grip and overtaking",
+    "aliases": [
+      "active aero"
+    ]
+  },
+  {
+    "term": "Overtake Mode (formerly Manual Override Mode)",
+    "text": "Overtake Mode replaces DRS as the aid for a car trying to pass. If the driver is within one second of the car ahead at a detection point, they can use extra electrical energy on the following lap to sustain higher speed.",
+    "topic": "Wings, grip and overtaking",
+    "aliases": [
+      "overtake mode",
+      "manual override mode"
+    ]
+  },
+  {
+    "term": "Halo",
+    "text": "The titanium hoop over the cockpit that protects the driver's head. It has saved lives since 2018.",
+    "topic": "Wings, grip and overtaking",
+    "aliases": [
+      "halo"
+    ]
+  },
+  {
+    "term": "Flags and safety",
+    "text": "Start with three signals. Yellow means slow down and hold position. Red means the session has stopped. The chequered flag means the session is over.",
+    "topic": "Flags and safety"
+  },
+  {
+    "term": "F1 glossary",
+    "text": "Heard “box, box” or “undercut” during a race? Open the cards to look up common commentary and team radio terms.",
+    "topic": "F1 glossary"
+  },
+  {
+    "term": "Box, box",
+    "text": "Team radio for \"come into the pits this lap\".",
+    "topic": "F1 glossary",
+    "aliases": [
+      "box box"
+    ]
+  },
+  {
+    "term": "Undercut",
+    "text": "Pitting earlier than a rival, then using fresh, faster tyres to jump ahead when they pit.",
+    "topic": "F1 glossary",
+    "aliases": [
+      "undercut"
+    ]
+  },
+  {
+    "term": "Overcut",
+    "text": "Staying out longer than a rival on worn tyres, banking on clear air to gain time before your own stop.",
+    "topic": "F1 glossary",
+    "aliases": [
+      "overcut"
+    ]
+  },
+  {
+    "term": "Lift and coast",
+    "text": "Lifting off the throttle early before a corner to save fuel, battery energy or brakes.",
+    "topic": "F1 glossary",
+    "aliases": [
+      "lift and coast"
+    ]
+  },
+  {
+    "term": "Graining / blistering",
+    "text": "Graining: rubber balling up on the tyre surface. Blistering: the tyre overheating and bubbling. Both cost grip.",
+    "topic": "F1 glossary",
+    "aliases": [
+      "graining",
+      "blistering"
+    ]
+  },
+  {
+    "term": "Safety Car (SC) / VSC",
+    "text": "After a crash the Safety Car leads the field at reduced speed and gaps close up. A Virtual Safety Car makes everyone slow to a set pace without a real car.",
+    "topic": "F1 glossary",
+    "aliases": [
+      "safety car",
+      "VSC",
+      "virtual safety car"
+    ]
+  },
+  {
+    "term": "Formation lap",
+    "text": "The slow lap before the start to warm tyres and brakes, after which cars line up on the grid.",
+    "topic": "F1 glossary",
+    "aliases": [
+      "formation lap"
+    ]
+  },
+  {
+    "term": "Parc fermé",
+    "text": "After qualifying the cars are locked down: teams can't change their set-up before the race.",
+    "topic": "F1 glossary",
+    "aliases": [
+      "parc ferme",
+      "parc fermé"
+    ]
+  },
+  {
+    "term": "Track limits",
+    "text": "The white lines at the edge of the track: go fully over them too often and your lap time is deleted or you get a penalty.",
+    "topic": "F1 glossary",
+    "aliases": [
+      "track limits"
+    ]
+  },
+  {
+    "term": "DNF",
+    "text": "Did Not Finish: a driver who retired from the race.",
+    "topic": "F1 glossary",
+    "aliases": [
+      "DNF",
+      "did not finish"
+    ]
+  },
+  {
+    "term": "Podium",
+    "text": "The top three; they spray the champagne.",
+    "topic": "F1 glossary"
+  },
+  {
+    "term": "Green flag",
+    "text": "Track clear, racing on.",
+    "topic": "Flags and safety"
+  },
+  {
+    "term": "Yellow flag",
+    "text": "Danger ahead: slow down, no overtaking. Two yellows: be ready to stop.",
+    "topic": "Flags and safety"
+  },
+  {
+    "term": "Red flag",
+    "text": "Session stopped: everyone back to the pit lane.",
+    "topic": "Flags and safety"
+  },
+  {
+    "term": "Blue flag",
+    "text": "A faster car is about to lap you: let it through.",
+    "topic": "Flags and safety"
+  },
+  {
+    "term": "Chequered flag",
+    "text": "The end of the session or race.",
+    "topic": "Flags and safety"
+  },
+  {
+    "term": "Black and white flag",
+    "text": "A warning for unsporting driving or track limits.",
+    "topic": "Flags and safety"
+  },
+  {
+    "term": "Black flag",
+    "text": "Disqualified: return to the pits.",
+    "topic": "Flags and safety"
+  },
+  {
+    "term": "Safety Car flag",
+    "text": "Field slows behind the Safety Car, no overtaking.",
+    "topic": "Flags and safety"
+  },
+  {
+    "term": "Chicane",
+    "topic": "Track terms",
+    "text": "A tight, S-shaped pair of corners (often left-right) added to a straight to slow cars down for safety or overtaking.",
+    "aliases": [
+      "chicane",
+      "chicanes"
+    ]
+  },
+  {
+    "term": "Apex",
+    "topic": "Track terms",
+    "text": "The innermost point of a corner, where the racing line comes closest to the inside edge of the track.",
+    "aliases": [
+      "apex"
+    ]
+  },
+  {
+    "term": "Kerb (curb)",
+    "topic": "Track terms",
+    "text": "The raised, often red-and-white striped strip at a corner's edge; drivers ride over it to take a tighter, faster line.",
+    "aliases": [
+      "kerb",
+      "kerbs",
+      "curb",
+      "curbs"
+    ]
+  },
+  {
+    "term": "Hairpin",
+    "topic": "Track terms",
+    "text": "A very tight corner, close to 180 degrees, that forces cars down to their slowest speed on the lap.",
+    "aliases": [
+      "hairpin",
+      "hairpins"
+    ]
+  },
+  {
+    "term": "Racing line",
+    "topic": "Track terms",
+    "text": "The fastest path through a corner: wide on entry, clipping the apex, then wide again on exit.",
+    "aliases": [
+      "racing line"
+    ]
+  },
+  {
+    "term": "Pit lane",
+    "topic": "Track terms",
+    "text": "The road alongside the track where cars stop for tyres, repairs or to start/end the race; it has a strict speed limit.",
+    "aliases": [
+      "pit lane",
+      "pitlane"
+    ]
+  },
+  {
+    "term": "Run-off area",
+    "topic": "Track terms",
+    "text": "The paved or gravel space beyond a corner's edge that gives a car room to slow down safely if it goes off track.",
+    "aliases": [
+      "run-off area",
+      "run off area",
+      "runoff"
+    ]
+  },
+  {
+    "term": "Starting grid",
+    "topic": "Track terms",
+    "text": "The cars' starting positions on the track for the race, set by each driver's qualifying result.",
+    "aliases": [
+      "starting grid"
+    ]
+  },
+  {
+    "term": "Marshal post",
+    "topic": "Track terms",
+    "text": "Trackside stations staffed by marshals, who wave warning flags and help clear incidents during a session.",
+    "aliases": [
+      "marshal post",
+      "marshal",
+      "marshals"
+    ]
+  },
+  {
+    "term": "Downforce",
+    "topic": "Car terms",
+    "text": "The aerodynamic force, created by the wings and floor, that presses the car down onto the track for extra grip in corners.",
+    "aliases": [
+      "downforce"
+    ]
+  },
+  {
+    "term": "Chassis",
+    "topic": "Car terms",
+    "text": "The carbon-fibre \"survival cell\" that forms the core structure of the car and protects the driver in a crash.",
+    "aliases": [
+      "chassis"
+    ]
+  },
+  {
+    "term": "Sidepods",
+    "topic": "Car terms",
+    "text": "The bodywork panels either side of the cockpit that duct air to cool the power unit's radiators.",
+    "aliases": [
+      "sidepod",
+      "sidepods"
+    ]
+  },
+  {
+    "term": "Ballast",
+    "topic": "Car terms",
+    "text": "Weights added to the car to reach the minimum weight limit, positioned to fine-tune the car's balance.",
+    "aliases": [
+      "ballast"
+    ]
+  },
+  {
+    "term": "Camber",
+    "topic": "Car terms",
+    "text": "The inward or outward tilt of a wheel seen from the front, set to maximise tyre contact with the track in corners.",
+    "aliases": [
+      "camber"
+    ]
+  },
+  {
+    "term": "Understeer and oversteer",
+    "topic": "Car terms",
+    "text": "Understeer: the front tyres lose grip first, so the car resists turning in. Oversteer: the rear loses grip first, so the car rotates more than intended.",
+    "aliases": [
+      "understeer",
+      "oversteer"
+    ]
+  },
+  {
+    "term": "Wheelbase",
+    "topic": "Car terms",
+    "text": "The distance between the front and rear axles; a longer wheelbase tends to add stability, a shorter one agility.",
+    "aliases": [
+      "wheelbase"
+    ]
+  },
+  {
+    "term": "Grid penalty",
+    "topic": "General terms",
+    "text": "A punishment, usually for a technical infringement like an engine change, that moves a driver back a set number of places on the starting grid.",
+    "aliases": [
+      "grid penalty",
+      "grid penalties"
+    ]
+  },
+  {
+    "term": "Stewards",
+    "topic": "General terms",
+    "text": "Race officials who judge incidents during a session and can hand out penalties, from time additions to disqualification.",
+    "aliases": [
+      "stewards"
+    ]
+  },
+  {
+    "term": "FIA",
+    "topic": "General terms",
+    "text": "The Fédération Internationale de l'Automobile: motorsport's governing body, which writes and enforces F1's rules.",
+    "aliases": [
+      "FIA"
+    ]
+  },
+  {
+    "term": "Team principal",
+    "topic": "General terms",
+    "text": "The person who leads a team's operations and strategy on and off the track - F1's equivalent of a head coach or CEO.",
+    "aliases": [
+      "team principal"
+    ]
+  },
+  {
+    "term": "Power unit",
+    "topic": "General terms",
+    "text": "The modern term for an F1 engine package: the combustion engine (ICE) combined with its hybrid electric components (MGU-K, battery).",
+    "aliases": [
+      "power unit"
+    ]
+  }
+]
