@@ -1129,12 +1129,13 @@ img, canvas, video, iframe { max-width: 100%; }
   .d-head { grid-template-columns: auto 1fr; }
   .d-team { grid-column: 1 / -1; }
 
-  /* below this width the side-by-side split doesn't have room: stack the ask
-     panel under the carousel instead, each full width and inset like every
-     other panel on the page (no page-edge bleed). */
-  .hero-stage { display: block; }
+  /* below this width the side-by-side split doesn't have room: stack them
+     instead, each full width and inset like every other panel on the page
+     (no page-edge bleed) - the ask panel first, the carousel below it. */
+  .hero-stage { display: flex; flex-direction: column-reverse; }
+  .hero-carousel { flex: none; }
   .ask-card.ask-card-side {
-    margin: 16px 0 0; max-height: none; border-radius: var(--radius);
+    flex: none; margin: 0 0 16px; max-height: none; border-radius: var(--radius);
   }
 }
 
