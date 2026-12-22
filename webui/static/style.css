@@ -21,6 +21,11 @@
 }
 
 * { box-sizing: border-box; }
+/* the full-bleed rails/carousels use negative margins to run edge to edge;
+   without this, any one of them rendering a touch wider than the viewport
+   (easy to do on mobile) makes the whole page wider than the screen, which
+   mobile Safari "fixes" by loading pre-zoomed and panned instead of fitting it. */
+html, body { overflow-x: hidden; }
 html { background: #c40500; }
 body {
   margin: 0; min-height: 100vh; padding: 28px; color: var(--ink);
@@ -1149,7 +1154,7 @@ img, canvas, video, iframe { max-width: 100%; }
      answer opens (growing #askCardOut below the bar), that negative margin
      no longer cancels the extra height, and it pushes the carousel smoothly
      down to make room instead of overlaying/clipping on top of the image. */
-  .hero-stage { display: flex; flex-direction: column; }
+  .hero-stage { display: flex; flex-direction: column; gap: 0; }
   .hero-carousel { order: 0; flex: none; }
   /* body.app .panel (the phone-app theme) sets a solid background on every panel,
      ask-card-side included - needs matching specificity here to actually cancel it,
@@ -1183,12 +1188,15 @@ img, canvas, video, iframe { max-width: 100%; }
      overlay), growing it smoothly pushes the carousel below it down too. */
   .ask-card-out {
     margin-top: 0; padding: 0 18px; border-top: 0; max-height: 0; overflow: hidden;
-    background: rgba(16, 16, 20, .5); backdrop-filter: blur(22px) saturate(180%);
-    -webkit-backdrop-filter: blur(22px) saturate(180%); border-radius: 14px;
-    box-shadow: 0 14px 34px rgba(0, 0, 0, .4), 0 0 0 1px rgba(255, 255, 255, .1) inset;
+    /* fades to transparent at the bottom instead of a hard edge, so it dissolves
+       into the page background above the carousel rather than reading as a
+       separate boxed card with a visible seam between the two. */
+    background: linear-gradient(180deg, rgba(18, 18, 22, .62) 0%, rgba(18, 18, 22, .62) 80%, rgba(18, 18, 22, 0) 100%);
+    backdrop-filter: blur(22px) saturate(180%); -webkit-backdrop-filter: blur(22px) saturate(180%);
+    border-radius: 14px 14px 0 0;
     transition: max-height .45s cubic-bezier(.22, .61, .36, 1), padding .45s cubic-bezier(.22, .61, .36, 1);
   }
-  .ask-card-out.open { margin-top: 10px; padding: 16px 18px; max-height: 440px; overflow-y: auto; }
+  .ask-card-out.open { margin-top: 10px; padding: 16px 18px 36px; max-height: 460px; overflow-y: auto; }
 }
 
 /* ---- phones */
