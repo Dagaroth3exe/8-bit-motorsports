@@ -697,7 +697,7 @@ header .brand, #favBox { flex: 0 0 auto; }
 
 /* ================================================================ streaming theme
    Dark, full-bleed, big imagery and horizontal rails like a sports streaming app.
-   Text is Titillium Web; the pixel font (--bit) is kept for numbers and digits only. */
+   Text is Outfit; the pixel font (--bit) is kept for numbers and digits only. */
 :root {
   --paper: #0d0d12;            /* page */
   --paper2: #1d1d27;
@@ -707,8 +707,8 @@ header .brand, #favBox { flex: 0 0 auto; }
   --line: #2a2a36;             /* hairline borders */
   --hair: rgba(255, 255, 255, .07);
   --solid: #e10600;            /* filled / active state */
-  --pixel: "Titillium Web", system-ui, sans-serif;    /* headings (was the pixel font) */
-  --mono: "Titillium Web", system-ui, sans-serif;     /* body */
+  --pixel: "Outfit", system-ui, sans-serif;    /* headings (was the pixel font) */
+  --mono: "Outfit", system-ui, sans-serif;     /* body */
   --bit: "Silkscreen", "Press Start 2P", monospace;   /* 8-bit digits */
   --radius: 6px;
 }
@@ -1294,8 +1294,8 @@ img, canvas, video, iframe { max-width: 100%; }
 .app-head, .carousel, .app-title, .app-menu-btn, .app-menu { display: none; }
 
 body.app {
-  --pixel: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Titillium Web", system-ui, sans-serif;
-  --mono: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Titillium Web", system-ui, sans-serif;
+  --pixel: "Outfit", -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+  --mono: "Outfit", -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
   --radius: 14px;
   background: #000; -webkit-tap-highlight-color: transparent;
 }
