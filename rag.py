@@ -211,10 +211,16 @@ class Retriever:
         return self._embedder
 
     def search(self, query, k=5, rrf_k=60, pool=100):
-        dense = self.emb @ self.embedder.encode(BGE_QUERY_PREFIX + query, normalize_embeddings=True)
         sparse = self.bm25.scores(query)
+        try:
+            dense = self.emb @ self.embedder.encode(BGE_QUERY_PREFIX + query, normalize_embeddings=True)
+            score_sets = (dense, sparse)
+        except ImportError:
+            # sentence-transformers/torch isn't installed (e.g. the Vercel deployment) -
+            # fall back to keyword search plus the entity/standings boosting below.
+            score_sets = (sparse,)
         fused = {}
-        for scores in (dense, sparse):
+        for scores in score_sets:
             for rank, i in enumerate(np.argsort(-scores)[:pool]):
                 fused[i] = fused.get(i, 0.0) + 1.0 / (rrf_k + rank + 1)
         # A question naming a driver/team in full is usually about that entity's

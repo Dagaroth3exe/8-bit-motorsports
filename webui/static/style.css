@@ -919,6 +919,20 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
 .dash-winner small { display: block; font-size: 11px; font-weight: 700; letter-spacing: 2px; color: var(--muted); }
 .dash-winner b { display: block; font-size: 20px; line-height: 1.1; }
 .dash-last .hi-btn { margin-top: auto; align-self: flex-start; }
+.panel.ask-card { margin: 14px 0; padding: 18px 22px; border-inline-start: 3px solid var(--accent, #e10600); }
+.ask-card-sub { margin: 0 0 12px; color: var(--muted); }
+.ask-card-form { display: flex; gap: 10px; }
+.ask-card-form input { flex: 1; min-width: 0; background: var(--card); color: var(--ink); border: 1.5px solid var(--line); border-radius: 4px; padding: 10px 12px; font: inherit; }
+.ask-card-form input:focus { outline: none; border-color: var(--accent, #e10600); }
+.ask-card-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.ask-card-out { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.ask-card-q { font-weight: 700; margin-bottom: 8px; }
+.ask-card-a { white-space: pre-line; line-height: 1.5; }
+.ask-card-src { margin-top: 10px; font-size: 12px; color: var(--muted); letter-spacing: .5px; }
+@media (max-width: 760px) {
+  .panel.ask-card { padding: 14px 16px; }
+  .ask-card-form { flex-direction: column; }
+}
 .trackside { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr)); gap: 16px; margin: 14px 0; }
 .panel.race-tyres { padding: 14px 20px; }
 .race-tyres .panel-title { margin-bottom: 6px; }

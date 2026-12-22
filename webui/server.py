@@ -43,6 +43,7 @@ import live
 
 from rag import (OFF_TOPIC_REPLY, Retriever, answer, build_messages, chat_reply, note_answer, route,
                  stats_answer)
+import groq_client
 
 STATIC = os.path.join(ROOT, "webui", "static")
 F1DB = os.path.join(ROOT, "f1db_raw", "extracted")
@@ -437,8 +438,15 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
         kind = route(q, retriever)
         with lock:
             if kind == "chat":
-                reply = (chat_reply(model, tokenizer, q) if model is not None
-                         else "Hi! Ask me anything about Formula 1 from 1950 to today.")
+                if model is not None:
+                    reply = chat_reply(model, tokenizer, q)
+                elif groq_client.available():
+                    try:
+                        reply = groq_client.chat(q)
+                    except groq_client.GroqError:
+                        reply = "Hi! Ask me anything about Formula 1 from 1950 to today."
+                else:
+                    reply = "Hi! Ask me anything about Formula 1 from 1950 to today."
                 return {"answer": reply, "kind": "chat"}
             sched = schedule_answer(q)
             if sched:
@@ -462,11 +470,18 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
                 result.update(answer=r["answer"], status=r["status"], memory=r["draft"],
                               wrong=r.get("disagree") or [], sources=[h["id"] for h in r["hits"][:3]])
             else:
-                hits = retriever.search(full_q, k=5)
+                hits = retriever.search(full_q, k=6)
                 reply = note_answer(hits)
                 if reply is None:
-                    reply = (answer(model, tokenizer, build_messages(full_q, hits)) if model is not None
-                             else hits[0]["text"])
+                    if model is not None:
+                        reply = answer(model, tokenizer, build_messages(full_q, hits))
+                    elif groq_client.available():
+                        try:
+                            reply = groq_client.answer(full_q, hits)
+                        except groq_client.GroqError:
+                            reply = hits[0]["text"]
+                    else:
+                        reply = hits[0]["text"]
                 result.update(answer=reply, status="RAG", sources=[h["id"] for h in hits[:3]])
         history.append((full_q, result["answer"].splitlines()[0]))
         del history[:-6]

@@ -85,6 +85,21 @@
       <section id="tab-home" class="tab active">
         <div id="homeCarousel" class="carousel" aria-roledescription="carousel"></div>
         <div class="hero-carousel" id="homeHero"></div>
+        <section class="panel ask-card" aria-labelledby="askCardTitle">
+          <h2 id="askCardTitle" class="panel-title">Ask Anything · F1 to 2026</h2>
+          <p class="small ask-card-sub">Drivers, teams, races, circuits and seasons from 1950 to 2026.</p>
+          <form id="askCardForm" class="ask-card-form">
+            <input id="askCardInput" type="text" maxlength="200" autocomplete="off"
+                   placeholder="e.g. Who won the 2008 Monaco Grand Prix?">
+            <button type="submit" class="hi-btn">ASK</button>
+          </form>
+          <div class="ask-card-chips">
+            <button type="button" class="chip ask-card-chip">Who is the 2026 world champion?</button>
+            <button type="button" class="chip ask-card-chip">Hamilton pole positions</button>
+            <button type="button" class="chip ask-card-chip">Ferrari vs McLaren</button>
+          </div>
+          <div id="askCardOut" class="ask-card-out" hidden></div>
+        </section>
         <div class="trackside">
           <section id="raceTyrePanel" class="panel race-tyres" aria-labelledby="raceTyreTitle" hidden>
             <h2 id="raceTyreTitle" class="panel-title">Race-start tyre pick</h2>

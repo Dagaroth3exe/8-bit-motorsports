@@ -415,6 +415,60 @@ async function ask(q) {
   setTimeout(() => body.closest(".msg").scrollIntoView({ block: "nearest", behavior: "smooth" }), 60);
 }
 
+// ---------------------------------------------------------------- ASK CARD (home page)
+// A small self-contained "Ask Anything" panel, separate from the retired full chat tab
+// above. Backed by /api/ask: RAG over rag_index/, answered by Groq when no local model
+// is loaded (e.g. on Vercel) - see webui/groq_client.py.
+
+function setupAskCard() {
+  const form = $("#askCardForm");
+  if (!form) return;
+  form.onsubmit = (e) => {
+    e.preventDefault();
+    const input = $("#askCardInput");
+    const q = input.value.trim();
+    if (q) askCard(q);
+  };
+  $$(".ask-card-chip").forEach(b => b.onclick = () => askCard(b.textContent));
+}
+
+function askCardSession() {
+  return S.askCardSession || (S.askCardSession = "card-" + Math.random().toString(36).slice(2));
+}
+
+async function askCard(q) {
+  const out = $("#askCardOut"), input = $("#askCardInput");
+  if (!out) return;
+  input.value = "";
+  out.hidden = false;
+  out.innerHTML = "";
+  out.append(el("div", { class: "ask-card-q" }, q));
+  const loader = el("div", { class: "ask-card-loading loading" }, loadingCar(),
+    el("span", { class: "small" }, "Box box... checking the timing screens"));
+  out.append(loader);
+  out.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  let r;
+  try {
+    r = await api("/api/ask", { q, session: askCardSession(), mode: "fast" });
+  } catch (e) {
+    loader.remove();
+    out.append(el("div", { class: "ask-card-a" }, "Couldn't reach the server. Try again in a moment."));
+    return;
+  }
+  loader.remove();
+  if (r.table) {
+    out.append(tableFromText(r.answer));
+  } else {
+    const text = el("div", { class: "ask-card-a" });
+    out.append(text);
+    typewrite(text, r.answer);
+  }
+  if ((r.sources || []).length) {
+    out.append(el("div", { class: "ask-card-src" },
+      "Sources: " + r.sources.map(s => s.split(":")[0].toUpperCase()).join(", ")));
+  }
+}
+
 // ---------------------------------------------------------------- DRIVERS (trading cards)
 
 function setupDrivers() {
@@ -2330,7 +2384,7 @@ async function init() {
 
   S.legendEra = "all";
   try { S.legendCredits = await fetch("legends/credits.json").then(r => r.json()); } catch (e) { S.legendCredits = {}; }
-  setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); loadNews(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
+  setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupAskCard(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); loadNews(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
   if (S.sport === "motogp") setSport("motogp");
   else if (S.lastF1Tab !== "home") showTab(S.lastF1Tab);        // land back where you left off on refresh
   setInterval(refreshTrackWeather, 60 * 1000);
