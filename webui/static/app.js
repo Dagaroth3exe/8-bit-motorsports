@@ -463,6 +463,14 @@ async function askCard(q) {
   if (!out) return;
   input.value = "";
   out.hidden = false;
+  // Collapse first (even if already open from a previous question), force the
+  // browser to register that as a real state, then re-open on the next frame -
+  // that's what makes the grow (and so the carousel's shift below it, on mobile
+  // where it's a flow element rather than an overlay) a smooth transition
+  // instead of an instant jump.
+  out.classList.remove("open");
+  void out.offsetHeight;
+  requestAnimationFrame(() => out.classList.add("open"));
   out.innerHTML = "";
   out.append(el("div", { class: "ask-card-q" }, q));
   const loader = el("div", { class: "ask-card-loading loading" }, loadingCar(),
