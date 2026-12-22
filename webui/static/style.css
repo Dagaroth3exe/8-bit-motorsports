@@ -1162,6 +1162,14 @@ img, canvas, video, iframe { max-width: 100%; }
   .podium-photo-full, .hero-art > img.track-map, .hero-art > canvas.track-map {
     position: absolute; top: 80px; left: 0; right: 0; height: calc(100% - 80px); width: 100%;
   }
+  /* without this the ambient fill (blurred photo or sky gradient) reads as a flat
+     strip pasted under the bar, with a hard seam at the rounded top corners - fade
+     it to black right at the top edge so it merges smoothly into the card's own
+     curve instead of looking like a sticker. */
+  .hero-art::after {
+    content: ""; position: absolute; inset: 0 0 auto 0; height: 130px; z-index: 1; pointer-events: none;
+    background: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .35) 45%, rgba(0, 0, 0, 0) 100%);
+  }
   .ask-card-out {
     margin-top: 10px; padding: 16px 18px; border-top: 0; max-height: calc(clamp(280px, 58vw, 440px) - 140px);
     overflow-y: auto; background: rgba(16, 16, 20, .5); backdrop-filter: blur(22px) saturate(180%);
