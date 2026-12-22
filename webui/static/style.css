@@ -1127,7 +1127,11 @@ img, canvas, video, iframe { max-width: 100%; }
 @media (max-width: 900px) {
   .hero-slide { flex-direction: column; align-items: stretch; min-height: 0; }
   .hero-art { position: relative; width: auto; margin: 0 -24px; height: clamp(280px, 58vw, 440px);
-    -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent); }
+    -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent);
+    /* fallback ambient fill for the pixel-art track maps (a plain canvas, no photo
+       to blur) behind the part of it the ask bar now clears - an approximate sky
+       blue so the gap blends into the map's own sky instead of showing flat black. */
+    background: linear-gradient(180deg, #0f2347 0%, #1d3f72 55%, #2f5c9e 100%); }
   .hero-fade { display: none; }
   .hero-copy { padding: 0 0 34px; margin-top: -28px; max-width: none; min-height: 0; justify-content: flex-start; }
   .hero-title { font-size: clamp(34px, 7vw, 60px); }
@@ -1155,7 +1159,7 @@ img, canvas, video, iframe { max-width: 100%; }
   /* the sharp photo sits inset from the top, clearing the bar instead of running
      behind it - the blurred .hero-art-bg layer (same photo) shows through the gap
      and at the carousel's rounded top corners, so nothing looks flatly cut off. */
-  .podium-photo-full, .hero-art > img.track-map {
+  .podium-photo-full, .hero-art > img.track-map, .hero-art > canvas.track-map {
     position: absolute; top: 80px; left: 0; right: 0; height: calc(100% - 80px); width: 100%;
   }
   .ask-card-out {
