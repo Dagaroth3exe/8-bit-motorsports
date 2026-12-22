@@ -1131,69 +1131,28 @@ img, canvas, video, iframe { max-width: 100%; }
 }
 @media (max-width: 900px) {
   .hero-slide { flex-direction: column; align-items: stretch; min-height: 0; }
-  /* headline/track info first, the image last - the ask bar merges onto
-     whatever is now first (the text), so it no longer needs to read as
-     floating over a photo there. */
-  .hero-copy { order: -1; }
-  .hero-art { order: 0; position: relative; width: auto; margin: 14px -24px 0; height: clamp(280px, 58vw, 440px);
+  .hero-art { position: relative; width: auto; margin: 0 -24px; height: clamp(280px, 58vw, 440px);
     -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent);
     /* fallback ambient fill for the pixel-art track maps (a plain canvas, no photo
        to blur) behind the part of it the ask bar now clears - an approximate sky
        blue so the gap blends into the map's own sky instead of showing flat black. */
     background: linear-gradient(180deg, #0f2347 0%, #1d3f72 55%, #2f5c9e 100%); }
   .hero-fade { display: none; }
-  .hero-copy { padding: 0 0 14px; margin-top: 0; max-width: none; min-height: 0; justify-content: flex-start; }
+  .hero-copy { padding: 0 0 34px; margin-top: -28px; max-width: none; min-height: 0; justify-content: flex-start; }
   .hero-title { font-size: clamp(34px, 7vw, 60px); }
   .next-race .nr-right { padding-top: 0; }
   .d-head { grid-template-columns: auto 1fr; }
   .d-team { grid-column: 1 / -1; }
 
-  /* below this width the side-by-side split doesn't have room: merge the ask
-     bar onto the carousel itself instead of a separate panel - just the
-     search bar, floating over the top of the hero image, with the heading/
-     subtitle/chips hidden (the rotating placeholder in app.js takes over
-     showing example questions). The bar sits as its own normal flow element
-     above the carousel (headline/track info first, image last inside it),
-     with a plain gap rather than overlapping anything - merging it onto the
-     carousel only ever made sense over a photo; overlapping the headline
-     text the carousel now starts with just cuts the title off. */
-  .hero-stage { display: flex; flex-direction: column; gap: 16px; }
+  .hero-stage { display: flex; flex-direction: column; gap: 0; }
   .hero-carousel { order: 0; flex: none; }
-  /* body.app .panel (the phone-app theme) sets a solid background on every panel,
-     ask-card-side included - needs matching specificity here to actually cancel it,
-     or that shows through as a squared card behind the pill-shaped bar. */
-  body.app .ask-card.ask-card-side {
-    order: -1; position: relative; margin: 14px 16px 0; z-index: 5;
-    flex: none; padding: 0; max-height: none; overflow: visible; border-radius: 0;
-    background: none; border: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none;
-  }
-  .ask-card-kicker, .ask-card-title, .ask-card-sub, .ask-card-chips { display: none; }
-  .ask-card-bar {
-    background: rgba(20, 20, 24, .32); backdrop-filter: blur(22px) saturate(180%); -webkit-backdrop-filter: blur(22px) saturate(180%);
-    box-shadow: 0 14px 34px rgba(0, 0, 0, .35), 0 0 0 1px rgba(255, 255, 255, .14) inset;
-  }
+  /* the Ask Anything tab is desktop-only; no room for it on mobile. */
+  .hero-stage .ask-card.ask-card-side { display: none; }
   /* show the whole photo/track, never cropped: "contain" instead of "cover", so
      the full image always fits inside the box - any letterboxing that leaves is
      filled by the blurred ambient duplicate behind it (or the sky-blue gradient
      fallback on .hero-art, for the plain canvas track maps) instead of empty bars. */
   .podium-photo-full, .hero-art > img.track-map, .hero-art > canvas.track-map { object-fit: contain; }
-  /* collapsed by default (max-height:0, set inline by app.js once there's an
-     answer) and eased open - since this is a real flow element now (not an
-     overlay), growing it smoothly pushes the carousel below it down too. */
-  .ask-card-out {
-    margin-top: 0; padding: 0 18px; border-top: 0; max-height: 0; overflow: hidden;
-    /* fades to transparent at the bottom instead of a hard edge, so it dissolves
-       into the page background above the carousel rather than reading as a
-       separate boxed card with a visible seam between the two. */
-    background: linear-gradient(180deg, rgba(18, 18, 22, .62) 0%, rgba(18, 18, 22, .62) 80%, rgba(18, 18, 22, 0) 100%);
-    backdrop-filter: blur(22px) saturate(180%); -webkit-backdrop-filter: blur(22px) saturate(180%);
-    border-radius: 20px; border: 1px solid rgba(255, 255, 255, .1);
-    transition: max-height .45s cubic-bezier(.22, .61, .36, 1), padding .45s cubic-bezier(.22, .61, .36, 1), margin-top .45s cubic-bezier(.22, .61, .36, 1);
-  }
-  /* a real gap (not flush against the bar) so the bar and the answer each read
-     as their own distinct rounded card/pill instead of fusing into one blocky
-     shape with a jarring corner mismatch where they touch. */
-  .ask-card-out.open { margin-top: 16px; padding: 16px 18px 36px; max-height: 460px; overflow-y: auto; }
 }
 
 /* ---- phones */
