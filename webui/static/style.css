@@ -1164,6 +1164,13 @@ img, canvas, video, iframe { max-width: 100%; }
     flex: none; padding: 0; max-height: none; overflow: visible; border-radius: 0;
     background: none; border: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none;
   }
+  /* that -72px only makes sense while idle (it cancels exactly the bar's own
+     height, so it reads as merged onto the carousel) - once there's an open
+     answer, the same fixed margin would pull the carousel up into the bottom
+     of the growing answer box instead of just removing the gap, so drop it
+     entirely then: the carousel gets pushed down by the answer's full height
+     with no overlap, no mismatched double-fade, no stray edge. */
+  body.app .ask-card.ask-card-side:has(.ask-card-out.open) { margin-bottom: 0; }
   .ask-card-kicker, .ask-card-title, .ask-card-sub, .ask-card-chips { display: none; }
   .ask-card-bar {
     background: rgba(20, 20, 24, .32); backdrop-filter: blur(22px) saturate(180%); -webkit-backdrop-filter: blur(22px) saturate(180%);
