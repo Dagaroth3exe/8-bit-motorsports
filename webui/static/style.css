@@ -1148,8 +1148,8 @@ img, canvas, video, iframe { max-width: 100%; }
   .hero-stage { display: block; }
   .ask-card.ask-card-side {
     position: absolute; left: 16px; right: 16px; top: 14px; z-index: 5;
-    flex: none; margin: 0; padding: 0; max-height: none; overflow: visible;
-    background: none; border: 0; box-shadow: none; backdrop-filter: none;
+    flex: none; margin: 0; padding: 0; max-height: none; overflow: visible; border-radius: 0;
+    background: none; border: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none;
   }
   .ask-card-kicker, .ask-card-title, .ask-card-sub, .ask-card-chips { display: none; }
   .ask-card-bar {
