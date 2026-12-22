@@ -884,6 +884,12 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
 .podium-art { background: radial-gradient(ellipse at 50% 28%, #2d2d3a 0%, #121218 75%);
   display: flex; align-items: flex-end; justify-content: center; padding: 0 20px 34px; }
 .podium-photo-full { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
+/* blurred duplicate of the same photo, sitting behind it - where the sharp photo is
+   inset from the top (mobile, to clear the ask bar) this shows through as a soft
+   glow in the photo's own colour instead of flat black, and softens the rounded
+   card corners too since .hero-carousel clips everything to border-radius. */
+.hero-art-bg { position: absolute; inset: 0; background-size: cover; background-position: center;
+  filter: blur(38px) saturate(170%) brightness(.75); transform: scale(1.25); }
 .podium-photo-credit { position: absolute; right: 14px; bottom: 14px; z-index: 2; font-size: 11px; font-weight: 600; letter-spacing: .2px;
   color: rgba(255, 255, 255, .88); background: rgba(10, 10, 14, .55); padding: 4px 9px; border-radius: 4px;
   text-decoration: none; backdrop-filter: blur(3px); transition: background .15s; }
@@ -1143,13 +1149,20 @@ img, canvas, video, iframe { max-width: 100%; }
   }
   .ask-card-kicker, .ask-card-title, .ask-card-sub, .ask-card-chips { display: none; }
   .ask-card-bar {
-    background: rgba(10, 10, 14, .55); backdrop-filter: blur(16px) saturate(160%); -webkit-backdrop-filter: blur(16px) saturate(160%);
-    box-shadow: 0 14px 34px rgba(0, 0, 0, .4), 0 0 0 1px rgba(255, 255, 255, .1) inset;
+    background: rgba(20, 20, 24, .32); backdrop-filter: blur(22px) saturate(180%); -webkit-backdrop-filter: blur(22px) saturate(180%);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, .35), 0 0 0 1px rgba(255, 255, 255, .14) inset;
+  }
+  /* the sharp photo sits inset from the top, clearing the bar instead of running
+     behind it - the blurred .hero-art-bg layer (same photo) shows through the gap
+     and at the carousel's rounded top corners, so nothing looks flatly cut off. */
+  .podium-photo-full, .hero-art > img.track-map {
+    position: absolute; top: 80px; left: 0; right: 0; height: calc(100% - 80px); width: 100%;
   }
   .ask-card-out {
-    margin-top: 10px; padding: 16px 18px; border-top: 0; max-height: calc(clamp(280px, 58vw, 440px) - 110px);
-    overflow-y: auto; background: rgba(10, 10, 14, .78); backdrop-filter: blur(16px) saturate(160%);
-    -webkit-backdrop-filter: blur(16px) saturate(160%); border-radius: 14px; box-shadow: 0 14px 34px rgba(0, 0, 0, .4);
+    margin-top: 10px; padding: 16px 18px; border-top: 0; max-height: calc(clamp(280px, 58vw, 440px) - 140px);
+    overflow-y: auto; background: rgba(16, 16, 20, .5); backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%); border-radius: 14px;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, .4), 0 0 0 1px rgba(255, 255, 255, .1) inset;
   }
 }
 

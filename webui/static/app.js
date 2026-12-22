@@ -1002,6 +1002,13 @@ const PODIUM_PHOTO_SOURCE = {
   2026: { label: "The Independent", url: "https://static.independent.co.uk/2026/11/05/09/807daddcf7ff212ac7f1ad1446646d85Y29udGVudHNlYXJjaGFwaSwxNzkzODM4NDgy-2.86364996.jpg" },
 };
 
+// A blurred, scaled-up duplicate of a photo behind the sharp one, so the sharp image
+// can sit inset from the top (room for the mobile ask bar, see style.css) without the
+// gap above it being flat black - it reads as an ambient glow in the photo's own colour.
+function ambientBg(src) {
+  return el("div", { class: "hero-art-bg", style: `background-image:url("${src}")` });
+}
+
 function buildChampionSlide(standings, races, sch) {
   const slide = el("div", { class: "hero-slide" });
   const champD = standings.drivers.find(r => r.champion) || standings.drivers[0];
@@ -1020,7 +1027,7 @@ function buildChampionSlide(standings, races, sch) {
   // a provided season photo (webui/static/podium/finale-<year>.jpg) wins; else the per-driver stage.
   const photo = new Image();
   photo.onload = () => {
-    art.replaceChildren(photo);
+    art.replaceChildren(ambientBg(photo.src), photo);
     const source = PODIUM_PHOTO_SOURCE[sch.season];
     // appended to the slide (after hero-fade), not art, so it paints above the fade overlay
     if (source) slide.append(el("a", { class: "podium-photo-credit", href: source.url, target: "_blank", rel: "noopener" }, `Photo: ${source.label}`));
@@ -1090,7 +1097,7 @@ function buildNewsSlide(item) {
   if (item.image) {
     const img = new Image();
     img.src = item.image; img.alt = ""; img.loading = "lazy"; img.className = "track-map";
-    art = img;
+    art = [ambientBg(item.image), img];
   } else {
     art = el("div", { class: "news-art-fallback" }, icon("book", "ico news-ico"));
   }
