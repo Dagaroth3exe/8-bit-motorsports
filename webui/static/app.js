@@ -464,8 +464,9 @@ async function askCard(q) {
     typewrite(text, r.answer);
   }
   if ((r.sources || []).length) {
-    out.append(el("div", { class: "ask-card-src" },
-      "Sources: " + r.sources.map(s => s.split(":")[0].toUpperCase()).join(", ")));
+    const seen = new Set();
+    const kinds = r.sources.map(s => s.split(":")[0].toUpperCase()).filter(k => !seen.has(k) && seen.add(k));
+    out.append(el("div", { class: "ask-card-src" }, kinds.map(k => el("span", {}, k))));
   }
 }
 

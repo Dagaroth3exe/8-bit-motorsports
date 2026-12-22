@@ -86,17 +86,26 @@
         <div id="homeCarousel" class="carousel" aria-roledescription="carousel"></div>
         <div class="hero-carousel" id="homeHero"></div>
         <section class="panel ask-card" aria-labelledby="askCardTitle">
-          <h2 id="askCardTitle" class="panel-title">Ask Anything · F1 to 2026</h2>
-          <p class="small ask-card-sub">Drivers, teams, races, circuits and seasons from 1950 to 2026.</p>
-          <form id="askCardForm" class="ask-card-form">
+          <div class="ask-card-kicker">ASK ANYTHING</div>
+          <h2 id="askCardTitle" class="ask-card-title">F1 knowledge, 1950&ndash;2026.</h2>
+          <p class="ask-card-sub">Drivers, teams, races, circuits and seasons &mdash; ask, and get the facts.</p>
+          <form id="askCardForm" class="ask-card-bar">
+            <svg class="ask-card-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+              <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/>
+              <line x1="15.2" y1="15.2" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
             <input id="askCardInput" type="text" maxlength="200" autocomplete="off"
-                   placeholder="e.g. Who won the 2008 Monaco Grand Prix?">
-            <button type="submit" class="hi-btn">ASK</button>
+                   placeholder="Who won the 2008 Monaco Grand Prix?">
+            <button type="submit" class="ask-card-submit" aria-label="Ask">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+                <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
           </form>
           <div class="ask-card-chips">
-            <button type="button" class="chip ask-card-chip">Who is the 2026 world champion?</button>
-            <button type="button" class="chip ask-card-chip">Hamilton pole positions</button>
-            <button type="button" class="chip ask-card-chip">Ferrari vs McLaren</button>
+            <button type="button" class="ask-card-chip">Who is the 2026 world champion?</button>
+            <button type="button" class="ask-card-chip">Hamilton pole positions</button>
+            <button type="button" class="ask-card-chip">Ferrari vs McLaren</button>
           </div>
           <div id="askCardOut" class="ask-card-out" hidden></div>
         </section>

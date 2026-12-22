@@ -919,19 +919,50 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
 .dash-winner small { display: block; font-size: 11px; font-weight: 700; letter-spacing: 2px; color: var(--muted); }
 .dash-winner b { display: block; font-size: 20px; line-height: 1.1; }
 .dash-last .hi-btn { margin-top: auto; align-self: flex-start; }
-.panel.ask-card { margin: 14px 0; padding: 18px 22px; border-inline-start: 3px solid var(--accent, #e10600); }
-.ask-card-sub { margin: 0 0 12px; color: var(--muted); }
-.ask-card-form { display: flex; gap: 10px; }
-.ask-card-form input { flex: 1; min-width: 0; background: var(--card); color: var(--ink); border: 1.5px solid var(--line); border-radius: 4px; padding: 10px 12px; font: inherit; }
-.ask-card-form input:focus { outline: none; border-color: var(--accent, #e10600); }
-.ask-card-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-.ask-card-out { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
-.ask-card-q { font-weight: 700; margin-bottom: 8px; }
-.ask-card-a { white-space: pre-line; line-height: 1.5; }
-.ask-card-src { margin-top: 10px; font-size: 12px; color: var(--muted); letter-spacing: .5px; }
+.panel.ask-card {
+  margin: 20px 0; padding: 34px 40px; border: 1px solid rgba(255, 255, 255, .08); border-radius: 20px;
+  background: radial-gradient(900px 260px at 100% 0%, rgba(225, 6, 0, .14), transparent 65%), rgba(255, 255, 255, .025);
+  backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
+}
+.ask-card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--accent); margin-bottom: 10px; }
+.ask-card-title { margin: 0 0 8px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -.01em; line-height: 1.15; }
+.ask-card-sub { margin: 0 0 24px; color: var(--muted); font-size: 14px; }
+.ask-card-bar {
+  display: flex; align-items: center; gap: 12px; height: 58px; padding: 0 10px 0 22px;
+  background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .1); border-radius: 999px;
+  transition: box-shadow .2s, border-color .2s;
+}
+.ask-card-bar:focus-within { border-color: transparent; box-shadow: 0 0 0 1.5px var(--accent), 0 0 28px rgba(225, 6, 0, .3); }
+.ask-card-icon { flex: none; color: var(--muted); }
+.ask-card-bar input {
+  flex: 1; min-width: 0; background: transparent; color: var(--ink); border: 0; padding: 0; font: inherit; font-size: 15px;
+}
+.ask-card-bar input:focus { outline: none; }
+.ask-card-bar input::placeholder { color: var(--muted); }
+.ask-card-submit {
+  flex: none; width: 42px; height: 42px; border-radius: 50%; border: 0; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; color: #fff;
+  background: var(--grad, var(--accent)); transition: transform .15s;
+}
+.ask-card-submit:hover { transform: scale(1.06); }
+.ask-card-chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+.ask-card-chip {
+  font: inherit; font-size: 12.5px; color: var(--muted); cursor: pointer; padding: 8px 15px; border-radius: 999px;
+  background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .08); transition: background .15s, color .15s, border-color .15s;
+}
+.ask-card-chip:hover { background: rgba(255, 255, 255, .1); color: #fff; border-color: rgba(255, 255, 255, .18); }
+.ask-card-out { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, .08); animation: askCardIn .25s ease; }
+.ask-card-q { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); margin-bottom: 10px; }
+.ask-card-a { font-size: 17px; line-height: 1.6; white-space: pre-line; }
+.ask-card-src { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px; }
+.ask-card-src span {
+  font-size: 10.5px; font-weight: 700; letter-spacing: .6px; color: var(--muted);
+  background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .08); border-radius: 999px; padding: 4px 10px;
+}
+@keyframes askCardIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 760px) {
-  .panel.ask-card { padding: 14px 16px; }
-  .ask-card-form { flex-direction: column; }
+  .panel.ask-card { padding: 24px 22px; border-radius: 16px; }
 }
 .trackside { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr)); gap: 16px; margin: 14px 0; }
 .panel.race-tyres { padding: 14px 20px; }

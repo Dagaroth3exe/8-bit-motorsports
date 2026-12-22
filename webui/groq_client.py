@@ -3,6 +3,7 @@ deployments without a local GPU/model (e.g. Vercel). stdlib only - no SDK needed
 """
 import json
 import os
+import re
 import urllib.error
 import urllib.request
 
@@ -16,9 +17,14 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 SYSTEM_PROMPT = (
     "You are the F1 facts assistant for 8-bit Motorsports, covering Formula 1 history from "
     "1950 through the 2026 season. Answer the question using ONLY the numbered facts below - "
-    "do not use outside knowledge. Be short and precise (1-3 sentences). If the facts do not "
-    "contain the answer, say you don't know rather than guessing."
+    "do not use outside knowledge. Be short and precise (1-3 sentences), in plain prose. "
+    "Never include citation markers, footnotes, bracketed references (like [1] or \u3010...\u3011) "
+    "or source numbers in your reply - just state the answer. If the facts do not contain the "
+    "answer, say you don't know rather than guessing."
 )
+# Some models append bracketed citation-style tokens (e.g. "\u30101\u2020L1-L3\u3011") despite the
+# system prompt - strip anything matching that shape as a safety net.
+_CITATION_RE = re.compile(r"[\u3010\[]\s*\d+[^\]\u3011]*[\u3011\]]")
 
 
 class GroqError(Exception):
@@ -52,9 +58,11 @@ def complete(messages, api_key=None, temperature=0.2, max_tokens=300):
     except Exception as e:
         raise GroqError(f"Groq request failed: {type(e).__name__}: {e}")
     try:
-        return data["choices"][0]["message"]["content"].strip()
+        text = data["choices"][0]["message"]["content"].strip()
     except (KeyError, IndexError) as e:
         raise GroqError(f"Unexpected Groq response: {e}")
+    text = _CITATION_RE.sub("", text)
+    return re.sub(r"[ \t]+", " ", text).strip()
 
 
 def answer(question, hits, api_key=None):
