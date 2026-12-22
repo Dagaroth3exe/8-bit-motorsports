@@ -1176,12 +1176,10 @@ img, canvas, video, iframe { max-width: 100%; }
     background: rgba(20, 20, 24, .32); backdrop-filter: blur(22px) saturate(180%); -webkit-backdrop-filter: blur(22px) saturate(180%);
     box-shadow: 0 14px 34px rgba(0, 0, 0, .35), 0 0 0 1px rgba(255, 255, 255, .14) inset;
   }
-  /* the sharp photo sits inset from the top, clearing the bar instead of running
-     behind it - the blurred .hero-art-bg layer (same photo) shows through the gap
-     and at the carousel's rounded top corners, so nothing looks flatly cut off. */
-  .podium-photo-full, .hero-art > img.track-map, .hero-art > canvas.track-map {
-    position: absolute; top: 80px; left: 0; right: 0; height: calc(100% - 80px); width: 100%;
-  }
+  /* the photo/track map runs full height again (not inset/cropped from the top) -
+     the bar floats over it with just the black fade below darkening that region,
+     so nothing of the image itself is lost. */
+  .hero-art-bg { display: none; }
   /* without this the ambient fill (blurred photo or sky gradient) reads as a flat
      strip pasted under the bar, with a hard seam at the rounded top corners - fade
      it to black right at the top edge so it merges smoothly into the card's own
