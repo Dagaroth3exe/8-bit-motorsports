@@ -1177,19 +1177,6 @@ img, canvas, video, iframe { max-width: 100%; }
      filled by the blurred ambient duplicate behind it (or the sky-blue gradient
      fallback on .hero-art, for the plain canvas track maps) instead of empty bars. */
   .podium-photo-full, .hero-art > img.track-map, .hero-art > canvas.track-map { object-fit: contain; }
-  /* without this the ambient fill (blurred photo or sky gradient) reads as a flat
-     strip pasted under the bar, with a hard seam at the rounded top corners - fade
-     it to black right at the top edge so it merges smoothly into the card's own
-     curve instead of looking like a sticker. */
-  .hero-art::after {
-    content: ""; position: absolute; inset: 0 0 auto 0; height: 230px; z-index: 1; pointer-events: none;
-    /* enough stops and height to stay gentle even over a bright, no-dark-area
-       photo (a clear blue sky, say) - a short/steep fade reads fine on a dark
-       photo but leaves a visible edge once it runs out against something bright. */
-    background: linear-gradient(180deg,
-      #000 0%, rgba(0, 0, 0, .92) 15%, rgba(0, 0, 0, .75) 30%, rgba(0, 0, 0, .55) 45%,
-      rgba(0, 0, 0, .36) 60%, rgba(0, 0, 0, .2) 75%, rgba(0, 0, 0, .08) 88%, rgba(0, 0, 0, 0) 100%);
-  }
   /* collapsed by default (max-height:0, set inline by app.js once there's an
      answer) and eased open - since this is a real flow element now (not an
      overlay), growing it smoothly pushes the carousel below it down too. */
