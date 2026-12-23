@@ -1120,12 +1120,13 @@ function buildNewsSlide(item) {
         el("a", { class: "btn-play", href: item.link, target: "_blank", rel: "noopener" }, `Read on ${item.source} ↗`))));
 }
 
-// 2027's provisional calendar (FIA/F1.com, announced 16 Sep 2026): round 1 is
-// Bahrain, 14 March. Session times aren't published yet, so we only show a day count.
+// 2027's calendar is now official (FIA World Motor Sport Council approval, F1.com):
+// round 1 is Bahrain (a Sprint weekend), 14 March. Session times aren't published
+// yet, so we only show a day count.
 const NEXT_SEASON_OPENER = {
   season: 2027, name: "Bahrain Grand Prix", circuit_id: "bahrain",
   circuit_name: "Bahrain International Circuit", locality: "Sakhir", country: "Bahrain",
-  date: "2027-03-14", source: "https://en.wikipedia.org/wiki/2027_Formula_One_World_Championship",
+  date: "2027-03-14", source: "https://www.formula1.com/en/latest/article/formula-1-reveals-calendar-for-2027-season-with-10-sprint-events.5J8ePLyjRuMyWEIDNUKgY4",
 };
 
 function buildNextSeasonSlide() {
@@ -1147,7 +1148,7 @@ function buildNextSeasonSlide() {
       el("p", { class: "hero-meta" }, `${o.circuit_name} · ${o.locality}, ${o.country}`, el("br"),
         new Intl.DateTimeFormat(undefined, { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(raceDate)),
       el("div", { class: "hero-cd" }, el("small", {}, "LIGHTS OUT IN"), el("div", { class: "countdown" }, `${days} DAYS`)),
-      el("p", { class: "small podium-credit" }, el("a", { href: o.source, target: "_blank", rel: "noopener" }, "Provisional calendar · Wikipedia ↗")),
+      el("p", { class: "small podium-credit" }, el("a", { href: o.source, target: "_blank", rel: "noopener" }, "Official 2027 calendar · Formula1.com ↗")),
       el("div", { class: "hero-btns" },
         el("button", { class: "btn-sec", type: "button", onclick: () => showTab("tracks") }, "Full calendar"))));
 }
