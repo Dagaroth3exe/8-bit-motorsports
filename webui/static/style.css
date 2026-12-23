@@ -963,8 +963,19 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
 .ask-card.ask-card-side {
   position: relative; flex: 1 1 0; min-width: 260px; margin: 0; padding: 40px 32px;
   display: flex; flex-direction: column; justify-content: flex-start; overflow-y: auto;
-  background: #060607;
+  background:
+    radial-gradient(640px 360px at 100% 100%, rgba(225, 6, 0, .14), transparent 65%),
+    radial-gradient(500px 280px at 0% 0%, rgba(225, 6, 0, .08), transparent 60%),
+    #060607;
 }
+/* keeps the panel from reading as a dead black void once the ask bar and
+   chips are done - a faint caption anchored to the bottom gives the empty
+   lower area a reason to exist instead of just being leftover space. */
+.ask-card-footer { margin-top: auto; padding-top: 24px; display: flex; align-items: center; gap: 8px;
+  font-size: 12px; color: rgba(255, 255, 255, .32); }
+.ask-card-footer svg { flex: none; opacity: .7; }
+/* once an answer lands it should get the room instead of sharing it with this. */
+.ask-card.ask-card-side:has(.ask-card-out:not([hidden])) .ask-card-footer { display: none; }
 /* a plain divider where the carousel meets the panel - on the carousel's own
    right edge (not the panel's - the panel's overflow-y:auto implicitly clips
    an overflow-x too, which hid this when it lived there instead). */
