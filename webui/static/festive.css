@@ -1,0 +1,35 @@
+/* Christmas dressing, drawn by festive.js, which adds body.festive only from 1 December to 6 January.
+   Everything is decoration: it takes no taps, hides from screen readers and leaves the drivers alone. */
+.fx { position: fixed; pointer-events: none; image-rendering: pixelated; }
+body.gated > .fx.fx.fx { visibility: visible; }
+
+/* the kerb turns into a candy cane */
+body.festive { --kerb: repeating-linear-gradient(135deg, #e10600 0 8px, #f6f5f1 8px 16px); }
+
+/* pixel snow, thinning out before it reaches the reading area */
+.fx-snow { inset: 0; width: 100%; height: 100%; z-index: 28;
+  -webkit-mask-image: linear-gradient(#000 25%, transparent 62%); mask-image: linear-gradient(#000 25%, transparent 62%); }
+body.gated > .fx-snow { z-index: 101; -webkit-mask-image: none; mask-image: none; opacity: .55; }
+
+/* a string of lights in tyre-compound colours, hung from the header */
+.fx-lights { position: absolute; left: 0; top: 68px; height: 20px; z-index: 29; }     /* on desktop the header scrolls away, and so do these */
+body.app .fx-lights { position: fixed; top: calc(52px + env(safe-area-inset-top)); z-index: 39; }
+body.gated > .fx-lights { position: fixed; top: env(safe-area-inset-top); z-index: 101; }
+
+body.festive.app:not(.on-home) main { padding-top: calc(74px + env(safe-area-inset-top)); }
+
+/* the parcel run: your car towing the presents */
+.fx-parcels { left: 0; bottom: 0; z-index: 44; will-change: transform; }
+body.app .fx-parcels { bottom: calc(var(--bar) + 6px); }
+
+/* the hat on the logo */
+.fx-hat { position: absolute; left: -7px; top: -9px; width: 20px; height: 14px; pointer-events: none; image-rendering: pixelated; }
+body.festive .brand .mark, body.festive .auth-logo span:first-child { position: relative; }
+body.festive .brand { overflow: visible; }
+
+/* settled snow */
+body.festive .app-tabs::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 10px; background: var(--drift) 0 100% / 128px 10px repeat-x; }
+body.festive footer { position: relative; }
+body.festive footer::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 10px; background: var(--drift) 0 100% / 128px 10px repeat-x; }
+body.festive:not(.app) .panel:not(.driver-panel, .ask-card) { background-image: var(--cap); background-repeat: repeat-x; background-size: 128px 10px; background-position: 0 0; }
+body.festive.app .tile { background-image: var(--cap); background-repeat: repeat-x; background-size: 128px 10px; background-position: 0 6px; }

@@ -29,9 +29,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://i.ytimg.com">
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Silkscreen:wght@400;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202612240">
+  <link rel="stylesheet" href="style.css?v=202612243">
+  <link rel="stylesheet" href="mobile.css?v=2">
+  <link rel="stylesheet" href="festive.css?v=1">
 </head>
-<body>
+<body class="gated">
+  <!-- the sign-in page, filled in by auth.js; the app below stays hidden until there is a session -->
+  <main id="gate" class="gate" aria-label="Sign in"></main>
   <div class="sheet">
     <header id="top">
       <button class="brand" type="button" id="brandHome"><span class="mark">8-BIT</span>MOTORSPORTS.</button>
@@ -193,7 +197,7 @@
       <section id="tab-drivers" class="tab">
         <div class="page-head">
           <h1 class="headline sm">THE GRID.</h1>
-          <p class="lede">Every driver since 1950 as a collectable card. Hover to see them celebrate, click for the full story.</p>
+          <p class="lede">Every driver since 1950 as a collectable card. Open one for the full story and the win celebration.</p>
         </div>
         <div class="toolbar">
           <div class="seg" id="driverFilter">
@@ -221,7 +225,7 @@
       <section id="tab-legends" class="tab">
         <div class="page-head">
           <h1 class="headline sm">LEGENDS.</h1>
-          <p class="lede">The drivers who defined their eras, from Fangio to Verstappen. Click a legend for their story.</p>
+          <p class="lede">The drivers who defined their eras, from Fangio to Verstappen. Open a legend for their story.</p>
         </div>
         <div class="toolbar"><div class="seg" id="legendFilter"></div></div>
         <div id="legendGrid" class="legend-grid"></div>
@@ -232,7 +236,7 @@
       <section id="tab-moments" class="tab">
         <div class="page-head">
           <h1 class="headline sm">CONTROVERSIES.</h1>
-          <p class="lede">The moments that split the paddock. Click one to read it, or a driver to open their card.</p>
+          <p class="lede">The moments that split the paddock. Open one to read it, or pick a driver to see their card.</p>
         </div>
         <div id="moments" class="timeline"></div>
       </section>
@@ -285,10 +289,10 @@
         <div id="lightsGame" class="lights-game">
           <div class="page-head center">
             <h1 class="headline sm">LIGHTS OUT.</h1>
-            <p class="lede">Five red lights. When they go out, hit SPACE or click. Don't jump the start.</p>
+            <p class="lede">Five red lights. When they go out, tap, click or press SPACE. Don't jump the start.</p>
           </div>
           <div id="gantry" class="gantry"></div>
-          <div id="lightsMsg" class="lights-msg">Press SPACE or click to start</div>
+          <div id="lightsMsg" class="lights-msg">Tap or press SPACE to start</div>
           <div class="lights-row">
             <canvas id="lightsDriver"></canvas>
             <div class="lights-stats">
@@ -326,7 +330,7 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-  <script src="auth.js?v=2"></script>
+  <script src="auth.js?v=5"></script>
   <script src="curated.js?v=legend-videos"></script>
   <script src="sprites.js?v=20261222v"></script>
   <script src="tracks.js?v=20261222v"></script>
@@ -334,6 +338,7 @@
   <script src="learn.js?v=20261222v"></script>
   <script src="story.js?v=20261222v"></script>
   <script src="teams.js?v=20261222v"></script>
-  <script src="app.js?v=202612239"></script>
+  <script src="app.js?v=202612242"></script>
+  <script src="festive.js?v=1"></script>
 </body>
 </html>

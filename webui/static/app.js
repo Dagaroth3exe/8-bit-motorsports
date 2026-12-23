@@ -719,6 +719,7 @@ const APP_GROUPS = [
   { id: "play", label: "Play", tabs: ["lights"], names: ["Lights out"] },
   { id: "motogpsoon", label: "MotoGP", tabs: ["motogpsoon"], names: ["MotoGP"] },
 ];
+const APP_TABS = [["home", "Home", "home"], ["race", "Race", "calendar"], ["drivers", "Drivers", "wheel"], ["teams", "Teams", "person"]];
 const groupOf = (tab) => APP_GROUPS.find(g => g.tabs.includes(tab)) || APP_GROUPS[0];
 
 // menu icons: thin outline glyphs in the style of SF Symbols
@@ -789,7 +790,7 @@ function setupAppMode() {
         onclick: () => { closeAppMenu(); if (S.tab !== tab) showTab(tab); } }, icon(ic), el("span", {}, label)));
     }
   });
-  list.append(el("hr", { class: "am-rule" }),
+  list.append(el("hr", { class: "am-rule" }), el("div", { id: "accountMenu" }),
     el("button", { type: "button", class: "am-item small", onclick: () => { closeAppMenu(); openOnboarding(); } },
       icon("person"), el("span", {}, "Change team & driver")),
     el("a", { class: "am-item small", href: "https://www.youtube.com/@Formula1", target: "_blank", rel: "noopener" },
@@ -803,6 +804,15 @@ function setupAppMode() {
       list));
   document.body.append(menu);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeAppMenu(); });
+
+  // bottom bar: the four busiest sections within thumb reach, everything else under More.
+  // Each button goes back to the sub-page you last had open in that section.
+  document.body.append(el("nav", { id: "appTabs", class: "app-tabs", "aria-label": "Main sections" },
+    APP_TABS.map(([id, label, ic]) => el("button", { type: "button", "data-group": id, onclick: () => {
+      const g = APP_GROUPS.find(x => x.id === id), tab = S.lastSub[id] || g.tabs[0];
+      if (S.tab !== tab) showTab(tab); else scrollTo({ top: 0, behavior: "smooth" });
+    } }, icon(ic), el("span", {}, label))),
+    el("button", { type: "button", class: "at-more", "aria-haspopup": "dialog", onclick: openAppMenu }, icon("menu"), el("span", {}, "More"))));
 
   let ticking = false;
   addEventListener("scroll", () => {
@@ -843,6 +853,12 @@ function updateAppChrome(name) {
   S.lastSub = S.lastSub || {}; S.lastSub[g.id] = name;
   document.body.classList.toggle("on-home", name === "home");
   document.body.classList.toggle("on-teams", name === "teams");
+  const inBar = APP_TABS.some(([id]) => id === g.id);
+  $$("#appTabs button").forEach(b => {
+    const on = b.dataset.group ? b.dataset.group === g.id : !inBar;
+    b.classList.toggle("active", on);
+    on ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current");
+  });
   const sub = g.names[g.tabs.indexOf(name)] || g.label;
   $("#largeTitle").textContent = g.tabs.length > 1 ? g.label : sub;
   $("#appTitle").textContent = g.tabs.length > 1 ? sub : g.label;
@@ -1533,7 +1549,7 @@ function renderNextRace() {
         const done = new Date(ss.start) < now;
         return el("div", { class: "sess" + (done ? " done" : "") + (ss.name === "Race" ? " race" : "") },
           el("span", {}, ss.name),
-          el("b", {}, next.time_known ? fmtLocal(ss.start, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : ss.start.slice(0, 10)));
+          el("b", {}, next.time_known ? fmtLocal(ss.start, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : fmtLocal(ss.start, { weekday: "short", day: "numeric", month: "short" })));
       })),
       el("div", { class: "nr-meta" }, `Times in your time zone (${tz}). Source: ${sch.source}, updated ${fmtLocal(sch.fetched_at * 1000, { hour: "2-digit", minute: "2-digit" })}. `,
         el("button", { class: "link", onclick: async () => { S.schedule = await api("/api/schedule?refresh=true"); renderTracks(); } }, "Refresh"))),
@@ -2235,7 +2251,7 @@ function lightsPress() {
   } else if (L.state === "arming") {
     L.timers.forEach(clearTimeout); L.timers = [];
     L.state = "ready"; lamps(0); $("#lightsGame").classList.remove("armed");
-    lightsMsg("JUMP START! DRIVE-THROUGH PENALTY. CLICK TO TRY AGAIN", "bad");
+    lightsMsg("JUMP START! DRIVE-THROUGH PENALTY. TAP TO TRY AGAIN", "bad");
     beep(140, 0.35, "sawtooth", 0.08); vibrate(ERR_BUZZ);
   } else if (L.state === "go") {
     const rt = (performance.now() - L.t0) / 1000;
@@ -2311,6 +2327,7 @@ function pickDriver(team) {
 // ---------------------------------------------------------------- init
 
 async function init() {
+  initGate();                 // sign-in page or straight in, while the app loads underneath
   try { await document.fonts.load('10px "Press Start 2P"'); } catch (e) {}
   Anim.start();
   $("#modal .close").onclick = closeModal;

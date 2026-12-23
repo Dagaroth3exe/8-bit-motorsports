@@ -824,18 +824,68 @@ header::after, header::before { display: none; }
 /* ---------------------------------------------------------------- account (Supabase sign-in) */
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 #accountBox { display: flex; align-items: center; gap: 10px; margin-left: 14px; }
+#accountBox .box-btn { white-space: nowrap; }
+@media (max-width: 1560px) { #accountBox .account-email { display: none; } }   /* no room: it pushed Sign out off the edge (it's the button's tooltip) */
+body.app #accountBox { display: none; }        /* no room beside the logo: it is in the menu instead (#accountMenu) */
+#accountMenu .account-email { display: block; max-width: none; padding: 4px 14px 0; }
 .account-email { font-size: 12px; color: var(--muted); max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.auth-form { display: flex; flex-direction: column; gap: 12px; width: min(320px, 100%); }
-.auth-form h2 { margin: 0 0 4px; font-family: var(--pixel); font-size: 22px; }
-.auth-form input { height: 44px; padding: 0 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); font: inherit; }
+/* the sign-in page: covers everything until there's a session (body.gated, see auth.js) */
+.gate { display: none; }
+body.gated { overflow: hidden; }
+body.gated > :not(.gate):not(.fatal) { visibility: hidden; }     /* hidden, not display:none - the app still measures itself underneath */
+body.gated .gate { position: fixed; inset: 0; z-index: 100; display: grid; overflow-y: auto; padding: 24px;
+  background: radial-gradient(1200px 500px at 80% -10%, rgba(225, 6, 0, .16), transparent 70%), var(--paper); }
+.gate > * { width: min(430px, 100%); margin: auto; }              /* auto margins keep the top reachable when it's taller than the screen */
+.auth { position: relative; background: #121219; border: 1px solid var(--line); border-radius: var(--radius);
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%); }
+.auth::before { content: ""; position: absolute; top: 0; right: 0; width: 14px; height: 14px; background: var(--accent);
+  clip-path: polygon(100% 0, 100% 100%, 0 0); }
+.auth { padding: 34px 36px 28px; }
+.auth-logo { display: flex; margin-bottom: 26px; font-family: var(--bit); font-size: 20px; line-height: 1; letter-spacing: 1px; color: var(--ink); }
+.auth-logo span { --rest: var(--ink); animation: logo-glint 6s steps(1) calc(1.6s + var(--i) * 45ms) infinite; }
+.auth-logo .mark { --rest: var(--accent); color: var(--accent); }
+.auth-logo.intro span { animation: logo-in .28s steps(4) calc(var(--i) * 45ms) backwards,
+  logo-glint 6s steps(1) calc(1.6s + var(--i) * 45ms) infinite; }
+@keyframes logo-in { from { opacity: 0; transform: translateX(24px); } }
+@keyframes logo-glint { 0% { color: #ff8a7a; } 2%, 100% { color: var(--rest); } }
+@media (prefers-reduced-motion: reduce) { .auth-logo span, .auth-logo.intro span { animation: none; } }
+.auth-form { display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+.auth-form h2 { margin: 0; font-family: var(--pixel); font-size: 26px; font-weight: 400; line-height: 1.1; }
+body.app .auth-form h2 { font-weight: 800; }        /* phones use the system-style face, which needs the weight */
+.auth-sub { margin: -6px 0 6px; color: var(--muted); font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; }
+.auth-sub b { color: var(--ink); font-weight: 600; }
+.auth-field { display: grid; gap: 6px; }
+.auth-field label { font-size: 13px; font-weight: 600; }
+.auth-field small { color: var(--muted); font-size: 12px; }
+.auth-form input { width: 100%; height: 46px; padding: 0 14px; background: #0b0b10; border: 1px solid #3a3a49; border-radius: 4px;
+  color: var(--ink); font: inherit; font-size: 16px; }   /* 16px: anything smaller makes iOS zoom in on focus */
 .auth-form input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
-.auth-form .btn-play, .auth-google-btn { justify-content: center; }
-.auth-google-btn { background: #fff; color: #1a1a1a; height: 46px; }
-.auth-google-btn:hover { background: #e9e9ee; }
+.auth-form input[aria-invalid="true"] { border-color: #ff6a5c; }
+.auth-pass { position: relative; }
+.auth-pass input { padding-right: 68px; }
+.auth-show { position: absolute; top: 1px; right: 1px; height: 44px; padding: 0 14px; background: none; border: 0; border-radius: 4px;
+  color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer; }
+.auth-show:hover { color: var(--ink); }
+.auth-form .btn-play, .auth-form .btn-sec { width: 100%; flex: none; justify-content: center; }
+.auth-form .auth-submit { background: var(--accent); color: #fff; --tab: #ff8a7a; }
+.auth-form .auth-submit:hover { background: #c40500; transform: none; }
+.auth-form .auth-google-btn { background: #fff; color: #1a1a1a; }
+.auth-form .auth-google-btn:hover { background: #e9e9ee; }
+.auth-google-btn::before { background: #c9c9d2; }
+.auth-form button:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }   /* inside: the cut corner clips anything outside */
+.auth-form .auth-google-btn:focus-visible { outline-color: var(--accent); }
+.auth-form button:disabled { opacity: .6; }
 .auth-divider { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 12px; }
 .auth-divider::before, .auth-divider::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.auth-msg { margin: 0; color: #ff8a7a; font-size: 13.5px; line-height: 1.4; }
 .auth-msg:empty { display: none; }
-.auth-msg { color: var(--muted); font-size: 12.5px; }
+.auth-switch { margin: 2px 0 0; color: var(--muted); font-size: 13.5px; text-align: center; }
+.auth-switch .link { padding: 6px 2px; color: var(--ink); font-size: inherit; font-weight: 600; }
+@media (max-width: 699px) {                 /* phones: no card, the form is the page */
+  body.gated .gate { padding: calc(24px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom)); }
+  .auth { padding: 0; background: none; border: 0; clip-path: none; }
+  .auth::before { display: none; }
+}
 
 /* page heads */
 .page-head { margin: 10px 0 30px; }
