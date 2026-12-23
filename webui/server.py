@@ -270,7 +270,11 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
         else:
             threading.Thread(target=highlights.refresh, daemon=True).start()     # new uploads, at most hourly
         sched = get_season(season or None)
-        seasons = sorted({v["year"] for v in highlights.load().values()} | {sched["season"]}, reverse=True)
+        # the live current season (not necessarily the one requested here) always stays
+        # in the list, even before it has any highlight videos of its own yet - otherwise
+        # switching to an explicit past season drops it since nothing else puts it back in.
+        current_season = get_season(None)["season"]
+        seasons = sorted({v["year"] for v in highlights.load().values()} | {sched["season"], current_season}, reverse=True)
         return {"season": sched["season"], "seasons": seasons,
                 "races": highlights.for_season(sched["races"], sched["season"])}
 
