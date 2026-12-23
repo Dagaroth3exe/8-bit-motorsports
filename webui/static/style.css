@@ -820,25 +820,21 @@ header::after, header::before { display: none; }
 footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 1600px; margin: 40px auto 0; }
 
 /* ---------------------------------------------------------------- home: hero banner (sliding carousel) */
-/* one merged card, not two: the carousel keeps running in the left ~2/3, the
-   ask panel is a fixed black side panel in the right ~1/3 - not an overlay,
-   so neither ever covers the other's content - with no gap or seam between
-   them, just the panel's own fade (below) bleeding left over the carousel's
-   edge. Rounding and clipping live on the shared outer shape here, not on
-   either child, so the two read as one continuous surface. */
-.hero-stage { position: relative; display: flex; align-items: stretch; gap: 0; border-radius: 18px; overflow: hidden; background: #060607; }
-/* margin-right overlaps the flex boundary by 1px: flex-grow on fractional
-   container widths can round the two children's boxes a hair short of each
-   other, leaving a sub-pixel gap that shows the page background through as
-   a faint line - this overlap (clipped by the parent's own overflow:hidden)
-   removes that gap instead of trying to color-match it. */
-.hero-carousel { position: relative; overflow: hidden; flex: 2 1 0; min-width: 0; margin-right: -1px; }
+/* one unified scene, not a split card: the carousel fills the whole stage
+   edge to edge, and Ask Anything floats as its own glass widget on top of
+   it (sized to its own content, never the full card) instead of living in
+   a second pane next to it - so there is no seam to fix and no leftover
+   black space below it once its content ends. */
+.hero-stage { position: relative; border-radius: 18px; overflow: hidden; background: #060607; }
+.hero-carousel { position: relative; overflow: hidden; }
 .hero-track { display: flex; width: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
   scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .hero-track::-webkit-scrollbar { display: none; }
 .hero-slide { position: relative; flex: 0 0 100%; min-width: 100%; min-height: 520px; padding: 0 48px;
   display: flex; align-items: center; scroll-snap-align: start; }
-.hero-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 40px; height: 40px; border: 0;
+/* bottom corners, not vertically centred: the Ask widget now floats over the
+   top-right of the image, so a centred arrow there would sit under it. */
+.hero-arrow { position: absolute; bottom: 46px; z-index: 3; width: 40px; height: 40px; border: 0;
   border-radius: 50%; background: rgba(10, 10, 14, .45); color: #fff; font-size: 20px; line-height: 1; cursor: pointer;
   display: flex; align-items: center; justify-content: center; backdrop-filter: blur(4px); transition: background .15s; }
 .hero-arrow:hover { background: rgba(10, 10, 14, .75); }
@@ -866,7 +862,11 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
 .hero-fade { position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(90deg, var(--paper) 0%, rgba(13, 13, 18, .85) 30%, rgba(13, 13, 18, 0) 60%),
               linear-gradient(0deg, var(--paper) 0%, rgba(13, 13, 18, 0) 30%); }
-.hero-copy { position: relative; z-index: 1; max-width: 560px; padding: 56px 0 64px;
+/* the right-hand max-width term keeps this clear of the floating Ask widget,
+   which isn't in normal flow and so wouldn't otherwise push this text aside -
+   it shrinks the copy column on narrower (tablet) widths, where the widget's
+   fixed-ish footprint eats proportionally more room than it does on desktop. */
+.hero-copy { position: relative; z-index: 1; max-width: min(560px, calc(100% - 440px)); padding: 56px 0 64px;
   display: flex; flex-direction: column; justify-content: flex-end; min-height: 400px; }
 .hero-kicker { display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
 .pill { font-family: var(--bit); font-size: 10px; letter-spacing: 1px; padding: 4px 9px; border-radius: 3px; background: #2a2a36; color: #fff; }
@@ -955,35 +955,22 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
   backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
   box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
 }
-/* side-panel variant: a fixed black column next to the carousel (not over
-   it), so neither ever covers the other's content - part of the same merged
-   card now, not a separate floating one, so no margin/radius/border/shadow
-   of its own. The bar sits at the top with room below for the answer to grow
-   into, instead of the whole panel staying vertically centred. */
+/* floating glass widget variant: an overlay on the same photo the carousel
+   is already showing, not a second pane - sized to its own content (never
+   stretched to the card's full height), so it can never leave dead black
+   space below it the way a full-height panel does. The footer caption and
+   subtitle that used to anchor/fill that void aren't needed here and are
+   hidden below; the bar sits at the widget's own top, with room under it
+   for the answer to grow into. */
 .ask-card.ask-card-side {
-  position: relative; flex: 1 1 0; min-width: 260px; margin: 0; padding: 40px 32px;
+  position: absolute; top: 28px; right: 28px; z-index: 5; width: clamp(280px, 30vw, 380px);
+  max-height: calc(100% - 56px); margin: 0; padding: 24px 24px 20px; border-radius: 18px;
   display: flex; flex-direction: column; justify-content: flex-start; overflow-y: auto;
-  background:
-    radial-gradient(640px 360px at 100% 100%, rgba(225, 6, 0, .14), transparent 65%),
-    radial-gradient(500px 280px at 0% 0%, rgba(225, 6, 0, .08), transparent 60%),
-    #060607;
+  background: radial-gradient(420px 260px at 100% 0%, rgba(225, 6, 0, .14), transparent 65%), rgba(9, 9, 12, .62);
+  backdrop-filter: blur(22px) saturate(150%); -webkit-backdrop-filter: blur(22px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, .14); box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
 }
-/* keeps the panel from reading as a dead black void once the ask bar and
-   chips are done - a faint caption anchored to the bottom gives the empty
-   lower area a reason to exist instead of just being leftover space. */
-.ask-card-footer { margin-top: auto; padding-top: 24px; display: flex; align-items: center; gap: 8px;
-  font-size: 12px; color: rgba(255, 255, 255, .32); }
-.ask-card-footer svg { flex: none; opacity: .7; }
-/* once an answer lands it should get the room instead of sharing it with this. */
-.ask-card.ask-card-side:has(.ask-card-out:not([hidden])) .ask-card-footer { display: none; }
-/* a plain divider where the carousel meets the panel - on the carousel's own
-   right edge (not the panel's - the panel's overflow-y:auto implicitly clips
-   an overflow-x too, which hid this when it lived there instead). */
-.hero-carousel::after {
-  content: ""; position: absolute; top: 0; right: 0; bottom: 0; z-index: 2; pointer-events: none;
-  width: 1px;
-  background: rgba(255, 255, 255, .1);
-}
+.ask-card.ask-card-side .ask-card-sub, .ask-card.ask-card-side .ask-card-footer { display: none; }
 .ask-card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--accent); margin-bottom: 10px; }
 .ask-card-title { margin: 0 0 8px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -.01em; line-height: 1.15; }
 .ask-card-sub { margin: 0 0 24px; color: var(--muted); font-size: 14px; }
@@ -1181,8 +1168,6 @@ img, canvas, video, iframe { max-width: 100%; }
   .hero-carousel { order: 0; flex: none; border-radius: 0; }
   /* the Ask Anything tab is desktop-only; no room for it on mobile. */
   .hero-stage .ask-card.ask-card-side { display: none; }
-  /* that panel's own fade (into its black) makes no sense with no panel there. */
-  .hero-carousel::after { display: none; }
   /* show the whole photo/track, never cropped: "contain" instead of "cover", so
      the full image always fits inside the box - any letterboxing that leaves is
      filled by the blurred ambient duplicate behind it (or the sky-blue gradient
