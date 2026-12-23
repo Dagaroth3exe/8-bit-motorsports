@@ -1013,6 +1013,13 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; margin-top:
   border: 1px solid rgba(255, 255, 255, .14); box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
 }
 .ask-card.ask-card-side .ask-card-sub, .ask-card.ask-card-side .ask-card-footer { display: none; }
+/* a themed scrollbar for when a long answer makes this scroll, instead of
+   the browser's plain default bar sitting on top of the dark glass panel. */
+.ask-card.ask-card-side { scrollbar-width: thin; scrollbar-color: var(--accent) rgba(255, 255, 255, .06); }
+.ask-card.ask-card-side::-webkit-scrollbar { width: 8px; }
+.ask-card.ask-card-side::-webkit-scrollbar-track { background: rgba(255, 255, 255, .06); border-radius: 999px; }
+.ask-card.ask-card-side::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 999px; }
+.ask-card.ask-card-side::-webkit-scrollbar-thumb:hover { background: #ff5a52; }
 .ask-card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--accent); margin-bottom: 10px; }
 .ask-card-title { margin: 0 0 8px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -.01em; line-height: 1.15; }
 .ask-card-sub { margin: 0 0 24px; color: var(--muted); font-size: 14px; }
