@@ -94,11 +94,14 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
     FAN_YES = re.compile(r"\b(yes|yeah|yep|yup|ya|definitely|absolutely|of course|obviously|duh|huge fan|big fan)\b", re.I)
     FAN_NO = re.compile(r"\b(no|nah|nope|not really|casual|meh|just curious|new to this|don'?t know much)\b", re.I)
     SHAME_LINES = [
+        "If you're really a huge F1 fan, I'm Shah Rukh Khan.",
+        "Huge fan, sure - and I'm Lewis Hamilton's long-lost twin.",
         "A 'huge fan' who needs an introduction? Shameful.",
+        "Right, and I'm secretly Toto Wolff. Anyway:",
         "Mhm. Huge fan. Sure.",
+        "Big fan, apparently, just not of knowing things. If that's true, I'm Sachin Tendulkar.",
         "Bold claim for someone who just asked me that.",
-        "Big fan, apparently, just not of knowing things.",
-        "Right, of course you are. Anyway:",
+        "Of course you are - and I invented DRS.",
     ]
     CASUAL_LINES = [
         "No shame in it - here's the rundown:",
