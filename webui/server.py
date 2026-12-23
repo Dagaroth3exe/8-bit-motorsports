@@ -15,6 +15,7 @@ then open http://127.0.0.1:8000
 import argparse
 import csv
 import os
+import random
 import re
 import sys
 import threading
@@ -41,8 +42,8 @@ import highlights
 import f1pull
 import live
 
-from rag import (OFF_TOPIC_REPLY, Retriever, answer, build_messages, chat_reply, note_answer, route,
-                 stats_answer)
+from rag import (OFF_TOPIC_REPLY, PROFILE_WORDS, Retriever, answer, build_messages, chat_reply, note_answer,
+                 route, stats_answer)
 import groq_client
 
 STATIC = os.path.join(ROOT, "webui", "static")
@@ -86,6 +87,27 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
         return resp
     lock = threading.Lock()                      # one GPU, one generation at a time
     sessions = defaultdict(list)                 # session id -> [(standalone question, answer)]
+    # a little "are you actually a fan?" bit on basic "who is X" / "tell me about X" questions:
+    # asked once a session, then every later question of that same kind gets a one-line jab
+    # (self-declared fans) or a friendlier intro (everyone else) - never on real F1 questions.
+    fan_game = defaultdict(lambda: {"pending": None, "is_fan": None})
+    FAN_YES = re.compile(r"\b(yes|yeah|yep|yup|ya|definitely|absolutely|of course|obviously|duh|huge fan|big fan)\b", re.I)
+    FAN_NO = re.compile(r"\b(no|nah|nope|not really|casual|meh|just curious|new to this|don'?t know much)\b", re.I)
+    SHAME_LINES = [
+        "A 'huge fan' who needs an introduction? Shameful.",
+        "Mhm. Huge fan. Sure.",
+        "Bold claim for someone who just asked me that.",
+        "Big fan, apparently, just not of knowing things.",
+        "Right, of course you are. Anyway:",
+    ]
+    CASUAL_LINES = [
+        "No shame in it - here's the rundown:",
+        "Fair enough, here you go:",
+        "All good, not everyone keeps a mental database of this stuff:",
+    ]
+
+    def is_basic_identity_q(q):
+        return len(retriever.mentioned_entities(q)) == 1 and bool(PROFILE_WORDS.search(q))
 
     def slug(pid):
         return pid.split(":", 1)[1]
@@ -431,14 +453,8 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
         snap = live.snapshot(int(session_key), t or None, w)
         return cached(snap, 3 if not t else 86400)       # a moment of a finished session never changes
 
-    @app.post("/api/ask")
-    def ask(body: Ask):
-        if not ask_enabled:
-            return JSONResponse({"error": "Ask is turned off on this site."}, status_code=404)
-        q = body.q.strip()[:400]
-        history = sessions[body.session]
-        if not q:
-            return {"answer": "Ask me anything about F1 history!", "kind": "chat"}
+    def compute_answer(q, history, mode):
+        """The real answer pipeline, unaware of the fan-check bit above it."""
         kind = route(q, retriever)
         with lock:
             if kind == "chat":
@@ -468,7 +484,7 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
             table = stats_answer(full_q, retriever)
             if table:
                 result.update(answer=table, table=True, status="TABLE")
-            elif body.mode == "verify" and model is not None:
+            elif mode == "verify" and model is not None:
                 from verify_chat import verify_and_answer
                 r = verify_and_answer(model, tokenizer, retriever, full_q)
                 result.update(answer=r["answer"], status=r["status"], memory=r["draft"],
@@ -491,9 +507,50 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
         del history[:-6]
         return result
 
+    @app.post("/api/ask")
+    def ask(body: Ask):
+        if not ask_enabled:
+            return JSONResponse({"error": "Ask is turned off on this site."}, status_code=404)
+        q = body.q.strip()[:400]
+        history = sessions[body.session]
+        game = fan_game[body.session]
+        if not q:
+            return {"answer": "Ask me anything about F1 history!", "kind": "chat"}
+
+        if game["pending"]:
+            # this turn's "q" is the reply to "are you an F1 fan?", not a real question.
+            orig_q = game["pending"]
+            game["pending"] = None
+            if FAN_YES.search(q):
+                game["is_fan"] = True
+            elif FAN_NO.search(q):
+                game["is_fan"] = False
+            result = compute_answer(orig_q, history, body.mode)
+            if result.get("kind") == "f1":
+                if game["is_fan"] is True:
+                    result["answer"] = random.choice(SHAME_LINES) + "\n\n" + result["answer"]
+                elif game["is_fan"] is False:
+                    result["answer"] = random.choice(CASUAL_LINES) + "\n\n" + result["answer"]
+            return result
+
+        trigger = route(q, retriever) == "f1" and is_basic_identity_q(q)
+        if trigger and game["is_fan"] is None:
+            game["pending"] = q
+            return {"answer": "Before I answer that - quick one: are you actually an F1 fan?",
+                    "kind": "confirm", "options": ["Yes, huge fan", "Not really / just curious"]}
+
+        result = compute_answer(q, history, body.mode)
+        if trigger and result.get("kind") == "f1":
+            if game["is_fan"] is True:
+                result["answer"] = random.choice(SHAME_LINES) + "\n\n" + result["answer"]
+            elif game["is_fan"] is False:
+                result["answer"] = random.choice(CASUAL_LINES) + "\n\n" + result["answer"]
+        return result
+
     @app.post("/api/reset")
     def reset(body: Ask):
         sessions.pop(body.session, None)
+        fan_game.pop(body.session, None)
         return {"ok": True}
 
     app.mount("/", StaticFiles(directory=STATIC, html=True), name="static")

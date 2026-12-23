@@ -493,6 +493,10 @@ async function askCard(q) {
     out.append(text);
     typewrite(text, r.answer);
   }
+  if ((r.options || []).length) {
+    out.append(el("div", { class: "ask-card-chips ask-card-options" },
+      r.options.map(opt => el("button", { type: "button", class: "ask-card-chip", onclick: () => askCard(opt) }, opt))));
+  }
   if ((r.sources || []).length) {
     const seen = new Set();
     const kinds = r.sources.map(s => s.split(":")[0].toUpperCase()).filter(k => !seen.has(k) && seen.add(k));
