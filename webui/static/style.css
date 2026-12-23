@@ -26,6 +26,11 @@
    (easy to do on mobile) makes the whole page wider than the screen, which
    mobile Safari "fixes" by loading pre-zoomed and panned instead of fitting it. */
 html, body { overflow-x: hidden; }
+/* hides the page's own scrollbar graphic - scrolling itself (wheel, trackpad,
+   keyboard, drag) keeps working exactly as before, nothing below the hero
+   becomes unreachable, this only removes the visible bar/track. */
+html { scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar { display: none; }
 html { background: #c40500; }
 body {
   margin: 0; min-height: 100vh; padding: 28px; color: var(--ink);
