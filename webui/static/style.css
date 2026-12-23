@@ -720,7 +720,7 @@ header .brand, #favBox { flex: 0 0 auto; }
 html { background: var(--paper); }
 body { padding: 0; font-size: 15px; background: radial-gradient(1200px 500px at 80% -10%, rgba(225, 6, 0, .16), transparent 70%), var(--paper); }
 .sheet { max-width: none; background: transparent; box-shadow: none; }
-main { padding: 28px 48px 20px; max-width: 1600px; margin: 0 auto; }
+main { padding: 28px 48px 20px; }
 ::selection { background: var(--accent); color: #fff; }
 
 /* 8-bit digits */
@@ -817,7 +817,7 @@ header::after, header::before { display: none; }
 .modal .close { border-radius: 50%; border-color: var(--line); }
 
 
-footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 1600px; margin: 40px auto 0; }
+footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; margin-top: 40px; }
 
 /* ---------------------------------------------------------------- home: hero banner (sliding carousel) */
 /* one unified scene, not a split card: the carousel fills the whole stage
