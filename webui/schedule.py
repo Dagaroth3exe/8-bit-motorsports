@@ -95,33 +95,47 @@ def _fetch(season):
 
 
 def get_season(season=None, force=False):
-    """{season, source, fetched_at, races, next_round}. Never raises."""
+    """{season, source, fetched_at, races, next_round}. Never raises.
+
+    When season isn't given, once the auto-detected (current calendar year) season has
+    run its last race, this rolls forward to next year's calendar instead of showing a
+    finished season indefinitely until next January.
+    """
+    auto = season is None
     season = season or datetime.now(timezone.utc).year
     cache_file = os.path.join(CACHE_DIR, f"schedule_{season}.json")
     with _lock:
         now = time.time()
         hit = _mem.get(season)
         if hit and not force and now - hit["_t"] < TTL:
-            return _finish(hit)
-        source, races = None, None
-        try:
-            races, source = _fetch(season), "Jolpica F1 API (live)"
-            os.makedirs(CACHE_DIR, exist_ok=True)
-            with open(cache_file, "w") as f:
-                json.dump({"fetched_at": now, "races": races}, f)
-            fetched = now
-        except Exception as e:  # offline, rate limited, API down...
-            if not os.path.exists(cache_file):
-                cache_file = os.path.join(BUNDLED_CACHE, os.path.basename(cache_file))
-            if os.path.exists(cache_file):
-                c = json.load(open(cache_file))
-                races, fetched, source = c["races"], c["fetched_at"], f"cached copy (API unavailable: {type(e).__name__})"
-            else:
-                races, fetched, source = _from_local(season), now, "local data (dates only, API unavailable)"
-        result = {"season": season, "source": source, "fetched_at": fetched, "races": races, "_t": now}
-        _attach_results(result)
-        _mem[season] = result
-        return _finish(result)
+            result = hit
+        else:
+            source, races = None, None
+            try:
+                fetched_races = _fetch(season)
+                if not fetched_races:
+                    raise LookupError(f"Jolpica has no {season} schedule yet")
+                races, source = fetched_races, "Jolpica F1 API (live)"
+                os.makedirs(CACHE_DIR, exist_ok=True)
+                with open(cache_file, "w") as f:
+                    json.dump({"fetched_at": now, "races": races}, f)
+                fetched = now
+            except Exception as e:  # offline, rate limited, API down, no data yet...
+                if not os.path.exists(cache_file):
+                    cache_file = os.path.join(BUNDLED_CACHE, os.path.basename(cache_file))
+                if os.path.exists(cache_file):
+                    c = json.load(open(cache_file))
+                    label = str(e) if isinstance(e, LookupError) else f"API unavailable: {type(e).__name__}"
+                    races, fetched, source = c["races"], c["fetched_at"], f"cached copy ({label})"
+                else:
+                    races, fetched, source = _from_local(season), now, "local data (dates only, API unavailable)"
+            result = {"season": season, "source": source, "fetched_at": fetched, "races": races, "_t": now}
+            _attach_results(result)
+            _mem[season] = result
+    finished = _finish(result)
+    if auto and finished["races"] and finished["next_round"] is None:
+        return get_season(season + 1, force=force)
+    return finished
 
 
 _jol = {}

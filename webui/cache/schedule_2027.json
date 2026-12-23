@@ -1,0 +1,269 @@
+{
+  "fetched_at": 1798006482.3700063,
+  "races": [
+    {
+      "round": 1,
+      "name": "Bahrain Grand Prix",
+      "circuit_id": "bahrain",
+      "circuit_name": "Bahrain International Circuit",
+      "locality": "Sakhir",
+      "country": "Bahrain",
+      "start": "2027-03-14T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 2,
+      "name": "Saudi Arabian Grand Prix",
+      "circuit_id": "jeddah",
+      "circuit_name": "Jeddah Corniche Circuit",
+      "locality": "Jeddah",
+      "country": "Saudi Arabia",
+      "start": "2027-03-21T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 3,
+      "name": "Australian Grand Prix",
+      "circuit_id": "melbourne",
+      "circuit_name": "Albert Park Circuit",
+      "locality": "Melbourne",
+      "country": "Australia",
+      "start": "2027-04-04T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 4,
+      "name": "Japanese Grand Prix",
+      "circuit_id": "suzuka",
+      "circuit_name": "Suzuka Circuit",
+      "locality": "Suzuka",
+      "country": "Japan",
+      "start": "2027-04-11T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 5,
+      "name": "Chinese Grand Prix",
+      "circuit_id": "shanghai",
+      "circuit_name": "Shanghai International Circuit",
+      "locality": "Shanghai",
+      "country": "China",
+      "start": "2027-04-18T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 6,
+      "name": "Miami Grand Prix",
+      "circuit_id": "miami",
+      "circuit_name": "Miami International Autodrome",
+      "locality": "Miami Gardens",
+      "country": "United States Of America",
+      "start": "2027-05-02T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 7,
+      "name": "Canadian Grand Prix",
+      "circuit_id": "montreal",
+      "circuit_name": "Circuit Gilles Villeneuve",
+      "locality": "Montreal",
+      "country": "Canada",
+      "start": "2027-05-23T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 8,
+      "name": "Monaco Grand Prix",
+      "circuit_id": "monaco",
+      "circuit_name": "Circuit de Monaco",
+      "locality": "Monte Carlo",
+      "country": "Monaco",
+      "start": "2027-06-06T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 9,
+      "name": "Portuguese Grand Prix",
+      "circuit_id": "portimao",
+      "circuit_name": "Algarve International Circuit",
+      "locality": "Portim\u00e3o",
+      "country": "Portugal",
+      "start": "2027-06-20T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 10,
+      "name": "British Grand Prix",
+      "circuit_id": "silverstone",
+      "circuit_name": "Silverstone Circuit",
+      "locality": "Silverstone",
+      "country": "United Kingdom",
+      "start": "2027-07-04T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 11,
+      "name": "Austrian Grand Prix",
+      "circuit_id": "spielberg",
+      "circuit_name": "Red Bull Ring",
+      "locality": "Spielberg",
+      "country": "Austria",
+      "start": "2027-07-11T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 12,
+      "name": "Belgian Grand Prix",
+      "circuit_id": "spa-francorchamps",
+      "circuit_name": "Circuit de Spa-Francorchamps",
+      "locality": "Spa",
+      "country": "Belgium",
+      "start": "2027-07-25T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 13,
+      "name": "Hungarian Grand Prix",
+      "circuit_id": "hungaroring",
+      "circuit_name": "Hungaroring",
+      "locality": "Budapest",
+      "country": "Hungary",
+      "start": "2027-08-01T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 14,
+      "name": "Italian Grand Prix",
+      "circuit_id": "monza",
+      "circuit_name": "Autodromo Nazionale Monza",
+      "locality": "Monza",
+      "country": "Italy",
+      "start": "2027-09-05T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 15,
+      "name": "Spanish Grand Prix",
+      "circuit_id": "madring",
+      "circuit_name": "Circuito de Madring",
+      "locality": "Madrid",
+      "country": "Spain",
+      "start": "2027-09-12T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 16,
+      "name": "Azerbaijan Grand Prix",
+      "circuit_id": "baku",
+      "circuit_name": "Baku City Circuit",
+      "locality": "Baku",
+      "country": "Azerbaijan",
+      "start": "2027-09-26T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 17,
+      "name": "Turkish Grand Prix",
+      "circuit_id": "istanbul",
+      "circuit_name": "TOSFED \u0130stanbul Park",
+      "locality": "Istanbul",
+      "country": "Turkey",
+      "start": "2027-10-03T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 18,
+      "name": "Singapore Grand Prix",
+      "circuit_id": "marina-bay",
+      "circuit_name": "Marina Bay Street Circuit",
+      "locality": "Singapore",
+      "country": "Singapore",
+      "start": "2027-10-10T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 19,
+      "name": "United States Grand Prix",
+      "circuit_id": "austin",
+      "circuit_name": "Circuit of the Americas",
+      "locality": "Austin",
+      "country": "United States Of America",
+      "start": "2027-10-24T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 20,
+      "name": "Mexico City Grand Prix",
+      "circuit_id": "mexico-city",
+      "circuit_name": "Aut\u00f3dromo Hermanos Rodr\u00edguez",
+      "locality": "Mexico City",
+      "country": "Mexico",
+      "start": "2027-10-31T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 21,
+      "name": "S\u00e3o Paulo Grand Prix",
+      "circuit_id": "interlagos",
+      "circuit_name": "Aut\u00f3dromo Jos\u00e9 Carlos Pace",
+      "locality": "S\u00e3o Paulo",
+      "country": "Brazil",
+      "start": "2027-11-07T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 22,
+      "name": "Las Vegas Grand Prix",
+      "circuit_id": "las-vegas",
+      "circuit_name": "Las Vegas Street Circuit",
+      "locality": "Las Vegas",
+      "country": "United States Of America",
+      "start": "2027-11-20T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 23,
+      "name": "Qatar Grand Prix",
+      "circuit_id": "lusail",
+      "circuit_name": "Lusail International Circuit",
+      "locality": "Lusail",
+      "country": "Qatar",
+      "start": "2027-12-05T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    },
+    {
+      "round": 24,
+      "name": "Abu Dhabi Grand Prix",
+      "circuit_id": "yas-marina",
+      "circuit_name": "Yas Marina Circuit",
+      "locality": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "start": "2027-12-12T12:00:00Z",
+      "sessions": [],
+      "time_known": false
+    }
+  ]
+}

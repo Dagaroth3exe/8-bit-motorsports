@@ -1072,9 +1072,14 @@ function buildRaceSlide(feat, next, races, sch) {
   const vids = S.hl ? S.hl.races.filter(r => r.video) : [];
   const latestVid = vids[vids.length - 1];
   let status;
-  if (next) {
+  clearInterval(S.dashTimer);
+  if (next && !next.time_known) {
+    // no session times published yet: a precise H/M/S countdown to a placeholder
+    // timestamp would be misleading, so just show the day count like the day it opens.
+    const days = daysUntil(next.start);
+    status = el("div", { class: "hero-cd" }, el("small", {}, "LIGHTS OUT IN"), el("div", { class: "countdown" }, `${days} DAYS`));
+  } else if (next) {
     const cd = el("div", { class: "countdown" }, countdownText(next.start));
-    clearInterval(S.dashTimer);
     S.dashTimer = setInterval(() => { cd.textContent = countdownText(next.start); }, 1000);
     status = el("div", { class: "hero-cd" }, el("small", {}, "LIGHTS OUT IN"), cd);
   } else status = el("div", { class: "hero-cd" }, el("small", {}, "WINNER"), el("b", {}, feat.winner));
@@ -1086,7 +1091,9 @@ function buildRaceSlide(feat, next, races, sch) {
          `Round ${feat.round} of ${races.length} · ${sch.season}`),
       el("h1", { class: "hero-title" }, feat.name),
       el("p", { class: "hero-meta" }, `${feat.circuit_name} · ${feat.locality}, ${feat.country}`, el("br"),
-         fmtLocal(feat.start, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })),
+         fmtLocal(feat.start, feat.time_known
+           ? { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }
+           : { weekday: "long", day: "numeric", month: "long" })),
       status,
       next ? raceWatchLinks() : null,
       el("div", { class: "hero-btns" },
@@ -1159,7 +1166,10 @@ function renderHero(next, last, races, standings) {
   const sch = S.schedule;
   const feat = next || last;
   const champion = !next && standings && standings.year === sch.season && standings.drivers && standings.drivers.length >= 3;
-  const slides = [buildNextSeasonSlide()];
+  // once the live schedule itself has rolled over to the new season, the race slide
+  // below already covers it - this hardcoded placeholder is only for the gap before
+  // that (an old, now-finished season with no next-season data to show yet).
+  const slides = sch.season < NEXT_SEASON_OPENER.season ? [buildNextSeasonSlide()] : [];
   if (champion) slides.push(buildChampionSlide(standings, races, sch));
   if (feat) slides.push(buildRaceSlide(feat, next, races, sch));
   const newsItems = S.news && S.news.items ? S.news.items : [];
@@ -1467,6 +1477,16 @@ function trackMapCanvas(id, W, H, s, cls = "track-map") {
   return c;
 }
 
+function daysUntil(iso) {
+  // Calendar-day difference (UTC midnight to UTC midnight), not a fractional/noon-anchored
+  // one - otherwise the displayed count flips a day earlier or later depending on what
+  // time of day "now" happens to be, instead of changing once at the date boundary.
+  const now = new Date(), target = new Date(iso);
+  const todayUTC = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const targetUTC = Date.UTC(target.getUTCFullYear(), target.getUTCMonth(), target.getUTCDate());
+  return Math.max(0, Math.round((targetUTC - todayUTC) / 86400000));
+}
+
 function countdownText(iso) {
   let ms = new Date(iso) - Date.now();
   if (ms <= 0) return "RACE DAY";
@@ -1486,9 +1506,16 @@ function renderNextRace() {
   if (!next) { box.append(el("div", { class: "season-over" }, `The ${sch.season} season is complete. See you next year!`)); return; }
   const circ = circuitById(next.circuit_id) || {};
   const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  const cd = el("div", { class: "countdown" }, countdownText(next.start));
+  // no session times published yet: a precise H/M/S countdown to a placeholder
+  // timestamp would be misleading, so just show the day count instead.
   clearInterval(S.cdTimer);
-  S.cdTimer = setInterval(() => { cd.textContent = countdownText(next.start); }, 1000);
+  let cd;
+  if (next.time_known) {
+    cd = el("div", { class: "countdown" }, countdownText(next.start));
+    S.cdTimer = setInterval(() => { cd.textContent = countdownText(next.start); }, 1000);
+  } else {
+    cd = el("div", { class: "countdown" }, `${daysUntil(next.start)} DAYS`);
+  }
   const now = Date.now();
   const sessions = [...next.sessions, { name: "Race", start: next.start }];
   box.append(
