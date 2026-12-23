@@ -887,6 +887,8 @@ body.app .auth-form h2 { font-weight: 800; }        /* phones use the system-sty
   .auth::before { display: none; }
 }
 
+.ask-open, .ask-btn { display: none; }        /* phones and tablets only, see mobile.css */
+
 /* page heads */
 .page-head { margin: 10px 0 30px; }
 .headline.sm { font-size: clamp(30px, 3.4vw, 46px); }

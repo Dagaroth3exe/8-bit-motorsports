@@ -33,3 +33,6 @@ body.festive footer { position: relative; }
 body.festive footer::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 10px; background: var(--drift) 0 100% / 128px 10px repeat-x; }
 body.festive:not(.app) .panel:not(.driver-panel, .ask-card) { background-image: var(--cap); background-repeat: repeat-x; background-size: 128px 10px; background-position: 0 0; }
 body.festive.app .tile { background-image: var(--cap); background-repeat: repeat-x; background-size: 128px 10px; background-position: 0 6px; }
+
+/* room for the lights above Home's ask bar */
+body.festive.app .ask-open { margin-top: 24px; }

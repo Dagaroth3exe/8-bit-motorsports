@@ -427,15 +427,15 @@ const ASK_CARD_SUGGESTIONS = [
 // Types each suggestion into the input's placeholder, one at a time, pausing while
 // the input is focused or has text - stands in for the suggestion chips on mobile,
 // where they're hidden to keep just the bar over the carousel (see style.css).
-function cycleAskPlaceholder(input) {
+function cycleAskPlaceholder(input, list = ASK_CARD_SUGGESTIONS) {
   let qi = 0, ci = 0, deleting = false;
   const tick = () => {
     if (document.activeElement === input || input.value) { setTimeout(tick, 400); return; }
-    const full = ASK_CARD_SUGGESTIONS[qi];
+    const full = list[qi];
     ci += deleting ? -1 : 1;
     input.placeholder = full.slice(0, ci);
     if (!deleting && ci >= full.length) { deleting = true; setTimeout(tick, 1900); return; }
-    if (deleting && ci <= 0) { deleting = false; qi = (qi + 1) % ASK_CARD_SUGGESTIONS.length; setTimeout(tick, 400); return; }
+    if (deleting && ci <= 0) { deleting = false; qi = (qi + 1) % list.length; setTimeout(tick, 400); return; }
     setTimeout(tick, deleting ? 16 : 38);
   };
   tick();
@@ -472,6 +472,12 @@ async function askCard(q) {
   void out.offsetHeight;
   requestAnimationFrame(() => out.classList.add("open"));
   out.innerHTML = "";
+  await askTurn(out, q, askCard);
+}
+
+// One question and its answer, added to the end of `out`. Shared by the desktop card and
+// the phone's ask page; `again` is what a tapped follow-up option runs.
+async function askTurn(out, q, again) {
   out.append(el("div", { class: "ask-card-q" }, q));
   const loader = el("div", { class: "ask-card-loading loading" }, loadingCar(),
     el("span", { class: "small" }, "Box box... checking the timing screens"));
@@ -495,13 +501,61 @@ async function askCard(q) {
   }
   if ((r.options || []).length) {
     out.append(el("div", { class: "ask-card-chips ask-card-options" },
-      r.options.map(opt => el("button", { type: "button", class: "ask-card-chip", onclick: () => askCard(opt) }, opt))));
+      r.options.map(opt => el("button", { type: "button", class: "ask-card-chip", onclick: () => again(opt) }, opt))));
   }
   if ((r.sources || []).length) {
     const seen = new Set();
-    const kinds = r.sources.map(s => s.split(":")[0].toUpperCase()).filter(k => !seen.has(k) && seen.add(k));
+    const names = { standing: "driver standings", cstanding: "team standings", glossary: "F1 glossary" };
+    const kinds = r.sources.map(s => s.split(":")[0]).map(k => (names[k] || k).toUpperCase()).filter(k => !seen.has(k) && seen.add(k));
     out.append(el("div", { class: "ask-card-src" }, kinds.map(k => el("span", {}, k))));
   }
+}
+
+// ---------------------------------------------------------------- ASK PAGE (phones and tablets)
+// The same Ask as the desktop card, opened from the bar at the top of Home or the button in
+// the header everywhere else. Questions stack up like a conversation until the page reloads.
+function setupAskPage() {
+  const log = el("div", { class: "ask-log", role: "log", "aria-live": "polite" });
+  const input = el("input", { id: "askPageInput", type: "text", maxlength: 200, autocomplete: "off", enterkeyhint: "send",
+    placeholder: "Ask about any race, driver or team", "aria-label": "Your question" });
+  const send = el("button", { class: "ask-send", type: "submit", "aria-label": "Ask" }, icon("send"));
+  const form = el("form", { class: "ask-form" }, input, send);
+  const empty = el("div", { class: "ask-empty" },
+    el("p", {}, "Every driver, team, race and season since 1950. Try one of these, or type your own."),
+    ASK_CARD_SUGGESTIONS.map(q => el("button", { type: "button", class: "ask-try", onclick: () => run(q) }, el("span", {}, q), icon("send"))),
+    el("small", {}, "Answers are written by AI from this site's F1 records and can be wrong."));
+  log.append(empty);
+  const page = el("dialog", { id: "askPage", class: "ask-page", "aria-labelledby": "askPageTitle" },
+    el("div", { class: "ask-top" }, el("h2", { id: "askPageTitle" }, "Ask anything"),
+      el("button", { class: "ask-close", type: "button", "aria-label": "Close", onclick: () => page.close() }, "✕")),
+    log, form);
+  document.body.append(page);
+
+  let busy = false;
+  const run = async (q) => {
+    if (busy) return;
+    busy = true; send.disabled = true; input.value = ""; empty.remove();
+    const turn = el("section", { class: "ask-turn" }); log.append(turn);
+    beep(660); vibrate(TAP);
+    await askTurn(turn, q, run);
+    busy = false; send.disabled = false;
+  };
+  form.onsubmit = (e) => { e.preventDefault(); const q = input.value.trim(); if (q) run(q); };
+
+  // keep the page exactly as tall as the space above the on-screen keyboard
+  const vv = window.visualViewport;
+  const fit = () => { if (vv && page.open) { page.style.height = vv.height + "px"; page.style.top = vv.offsetTop + "px"; } };
+  if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); }
+  page.addEventListener("close", () => document.documentElement.classList.remove("menu-open"));
+
+  const open = () => { page.showModal(); document.documentElement.classList.add("menu-open"); fit(); input.focus(); beep(520, 0.03); vibrate(TAP); };
+  const hint = el("span", { "aria-hidden": "true" });
+  $("#tab-home").prepend(el("button", { id: "askOpen", class: "ask-open", type: "button", "aria-label": "Ask anything about F1", onclick: open },
+    icon("search"), hint, el("i", { "aria-hidden": "true" }, icon("send"))));
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) hint.textContent = "Ask anything about F1";
+  else cycleAskPlaceholder({ value: "", set placeholder(t) { hint.textContent = t; } },
+    ["Ask anything about F1", ...ASK_CARD_SUGGESTIONS.filter(q => q.length < 25)]);      // short enough to fit the bar
+  $("#favBox").before(el("button", { id: "askBtn", class: "ask-btn", type: "button", "aria-label": "Ask anything about F1", onclick: open }, icon("search")));
 }
 
 // ---------------------------------------------------------------- DRIVERS (trading cards)
@@ -737,6 +791,8 @@ const ICONS = {
   play: '<path d="M7.8 7.4h8.4a4.4 4.4 0 0 1 4.3 3.6l.9 5.1a2.4 2.4 0 0 1-4.2 1.9l-1.9-2.5H8.7L6.8 18a2.4 2.4 0 0 1-4.2-1.9l.9-5.1a4.4 4.4 0 0 1 4.3-3.6z"/><path d="M8.2 10.3v3M6.7 11.8h3"/><circle class="dot" cx="15.6" cy="11" r=".6"/><circle class="dot" cx="17.4" cy="12.8" r=".6"/>',
   person: '<circle cx="12" cy="8.4" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6"/>',
   film: '<rect x="3.4" y="5.6" width="17.2" height="12.8" rx="1.8"/><path d="M3.4 9h17.2M7.6 5.6V9M12.4 5.6V9M17.2 5.6V9"/>',
+  search: '<circle cx="10.5" cy="10.5" r="6.2"/><path d="m15.2 15.2 5 5"/>',
+  send: '<path d="M4.5 12h14M12.5 6l6 6-6 6"/>',
   menu: '<path d="M4 7.5h16M4 12h16M4 16.5h16"/>',
   close: '<path d="M6 6l12 12M18 6 6 18"/>',
 };
@@ -2359,7 +2415,7 @@ async function init() {
 
   S.legendEra = "all";
   try { S.legendCredits = await fetch("legends/credits.json").then(r => r.json()); } catch (e) { S.legendCredits = {}; }
-  setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupAskCard(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); loadNews(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
+  setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupAskCard(); setupAskPage(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); loadNews(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
   if (typeof initAuth === "function") initAuth();
   if (S.sport === "motogp") setSport("motogp");
   else if (S.lastF1Tab !== "home") showTab(S.lastF1Tab);        // land back where you left off on refresh
