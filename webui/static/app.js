@@ -2255,6 +2255,7 @@ function lightsPress() {
       [784, 988, 1175].forEach((f, i) => setTimeout(() => beep(f), i * 110));
     } else vibrate(ERR_BUZZ);
     showLightStats(rt);
+    if (typeof saveLightsScore === "function") saveLightsScore(rt);
   }
 }
 
