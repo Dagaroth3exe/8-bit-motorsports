@@ -971,7 +971,7 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
    image blends into the panel's black instead of meeting it as a hard line. */
 .hero-carousel::after {
   content: ""; position: absolute; top: 0; right: 0; bottom: 0; z-index: 2; pointer-events: none;
-  width: clamp(60px, 8vw, 130px);
+  width: clamp(36px, 4.5vw, 72px);
   background: linear-gradient(90deg, transparent, #060607 98%);
 }
 .ask-card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--accent); margin-bottom: 10px; }
