@@ -697,6 +697,7 @@ function openDriver(d) {
 function setFav(team, driver) {
   S.fav = { team, driver }; store.set("f1w.fav", S.fav);
   applyTheme(); if (ASK_ENABLED) setupAsk(); renderDrivers(); renderTower(); setupLightsDriver(); renderDashboard();
+  if (typeof saveProfile === "function") saveProfile();
 }
 
 
@@ -2341,6 +2342,7 @@ async function init() {
   S.legendEra = "all";
   try { S.legendCredits = await fetch("legends/credits.json").then(r => r.json()); } catch (e) { S.legendCredits = {}; }
   setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupAskCard(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); loadNews(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
+  if (typeof initAuth === "function") initAuth();
   if (S.sport === "motogp") setSport("motogp");
   else if (S.lastF1Tab !== "home") showTab(S.lastF1Tab);        // land back where you left off on refresh
   if (ASK_ENABLED) botSay(S.fav ? `Radio check, ${favDriver().name.split(" ")[0]} here. Ask me anything about F1, from 1950 to today.` :
