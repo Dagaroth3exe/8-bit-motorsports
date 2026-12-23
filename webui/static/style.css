@@ -850,7 +850,11 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
 /* override .track-map's own solid #222 background: it paints over the full box
    even where object-fit letterboxes the bitmap, hiding whatever fallback/ambient
    fill sits behind it on .hero-art and leaving a flat grey bar. */
-.hero-art .track-map { width: 100%; height: 100%; object-fit: cover; border-radius: 0; background: transparent; }
+/* position:relative (plus z-index) so this stacks above .hero-art-bg: a position:static
+   element paints BELOW a position:absolute sibling regardless of DOM order, which was
+   hiding news photos entirely behind their own blurred ambient duplicate. */
+.hero-art .track-map { width: 100%; height: 100%; object-fit: cover; border-radius: 0; background: transparent;
+  position: relative; z-index: 1; }
 .hero-fade { position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(90deg, var(--paper) 0%, rgba(13, 13, 18, .85) 30%, rgba(13, 13, 18, 0) 60%),
               linear-gradient(0deg, var(--paper) 0%, rgba(13, 13, 18, 0) 30%); }
