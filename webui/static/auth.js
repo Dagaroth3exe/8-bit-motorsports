@@ -223,10 +223,12 @@ async function signOutNow() {
 // Full-page redirect to Google, then back to this same page once Google (and then
 // Supabase) hands back a session - onAuthStateChange in initAuth() picks it up from there.
 // Returns the error if it couldn't even start.
+// Not location.href: a login leaves a bare "#" on the address, and sending that along makes the
+// next login come back as "##access_token=...", which Supabase doesn't recognise.
 async function signInWithGoogle() {
   if (!sb) return null;
   try {
-    const { error } = await sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.href } });
+    const { error } = await sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } });
     return error;
   } catch (err) { return err; }
 }
