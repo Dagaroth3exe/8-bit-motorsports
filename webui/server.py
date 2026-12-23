@@ -105,17 +105,10 @@ def create_app(retriever, model, tokenizer, ask_enabled=True):
         "Fair enough, here you go:",
         "All good, not everyone keeps a mental database of this stuff:",
     ]
-    # only household names - drivers almost anyone, fan or not, would recognise on sight.
-    # asking who an obscure backmarker or a 1960s also-ran is deserves a straight answer,
-    # not a jab; the bit only makes sense for names there's no real excuse not to know.
+    # just the handful of names there's truly no excuse not to know - asking about
+    # anyone else, legend or backmarker, gets a straight answer, no jab.
     HOUSEHOLD_NAME_IDS = {
         "driver:lewis-hamilton", "driver:max-verstappen", "driver:michael-schumacher",
-        "driver:alain-prost", "driver:ayrton-senna", "driver:niki-lauda",
-        "driver:juan-manuel-fangio", "driver:fernando-alonso", "driver:sebastian-vettel",
-        "driver:nigel-mansell", "driver:jackie-stewart", "driver:james-hunt", "driver:jim-clark",
-        "driver:nelson-piquet", "driver:mika-hakkinen", "driver:kimi-raikkonen",
-        "driver:jack-brabham", "driver:graham-hill", "driver:damon-hill", "driver:jenson-button",
-        "driver:charles-leclerc",
     }
 
     def is_basic_identity_q(q):
