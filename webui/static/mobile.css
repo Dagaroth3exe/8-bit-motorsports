@@ -360,6 +360,13 @@ body.app .lights-stats { background: var(--card); }
 body.app .lights-stats .row { min-height: 48px; align-items: center; }
 body.app .lights-stats .row b { font: 400 26px var(--bit); }
 
+body.app .lights-board { max-width: none; }
+body.app .lb-list { margin: 0 -16px; }
+body.app .lb-row { padding-right: 16px; min-height: 48px; }
+body.app .lb-form input { height: 48px; border: 0; border-radius: 0; background: #26262f; }
+body.app .lb-form .lb-save { background: var(--accent); color: #fff; }
+body.app .lb-me .btn { min-height: 44px; }
+
 /* ---------------------------------------------------------------- pop-ups */
 body.app .modal { background: rgba(0, 0, 0, .72); backdrop-filter: none; }
 body.app .modal-box { background: #15151a; border-radius: 0; clip-path: none; padding: 0 16px calc(32px + env(safe-area-inset-bottom)); }

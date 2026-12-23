@@ -75,14 +75,33 @@ async function loadProfile() {
   }
 }
 
-// One row per valid Lights Out attempt (reaction time in whole milliseconds), feeding
-// a future leaderboard. Silently does nothing when signed out - the game itself still
-// works either way, this only adds the account-tied history on top.
+// One row per valid Lights Out attempt (reaction time in whole milliseconds), feeding the
+// leaderboard. Silently does nothing when signed out - the game itself still works either
+// way, this only adds the account-tied history on top. Under 0.1 s is a jump start.
 async function saveLightsScore(reactionSeconds) {
-  if (!sb || !currentUser) return;
+  if (!sb || !currentUser || reactionSeconds < 0.1) return;
   const { error } = await sb.from("lights_scores")
     .insert({ user_id: currentUser.id, reaction_ms: Math.round(reactionSeconds * 1000) });
   if (error) console.error("score save failed:", error.message);
+}
+
+// Everyone's best time, fastest first: [{ place, name, team, best_ms, is_me }]. Throws if it can't.
+// See supabase/migrations/20261224010000_lights_leaderboard.sql.
+async function fetchLightsBoard() {
+  const { data, error } = await sb.rpc("lights_leaderboard");
+  if (error) throw error;
+  return data;
+}
+
+// The public name on the leaderboard. Returns what went wrong, or null.
+async function savePlayerName(name) {
+  if (!currentUser) return "Sign in first.";
+  const { error } = await sb.from("profiles").upsert({ id: currentUser.id, player_name: name, updated_at: new Date().toISOString() });
+  if (!error) return null;
+  if (error.code === "23505") return "Someone already has that name. Try another.";
+  if (error.code === "23514") return "Use 3 to 16 letters, numbers or spaces.";
+  console.error("name save failed:", error.message);
+  return "Couldn't save your name. Try again.";
 }
 
 async function saveProfile() {

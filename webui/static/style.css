@@ -887,6 +887,34 @@ body.app .auth-form h2 { font-weight: 800; }        /* phones use the system-sty
   .auth::before { display: none; }
 }
 
+/* Lights Out leaderboard */
+.lights-board { max-width: 620px; margin: 36px auto 0; }
+.lights-board:empty { display: none; }
+.lights-board h2 { margin: 0 0 12px; font-family: var(--pixel); font-size: 24px; font-weight: 400; line-height: 1.1; }
+.lb-note { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+.lb-note.bad { color: #ff8a7a; }
+.lb-me { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.lb-me b { color: var(--ink); overflow-wrap: anywhere; }
+.lb-list { margin: 0; padding: 0; list-style: none; }
+.lb-row { display: grid; grid-template-columns: 40px 8px minmax(0, 1fr) auto; align-items: center; gap: 12px; min-height: 46px; padding-right: 14px; }
+.lb-row:nth-child(odd) { background: #17171d; }
+.lb-row.me { background: #3a0f10; }
+.lb-pos { text-align: right; font: 400 16px var(--bit); }
+.lb-bar { align-self: stretch; background: var(--c); }
+.lb-name { font-weight: 700; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lb-name small { margin-left: 8px; color: #ffb3aa; font-size: 13px; font-weight: 600; }
+.lb-time { font: 400 18px var(--bit); }
+.lb-row:first-child .lb-time { color: #ffd200; }
+.lb-gap { padding: 4px 0 4px 16px; color: var(--muted); }
+.lb-more { display: block; width: 100%; margin-top: 12px; }
+.lb-form { margin-bottom: 16px; }
+.lb-form label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; }
+.lb-form > div { display: flex; gap: 8px; }
+.lb-form input { flex: 1; min-width: 0; height: 44px; padding: 0 12px; border: 1px solid #3a3a49; border-radius: 4px; background: #0b0b10; color: var(--ink); font-size: 16px; }
+.lb-form input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.lb-form .lb-note { margin: 8px 0 0; }
+.lb-save { background: var(--accent); color: #fff; }
+
 .ask-open, .ask-btn { display: none; }        /* phones and tablets only, see mobile.css */
 
 /* page heads */

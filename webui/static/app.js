@@ -253,6 +253,7 @@ function showTab(name) {
   if (name === "live" && LIVE_ENABLED) startLive(); else stopLive();
   if (name === "learn") renderLearn();
   if (name === "stories") renderStories();
+  if (name === "lights") loadLightsBoard();
   updateAppChrome(name);
   if (name === "teams") openTeamPage();
   beep(660); vibrate(TAP);
@@ -2268,7 +2269,7 @@ function setupLights() {
   $("#lightsGame").addEventListener("click", lightsPress);
   document.addEventListener("keydown", (e) => {
     if (e.code !== "Space" || !$("#tab-lights").classList.contains("active")) return;
-    if (document.activeElement && ["INPUT", "SELECT"].includes(document.activeElement.tagName)) return;
+    if (document.activeElement && (["INPUT", "SELECT"].includes(document.activeElement.tagName) || document.activeElement.closest("#lightsBoard"))) return;
     e.preventDefault(); lightsPress();
   });
   setupLightsDriver();
@@ -2322,7 +2323,7 @@ function lightsPress() {
       [784, 988, 1175].forEach((f, i) => setTimeout(() => beep(f), i * 110));
     } else vibrate(ERR_BUZZ);
     showLightStats(rt);
-    if (typeof saveLightsScore === "function") saveLightsScore(rt);
+    if (typeof saveLightsScore === "function") saveLightsScore(rt).then(loadLightsBoard);
   }
 }
 
@@ -2331,6 +2332,62 @@ function showLightStats(last) {
   $("#rtBest").textContent = L.best ? L.best.toFixed(3) + " s" : "-";
   const ol = $("#rtHistory"); ol.innerHTML = "";
   L.hist.forEach(t => ol.append(el("li", {}, `${t.toFixed(3)} s`)));
+}
+
+// ---- leaderboard: each account's best time, by racing name (never by email)
+
+const LB = { rows: null, all: false, editing: false, failed: false };
+
+async function loadLightsBoard() {
+  if (!sb) return;                                  // no accounts, no board
+  if (!LB.rows) renderLightsBoard();
+  try { LB.rows = await fetchLightsBoard(); LB.failed = false; }
+  catch (e) { console.error("leaderboard failed:", e.message || e); LB.failed = true; }
+  if (!LB.editing) renderLightsBoard();             // don't pull the name box away mid-typing
+}
+
+function renderLightsBoard() {
+  const box = $("#lightsBoard"); box.innerHTML = "";
+  const rows = LB.rows || [], me = rows.find(r => r.is_me);
+  box.append(el("h2", {}, "Leaderboard"));
+  if (LB.failed && !LB.rows) { box.append(el("p", { class: "lb-note" }, "The leaderboard isn't available right now. Your times are still being saved.")); return; }
+  if (!LB.rows) { box.append(el("p", { class: "lb-note" }, "Loading times...")); return; }
+
+  if (me) box.append(LB.editing ? nameForm(me) : el("div", { class: "lb-me" },
+    el("span", {}, "You race as ", el("b", {}, me.name)),
+    el("button", { type: "button", class: "btn", onclick: () => { LB.editing = true; renderLightsBoard(); $("#playerName").focus(); } },
+      /^Rookie \d{4}$/.test(me.name) ? "Pick a name" : "Change")));
+  else box.append(el("p", { class: "lb-note" }, rows.length ? "Set a time to join the board." : "No times yet. Set the first one."));
+
+  const row = (r) => el("li", { class: "lb-row" + (r.is_me ? " me" : ""), style: `--c:${r.team ? teamColors(r.team)[0] : "#6d6d78"}` },
+    el("span", { class: "lb-pos" }, r.place), el("i", { class: "lb-bar" }),
+    el("span", { class: "lb-name" }, r.name, r.is_me ? el("small", {}, "You") : null),
+    el("span", { class: "lb-time" }, (r.best_ms / 1000).toFixed(3)));
+  const shown = LB.all ? rows : rows.slice(0, 10);
+  box.append(el("ol", { class: "lb-list" }, shown.map(row),
+    me && !shown.includes(me) ? [el("li", { class: "lb-gap", "aria-hidden": "true" }, "···"), row(me)] : null));
+  if (rows.length > 10) box.append(el("button", { type: "button", class: "btn lb-more", onclick: () => { LB.all = !LB.all; renderLightsBoard(); } },
+    LB.all ? "Show top 10" : `Show all ${rows.length}`));
+}
+
+function nameForm(me) {
+  const input = el("input", { id: "playerName", type: "text", maxlength: 16, autocomplete: "off", spellcheck: "false", "aria-describedby": "playerNameMsg" });
+  input.value = /^Rookie \d{4}$/.test(me.name) ? "" : me.name;
+  const msg = el("p", { id: "playerNameMsg", class: "lb-note", role: "status" }, "3 to 16 letters, numbers or spaces. Everyone can see it.");
+  const save = el("button", { type: "submit", class: "btn lb-save" }, "Save");
+  const done = () => { LB.editing = false; renderLightsBoard(); };
+  const form = el("form", { class: "lb-form", novalidate: "" }, el("label", { for: "playerName" }, "Your racing name"),
+    el("div", {}, input, save, el("button", { type: "button", class: "btn", onclick: done }, "Cancel")), msg);
+  form.onsubmit = async (e) => {
+    e.preventDefault();
+    const name = input.value.trim().replace(/\s+/g, " ");
+    if (!/^[A-Za-z0-9][A-Za-z0-9 _.-]{1,14}[A-Za-z0-9]$/.test(name)) { msg.textContent = "Use 3 to 16 letters, numbers or spaces."; msg.classList.add("bad"); input.focus(); return; }
+    save.disabled = true; msg.classList.remove("bad"); msg.textContent = "Saving...";
+    const problem = await savePlayerName(name);
+    if (problem) { save.disabled = false; msg.textContent = problem; msg.classList.add("bad"); input.focus(); return; }
+    me.name = name; vibrate(OK_PULSE); beep(988); done(); loadLightsBoard();
+  };
+  return form;
 }
 
 // ---------------------------------------------------------------- ONBOARDING
