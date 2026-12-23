@@ -103,9 +103,15 @@ class Retriever:
         # Seasons each driver/team raced in ({year: team}), to answer "Russell's 2008
         # points" with "he didn't race in 2008" instead of a guess. Standings only list
         # point scorers, so they can't tell "didn't race" from "raced, scored nothing".
-        # Entity names (drivers, constructors) as token tuples -> passage index.
+        # Entity names (drivers, constructors) as token tuples -> passage index. A single
+        # common English word as the whole name ("First", an obscure 1989 constructor,
+        # or "Best") would otherwise exact-match that word in any unrelated question
+        # ("who was the first champion?") and hijack it into that team's stats table -
+        # COMMON_WORD_SURNAMES already exists to guard exactly this for the driver-surname
+        # fallback below, so reuse it here for any one-word entity name.
         self.entities = [(tuple(tokenize(p["name"])), i) for i, p in enumerate(self.passages)
-                         if p.get("name") and p["kind"] in ("driver", "constructor")]
+                         if p.get("name") and p["kind"] in ("driver", "constructor")
+                         and not (len(tokenize(p["name"])) == 1 and tokenize(p["name"])[0] in COMMON_WORD_SURNAMES)]
         # Glossary terms: match on their short aliases ("DRS", "halo", "slipstream"...)
         # rather than the full (often verbose) passage name, so a query naming the
         # term gets that exact passage boosted to the top like a driver/team name does.
@@ -264,7 +270,14 @@ F1_WORDS = {stem(w) for w in """f1 formula grand prix gp race raced racing win w
     chequered-flag parc ferme penalty penalties sector sectors gap interval pit pitlane box chequered stewards
     fia overtake overtaking dirty clean grip traction telemetry sprint practice fp1 fp2 fp3 safety vsc dnf
     graining blistering formation sidepod nose cockpit wheelbase ballast steward
-    apex chicane hairpin kerb curb camber understeer oversteer principal power runoff""".split()}
+    apex chicane hairpin kerb curb camber understeer oversteer principal power runoff
+    weekend gearbox gear helmet marble marbles barrier barriers boost superclip superclipping
+    fuel refuel refuelling cost cap budget colour colours color colors result results protest appeal
+    scrutineer scrutineering unsafe release aduo adou super licence superlicence hans halo
+    plank skid porpoise porpoising telemetry simulator cfd wind tunnel madring portimao istanbul
+    photage grade homologation licence track limit limits limitation suit glove gloves visor
+    paddle paddles steering wheel g-force gforce fitness hydration drink equalisation equalization
+    manufacturer manufacturers audi honda cadillac mercedes ferrari""".split()}
 CHAT_SYSTEM = (
     "You are a friendly Formula 1 statistics assistant. Reply in one or two short sentences. "
     "You can answer questions about F1 drivers, teams, races, circuits and seasons from 1950 to 2026."

@@ -42,7 +42,17 @@
   {
     "term": "Sunday: the race",
     "text": "About 305 km (Monaco is shorter), roughly 1.5 hours. Five red lights come on, go out together, and they're away. First across the line after the last lap wins.",
-    "topic": "How a race weekend works"
+    "topic": "How a race weekend works",
+    "aliases": [
+      "how long is a race",
+      "race distance",
+      "race start",
+      "how does the race start",
+      "five red lights",
+      "formation lap",
+      "how does the start work",
+      "how does an f1 race start"
+    ]
   },
   {
     "term": "Sprint weekends",
@@ -52,7 +62,14 @@
   {
     "term": "Points",
     "text": "The top 10 in each Grand Prix score 25, 18, 15, 12, 10, 8, 6, 4, 2 and 1 points. Most points at the end of the season wins the championship.",
-    "topic": "How a race weekend works"
+    "topic": "How a race weekend works",
+    "aliases": [
+      "how are points awarded",
+      "f1 points system",
+      "race points",
+      "points system",
+      "championship points"
+    ]
   },
   {
     "term": "How laps work",
@@ -102,7 +119,11 @@
   {
     "term": "Pole position and fastest lap",
     "text": "Pole: the fastest lap in qualifying, so first on the grid. Fastest lap: the quickest single lap in the race.",
-    "topic": "Read the timing screen"
+    "topic": "Read the timing screen",
+    "aliases": [
+      "what is pole position",
+      "pole position meaning"
+    ]
   },
   {
     "term": "Pit stops",
@@ -137,7 +158,13 @@
   {
     "term": "The two-compound rule",
     "text": "Drivers usually have to use at least two different types of dry tyre if they race entirely on dry tyres. That means changing tyres at least once. Choosing when to stop and what to fit is a big part of race strategy.",
-    "topic": "Tyres and pit stops"
+    "topic": "Tyres and pit stops",
+    "aliases": [
+      "is a pit stop compulsory",
+      "mandatory pit stop",
+      "two compound rule",
+      "must you pit"
+    ]
   },
   {
     "term": "Heat and track type",
@@ -246,7 +273,9 @@
     "topic": "Wings, grip and overtaking",
     "aliases": [
       "DRS",
-      "drag reduction system"
+      "drag reduction system",
+      "what happened to drs",
+      "is drs still used"
     ]
   },
   {
@@ -297,7 +326,8 @@
     "text": "Pitting earlier than a rival, then using fresh, faster tyres to jump ahead when they pit.",
     "topic": "F1 glossary",
     "aliases": [
-      "undercut"
+      "undercut",
+      "undercut strategy"
     ]
   },
   {
@@ -332,7 +362,10 @@
     "aliases": [
       "safety car",
       "VSC",
-      "virtual safety car"
+      "virtual safety car",
+      "what is the safety car",
+      "what is the virtual safety car",
+      "vsc"
     ]
   },
   {
@@ -349,7 +382,8 @@
     "topic": "F1 glossary",
     "aliases": [
       "parc ferme",
-      "parc fermé"
+      "parc fermé",
+      "what is parc ferme"
     ]
   },
   {
@@ -357,7 +391,9 @@
     "text": "The white lines at the edge of the track: go fully over them too often and your lap time is deleted or you get a penalty.",
     "topic": "F1 glossary",
     "aliases": [
-      "track limits"
+      "track limits",
+      "track limits rule",
+      "what are track limits"
     ]
   },
   {
@@ -593,6 +629,580 @@
     "text": "The modern term for an F1 engine package: the combustion engine (ICE) combined with its hybrid electric components (MGU-K, battery).",
     "aliases": [
       "power unit"
+    ]
+  },
+  {
+    "term": "Who runs F1?",
+    "text": "The FIA (Fédération Internationale de l'Automobile) writes and enforces Formula 1's technical, sporting and financial rules. Formula One Management (FOM), owned by Liberty Media, runs the commercial side: TV rights, promotion and the calendar.",
+    "topic": "What is Formula 1?",
+    "aliases": [
+      "who runs formula 1",
+      "who runs f1",
+      "fia",
+      "formula one management",
+      "liberty media"
+    ]
+  },
+  {
+    "term": "Teams and drivers",
+    "text": "Formula 1 has 11 teams and 22 cars, with Cadillac's 2026 entry the newest team on the grid. Each team runs exactly two cars, one per driver.",
+    "topic": "What is Formula 1?",
+    "aliases": [
+      "how many teams in f1",
+      "how many drivers in f1",
+      "grid size",
+      "number of f1 teams"
+    ]
+  },
+  {
+    "term": "Race distance and time limit",
+    "text": "A Grand Prix runs the fewest laps that exceed 305km (260km at Monaco). The race itself is capped at two hours of racing time, inside an overall three-hour session window.",
+    "topic": "How a race weekend works",
+    "aliases": [
+      "how long is an f1 race",
+      "race distance rule",
+      "two hour rule",
+      "f1 race length"
+    ]
+  },
+  {
+    "term": "The two championships",
+    "text": "Formula 1 crowns two champions each year: the Drivers' Championship goes to the driver with the most points, and the Constructors' Championship adds together both of a team's cars' points.",
+    "topic": "Points and rules",
+    "aliases": [
+      "two f1 championships",
+      "drivers championship and constructors championship",
+      "what are the two titles"
+    ]
+  },
+  {
+    "term": "Tie-break rule",
+    "text": "If two drivers finish a season level on points, the one with more race wins ranks higher. If they are still tied, their number of second-place finishes is compared, then thirds, and so on down the order.",
+    "topic": "Points and rules",
+    "aliases": [
+      "tie on points",
+      "equal points tiebreak",
+      "countback rule",
+      "what if drivers tie on points"
+    ]
+  },
+  {
+    "term": "107% rule",
+    "text": "In Q1, a driver whose lap is slower than 107% of the fastest Q1 time does not normally get to start the race. Stewards can still allow a slower car to race, for example if a red flag disrupted their session.",
+    "topic": "Points and rules",
+    "aliases": [
+      "107 percent rule",
+      "what is the 107% rule"
+    ]
+  },
+  {
+    "term": "Defending your position",
+    "text": "A driver can make one defensive move to cover a position, but can't weave repeatedly or move under braking. Once a rival's front wing is alongside, they must leave that car room on the track.",
+    "topic": "Points and rules",
+    "aliases": [
+      "can drivers defend freely",
+      "defensive driving rules",
+      "blocking in f1",
+      "weaving penalty"
+    ]
+  },
+  {
+    "term": "Team orders",
+    "text": "Team orders - instructing one driver to let a teammate past - have been legal since the ban was lifted after 2010. Teams can swap their drivers' positions, but can still be penalised if it's judged to bring the sport into disrepute.",
+    "topic": "Points and rules",
+    "aliases": [
+      "are team orders legal",
+      "team orders rules"
+    ]
+  },
+  {
+    "term": "Scrutineering",
+    "text": "Scrutineering is the FIA's technical inspection of a car - checking weight, dimensions, fuel and parts - to confirm it meets the rules. Failing a post-session technical check normally means disqualification from that session's results.",
+    "topic": "Points and rules",
+    "aliases": [
+      "what is scrutineering",
+      "technical checks f1"
+    ]
+  },
+  {
+    "term": "Challenging a result",
+    "text": "Teams can lodge a protest during an event, appeal certain stewards' decisions afterwards, or request a right of review. A review needs evidence that is new, significant, and wasn't available at the time of the original decision.",
+    "topic": "Points and rules",
+    "aliases": [
+      "can an f1 result be challenged",
+      "f1 protest",
+      "f1 appeal",
+      "right of review"
+    ]
+  },
+  {
+    "term": "Unsafe release",
+    "text": "An unsafe release is sending a car out of its pit box into danger or into another car's path. It usually brings a time penalty, and can bring a fine for the team.",
+    "topic": "Points and rules",
+    "aliases": [
+      "what is an unsafe release",
+      "unsafe release penalty"
+    ]
+  },
+  {
+    "term": "Track homologation",
+    "text": "Hosting a Formula 1 race needs an FIA Grade 1 circuit licence, the governing body's highest grading. It covers run-off areas, barriers, medical facilities, track width and pit building standards.",
+    "topic": "Track terms",
+    "aliases": [
+      "fia grade 1 licence",
+      "what does a track need to host f1",
+      "grade 1 circuit"
+    ]
+  },
+  {
+    "term": "Longest and shortest tracks",
+    "text": "Spa-Francorchamps in Belgium is the longest circuit on the calendar at 7.004km - long enough that one end can be wet while the other is dry. Monaco is both the shortest and slowest circuit, at about 3.34km, where overtaking is so hard that qualifying position matters most.",
+    "topic": "Track terms",
+    "aliases": [
+      "longest f1 track",
+      "shortest f1 track",
+      "slowest f1 track",
+      "which track is longest"
+    ]
+  },
+  {
+    "term": "Fastest and most-cornered tracks",
+    "text": "Monza in Italy, the \"Temple of Speed\", is the fastest circuit on the calendar - Verstappen's 2025 pole lap there averaged about 264km/h. Jeddah in Saudi Arabia has the most corners of any circuit, 27, and is also one of the fastest street tracks.",
+    "topic": "Track terms",
+    "aliases": [
+      "fastest f1 track",
+      "most corners f1 track",
+      "which track has the most corners"
+    ]
+  },
+  {
+    "term": "Newest F1 track",
+    "text": "Madrid's Madring circuit is the newest venue on the calendar, taking over the Spanish Grand Prix in 2026. Its banked Turn 12, nicknamed \"Monumental\", is 550 metres long.",
+    "topic": "Track terms",
+    "aliases": [
+      "newest f1 circuit",
+      "which is the newest track",
+      "madring circuit"
+    ]
+  },
+  {
+    "term": "Street vs permanent circuits",
+    "text": "Street circuits run on closed-off public roads, with walls close to the track and low grip early in a weekend since the road isn't normally driven on. Permanent circuits are purpose-built, with more run-off area and a smoother, more consistent surface.",
+    "topic": "Track terms",
+    "aliases": [
+      "street circuit vs permanent circuit",
+      "how do street and permanent tracks differ"
+    ]
+  },
+  {
+    "term": "Mexico City altitude",
+    "text": "The Autódromo Hermanos Rodríguez sits about 2,200 metres above sea level, where the air is noticeably thinner. That reduces downforce, aerodynamic drag and cooling, so teams run unique setups there.",
+    "topic": "Track terms",
+    "aliases": [
+      "why is mexico city unusual",
+      "mexico city altitude effect",
+      "mexico city grand prix altitude"
+    ]
+  },
+  {
+    "term": "Car weight",
+    "text": "The 2026 minimum car weight is 768kg, down from 800kg the year before. That figure includes the driver but not fuel.",
+    "topic": "Car terms",
+    "aliases": [
+      "how heavy is an f1 car",
+      "f1 car weight",
+      "minimum weight f1",
+      "how heavy is the car"
+    ]
+  },
+  {
+    "term": "Car dimensions",
+    "text": "The maximum wheelbase is 3.4 metres and the maximum width is 1.9 metres. Both shrank for 2026, to make the cars smaller and more agile for closer racing and overtaking.",
+    "topic": "Car terms",
+    "aliases": [
+      "how big is an f1 car",
+      "f1 car size",
+      "f1 car width",
+      "how big is the car",
+      "car size"
+    ]
+  },
+  {
+    "term": "Top speed and acceleration",
+    "text": "Top speed is around 340-350km/h at the fastest circuits, and 0-100km/h takes roughly 2.5 seconds.",
+    "topic": "Car terms",
+    "aliases": [
+      "how fast is an f1 car",
+      "f1 car top speed",
+      "f1 car 0 to 100",
+      "how fast is the car"
+    ]
+  },
+  {
+    "term": "Car materials",
+    "text": "An F1 car is built mostly from carbon fibre composite, with titanium and other metals in high-stress parts. The driver sits inside a very strong carbon-fibre \"survival cell\" designed to protect them in a crash.",
+    "topic": "Car terms",
+    "aliases": [
+      "what is an f1 car made of",
+      "f1 car materials",
+      "f1 carbon fibre",
+      "what is the car made of"
+    ]
+  },
+  {
+    "term": "The plank",
+    "text": "The plank, or skid block, is a strip under the floor that stops teams running the car too low to the ground. If it wears down below 9mm during a race, the car is disqualified.",
+    "topic": "Car terms",
+    "aliases": [
+      "what is the plank",
+      "skid block f1"
+    ]
+  },
+  {
+    "term": "Gearbox and brakes",
+    "text": "F1 cars use a semi-automatic gearbox with eight forward gears plus reverse, shifted by paddles behind the steering wheel. Carbon brake discs and pads can reach about 1,000°C, and electrical energy recovery also helps slow the rear wheels.",
+    "topic": "Car terms",
+    "aliases": [
+      "f1 gearbox",
+      "how do f1 brakes work",
+      "f1 brake temperature"
+    ]
+  },
+  {
+    "term": "Driver aids",
+    "text": "Traction control and ABS (anti-lock brakes) are both banned in Formula 1. Power steering is allowed.",
+    "topic": "Car terms",
+    "aliases": [
+      "are driver aids allowed in f1",
+      "traction control f1",
+      "abs brakes f1"
+    ]
+  },
+  {
+    "term": "Porpoising",
+    "text": "Porpoising is a bouncing motion at speed, caused by the car's floor repeatedly generating then losing suction. It was a major problem for several teams when ground-effect floors returned in 2022.",
+    "topic": "Car terms",
+    "aliases": [
+      "what is porpoising",
+      "bouncing f1 cars"
+    ]
+  },
+  {
+    "term": "Electric power share",
+    "text": "The MGU-K electric motor can deliver 350kW in 2026, nearly triple the old 120kW. That's a little under half of the power unit's total output.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "how much power is electric in f1",
+      "mgu-k power output",
+      "hybrid power split"
+    ]
+  },
+  {
+    "term": "Boost and superclipping",
+    "text": "Boost is a driver-activated button that deploys extra battery power for an attacking or defensive move, capped at 150kW in races. Superclipping is charging the battery while still flat out on the straight, which costs the car some top speed in exchange for energy to use later.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "what is boost button f1",
+      "f1 boost mode",
+      "what is superclipping"
+    ]
+  },
+  {
+    "term": "Fuel rules",
+    "text": "Formula 1 cars run on 100% sustainable fuel. Refuelling during a race has been banned since 2010 - all the fuel needed for the race is loaded before the start.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "what fuel is used in f1",
+      "is refuelling allowed in f1",
+      "sustainable fuel f1"
+    ]
+  },
+  {
+    "term": "Engine allocation",
+    "text": "In 2026 each driver is allowed four combustion engines, turbos and exhausts for the season, plus three MGU-Ks, batteries and control units. Using more than the allocation brings a grid penalty.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "how many engines per season f1",
+      "engine penalty f1",
+      "power unit allocation"
+    ]
+  },
+  {
+    "term": "Engine manufacturers",
+    "text": "Current Formula 1 engine manufacturers are Mercedes, Ferrari, Red Bull Ford, Honda and Audi. Cadillac plans to field its own power unit from 2029, racing with a customer engine until then.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "who makes f1 engines",
+      "f1 engine suppliers"
+    ]
+  },
+  {
+    "term": "ADUO",
+    "text": "ADUO gives extra engine development chances to any manufacturer whose combustion engine trails the best by 2% or more, so no single manufacturer can pull permanently clear on power.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "what is aduo",
+      "engine equalisation f1"
+    ]
+  },
+  {
+    "term": "Telemetry",
+    "text": "Telemetry is live data streamed from hundreds of sensors on the car during a session. Engineers can read it in real time, but remotely adjusting a car while it's running is not allowed.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "what is telemetry in f1",
+      "can f1 teams adjust the car remotely"
+    ]
+  },
+  {
+    "term": "Car development tools",
+    "text": "Teams develop cars using wind tunnels, computational fluid dynamics (CFD) and simulators. To keep competition close, teams that finish higher in the championship get less wind tunnel and CFD time than teams lower down.",
+    "topic": "How the car gets its power",
+    "aliases": [
+      "how do f1 teams develop cars",
+      "wind tunnel restriction f1",
+      "cfd f1",
+      "aero testing restriction"
+    ]
+  },
+  {
+    "term": "Tyre compounds and colours",
+    "text": "Pirelli supplies five dry compounds, C1 (hardest) to C5 (softest), bringing three to each race weekend plus intermediate and full wet tyres. Red marks the soft compound, yellow the medium, and white the hard; green is intermediate and blue is full wet.",
+    "topic": "Tyres and pit stops",
+    "aliases": [
+      "what tyres are used in f1",
+      "tyre colours meaning",
+      "c1 to c5 compounds",
+      "which tyres are used",
+      "what do the tyre colours mean"
+    ]
+  },
+  {
+    "term": "Tyre allocation",
+    "text": "A driver normally gets 13 dry sets, five intermediate sets and two full wet sets for a race weekend - 12 dry sets on a Sprint weekend.",
+    "topic": "Tyres and pit stops",
+    "aliases": [
+      "how many tyre sets f1",
+      "tyre sets per weekend"
+    ]
+  },
+  {
+    "term": "Pit stop speed",
+    "text": "A good pit stop takes about 2-2.5 seconds for the tyre change itself; McLaren set the official record at 1.80 seconds in 2023. Driving through the whole pit lane costs around 20 seconds in total, which is why the timing of a stop matters so much.",
+    "topic": "Tyres and pit stops",
+    "aliases": [
+      "how fast is an f1 pit stop",
+      "fastest pit stop record"
+    ]
+  },
+  {
+    "term": "Pit lane speed limit",
+    "text": "The pit lane speed limit is usually 80km/h, dropping to around 60km/h at tighter venues such as Monaco. Speeding in the pit lane during a race brings a time penalty.",
+    "topic": "Tyres and pit stops",
+    "aliases": [
+      "pit lane speed limit",
+      "how fast can you drive in the pit lane",
+      "pit lane limit",
+      "what is the pit lane limit"
+    ]
+  },
+  {
+    "term": "Why pit under a safety car",
+    "text": "Pitting while the Safety Car is out is often called a \"cheap\" stop: because the whole field is running slowly, a driver loses much less time relative to their rivals than pitting under green-flag racing.",
+    "topic": "Tyres and pit stops",
+    "aliases": [
+      "safety car cheap pit stop",
+      "why pit under safety car"
+    ]
+  },
+  {
+    "term": "Tyre blankets",
+    "text": "Tyre blankets pre-heat tyres before they go on the car, so they grip sooner once out on track. Cold tyres have less grip and slide more easily, raising the risk of a crash.",
+    "topic": "Tyres and pit stops",
+    "aliases": [
+      "why use tyre blankets",
+      "tyre pre-heating f1"
+    ]
+  },
+  {
+    "term": "Choosing wet tyres",
+    "text": "Intermediate tyres suit a damp or drying track. Full wet tyres clear far more standing water, but in very heavy rain the spray thrown up often forces a race to stop before full wets are truly needed.",
+    "topic": "Tyres and pit stops",
+    "aliases": [
+      "intermediates or full wets",
+      "when to use full wet tyres f1"
+    ]
+  },
+  {
+    "term": "HANS device",
+    "text": "The HANS (Head And Neck Support) device is a collar tethered to the driver's helmet that limits how far the head can move in a crash, helping prevent severe neck and skull injuries.",
+    "topic": "Driver equipment and safety",
+    "aliases": [
+      "what is the hans device",
+      "head and neck support f1"
+    ]
+  },
+  {
+    "term": "Driver clothing and gloves",
+    "text": "Drivers wear a fire-resistant race suit, underwear, balaclava, gloves and boots. Their gloves contain sensors that send pulse and blood-oxygen data to the team.",
+    "topic": "Driver equipment and safety",
+    "aliases": [
+      "what do f1 drivers wear",
+      "driver race suit f1",
+      "glove sensors f1"
+    ]
+  },
+  {
+    "term": "Helmet",
+    "text": "An F1 helmet is made mostly of carbon fibre, with a fire-resistant lining and a tough visor. Drivers peel off thin visor strips (tear-offs) during a race to clear dirt and debris.",
+    "topic": "Driver equipment and safety",
+    "aliases": [
+      "what is an f1 helmet made of",
+      "visor tear-offs f1"
+    ]
+  },
+  {
+    "term": "Steering wheel functions",
+    "text": "The steering wheel controls gears, clutch, brake balance, energy deployment modes, radio and more, and it detaches completely so the driver can climb out of the cockpit.",
+    "topic": "Driver equipment and safety",
+    "aliases": [
+      "what does the steering wheel do",
+      "f1 steering wheel buttons"
+    ]
+  },
+  {
+    "term": "G-forces and fitness",
+    "text": "Drivers feel around 5G under heavy braking and in fast corners, which is why neck strength is so important. Heart rates often stay above 150bpm for the whole race, and drivers can lose 2-3kg of fluid in hot conditions.",
+    "topic": "Driver equipment and safety",
+    "aliases": [
+      "what g forces do drivers feel",
+      "f1 driver heart rate",
+      "how hard is an f1 race physically"
+    ]
+  },
+  {
+    "term": "Drinking in the car",
+    "text": "Drivers drink through a tube built into the helmet, triggered by a button on the steering wheel - though the drink inside the car often ends up quite hot.",
+    "topic": "Driver equipment and safety",
+    "aliases": [
+      "how do drivers drink during a race",
+      "f1 drinks system"
+    ]
+  },
+  {
+    "term": "Path to F1 and Super Licence",
+    "text": "The usual path to F1 is karting, then Formula 4, Formula 3 and Formula 2. To race in F1 a driver normally needs an FIA Super Licence, which requires being at least 18 and having earned 40 Super Licence points over the previous three seasons.",
+    "topic": "Driver equipment and safety",
+    "aliases": [
+      "how do you become an f1 driver",
+      "super licence requirements",
+      "f1 driver pathway"
+    ]
+  },
+  {
+    "term": "Cost cap",
+    "text": "The team cost cap rose from $135m to $215m for 2026, though more cost categories now count toward it than before. Driver salaries are among the items excluded from the cap.",
+    "topic": "Teams, money and history",
+    "aliases": [
+      "what is the f1 cost cap",
+      "team budget cap f1",
+      "f1 spending limit"
+    ]
+  },
+  {
+    "term": "How teams make money",
+    "text": "Teams earn money from F1's prize fund, sponsorship, their owners, and selling their own technology. A team's position in the Constructors' Championship affects its share of the prize money.",
+    "topic": "Teams, money and history",
+    "aliases": [
+      "how do f1 teams make money",
+      "team revenue sources f1"
+    ]
+  },
+  {
+    "term": "Race engineer",
+    "text": "A race engineer is a driver's main point of contact over the radio during a session, relaying strategy calls, gaps to other cars, and setup feedback.",
+    "topic": "Teams, money and history",
+    "aliases": [
+      "what does a race engineer do",
+      "driver radio engineer f1"
+    ]
+  },
+  {
+    "term": "2026 champion",
+    "text": "Kimi Antonelli won the 2026 Drivers' Championship with 442 points, ahead of Max Verstappen on 341. Mercedes took the Constructors' Championship ahead of Ferrari.",
+    "topic": "Teams, money and history",
+    "aliases": [
+      "who won the 2026 f1 championship",
+      "2026 drivers champion",
+      "2026 constructors champion"
+    ]
+  },
+  {
+    "term": "Most championships",
+    "text": "Michael Schumacher and Lewis Hamilton share the record for most Drivers' Championships, with seven each. Ferrari leads all teams with 16 Constructors' Championships.",
+    "topic": "Teams, money and history",
+    "aliases": [
+      "who has the most f1 titles",
+      "most drivers championships",
+      "most constructors titles"
+    ]
+  },
+  {
+    "term": "Most wins",
+    "text": "Lewis Hamilton is the only driver with more than 100 Grand Prix wins. Michael Schumacher is second on the all-time wins list with 91.",
+    "topic": "Teams, money and history",
+    "aliases": [
+      "who has the most f1 wins",
+      "most race wins f1"
+    ]
+  },
+  {
+    "term": "Youngest champion",
+    "text": "Kimi Antonelli became the youngest Formula 1 World Champion in 2026. Sebastian Vettel held that record before him, since winning his first title in 2010.",
+    "topic": "Teams, money and history",
+    "aliases": [
+      "who is the youngest f1 champion",
+      "youngest world champion f1"
+    ]
+  },
+  {
+    "term": "First champion",
+    "text": "Giuseppe Farina won the first Formula 1 World Championship in 1950, driving for Alfa Romeo. The first championship race was held at Silverstone.",
+    "topic": "Teams, money and history",
+    "aliases": [
+      "who was the first f1 champion",
+      "first world champion f1"
+    ]
+  },
+  {
+    "term": "2027 changes",
+    "text": "For 2027, the power unit's electric share drops from 47% to 42% of total output. Sprint races increase from six weekends to 10, and Portimão and Istanbul rejoin the calendar.",
+    "topic": "Teams, money and history",
+    "aliases": [
+      "what changes in f1 for 2027",
+      "2027 season changes",
+      "2027 regulation changes"
+    ]
+  },
+  {
+    "term": "Marbles",
+    "text": "Marbles are small bits of rubber that come off tyres and collect just off the racing line. Driving over them reduces grip, which is why going off-line to overtake or defend is riskier late in a race.",
+    "topic": "Track terms",
+    "aliases": [
+      "what are marbles",
+      "marbles on track",
+      "rubber marbles f1"
+    ]
+  },
+  {
+    "term": "Barriers",
+    "text": "Circuits mainly use TecPro barriers (energy-absorbing foam/rubber blocks), tyre walls, steel guardrails and concrete walls. Which one protects a given corner is chosen by the likely crash speed and angle there.",
+    "topic": "Track terms",
+    "aliases": [
+      "which barriers are used",
+      "track barriers f1",
+      "tecpro barriers",
+      "crash barriers f1"
     ]
   }
 ]

@@ -196,7 +196,13 @@ def _finish(result):
 # ---------------------------------------------------------------- chatbot answers
 
 SCHEDULE_Q = re.compile(r"\b(next (race|grand prix|gp|round)|race calendar|calendar|schedule|when is|when's|what time|"
-                        r"start time|starts at|lights out|this weekend|upcoming race|next venue|where is the next)\b", re.I)
+                        r"start time|starts at|lights out|this weekend|upcoming race|next venue|where is the next|"
+                        r"how many (races|rounds|grands prix|grand prix)(?! .*\b(win|wins|won|winning)\b)|"
+                        r"number of races)\b", re.I)
+# "how many races are there" (the calendar) vs "how many races did X win" (a driver's stat,
+# not a schedule question) - the word "win/won" anywhere after it means it's the latter.
+RACE_COUNT_Q = re.compile(r"(how many (races|rounds|grands prix|grand prix)(?! .*\b(win|wins|won|winning)\b)|"
+                          r"number of races)", re.I)
 
 
 def schedule_answer(question):
@@ -208,6 +214,10 @@ def schedule_answer(question):
     if not races:
         return None
     q = question.lower()
+    if RACE_COUNT_Q.search(question):
+        first, last = races[0], races[-1]
+        return (f"The {s['season']} season has {len(races)} rounds, from the {first['name']} "
+                f"({first['start'][:10]}) to the {last['name']} ({last['start'][:10]}).")
     # a specific Grand Prix named in the question?
     target = None
     for r in races:
