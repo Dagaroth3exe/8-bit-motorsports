@@ -820,11 +820,14 @@ header::after, header::before { display: none; }
 footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 1600px; margin: 40px auto 0; }
 
 /* ---------------------------------------------------------------- home: hero banner (sliding carousel) */
-/* two zones: the carousel keeps running in the left ~2/3, the ask panel is a
-   fixed side panel in the right ~1/3 - not an overlay, so neither ever covers
-   the other's content. */
-.hero-stage { position: relative; display: flex; align-items: stretch; gap: 16px; }
-.hero-carousel { position: relative; overflow: hidden; flex: 2 1 0; min-width: 0; border-radius: 18px; }
+/* one merged card, not two: the carousel keeps running in the left ~2/3, the
+   ask panel is a fixed black side panel in the right ~1/3 - not an overlay,
+   so neither ever covers the other's content - with no gap or seam between
+   them, just the panel's own fade (below) bleeding left over the carousel's
+   edge. Rounding and clipping live on the shared outer shape here, not on
+   either child, so the two read as one continuous surface. */
+.hero-stage { position: relative; display: flex; align-items: stretch; gap: 0; border-radius: 18px; overflow: hidden; }
+.hero-carousel { position: relative; overflow: hidden; flex: 2 1 0; min-width: 0; }
 .hero-track { display: flex; width: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
   scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .hero-track::-webkit-scrollbar { display: none; }
@@ -947,18 +950,24 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
   backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
   box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
 }
-/* side-panel variant: a fixed column next to the carousel (not over it), so
-   neither ever covers the other's content. Frosted glass over a steady dark/red
-   gradient that doesn't change with the slides - a permanent fixture beside the
-   carousel rather than something reacting to it. */
+/* side-panel variant: a fixed black column next to the carousel (not over
+   it), so neither ever covers the other's content - part of the same merged
+   card now, not a separate floating one, so no margin/radius/border/shadow
+   of its own. The bar sits at the top with room below for the answer to grow
+   into, instead of the whole panel staying vertically centred. */
 .ask-card.ask-card-side {
-  flex: 1 1 0; min-width: 260px; margin: 0; padding: 26px 28px;
-  display: flex; flex-direction: column; justify-content: center; overflow-y: auto;
-  background: radial-gradient(160% 140% at 100% 0%, rgba(225, 6, 0, .22), transparent 60%),
-              linear-gradient(185deg, rgba(255, 255, 255, .05), rgba(10, 10, 14, .55));
-  backdrop-filter: blur(22px) saturate(160%); -webkit-backdrop-filter: blur(22px) saturate(160%);
-  border-radius: 18px; border: 1px solid rgba(255, 255, 255, .08);
-  box-shadow: 0 20px 50px rgba(0, 0, 0, .35);
+  position: relative; flex: 1 1 0; min-width: 260px; margin: 0; padding: 40px 32px;
+  display: flex; flex-direction: column; justify-content: flex-start; overflow-y: auto;
+  background: #060607;
+}
+/* the fade where the carousel meets the panel, on the carousel's own right
+   edge (not the panel's - the panel's overflow-y:auto implicitly clips an
+   overflow-x too, which cut this off when it lived there instead) so the
+   image blends into the panel's black instead of meeting it as a hard line. */
+.hero-carousel::after {
+  content: ""; position: absolute; top: 0; right: 0; bottom: 0; z-index: 2; pointer-events: none;
+  width: clamp(90px, 13vw, 200px);
+  background: linear-gradient(90deg, transparent, #060607 92%);
 }
 .ask-card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--accent); margin-bottom: 10px; }
 .ask-card-title { margin: 0 0 8px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -.01em; line-height: 1.15; }
@@ -1153,10 +1162,12 @@ img, canvas, video, iframe { max-width: 100%; }
 
   /* full-bleed: cancels main's own horizontal padding so the carousel runs edge
      to edge, and drops the rounding that came with being inset as a card. */
-  .hero-stage { display: flex; flex-direction: column; gap: 0; margin: 0 -24px; }
+  .hero-stage { display: flex; flex-direction: column; gap: 0; margin: 0 -24px; border-radius: 0; overflow: visible; }
   .hero-carousel { order: 0; flex: none; border-radius: 0; }
   /* the Ask Anything tab is desktop-only; no room for it on mobile. */
   .hero-stage .ask-card.ask-card-side { display: none; }
+  /* that panel's own fade (into its black) makes no sense with no panel there. */
+  .hero-carousel::after { display: none; }
   /* show the whole photo/track, never cropped: "contain" instead of "cover", so
      the full image always fits inside the box - any letterboxing that leaves is
      filled by the blurred ambient duplicate behind it (or the sky-blue gradient
