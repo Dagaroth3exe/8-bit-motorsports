@@ -827,9 +827,11 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; margin-top:
    black space below it once its content ends. */
 .hero-stage { position: relative; border-radius: 18px; overflow: hidden; background: #060607; }
 .hero-carousel { position: relative; overflow: hidden; }
-.hero-track { display: flex; width: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
-  scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-.hero-track::-webkit-scrollbar { display: none; }
+/* hidden, not auto: the slides still change via go()'s track.scrollTo (that
+   works on a hidden overflow box too), but the track itself is no longer a
+   user-draggable/wheel-scrollable region - it reads as static image content,
+   not a second scroller living inside the page. */
+.hero-track { display: flex; width: 100%; overflow-x: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; }
 .hero-slide { position: relative; flex: 0 0 100%; min-width: 100%; min-height: 520px; padding: 0 48px;
   display: flex; align-items: center; scroll-snap-align: start; }
 /* bottom corners, not vertically centred: the Ask widget now floats over the
