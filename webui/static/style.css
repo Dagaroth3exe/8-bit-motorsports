@@ -1154,8 +1154,14 @@ img, canvas, video, iframe { max-width: 100%; }
   /* show the whole photo/track, never cropped: "contain" instead of "cover", so
      the full image always fits inside the box - any letterboxing that leaves is
      filled by the blurred ambient duplicate behind it (or the sky-blue gradient
-     fallback on .hero-art, for the plain canvas track maps) instead of empty bars. */
+     fallback on .hero-art, for the plain canvas track maps) instead of empty bars.
+     News photos are excluded below - there's no single subject to protect in a
+     generic editorial photo, and letterboxing them kept showing as a visible seam
+     where the sharp image meets the blurred ambient fill behind it. */
   .podium-photo-full, .hero-art > img.track-map, .hero-art > canvas.track-map { object-fit: contain; }
+  /* higher specificity than the rule above: news photos fill the card edge-to-edge
+     (cropped like any other photo card on the site) instead of being letterboxed. */
+  .hero-art > img.track-map.news-photo { object-fit: cover; }
 }
 
 /* ---- phones */

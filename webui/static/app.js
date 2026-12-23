@@ -1104,7 +1104,7 @@ function buildNewsSlide(item) {
   let art;
   if (item.image) {
     const img = new Image();
-    img.src = item.image; img.alt = ""; img.loading = "lazy"; img.className = "track-map";
+    img.src = item.image; img.alt = ""; img.loading = "lazy"; img.className = "track-map news-photo";
     art = [ambientBg(item.image), img];
   } else {
     art = el("div", { class: "news-art-fallback" }, icon("book", "ico news-ico"));
