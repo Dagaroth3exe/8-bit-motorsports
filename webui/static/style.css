@@ -826,8 +826,13 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
    them, just the panel's own fade (below) bleeding left over the carousel's
    edge. Rounding and clipping live on the shared outer shape here, not on
    either child, so the two read as one continuous surface. */
-.hero-stage { position: relative; display: flex; align-items: stretch; gap: 0; border-radius: 18px; overflow: hidden; }
-.hero-carousel { position: relative; overflow: hidden; flex: 2 1 0; min-width: 0; }
+.hero-stage { position: relative; display: flex; align-items: stretch; gap: 0; border-radius: 18px; overflow: hidden; background: #060607; }
+/* margin-right overlaps the flex boundary by 1px: flex-grow on fractional
+   container widths can round the two children's boxes a hair short of each
+   other, leaving a sub-pixel gap that shows the page background through as
+   a faint line - this overlap (clipped by the parent's own overflow:hidden)
+   removes that gap instead of trying to color-match it. */
+.hero-carousel { position: relative; overflow: hidden; flex: 2 1 0; min-width: 0; margin-right: -1px; }
 .hero-track { display: flex; width: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
   scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .hero-track::-webkit-scrollbar { display: none; }
@@ -966,8 +971,8 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
    image blends into the panel's black instead of meeting it as a hard line. */
 .hero-carousel::after {
   content: ""; position: absolute; top: 0; right: 0; bottom: 0; z-index: 2; pointer-events: none;
-  width: clamp(90px, 13vw, 200px);
-  background: linear-gradient(90deg, transparent, #060607 92%);
+  width: clamp(60px, 8vw, 130px);
+  background: linear-gradient(90deg, transparent, #060607 98%);
 }
 .ask-card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--accent); margin-bottom: 10px; }
 .ask-card-title { margin: 0 0 8px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -.01em; line-height: 1.15; }
