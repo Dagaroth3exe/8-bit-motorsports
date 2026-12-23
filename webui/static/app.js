@@ -427,15 +427,15 @@ const ASK_CARD_SUGGESTIONS = [
 // Types each suggestion into the input's placeholder, one at a time, pausing while
 // the input is focused or has text - stands in for the suggestion chips on mobile,
 // where they're hidden to keep just the bar over the carousel (see style.css).
-function cycleAskPlaceholder(input, list = ASK_CARD_SUGGESTIONS) {
+function cycleAskPlaceholder(input) {
   let qi = 0, ci = 0, deleting = false;
   const tick = () => {
     if (document.activeElement === input || input.value) { setTimeout(tick, 400); return; }
-    const full = list[qi];
+    const full = ASK_CARD_SUGGESTIONS[qi];
     ci += deleting ? -1 : 1;
     input.placeholder = full.slice(0, ci);
     if (!deleting && ci >= full.length) { deleting = true; setTimeout(tick, 1900); return; }
-    if (deleting && ci <= 0) { deleting = false; qi = (qi + 1) % list.length; setTimeout(tick, 400); return; }
+    if (deleting && ci <= 0) { deleting = false; qi = (qi + 1) % ASK_CARD_SUGGESTIONS.length; setTimeout(tick, 400); return; }
     setTimeout(tick, deleting ? 16 : 38);
   };
   tick();
@@ -549,12 +549,7 @@ function setupAskPage() {
   page.addEventListener("close", () => document.documentElement.classList.remove("menu-open"));
 
   const open = () => { page.showModal(); document.documentElement.classList.add("menu-open"); fit(); input.focus(); beep(520, 0.03); vibrate(TAP); };
-  const hint = el("span", { "aria-hidden": "true" });
-  $("#tab-home").prepend(el("button", { id: "askOpen", class: "ask-open", type: "button", "aria-label": "Ask anything about F1", onclick: open },
-    icon("search"), hint, el("i", { "aria-hidden": "true" }, icon("send"))));
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) hint.textContent = "Ask anything about F1";
-  else cycleAskPlaceholder({ value: "", set placeholder(t) { hint.textContent = t; } },
-    ["Ask anything about F1", ...ASK_CARD_SUGGESTIONS.filter(q => q.length < 25)]);      // short enough to fit the bar
+  $("#tab-home").prepend(el("button", { id: "askOpen", class: "ask-open", type: "button", onclick: open }, icon("search"), "Ask anything about F1"));
   $("#favBox").before(el("button", { id: "askBtn", class: "ask-btn", type: "button", "aria-label": "Ask anything about F1", onclick: open }, icon("search")));
 }
 
