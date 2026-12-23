@@ -1147,8 +1147,10 @@ img, canvas, video, iframe { max-width: 100%; }
   .d-head { grid-template-columns: auto 1fr; }
   .d-team { grid-column: 1 / -1; }
 
-  .hero-stage { display: flex; flex-direction: column; gap: 0; }
-  .hero-carousel { order: 0; flex: none; }
+  /* full-bleed: cancels main's own horizontal padding so the carousel runs edge
+     to edge, and drops the rounding that came with being inset as a card. */
+  .hero-stage { display: flex; flex-direction: column; gap: 0; margin: 0 -24px; }
+  .hero-carousel { order: 0; flex: none; border-radius: 0; }
   /* the Ask Anything tab is desktop-only; no room for it on mobile. */
   .hero-stage .ask-card.ask-card-side { display: none; }
   /* show the whole photo/track, never cropped: "contain" instead of "cover", so
@@ -1185,6 +1187,7 @@ img, canvas, video, iframe { max-width: 100%; }
   footer { padding: 20px 16px; flex-direction: column; }
   .hero-slide { padding: 0 16px; }
   .hero-art { margin: 0 -16px; }
+  .hero-stage { margin: 0 -16px; }
   .hero-arrow { width: 34px; height: 34px; }
   .hero-dots { left: 16px; }
   .hero-btns { gap: 10px; }
