@@ -1136,7 +1136,7 @@ img, canvas, video, iframe { max-width: 100%; }
   .nav-tag { display: none; }
   .box-btn { display: none; }
 }
-@media (max-width: 900px) {
+@media (max-width: 760px) {
   .hero-slide { flex-direction: column; align-items: stretch; min-height: 0; }
   .hero-art { position: relative; width: auto; margin: 0 -24px; height: clamp(280px, 58vw, 440px);
     -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent);
