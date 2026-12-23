@@ -965,14 +965,13 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; max-width: 
   display: flex; flex-direction: column; justify-content: flex-start; overflow-y: auto;
   background: #060607;
 }
-/* the fade where the carousel meets the panel, on the carousel's own right
-   edge (not the panel's - the panel's overflow-y:auto implicitly clips an
-   overflow-x too, which cut this off when it lived there instead) so the
-   image blends into the panel's black instead of meeting it as a hard line. */
+/* a plain divider where the carousel meets the panel - on the carousel's own
+   right edge (not the panel's - the panel's overflow-y:auto implicitly clips
+   an overflow-x too, which hid this when it lived there instead). */
 .hero-carousel::after {
   content: ""; position: absolute; top: 0; right: 0; bottom: 0; z-index: 2; pointer-events: none;
-  width: clamp(36px, 4.5vw, 72px);
-  background: linear-gradient(90deg, transparent, #060607 98%);
+  width: 1px;
+  background: rgba(255, 255, 255, .1);
 }
 .ask-card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--accent); margin-bottom: 10px; }
 .ask-card-title { margin: 0 0 8px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -.01em; line-height: 1.15; }
