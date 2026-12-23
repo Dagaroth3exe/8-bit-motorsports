@@ -1162,7 +1162,12 @@ img, canvas, video, iframe { max-width: 100%; }
 }
 
 /* ---- tablets */
-@media (max-width: 1180px) {
+/* raised from 1180px: the full header (logo + sport switch + all nav items +
+   profile) needs ~1521px to fit uncompressed, so common laptop widths in
+   between (1280/1366/1440) were overflowing silently (html/body clip
+   horizontal overflow) - nav items got cut off past the viewport edge,
+   which read as the navbar having its own independent scroll behavior. */
+@media (max-width: 1560px) {
   header { padding: 0 24px; gap: 14px; }
   main { padding: 24px 24px 20px; }
   footer { padding: 24px; }
