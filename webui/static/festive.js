@@ -15,16 +15,6 @@
   };
   document.body.classList.add("festive");
 
-  // ---- settled snow, as a repeating tile: a drift that sits on things, and a cap that hangs from an edge
-  const H = [2, 3, 3, 4, 4, 5, 5, 4, 4, 3, 2, 2, 1, 2, 3, 3, 4, 3, 3, 2, 1, 1, 2, 3, 4, 5, 5, 4, 3, 3, 2, 2];
-  const tile = (hang) => `url("data:image/svg+xml,${encodeURIComponent(
-    `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="5" shape-rendering="crispEdges">${H.map((n, i) => {
-      const h = hang ? Math.max(1, n - 1) : n;
-      return `<rect x="${i * 2}" y="${hang ? 0 : 5 - h}" width="2" height="${h}" fill="#f4f7fb"/>` +
-             `<rect x="${i * 2}" y="${hang ? h - 1 : 4}" width="2" height="1" fill="#c3cfe0"/>`; }).join("")}</svg>`)}")`;
-  document.body.style.setProperty("--drift", tile(false));
-  document.body.style.setProperty("--cap", tile(true));
-
   // ---- the hat
   const HAT = ["...RRR....", "..RRRRR...", ".RRRRRRR..", ".RRRRR.WW.", "WWWWWWWWW.", "WWWWWWW..."];
   const hat = (on) => {

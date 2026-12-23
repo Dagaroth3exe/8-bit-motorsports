@@ -721,29 +721,10 @@ header .brand, #favBox { flex: 0 0 auto; }
   --pixel: "Archivo Black", "Outfit", system-ui, sans-serif;    /* headings */
   --mono: "Outfit", system-ui, sans-serif;     /* body */
   --bit: "Silkscreen", "Press Start 2P", monospace;   /* 8-bit digits */
-  --radius: 6px;
-  /* the signature shape of this redesign: one cut corner plus a solid tab
-     flush in the cut, carried across cards, panels and buttons so the app
-     reads as one family instead of plain rectangles - a racing livery panel
-     notch, not a rounded SaaS card. */
+  --radius: 10px;
   --tab: var(--accent);
 }
-/* standalone surfaces (not edge-to-edge strips, not already covered in their
-   own hover shadow trick) get the full notch; see further down for the
-   smaller corner-tab variant used on grid cards that keep their existing
-   hard offset-shadow hover instead. .nav-menu already has its own
-   position:absolute (its dropdown placement) further down - this only adds
-   the shape, it must NOT redeclare position or it breaks that placement. */
-.panel, .modal-box, .btn-play, .btn-sec {
-  position: relative;
-  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
-}
-.nav-menu { clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%); }
-.panel::before, .modal-box::before, .nav-menu::before, .btn-play::before, .btn-sec::before {
-  content: ""; position: absolute; top: 0; right: 0; width: 14px; height: 14px;
-  background: var(--tab); clip-path: polygon(100% 0, 100% 100%, 0 0); pointer-events: none;
-}
-.btn-sec::before { background: rgba(255, 255, 255, .5); }
+.panel, .modal-box, .btn-play, .btn-sec { position: relative; border-radius: var(--radius); }
 html { background: var(--paper); }
 body { padding: 0; font-size: 15px; background: radial-gradient(1200px 500px at 80% -10%, rgba(225, 6, 0, .16), transparent 70%), var(--paper); }
 .sheet { max-width: none; background: transparent; box-shadow: none; }
@@ -764,18 +745,8 @@ main { padding: 28px 48px 20px; }
 .sec .ico { display: none; }
 h3 { font-size: 18px; }
 
-/* the little pixel tick squares become a proper corner tab: the same cut-
-   notch signature used on panels and buttons, just sized for a small card
-   and kept fully inside the box (not poking out past 0/100%) since these
-   cards keep overflow:hidden for their own images, which would otherwise
-   clip a corner tab sitting outside their bounds the way the old tiny
-   tick (half off the edge) got away with. */
-.tcg::after, .m-body::after, .livery::after, .engine::after, .track-card::after, .legend-card::after, .next-race::after {
-  background: var(--accent); width: 18px; height: 18px; right: 0; top: 0;
-  clip-path: polygon(100% 0, 100% 100%, 0 0); }
-/* .dlg's tick sits top-left (its layout starts there, mirrored from the rest). */
-.dlg::after { background: var(--accent); width: 18px; height: 18px; left: 0; top: 0;
-  clip-path: polygon(0 0, 100% 0, 0 100%); }
+/* no corner ticks */
+.tcg::after, .m-body::after, .livery::after, .engine::after, .track-card::after, .legend-card::after, .next-race::after, .dlg::after { display: none; }
 
 /* surfaces: soft cards instead of black outlines */
 .tcg, .m-body, .livery, .engine, .track-card, .legend-card, .hof-col, .lights-stats, .stat, .mini-moment, .race-table-wrap,
@@ -836,10 +807,7 @@ body.gated > :not(.gate):not(.fatal) { visibility: hidden; }     /* hidden, not 
 body.gated .gate { position: fixed; inset: 0; z-index: 100; display: grid; overflow-y: auto; padding: 24px;
   background: radial-gradient(1200px 500px at 80% -10%, rgba(225, 6, 0, .16), transparent 70%), var(--paper); }
 .gate > * { width: min(430px, 100%); margin: auto; }              /* auto margins keep the top reachable when it's taller than the screen */
-.auth { position: relative; background: #121219; border: 1px solid var(--line); border-radius: var(--radius);
-  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%); }
-.auth::before { content: ""; position: absolute; top: 0; right: 0; width: 14px; height: 14px; background: var(--accent);
-  clip-path: polygon(100% 0, 100% 100%, 0 0); }
+.auth { position: relative; background: #121219; border: 1px solid var(--line); border-radius: var(--radius); }
 .auth { padding: 34px 36px 28px; }
 .auth-logo { display: flex; margin-bottom: 26px; font-family: var(--bit); font-size: 20px; line-height: 1; letter-spacing: 1px; color: var(--ink); }
 .auth-logo span { --rest: var(--ink); animation: logo-glint 6s steps(1) calc(1.6s + var(--i) * 45ms) infinite; }
@@ -914,8 +882,6 @@ body.app .auth-form h2 { font-weight: 800; }        /* phones use the system-sty
 .lb-form input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
 .lb-form .lb-note { margin: 8px 0 0; }
 .lb-save { background: var(--accent); color: #fff; }
-
-.ask-open, .ask-btn { display: none; }        /* phones and tablets only, see mobile.css */
 
 /* page heads */
 .page-head { margin: 10px 0 30px; }

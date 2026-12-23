@@ -512,9 +512,9 @@ async function askTurn(out, q, again) {
   }
 }
 
-// ---------------------------------------------------------------- ASK PAGE (phones and tablets)
-// The same Ask as the desktop card, opened from the bar at the top of Home or the button in
-// the header everywhere else. Questions stack up like a conversation until the page reloads.
+// ---------------------------------------------------------------- ASK PAGE
+// The same Ask as the desktop card, opened from the floating bubble: a full page on phones and
+// tablets, a panel in the corner on desktop. Questions stack up until the page reloads.
 function setupAskPage() {
   const log = el("div", { class: "ask-log", role: "log", "aria-live": "polite" });
   const input = el("input", { id: "askPageInput", type: "text", maxlength: 200, autocomplete: "off", enterkeyhint: "send",
@@ -545,13 +545,95 @@ function setupAskPage() {
 
   // keep the page exactly as tall as the space above the on-screen keyboard
   const vv = window.visualViewport;
-  const fit = () => { if (vv && page.open) { page.style.height = vv.height + "px"; page.style.top = vv.offsetTop + "px"; } };
+  const fit = () => { if (vv && page.open && document.body.classList.contains("app")) { page.style.height = vv.height + "px"; page.style.top = vv.offsetTop + "px"; } };
   if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); }
   page.addEventListener("close", () => document.documentElement.classList.remove("menu-open"));
 
-  const open = () => { page.showModal(); document.documentElement.classList.add("menu-open"); fit(); input.focus(); beep(520, 0.03); vibrate(TAP); };
-  $("#tab-home").prepend(el("button", { id: "askOpen", class: "ask-open", type: "button", onclick: open }, icon("search"), "Ask anything about F1"));
-  $("#favBox").before(el("button", { id: "askBtn", class: "ask-btn", type: "button", "aria-label": "Ask anything about F1", onclick: open }, icon("search")));
+  setupAskBubble((q) => {
+    page.style.height = page.style.top = "";
+    page.showModal(); document.documentElement.classList.add("menu-open"); fit();
+    if (q) run(q); else input.focus();
+  }, () => page.open);
+}
+
+// The bubble: drag it anywhere, it settles on the nearer side and stays there next time.
+// Now and then it speaks up with a question about the page you're on. Tapping that asks it.
+// It goes quiet for the rest of the visit once you've used Ask, and for the day if you close a nudge.
+const ASK_NUDGES = {
+  home: ["Who is the 2026 world champion?", "Hamilton vs Verstappen"], tracks: ["Who won the 2008 Monaco Grand Prix?"],
+  drivers: ["Hamilton vs Verstappen"], legends: ["Ayrton Senna vs Alain Prost"], teams: ["Ferrari vs McLaren"], engines: ["What is DRS?"],
+  highlights: ["What is a slipstream?"], stories: ["Who won the 2021 Abu Dhabi Grand Prix?"],
+};
+const NUDGE_FIRST = 25e3, NUDGE_NEXT = 4 * 60e3, NUDGE_STAYS = 9e3, NUDGE_MAX = 4;
+
+function setupAskBubble(openAsk, isOpen) {
+  const bub = el("button", { id: "askBubble", class: "ask-bub", type: "button", "aria-label": "Ask the F1 AI. Drag, or use the arrow keys, to move it" }, icon("chat"));
+  const say = el("button", { class: "ask-say-q", type: "button" });
+  const nudge = el("div", { class: "ask-say", hidden: "" }, say, el("button", { class: "ask-say-x", type: "button", "aria-label": "No more reminders today" }, "✕"));
+  document.body.append(nudge, bub);
+
+  // ---- where it sits: a side, and how far down the free space between the bars (0 to 1)
+  const SIZE = 56, GAP = 12;
+  let at = store.get("f1w.askpos", { right: true, y: 1 }), x = 0, y = 0;
+  const room = () => {
+    const head = $("#top").getBoundingClientRect(), tabs = $("#appTabs"), bar = tabs && tabs.offsetHeight ? tabs.getBoundingClientRect().top : innerHeight;
+    return { top: Math.max(0, head.bottom) + GAP, bottom: Math.max(120, bar - SIZE - 20), left: GAP, right: document.documentElement.clientWidth - SIZE - GAP };
+  };
+  const put = (nx, ny) => { x = nx; y = ny; bub.style.transform = `translate(${x}px, ${y}px)`; };
+  const settle = () => {
+    const m = room();
+    put(at.right ? m.right : m.left, m.top + (m.bottom - m.top) * Math.min(1, Math.max(0, at.y)));
+    nudge.classList.toggle("on-left", !at.right);
+    nudge.style.top = y + SIZE / 2 + "px";
+    nudge.style[at.right ? "right" : "left"] = SIZE + GAP * 2 + "px"; nudge.style[at.right ? "left" : "right"] = "auto";
+  };
+  const keep = () => { store.set("f1w.askpos", at); settle(); };
+  settle(); addEventListener("resize", settle);
+
+  let grab = null, dragged = false;
+  bub.addEventListener("pointerdown", (e) => { if (e.button) return; grab = { dx: e.clientX - x, dy: e.clientY - y, x0: e.clientX, y0: e.clientY }; dragged = false; bub.setPointerCapture(e.pointerId); });
+  bub.addEventListener("pointermove", (e) => {
+    if (!grab) return;
+    if (!dragged && Math.hypot(e.clientX - grab.x0, e.clientY - grab.y0) < 7) return;      // a shaky tap is still a tap
+    if (!dragged) { dragged = true; hush(); bub.classList.add("dragging"); }
+    const m = room();
+    put(Math.min(m.right, Math.max(m.left, e.clientX - grab.dx)), Math.min(m.bottom, Math.max(m.top, e.clientY - grab.dy)));
+  });
+  const drop = () => {
+    if (!grab) return; grab = null; bub.classList.remove("dragging");
+    if (!dragged) return;
+    const m = room(); at = { right: x > (m.left + m.right) / 2, y: (y - m.top) / Math.max(1, m.bottom - m.top) }; keep(); vibrate(TAP);
+  };
+  bub.addEventListener("pointerup", drop); bub.addEventListener("pointercancel", drop);
+  bub.addEventListener("keydown", (e) => {
+    const step = { ArrowUp: -.1, ArrowDown: .1 }[e.key];
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") at = { ...at, right: e.key === "ArrowRight" };
+    else if (step) at = { ...at, y: Math.min(1, Math.max(0, at.y + step)) };
+    else return;
+    e.preventDefault(); keep();
+  });
+  bub.addEventListener("click", () => { if (dragged) { dragged = false; return; } go(); });
+
+  // ---- the nudges
+  const today = new Date().toDateString();
+  let used = false, count = 0, waited = 0, due = NUDGE_FIRST, off = 0;
+  const hush = () => { nudge.hidden = true; bub.classList.remove("wave"); clearTimeout(off); };
+  const go = (q) => { used = true; hush(); beep(520, 0.03); vibrate(TAP); openAsk(q); };
+  say.onclick = () => go(say.dataset.q);
+  $(".ask-say-x", nudge).onclick = () => { store.set("f1w.asknudge", today); hush(); };
+  const badTime = () => document.hidden || isOpen() || S.tab === "lights" || S.sport !== "f1" || document.body.classList.contains("gated") ||
+    !$("#modal").classList.contains("hidden") || document.documentElement.classList.contains("menu-open") || (document.activeElement && document.activeElement.matches("input, select"));
+  setInterval(() => {
+    if (!nudge.hidden && badTime()) hush();
+    if (used || count >= NUDGE_MAX || !nudge.hidden || badTime() || store.get("f1w.asknudge", "") === today) return;
+    waited += 1000;                                 // only time spent looking at the site counts
+    if (waited < due) return;
+    waited = 0; due = NUDGE_NEXT;
+    const list = ASK_NUDGES[S.tab] || ASK_NUDGES.home, q = list[count++ % list.length];
+    say.dataset.q = q; say.replaceChildren(el("small", {}, "Ask the F1 AI"), q);
+    settle(); nudge.hidden = false; bub.classList.add("wave");
+    off = setTimeout(hush, NUDGE_STAYS);
+  }, 1000);
 }
 
 // ---------------------------------------------------------------- DRIVERS (trading cards)
@@ -787,6 +869,7 @@ const ICONS = {
   play: '<path d="M7.8 7.4h8.4a4.4 4.4 0 0 1 4.3 3.6l.9 5.1a2.4 2.4 0 0 1-4.2 1.9l-1.9-2.5H8.7L6.8 18a2.4 2.4 0 0 1-4.2-1.9l.9-5.1a4.4 4.4 0 0 1 4.3-3.6z"/><path d="M8.2 10.3v3M6.7 11.8h3"/><circle class="dot" cx="15.6" cy="11" r=".6"/><circle class="dot" cx="17.4" cy="12.8" r=".6"/>',
   person: '<circle cx="12" cy="8.4" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6"/>',
   film: '<rect x="3.4" y="5.6" width="17.2" height="12.8" rx="1.8"/><path d="M3.4 9h17.2M7.6 5.6V9M12.4 5.6V9M17.2 5.6V9"/>',
+  chat: '<path d="M5 4.5h14a2.5 2.5 0 0 1 2.5 2.5v7.5a2.5 2.5 0 0 1-2.5 2.5h-8l-4.5 4V17H5a2.5 2.5 0 0 1-2.5-2.5V7A2.5 2.5 0 0 1 5 4.5Z"/><path d="M8 10.8h.01M12 10.8h.01M16 10.8h.01"/>',
   search: '<circle cx="10.5" cy="10.5" r="6.2"/><path d="m15.2 15.2 5 5"/>',
   send: '<path d="M4.5 12h14M12.5 6l6 6-6 6"/>',
   menu: '<path d="M4 7.5h16M4 12h16M4 16.5h16"/>',
