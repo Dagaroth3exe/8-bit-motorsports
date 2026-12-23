@@ -702,7 +702,8 @@ header .brand, #favBox { flex: 0 0 auto; }
 
 /* ================================================================ streaming theme
    Dark, full-bleed, big imagery and horizontal rails like a sports streaming app.
-   Text is Outfit; the pixel font (--bit) is kept for numbers and digits only. */
+   Headings are Archivo Black (a bold motorsport-poster display face); the pixel
+   font (--bit) is kept for numbers and digits only, body text stays Outfit. */
 :root {
   --paper: #0d0d12;            /* page */
   --paper2: #1d1d27;
@@ -712,11 +713,32 @@ header .brand, #favBox { flex: 0 0 auto; }
   --line: #2a2a36;             /* hairline borders */
   --hair: rgba(255, 255, 255, .07);
   --solid: #e10600;            /* filled / active state */
-  --pixel: "Outfit", system-ui, sans-serif;    /* headings (was the pixel font) */
+  --pixel: "Archivo Black", "Outfit", system-ui, sans-serif;    /* headings */
   --mono: "Outfit", system-ui, sans-serif;     /* body */
   --bit: "Silkscreen", "Press Start 2P", monospace;   /* 8-bit digits */
   --radius: 6px;
+  /* the signature shape of this redesign: one cut corner plus a solid tab
+     flush in the cut, carried across cards, panels and buttons so the app
+     reads as one family instead of plain rectangles - a racing livery panel
+     notch, not a rounded SaaS card. */
+  --tab: var(--accent);
 }
+/* standalone surfaces (not edge-to-edge strips, not already covered in their
+   own hover shadow trick) get the full notch; see further down for the
+   smaller corner-tab variant used on grid cards that keep their existing
+   hard offset-shadow hover instead. .nav-menu already has its own
+   position:absolute (its dropdown placement) further down - this only adds
+   the shape, it must NOT redeclare position or it breaks that placement. */
+.panel, .modal-box, .btn-play, .btn-sec {
+  position: relative;
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+}
+.nav-menu { clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%); }
+.panel::before, .modal-box::before, .nav-menu::before, .btn-play::before, .btn-sec::before {
+  content: ""; position: absolute; top: 0; right: 0; width: 14px; height: 14px;
+  background: var(--tab); clip-path: polygon(100% 0, 100% 100%, 0 0); pointer-events: none;
+}
+.btn-sec::before { background: rgba(255, 255, 255, .5); }
 html { background: var(--paper); }
 body { padding: 0; font-size: 15px; background: radial-gradient(1200px 500px at 80% -10%, rgba(225, 6, 0, .16), transparent 70%), var(--paper); }
 .sheet { max-width: none; background: transparent; box-shadow: none; }
@@ -737,9 +759,18 @@ main { padding: 28px 48px 20px; }
 .sec .ico { display: none; }
 h3 { font-size: 18px; }
 
-/* the little pixel tick squares become red: a quiet 8-bit accent */
-.tcg::after, .m-body::after, .livery::after, .engine::after, .track-card::after, .legend-card::after, .next-race::after,
-.dlg::after { background: var(--accent); width: 5px; height: 5px; right: -1px; top: -1px; }
+/* the little pixel tick squares become a proper corner tab: the same cut-
+   notch signature used on panels and buttons, just sized for a small card
+   and kept fully inside the box (not poking out past 0/100%) since these
+   cards keep overflow:hidden for their own images, which would otherwise
+   clip a corner tab sitting outside their bounds the way the old tiny
+   tick (half off the edge) got away with. */
+.tcg::after, .m-body::after, .livery::after, .engine::after, .track-card::after, .legend-card::after, .next-race::after {
+  background: var(--accent); width: 18px; height: 18px; right: 0; top: 0;
+  clip-path: polygon(100% 0, 100% 100%, 0 0); }
+/* .dlg's tick sits top-left (its layout starts there, mirrored from the rest). */
+.dlg::after { background: var(--accent); width: 18px; height: 18px; left: 0; top: 0;
+  clip-path: polygon(0 0, 100% 0, 0 100%); }
 
 /* surfaces: soft cards instead of black outlines */
 .tcg, .m-body, .livery, .engine, .track-card, .legend-card, .hof-col, .lights-stats, .stat, .mini-moment, .race-table-wrap,
