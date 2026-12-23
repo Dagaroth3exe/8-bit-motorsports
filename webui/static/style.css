@@ -867,7 +867,11 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; margin-top:
    works on a hidden overflow box too), but the track itself is no longer a
    user-draggable/wheel-scrollable region - it reads as static image content,
    not a second scroller living inside the page. */
-.hero-track { display: flex; width: 100%; overflow-x: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; }
+/* overflow-y: hidden is NOT redundant here - setting only overflow-x makes a
+   browser silently promote the unset y-axis to auto (same quirk hit earlier
+   on the ask panel's fade), and once a slide's content runs taller than the
+   box that auto turns into a real vertical scrollbar inside the hero. */
+.hero-track { display: flex; width: 100%; overflow-x: hidden; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; }
 .hero-slide { position: relative; flex: 0 0 100%; min-width: 100%; min-height: 520px; padding: 0 48px;
   display: flex; align-items: center; scroll-snap-align: start; }
 /* bottom corners, not vertically centred: the Ask widget now floats over the
