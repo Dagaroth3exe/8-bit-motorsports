@@ -425,65 +425,17 @@ const ASK_CARD_SUGGESTIONS = [
   "Hamilton pole positions", "Ferrari vs McLaren", "What is a slipstream?", "What is DRS?",
 ];
 
-// Types each suggestion into the input's placeholder, one at a time, pausing while
-// the input is focused or has text - stands in for the suggestion chips on mobile,
-// where they're hidden to keep just the bar over the carousel (see style.css).
-function cycleAskPlaceholder(input) {
-  let qi = 0, ci = 0, deleting = false;
-  const tick = () => {
-    if (document.activeElement === input || input.value) { setTimeout(tick, 400); return; }
-    const full = ASK_CARD_SUGGESTIONS[qi];
-    ci += deleting ? -1 : 1;
-    input.placeholder = full.slice(0, ci);
-    if (!deleting && ci >= full.length) { deleting = true; setTimeout(tick, 1900); return; }
-    if (deleting && ci <= 0) { deleting = false; qi = (qi + 1) % ASK_CARD_SUGGESTIONS.length; setTimeout(tick, 400); return; }
-    setTimeout(tick, deleting ? 16 : 38);
-  };
-  tick();
-}
-
-function setupAskCard() {
-  const form = $("#askCardForm");
-  if (!form) return;
-  form.onsubmit = (e) => {
-    e.preventDefault();
-    const input = $("#askCardInput");
-    const q = input.value.trim();
-    if (q) askCard(q);
-  };
-  $$(".ask-card-chip").forEach(b => b.onclick = () => askCard(b.textContent));
-  cycleAskPlaceholder($("#askCardInput"));
-}
-
 function askCardSession() {
   return S.askCardSession || (S.askCardSession = "card-" + Math.random().toString(36).slice(2));
 }
 
-async function askCard(q) {
-  const out = $("#askCardOut"), input = $("#askCardInput");
-  if (!out) return;
-  input.value = "";
-  out.hidden = false;
-  // Collapse first (even if already open from a previous question), force the
-  // browser to register that as a real state, then re-open on the next frame -
-  // that's what makes the grow (and so the carousel's shift below it, on mobile
-  // where it's a flow element rather than an overlay) a smooth transition
-  // instead of an instant jump.
-  out.classList.remove("open");
-  void out.offsetHeight;
-  requestAnimationFrame(() => out.classList.add("open"));
-  out.innerHTML = "";
-  await askTurn(out, q, askCard);
-}
-
-// One question and its answer, added to the end of `out`. Shared by the desktop card and
-// the phone's ask page; `again` is what a tapped follow-up option runs.
+// One question and its answer, added to the end of `out`; `again` is what a tapped follow-up option runs.
 async function askTurn(out, q, again) {
   out.append(el("div", { class: "ask-card-q" }, q));
   const loader = el("div", { class: "ask-card-loading loading" }, loadingCar(),
     el("span", { class: "small" }, "Box box... checking the timing screens"));
   out.append(loader);
-  out.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  out.parentElement.scrollTop = out.offsetTop - 8;
   let r;
   try {
     r = await api("/api/ask", { q, session: askCardSession(), mode: "fast" });
@@ -512,129 +464,146 @@ async function askTurn(out, q, again) {
   }
 }
 
-// ---------------------------------------------------------------- ASK PAGE
-// The same Ask as the desktop card, opened from the floating bubble: a full page on phones and
-// tablets, a panel in the corner on desktop. Questions stack up until the page reloads.
-function setupAskPage() {
-  const log = el("div", { class: "ask-log", role: "log", "aria-live": "polite" });
-  const input = el("input", { id: "askPageInput", type: "text", maxlength: 200, autocomplete: "off", enterkeyhint: "send",
-    placeholder: "Ask about any race, driver or team", "aria-label": "Your question" });
-  const send = el("button", { class: "ask-send", type: "submit", "aria-label": "Ask" }, icon("send"));
-  const form = el("form", { class: "ask-form" }, input, send);
-  const empty = el("div", { class: "ask-empty" },
-    el("p", {}, "Every driver, team, race and season since 1950. Try one of these, or type your own."),
-    ASK_CARD_SUGGESTIONS.map(q => el("button", { type: "button", class: "ask-try", onclick: () => run(q) }, el("span", {}, q), icon("send"))),
-    el("small", {}, "Answers are written by AI from this site's F1 records and can be wrong."));
-  log.append(empty);
-  const page = el("dialog", { id: "askPage", class: "ask-page", "aria-labelledby": "askPageTitle" },
-    el("div", { class: "ask-top" }, el("h2", { id: "askPageTitle" }, "Ask anything"),
-      el("button", { class: "ask-close", type: "button", "aria-label": "Close", onclick: () => page.close() }, "✕")),
-    log, form);
-  document.body.append(page);
-
-  let busy = false;
-  const run = async (q) => {
-    if (busy) return;
-    busy = true; send.disabled = true; input.value = ""; empty.remove();
-    const turn = el("section", { class: "ask-turn" }); log.append(turn);
-    beep(660); vibrate(TAP);
-    await askTurn(turn, q, run);
-    busy = false; send.disabled = false;
-  };
-  form.onsubmit = (e) => { e.preventDefault(); const q = input.value.trim(); if (q) run(q); };
-
-  // keep the page exactly as tall as the space above the on-screen keyboard
-  const vv = window.visualViewport;
-  const fit = () => { if (vv && page.open && document.body.classList.contains("app")) { page.style.height = vv.height + "px"; page.style.top = vv.offsetTop + "px"; } };
-  if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); }
-  page.addEventListener("close", () => document.documentElement.classList.remove("menu-open"));
-
-  setupAskBubble((q) => {
-    page.style.height = page.style.top = "";
-    page.showModal(); document.documentElement.classList.add("menu-open"); fit();
-    if (q) run(q); else input.focus();
-  }, () => page.open);
-}
-
-// The bubble: drag it anywhere, it settles on the nearer side and stays there next time.
-// Now and then it speaks up with a question about the page you're on. Tapping that asks it.
-// It goes quiet for the rest of the visit once you've used Ask, and for the day if you close a nudge.
+// ---------------------------------------------------------------- ASK
+// Built to stay out of the way. Closed, it is a slim tab in the page's empty side margin. Open, the
+// page stays in use: on desktop it moves over to make room, on phones and tablets Ask takes the lower
+// part of the screen above the bottom bar. The notch in
+// Home's hero opens the same panel.
 const ASK_NUDGES = {
   home: ["Who is the 2026 world champion?", "Hamilton vs Verstappen"], tracks: ["Who won the 2008 Monaco Grand Prix?"],
   drivers: ["Hamilton vs Verstappen"], legends: ["Ayrton Senna vs Alain Prost"], teams: ["Ferrari vs McLaren"], engines: ["What is DRS?"],
   highlights: ["What is a slipstream?"], stories: ["Who won the 2021 Abu Dhabi Grand Prix?"],
 };
-const NUDGE_FIRST = 25e3, NUDGE_NEXT = 4 * 60e3, NUDGE_STAYS = 9e3, NUDGE_MAX = 4;
+const isApp = () => document.body.classList.contains("app");
 
-function setupAskBubble(openAsk, isOpen) {
-  const bub = el("button", { id: "askBubble", class: "ask-bub", type: "button", "aria-label": "Ask the F1 AI. Drag, or use the arrow keys, to move it" }, icon("chat"));
-  const say = el("button", { class: "ask-say-q", type: "button" });
-  const nudge = el("div", { class: "ask-say", hidden: "" }, say, el("button", { class: "ask-say-x", type: "button", "aria-label": "No more reminders today" }, "✕"));
-  document.body.append(nudge, bub);
+function setupAskPanel() {
+  const log = el("div", { class: "ask-log", role: "log", "aria-live": "polite" });
+  const input = el("input", { id: "askPageInput", type: "text", maxlength: 200, autocomplete: "off", enterkeyhint: "send",
+    placeholder: "Ask about F1", "aria-label": "Your question" });
+  const send = el("button", { class: "ask-send", type: "submit", "aria-label": "Ask" }, icon("send"));
+  const form = el("form", { class: "ask-form" }, input, send);
+  const top = el("div", { class: "ask-top" }, el("h2", { id: "askPageTitle" }, "Ask AI"),
+    el("button", { class: "ask-close", type: "button", "aria-label": "Close Ask", onclick: () => close() }, "✕"));
+  const page = el("section", { id: "askPage", class: "ask-page", hidden: "", "aria-labelledby": "askPageTitle" }, top, log, form);
+  document.body.append(page);
 
-  // ---- where it sits: a side, and how far down the free space between the bars (0 to 1)
-  const SIZE = 56, GAP = 12;
-  let at = store.get("f1w.askpos", { right: true, y: 1 }), x = 0, y = 0;
-  const room = () => {
-    const head = $("#top").getBoundingClientRect(), tabs = $("#appTabs"), bar = tabs && tabs.offsetHeight ? tabs.getBoundingClientRect().top : innerHeight;
-    return { top: Math.max(0, head.bottom) + GAP, bottom: Math.max(120, bar - SIZE - 20), left: GAP, right: document.documentElement.clientWidth - SIZE - GAP };
+  // ---- questions
+  let busy = false, asked = false;
+  const run = async (q) => {
+    if (busy) return;
+    busy = asked = true; send.disabled = true; input.value = "";
+    $(".ask-empty", log)?.remove();
+    const turn = el("div", { class: "ask-turn" }); log.append(turn);
+    beep(660); vibrate(TAP);
+    await askTurn(turn, q, run);
+    busy = false; send.disabled = false;
   };
-  const put = (nx, ny) => { x = nx; y = ny; bub.style.transform = `translate(${x}px, ${y}px)`; };
-  const settle = () => {
-    const m = room();
-    put(at.right ? m.right : m.left, m.top + (m.bottom - m.top) * Math.min(1, Math.max(0, at.y)));
-    nudge.classList.toggle("on-left", !at.right);
-    nudge.style.top = y + SIZE / 2 + "px";
-    nudge.style[at.right ? "right" : "left"] = SIZE + GAP * 2 + "px"; nudge.style[at.right ? "left" : "right"] = "auto";
+  form.onsubmit = (e) => { e.preventDefault(); const q = input.value.trim(); if (q) run(q); };
+  const suggest = () => {                                    // starts with questions about the page you're on
+    const list = [...new Set([...(ASK_NUDGES[S.tab] || []), ...ASK_CARD_SUGGESTIONS])].slice(0, 4);
+    log.replaceChildren(el("div", { class: "ask-empty" },
+      list.map(q => el("button", { type: "button", class: "ask-try", onclick: () => run(q) }, q)),
+      el("small", {}, "AI answers from this site's F1 records. They can be wrong.")));
   };
-  const keep = () => { store.set("f1w.askpos", at); settle(); };
-  settle(); addEventListener("resize", settle);
 
-  let grab = null, dragged = false;
-  bub.addEventListener("pointerdown", (e) => { if (e.button) return; grab = { dx: e.clientX - x, dy: e.clientY - y, x0: e.clientX, y0: e.clientY }; dragged = false; bub.setPointerCapture(e.pointerId); });
-  bub.addEventListener("pointermove", (e) => {
-    if (!grab) return;
-    if (!dragged && Math.hypot(e.clientX - grab.x0, e.clientY - grab.y0) < 7) return;      // a shaky tap is still a tap
-    if (!dragged) { dragged = true; hush(); bub.classList.add("dragging"); }
-    const m = room();
-    put(Math.min(m.right, Math.max(m.left, e.clientX - grab.dx)), Math.min(m.bottom, Math.max(m.top, e.clientY - grab.dy)));
+  // ---- open and close
+  const isOpen = () => !page.hidden;
+  const place = () => {
+    if (!isOpen()) return;
+    const vv = window.visualViewport, head = Math.max(0, $("#top").getBoundingClientRect().bottom);
+    page.style.top = page.style.bottom = page.style.height = "";
+    if (!isApp()) { page.style.top = head + "px"; return; }
+    const keys = vv ? innerHeight - vv.height - vv.offsetTop : 0;      // height of the on-screen keyboard
+    if (keys > 120) { page.style.bottom = keys + "px"; page.style.height = Math.min(vv.height - 8, 420) + "px"; }
+  };
+  const open = (q) => {
+    if (!asked) suggest();
+    page.hidden = false; document.body.classList.add("ask-open"); document.body.classList.toggle("ask-left", !at.right);
+    place(); dispatchEvent(new Event("resize"));             // the page has a new width to draw into
+    if (q) run(q); else if (!isApp()) input.focus();         // on phones the keyboard waits until you tap the box
+  };
+  const close = () => {
+    if (!isOpen()) return;
+    page.hidden = true; page.classList.remove("tall"); document.body.classList.remove("ask-open", "ask-left");
+    dispatchEvent(new Event("resize")); tab.focus({ preventScroll: true });
+  };
+  addEventListener("scroll", place, { passive: true }); addEventListener("resize", place);
+  if (window.visualViewport) { visualViewport.addEventListener("resize", place); visualViewport.addEventListener("scroll", place); }
+  page.addEventListener("keydown", (e) => { e.stopPropagation(); if (e.key === "Escape") close(); });
+
+  // phones: pull the top edge up for more room, down to put it away
+  let pull = null;
+  top.addEventListener("pointerdown", (e) => { if (isApp() && !e.target.closest("button")) { pull = e.clientY; top.setPointerCapture(e.pointerId); } });
+  top.addEventListener("pointerup", (e) => {
+    if (pull === null) return;
+    const d = e.clientY - pull; pull = null;
+    if (d < -30) page.classList.add("tall"); else if (d > 30) { if (page.classList.contains("tall")) page.classList.remove("tall"); else close(); }
   });
-  const drop = () => {
-    if (!grab) return; grab = null; bub.classList.remove("dragging");
-    if (!dragged) return;
-    const m = room(); at = { right: x > (m.left + m.right) / 2, y: (y - m.top) / Math.max(1, m.bottom - m.top) }; keep(); vibrate(TAP);
+
+  // ---- the tab in the margin: drag it up, down or to the other side, and it stays there
+  const label = el("span", {}, "Ask AI");
+  const tab = el("button", { id: "askTab", class: "ask-tab", type: "button", "aria-label": "Ask AI. Drag, or use the arrow keys, to move it" }, icon("chat"), label);
+  document.body.append(tab);
+  let at = { right: true, y: .5, ...store.get("f1w.asktab", {}) };
+  const settle = () => {
+    const bar = $("#appTabs"), a = Math.max(0, $("#top").getBoundingClientRect().bottom) + 28, h = tab.offsetHeight;
+    const b = (bar && bar.offsetHeight ? bar.getBoundingClientRect().top : innerHeight) - h - 16;
+    tab.classList.toggle("on-left", !at.right);
+    tab.style.top = a + Math.max(0, b - a) * at.y + "px";
   };
-  bub.addEventListener("pointerup", drop); bub.addEventListener("pointercancel", drop);
-  bub.addEventListener("keydown", (e) => {
+  const keep = () => { store.set("f1w.asktab", at); settle(); };
+  settle(); addEventListener("resize", settle);
+  let grab = null, dragged = false;
+  tab.addEventListener("pointerdown", (e) => { if (e.button) return; grab = { x: e.clientX, y: e.clientY }; dragged = false; tab.setPointerCapture(e.pointerId); });
+  tab.addEventListener("pointermove", (e) => {
+    if (!grab || (!dragged && Math.hypot(e.clientX - grab.x, e.clientY - grab.y) < 7)) return;
+    if (!dragged) { dragged = true; hush(); }
+    const a = Math.max(0, $("#top").getBoundingClientRect().bottom) + 28;
+    at = { right: e.clientX > innerWidth / 2, y: Math.min(1, Math.max(0, (e.clientY - tab.offsetHeight / 2 - a) / Math.max(1, innerHeight - a - tab.offsetHeight - 16 - ($("#appTabs")?.offsetHeight || 0)))) };
+    settle();
+  });
+  const drop = () => { if (grab && dragged) keep(); grab = null; };
+  tab.addEventListener("pointerup", drop); tab.addEventListener("pointercancel", drop);
+  tab.addEventListener("keydown", (e) => {
     const step = { ArrowUp: -.1, ArrowDown: .1 }[e.key];
     if (e.key === "ArrowLeft" || e.key === "ArrowRight") at = { ...at, right: e.key === "ArrowRight" };
     else if (step) at = { ...at, y: Math.min(1, Math.max(0, at.y + step)) };
     else return;
     e.preventDefault(); keep();
   });
-  bub.addEventListener("click", () => { if (dragged) { dragged = false; return; } go(); });
+  tab.addEventListener("click", () => { if (dragged) { dragged = false; return; } go(tab.dataset.q); });
 
-  // ---- the nudges
+  // ---- reminders. Phones: the logo's place in the header shows a question for a few seconds.
+  // Desktop: the tab itself grows along the margin and shows it. Neither covers the page.
+  const say = el("button", { class: "ask-note-q", type: "button" });
+  const note = el("div", { class: "ask-note", hidden: "" }, say, el("button", { class: "ask-note-x", type: "button", "aria-label": "No more reminders today" }, "✕"));
+  $("#top").append(note);
   const today = new Date().toDateString();
-  let used = false, count = 0, waited = 0, due = NUDGE_FIRST, off = 0;
-  const hush = () => { nudge.hidden = true; bub.classList.remove("wave"); clearTimeout(off); };
-  const go = (q) => { used = true; hush(); beep(520, 0.03); vibrate(TAP); openAsk(q); };
+  let used = false, count = 0, waited = 0, due = NUDGE_FIRST, off = 0, on = false;
+  const hush = () => { on = false; clearTimeout(off); note.hidden = true; $("#top").classList.remove("asking"); label.textContent = "Ask AI"; delete tab.dataset.q; settle(); };
+  const go = (q) => { used = true; hush(); beep(520, 0.03); vibrate(TAP); open(q); };
   say.onclick = () => go(say.dataset.q);
-  $(".ask-say-x", nudge).onclick = () => { store.set("f1w.asknudge", today); hush(); };
-  const badTime = () => document.hidden || isOpen() || S.tab === "lights" || S.sport !== "f1" || document.body.classList.contains("gated") ||
+  $(".ask-note-x", note).onclick = () => { store.set("f1w.asknudge", today); hush(); };
+  const badTime = () => document.hidden || isOpen() || document.body.classList.contains("notch-on") || S.tab === "lights" || S.sport !== "f1" || document.body.classList.contains("gated") ||
     !$("#modal").classList.contains("hidden") || document.documentElement.classList.contains("menu-open") || (document.activeElement && document.activeElement.matches("input, select"));
   setInterval(() => {
-    if (!nudge.hidden && badTime()) hush();
-    if (used || count >= NUDGE_MAX || !nudge.hidden || badTime() || store.get("f1w.asknudge", "") === today) return;
+    if (on && badTime()) hush();
+    if (used || on || count >= NUDGE_MAX || badTime() || store.get("f1w.asknudge", "") === today) return;
     waited += 1000;                                 // only time spent looking at the site counts
     if (waited < due) return;
-    waited = 0; due = NUDGE_NEXT;
+    waited = 0; due = NUDGE_NEXT; on = true;
     const list = ASK_NUDGES[S.tab] || ASK_NUDGES.home, q = list[count++ % list.length];
-    say.dataset.q = q; say.replaceChildren(el("small", {}, "Ask the F1 AI"), q);
-    settle(); nudge.hidden = false; bub.classList.add("wave");
+    if (isApp()) { say.dataset.q = q; say.replaceChildren(el("small", {}, "Ask AI"), q); note.hidden = false; $("#top").classList.add("asking"); }
+    else { label.textContent = q; tab.dataset.q = q; settle(); }
     off = setTimeout(hush, NUDGE_STAYS);
   }, 1000);
+
+  // ---- the notch on Home. While it's in view it is the only Ask on screen: no tab, no reminders.
+  const notch = $("#askNotch"), notchInput = $("input", notch);
+  notch.onsubmit = (e) => { e.preventDefault(); const q = notchInput.value.trim(); notchInput.value = ""; notchInput.blur(); go(q); };
+  new IntersectionObserver(([e]) => { document.body.classList.toggle("notch-on", e.isIntersecting); if (e.isIntersecting) hush(); else settle(); }).observe(notch);
 }
+const NUDGE_FIRST = 25e3, NUDGE_NEXT = 4 * 60e3, NUDGE_STAYS = 9e3, NUDGE_MAX = 4;
 
 // ---------------------------------------------------------------- DRIVERS (trading cards)
 
@@ -2550,7 +2519,7 @@ async function init() {
 
   S.legendEra = "all";
   try { S.legendCredits = await fetch("legends/credits.json").then(r => r.json()); } catch (e) { S.legendCredits = {}; }
-  setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupAskCard(); setupAskPage(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); loadNews(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
+  setupTabs(); setupSportSwitch(); setupMotoGPTicker(); setupAppMode(); applyTheme(); if (ASK_ENABLED) setupAsk(); setupAskPanel(); setupTracks(); renderDashboard(); renderLegends(); loadHighlights(); loadNews(); setupDrivers(); renderMoments(); renderLiveries(); renderEngines(); setupMovies(); setupLights();
   if (typeof initAuth === "function") initAuth();
   if (S.sport === "motogp") setSport("motogp");
   else if (S.lastF1Tab !== "home") showTab(S.lastF1Tab);        // land back where you left off on refresh

@@ -1053,74 +1053,6 @@ footer { border-top: 1px solid var(--line); padding: 26px 48px 34px; margin-top:
 .dash-winner small { display: block; font-size: 11px; font-weight: 700; letter-spacing: 2px; color: var(--muted); }
 .dash-winner b { display: block; font-size: 20px; line-height: 1.1; }
 .dash-last .hi-btn { margin-top: auto; align-self: flex-start; }
-.panel.ask-card {
-  margin: 20px 0; padding: 34px 40px; border: 1px solid rgba(255, 255, 255, .08); border-radius: 20px;
-  background: radial-gradient(900px 260px at 100% 0%, rgba(225, 6, 0, .14), transparent 65%), rgba(255, 255, 255, .025);
-  backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
-}
-/* floating glass widget variant: an overlay on the same photo the carousel
-   is already showing, not a second pane - sized to its own content (never
-   stretched to the card's full height), so it can never leave dead black
-   space below it the way a full-height panel does. The footer caption and
-   subtitle that used to anchor/fill that void aren't needed here and are
-   hidden below; the bar sits at the widget's own top, with room under it
-   for the answer to grow into. */
-.ask-card.ask-card-side {
-  position: absolute; top: 28px; right: 28px; z-index: 5; width: clamp(280px, 30vw, 380px);
-  max-height: calc(100% - 56px); margin: 0; padding: 24px 24px 20px; border-radius: 18px;
-  display: flex; flex-direction: column; justify-content: flex-start; overflow-y: auto;
-  background: radial-gradient(420px 260px at 100% 0%, rgba(225, 6, 0, .14), transparent 65%), rgba(9, 9, 12, .62);
-  backdrop-filter: blur(22px) saturate(150%); -webkit-backdrop-filter: blur(22px) saturate(150%);
-  border: 1px solid rgba(255, 255, 255, .14); box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
-}
-.ask-card.ask-card-side .ask-card-sub, .ask-card.ask-card-side .ask-card-footer { display: none; }
-/* a themed scrollbar for when a long answer makes this scroll, instead of
-   the browser's plain default bar sitting on top of the dark glass panel. */
-.ask-card.ask-card-side { scrollbar-width: thin; scrollbar-color: var(--accent) rgba(255, 255, 255, .06); }
-.ask-card.ask-card-side::-webkit-scrollbar { width: 8px; }
-.ask-card.ask-card-side::-webkit-scrollbar-track { background: rgba(255, 255, 255, .06); border-radius: 999px; }
-.ask-card.ask-card-side::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 999px; }
-.ask-card.ask-card-side::-webkit-scrollbar-thumb:hover { background: #ff5a52; }
-.ask-card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 3px; color: var(--accent); margin-bottom: 10px; }
-.ask-card-title { margin: 0 0 8px; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -.01em; line-height: 1.15; }
-.ask-card-sub { margin: 0 0 24px; color: var(--muted); font-size: 14px; }
-.ask-card-bar {
-  display: flex; align-items: center; gap: 12px; height: 58px; padding: 0 10px 0 22px;
-  background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .1); border-radius: 999px;
-  transition: box-shadow .2s, border-color .2s;
-}
-.ask-card-bar:focus-within { border-color: transparent; box-shadow: 0 0 0 1.5px var(--accent), 0 0 28px rgba(225, 6, 0, .3); }
-.ask-card-icon { flex: none; color: var(--muted); }
-.ask-card-bar input {
-  flex: 1; min-width: 0; background: transparent; color: var(--ink); border: 0; padding: 0; font: inherit; font-size: 15px;
-}
-.ask-card-bar input:focus { outline: none; }
-.ask-card-bar input::placeholder { color: var(--muted); }
-.ask-card-submit {
-  flex: none; width: 42px; height: 42px; border-radius: 50%; border: 0; cursor: pointer;
-  display: flex; align-items: center; justify-content: center; color: #fff;
-  background: var(--grad, var(--accent)); transition: transform .15s;
-}
-.ask-card-submit:hover { transform: scale(1.06); }
-.ask-card-chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
-.ask-card-chip {
-  font: inherit; font-size: 12.5px; color: var(--muted); cursor: pointer; padding: 8px 15px; border-radius: 999px;
-  background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .08); transition: background .15s, color .15s, border-color .15s;
-}
-.ask-card-chip:hover { background: rgba(255, 255, 255, .1); color: #fff; border-color: rgba(255, 255, 255, .18); }
-.ask-card-out { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, .08); animation: askCardIn .25s ease; }
-.ask-card-q { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); margin-bottom: 10px; }
-.ask-card-a { font-size: 17px; line-height: 1.6; white-space: pre-line; }
-.ask-card-src { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px; }
-.ask-card-src span {
-  font-size: 10.5px; font-weight: 700; letter-spacing: .6px; color: var(--muted);
-  background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .08); border-radius: 999px; padding: 4px 10px;
-}
-@keyframes askCardIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
-@media (max-width: 760px) {
-  .panel.ask-card { padding: 24px 22px; border-radius: 16px; }
-}
 
 /* ---------------------------------------------------------------- home: rails */
 .rail { margin-top: 44px; }
@@ -1282,8 +1214,6 @@ img, canvas, video, iframe { max-width: 100%; }
      to edge, and drops the rounding that came with being inset as a card. */
   .hero-stage { display: flex; flex-direction: column; gap: 0; margin: 0 -24px; border-radius: 0; overflow: visible; }
   .hero-carousel { order: 0; flex: none; border-radius: 0; }
-  /* the Ask Anything tab is desktop-only; no room for it on mobile. */
-  .hero-stage .ask-card.ask-card-side { display: none; }
   /* show the whole photo/track, never cropped: "contain" instead of "cover", so
      the full image always fits inside the box - any letterboxing that leaves is
      filled by the blurred ambient duplicate behind it (or the sky-blue gradient
