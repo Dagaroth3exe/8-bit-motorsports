@@ -1,0 +1,192 @@
+year,table,position,tied,status,driver_id,constructor_id,engine_manufacturer_id,name,points,starts,wins,podiums,races_counted,season_complete,url
+2021,drivers,1,false,,valtteri-bottas,,,Valtteri Bottas,7,3,2,3,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,2,false,,max-verstappen,,,Max Verstappen,7,3,1,3,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,3,false,,lewis-hamilton,,,Lewis Hamilton,2,3,0,1,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,4,false,,daniel-ricciardo,,,Daniel Ricciardo,1,3,0,1,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,5,false,,carlos-sainz-jr,,,Carlos Sainz Jr.,1,3,0,1,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,6,false,,lando-norris,,,Lando Norris,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,7,false,,charles-leclerc,,,Charles Leclerc,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,8,false,,sergio-perez,,,Sergio Pérez,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,9,false,,fernando-alonso,,,Fernando Alonso,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,10,false,,sebastian-vettel,,,Sebastian Vettel,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,11,false,,pierre-gasly,,,Pierre Gasly,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,12,false,,antonio-giovinazzi,,,Antonio Giovinazzi,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,13,false,,esteban-ocon,,,Esteban Ocon,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,14,false,,george-russell,,,George Russell,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,15,false,,lance-stroll,,,Lance Stroll,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,16,false,,kimi-raikkonen,,,Kimi Räikkönen,0,2,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,17,false,,nicholas-latifi,,,Nicholas Latifi,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,18,false,,yuki-tsunoda,,,Yuki Tsunoda,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,19,false,,nikita-mazepin,,,Nikita Mazepin,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,20,false,,mick-schumacher,,,Mick Schumacher,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,drivers,21,false,,robert-kubica,,,Robert Kubica,0,1,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,constructors,1,false,,,mercedes,mercedes,Mercedes,9,,2,4,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,constructors,2,false,,,red-bull,honda,Red Bull Honda,7,,1,3,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,constructors,3,false,,,mclaren,mercedes,McLaren Mercedes,1,,0,1,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,constructors,4,false,,,ferrari,ferrari,Ferrari,1,,0,1,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,constructors,5,false,,,alpine,renault,Alpine Renault,0,,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,constructors,6,false,,,aston-martin,mercedes,Aston Martin Mercedes,0,,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,constructors,7,false,,,alphatauri,honda,AlphaTauri Honda,0,,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,constructors,8,false,,,alfa-romeo,ferrari,Alfa Romeo Ferrari,0,,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,constructors,9,false,,,williams,mercedes,Williams Mercedes,0,,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2021,constructors,10,false,,,haas,ferrari,Haas Ferrari,0,,0,0,3,true,https://tracinginsights.com/stats/standings/2021/sprint
+2022,drivers,1,false,,max-verstappen,,,Max Verstappen,21,3,2,2,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,2,false,,carlos-sainz-jr,,,Carlos Sainz Jr.,18,3,0,2,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,3,false,,charles-leclerc,,,Charles Leclerc,17,3,0,2,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,4,false,,sergio-perez,,,Sergio Pérez,14,3,0,1,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,5,false,,george-russell,,,George Russell,13,3,1,1,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,6,false,,lewis-hamilton,,,Lewis Hamilton,7,3,0,1,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,7,false,,lando-norris,,,Lando Norris,6,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,8,false,,kevin-magnussen,,,Kevin Magnussen,4,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,9,false,,daniel-ricciardo,,,Daniel Ricciardo,3,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,10,false,,esteban-ocon,,,Esteban Ocon,3,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,11,false,,valtteri-bottas,,,Valtteri Bottas,2,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,12,false,,mick-schumacher,,,Mick Schumacher,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,13,false,,sebastian-vettel,,,Sebastian Vettel,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,14,false,,fernando-alonso,,,Fernando Alonso,0,2,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,15,false,,pierre-gasly,,,Pierre Gasly,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,16,false,,yuki-tsunoda,,,Yuki Tsunoda,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,17,false,,guanyu-zhou,,,Guanyu Zhou,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,18,false,,lance-stroll,,,Lance Stroll,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,19,false,,alexander-albon,,,Alexander Albon,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,drivers,20,false,,nicholas-latifi,,,Nicholas Latifi,0,3,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,constructors,1,false,,,red-bull,rbpt,Red Bull RBPT,35,,2,3,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,constructors,2,false,,,ferrari,ferrari,Ferrari,35,,0,4,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,constructors,3,false,,,mercedes,mercedes,Mercedes,20,,1,2,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,constructors,4,false,,,mclaren,mercedes,McLaren Mercedes,9,,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,constructors,5,false,,,haas,ferrari,Haas Ferrari,4,,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,constructors,6,false,,,alpine,renault,Alpine Renault,3,,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,constructors,7,false,,,alfa-romeo,ferrari,Alfa Romeo Ferrari,2,,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,constructors,8,false,,,aston-martin,mercedes,Aston Martin Mercedes,0,,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,constructors,9,false,,,alphatauri,rbpt,AlphaTauri RBPT,0,,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2022,constructors,10,false,,,williams,mercedes,Williams Mercedes,0,,0,0,3,true,https://tracinginsights.com/stats/standings/2022/sprint
+2023,drivers,1,false,,max-verstappen,,,Max Verstappen,45,6,4,6,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,2,false,,sergio-perez,,,Sergio Pérez,25,6,1,3,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,3,false,,carlos-sainz-jr,,,Carlos Sainz Jr.,22,6,0,1,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,4,false,,lando-norris,,,Lando Norris,21,6,0,2,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,5,false,,charles-leclerc,,,Charles Leclerc,21,6,0,2,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,6,false,,george-russell,,,George Russell,18,6,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,7,false,,lewis-hamilton,,,Lewis Hamilton,17,6,0,1,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,8,false,,oscar-piastri,,,Oscar Piastri,15,6,1,2,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,9,false,,pierre-gasly,,,Pierre Gasly,8,6,0,1,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,10,false,,fernando-alonso,,,Fernando Alonso,8,6,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,11,false,,lance-stroll,,,Lance Stroll,6,6,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,12,false,,yuki-tsunoda,,,Yuki Tsunoda,3,6,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,13,false,,nico-hulkenberg,,,Nico Hülkenberg,3,6,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,14,false,,alexander-albon,,,Alexander Albon,2,6,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,15,false,,esteban-ocon,,,Esteban Ocon,2,6,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,16,false,,daniel-ricciardo,,,Daniel Ricciardo,0,3,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,17,false,,valtteri-bottas,,,Valtteri Bottas,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,18,false,,kevin-magnussen,,,Kevin Magnussen,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,19,false,,guanyu-zhou,,,Guanyu Zhou,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,20,false,,nyck-de-vries,,,Nyck de Vries,0,2,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,21,false,,logan-sargeant,,,Logan Sargeant,0,5,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,drivers,22,false,,liam-lawson,,,Liam Lawson,0,1,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,constructors,1,false,,,red-bull,honda-rbpt,Red Bull Honda RBPT,70,,5,9,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,constructors,2,false,,,ferrari,ferrari,Ferrari,43,,0,3,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,constructors,3,false,,,mclaren,mercedes,McLaren Mercedes,36,,1,4,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,constructors,4,false,,,mercedes,mercedes,Mercedes,35,,0,1,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,constructors,5,false,,,aston-martin,mercedes,Aston Martin Mercedes,14,,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,constructors,6,false,,,alpine,renault,Alpine Renault,10,,0,1,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,constructors,7,false,,,alphatauri,honda-rbpt,AlphaTauri Honda RBPT,3,,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,constructors,8,false,,,haas,ferrari,Haas Ferrari,3,,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,constructors,9,false,,,williams,mercedes,Williams Mercedes,2,,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2023,constructors,10,false,,,alfa-romeo,ferrari,Alfa Romeo Ferrari,0,,0,0,6,true,https://tracinginsights.com/stats/standings/2023/sprint
+2024,drivers,1,false,,max-verstappen,,,Max Verstappen,38,6,4,4,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,2,false,,lando-norris,,,Lando Norris,30,6,1,4,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,3,false,,charles-leclerc,,,Charles Leclerc,29,6,0,2,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,4,false,,carlos-sainz-jr,,,Carlos Sainz Jr.,28,6,0,1,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,5,false,,oscar-piastri,,,Oscar Piastri,27,6,1,3,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,6,false,,george-russell,,,George Russell,19,6,0,1,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,7,false,,lewis-hamilton,,,Lewis Hamilton,16,6,0,1,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,8,false,,sergio-perez,,,Sergio Pérez,14,6,0,2,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,9,false,,daniel-ricciardo,,,Daniel Ricciardo,5,3,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,10,false,,nico-hulkenberg,,,Nico Hülkenberg,5,6,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,11,false,,pierre-gasly,,,Pierre Gasly,2,6,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,12,false,,kevin-magnussen,,,Kevin Magnussen,2,5,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,13,false,,yuki-tsunoda,,,Yuki Tsunoda,1,6,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,14,false,,guanyu-zhou,,,Guanyu Zhou,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,15,false,,liam-lawson,,,Liam Lawson,0,3,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,16,false,,lance-stroll,,,Lance Stroll,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,17,false,,alexander-albon,,,Alexander Albon,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,18,false,,logan-sargeant,,,Logan Sargeant,0,3,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,19,false,,esteban-ocon,,,Esteban Ocon,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,20,false,,fernando-alonso,,,Fernando Alonso,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,21,false,,valtteri-bottas,,,Valtteri Bottas,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,22,false,,franco-colapinto,,,Franco Colapinto,0,3,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,drivers,23,false,,oliver-bearman,,,Oliver Bearman,0,1,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,constructors,1,false,,,mclaren,mercedes,McLaren Mercedes,57,,2,7,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,constructors,2,false,,,ferrari,ferrari,Ferrari,57,,0,3,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,constructors,3,false,,,red-bull,honda-rbpt,Red Bull Honda RBPT,52,,4,6,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,constructors,4,false,,,mercedes,mercedes,Mercedes,35,,0,2,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,constructors,5,false,,,haas,ferrari,Haas Ferrari,7,,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,constructors,6,false,,,rb,honda-rbpt,RB Honda RBPT,6,,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,constructors,7,false,,,alpine,renault,Alpine Renault,2,,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,constructors,8,false,,,kick-sauber,ferrari,Kick Sauber Ferrari,0,,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,constructors,9,false,,,williams,mercedes,Williams Mercedes,0,,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2024,constructors,10,false,,,aston-martin,mercedes,Aston Martin Mercedes,0,,0,0,6,true,https://tracinginsights.com/stats/standings/2024/sprint
+2025,drivers,1,false,,max-verstappen,,,Max Verstappen,32,6,2,3,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,2,false,,george-russell,,,George Russell,30,6,0,3,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,3,false,,lando-norris,,,Lando Norris,29,6,2,4,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,4,false,,oscar-piastri,,,Oscar Piastri,29,6,1,4,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,5,false,,lewis-hamilton,,,Lewis Hamilton,21,6,1,2,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,6,false,,charles-leclerc,,,Charles Leclerc,17,5,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,7,false,,kimi-antonelli,,,Kimi Antonelli,15,6,0,1,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,8,false,,yuki-tsunoda,,,Yuki Tsunoda,12,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,9,false,,carlos-sainz-jr,,,Carlos Sainz Jr.,10,6,0,1,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,10,false,,fernando-alonso,,,Fernando Alonso,5,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,11,false,,lance-stroll,,,Lance Stroll,4,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,12,false,,esteban-ocon,,,Esteban Ocon,4,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,13,false,,alexander-albon,,,Alexander Albon,3,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,14,false,,oliver-bearman,,,Oliver Bearman,2,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,15,false,,pierre-gasly,,,Pierre Gasly,2,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,16,false,,isack-hadjar,,,Isack Hadjar,1,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,17,false,,liam-lawson,,,Liam Lawson,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,18,false,,gabriel-bortoleto,,,Gabriel Bortoleto,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,19,false,,nico-hulkenberg,,,Nico Hülkenberg,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,20,false,,franco-colapinto,,,Franco Colapinto,0,4,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,drivers,21,false,,jack-doohan,,,Jack Doohan,0,2,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,constructors,1,false,,,mclaren,mercedes,McLaren Mercedes,58,,3,8,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,constructors,2,false,,,mercedes,mercedes,Mercedes,45,,0,4,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,constructors,3,false,,,red-bull,honda-rbpt,Red Bull Honda RBPT,41,,2,3,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,constructors,4,false,,,ferrari,ferrari,Ferrari,38,,1,2,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,constructors,5,false,,,williams,mercedes,Williams Mercedes,13,,0,1,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,constructors,6,false,,,aston-martin,mercedes,Aston Martin Mercedes,9,,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,constructors,7,false,,,haas,ferrari,Haas Ferrari,6,,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,constructors,8,false,,,racing-bulls,honda-rbpt,Racing Bulls Honda RBPT,4,,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,constructors,9,false,,,alpine,renault,Alpine Renault,2,,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2025,constructors,10,false,,,kick-sauber,ferrari,Kick Sauber Ferrari,0,,0,0,6,true,https://tracinginsights.com/stats/standings/2025/sprint
+2026,drivers,1,false,,george-russell,,,George Russell,34,6,3,3,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,2,false,,charles-leclerc,,,Charles Leclerc,34,6,0,4,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,3,false,,lando-norris,,,Lando Norris,33,6,1,4,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,4,false,,kimi-antonelli,,,Kimi Antonelli,31,6,1,2,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,5,false,,lewis-hamilton,,,Lewis Hamilton,27,6,0,3,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,6,false,,oscar-piastri,,,Oscar Piastri,21,6,0,1,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,7,false,,max-verstappen,,,Max Verstappen,20,6,1,1,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,8,false,,liam-lawson,,,Liam Lawson,7,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,9,false,,oliver-bearman,,,Oliver Bearman,4,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,10,false,,nico-hulkenberg,,,Nico Hülkenberg,2,5,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,11,false,,pierre-gasly,,,Pierre Gasly,2,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,12,false,,arvid-lindblad,,,Arvid Lindblad,1,5,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,13,false,,isack-hadjar,,,Isack Hadjar,0,5,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,14,false,,franco-colapinto,,,Franco Colapinto,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,15,false,,gabriel-bortoleto,,,Gabriel Bortoleto,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,16,false,,esteban-ocon,,,Esteban Ocon,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,17,false,,carlos-sainz-jr,,,Carlos Sainz Jr.,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,18,false,,fernando-alonso,,,Fernando Alonso,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,19,false,,yuki-tsunoda,,,Yuki Tsunoda,0,1,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,20,false,,sergio-perez,,,Sergio Pérez,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,21,false,,alexander-albon,,,Alexander Albon,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,22,false,,lance-stroll,,,Lance Stroll,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,drivers,23,false,,valtteri-bottas,,,Valtteri Bottas,0,6,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,1,false,,,mercedes,mercedes,Mercedes,65,,4,5,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,2,false,,,ferrari,ferrari,Ferrari,61,,0,7,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,3,false,,,mclaren,mercedes,McLaren Mercedes,54,,1,5,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,4,false,,,red-bull,red-bull-ford,Red Bull Red Bull Ford,20,,1,1,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,5,false,,,racing-bulls,red-bull-ford,Racing Bulls Red Bull Ford,8,,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,6,false,,,haas,ferrari,Haas Ferrari,4,,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,7,false,,,audi,audi,Audi,2,,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,8,false,,,alpine,mercedes,Alpine Mercedes,2,,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,9,false,,,williams,mercedes,Williams Mercedes,0,,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,10,false,,,aston-martin,honda,Aston Martin Honda,0,,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
+2026,constructors,11,false,,,cadillac,ferrari,Cadillac Ferrari,0,,0,0,6,true,https://tracinginsights.com/stats/standings/2026/sprint
